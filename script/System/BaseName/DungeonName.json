@@ -59,7 +59,7 @@
   {
    "id": "System/BaseName/DungeonName:004.desc",
    "jp": "星の坑道。{nl}勇者の祠へと通じる坑{nl}道だが、ドワーフたち{nl}が鉱石を採取するため{nl}に使用している。{nl}そのため、魔物が出現{nl}するのはごく稀である{nl}が、用心するにこした{nl}ことはない。",
-   "en": "The Star Mine. It{nl}leads to the Hero's{nl}Shrine, but the{nl}dwarves use it to{nl}dig ore, so monsters{nl}appear only very{nl}rarely. Still, it{nl}never hurts to be on{nl}your guard.",
+   "en": "The Star Mine. It{nl}leads to the Hero's{nl}Shrine, but the{nl}Dwarves use it to{nl}dig ore, so monsters{nl}appear only very{nl}rarely. Still, it{nl}never hurts to be on{nl}your guard.",
    "max": 65535
   },
   {
@@ -107,7 +107,7 @@
   {
    "id": "System/BaseName/DungeonName:008.desc",
    "jp": "星海の海岸。{nl}星海に面している砂浜{nl}で、晴れた日は住人た{nl}ちの散歩コースになっ{nl}ている。{nl}また、夜になると満天{nl}の星空が見える。",
-   "en": "The Star Sea Coast.{nl}A beach facing the{nl}Star Sea, it's a{nl}favorite stroll for{nl}locals on sunny{nl}days. At night, the{nl}sky is full of{nl}countless stars.",
+   "en": "The Star Sea Coast.{nl}On sunny days,{nl}locals love to walk{nl}along this beach{nl}by the Star Sea.{nl}At night, stars{nl}fill the sky{nl}from end to end.",
    "max": 65535
   },
   {
@@ -131,7 +131,7 @@
   {
    "id": "System/BaseName/DungeonName:010.desc",
    "jp": "人魚族の神殿。{nl}人魚族たちによる、星{nl}の勇者を奉るための神{nl}殿。{nl}神聖な場所のため、不{nl}用意な行動は慎もう。",
-   "en": "The Merfolk Temple.{nl}A temple where the{nl}merfolk revere the{nl}Star Hero. It's a{nl}sacred place, so{nl}mind your manners.",
+   "en": "The Merfolk Temple.{nl}A temple where the{nl}Merfolk revere the{nl}Star Hero. It's a{nl}sacred place, so{nl}mind your manners.",
    "max": 65535
   },
   {
@@ -143,7 +143,7 @@
   {
    "id": "System/BaseName/DungeonName:011.desc",
    "jp": "この場所は{nl}風使いたちに、とても{nl}重要視されており、{nl}風使いたちでも滅多に{nl}踏み入ることが{nl}出来ない神聖な場所。",
-   "en": "A sacred place held{nl}in high regard by{nl}the windcallers.{nl}Even they can seldom{nl}set foot inside.",
+   "en": "A sacred place held{nl}in high regard by{nl}the Windcallers.{nl}Even they can seldom{nl}set foot inside.",
    "max": 65535
   },
   {
@@ -167,7 +167,7 @@
   {
    "id": "System/BaseName/DungeonName:013.desc",
    "jp": "ボスティック火山。{nl}この大陸で唯一の火山{nl}である。{nl}火山のため、歩くとき{nl}は細心の注意を{nl}払おう。",
-   "en": "Bostic Volcano. The{nl}only volcano on this{nl}continent. It's a{nl}volcano, so watch{nl}every step you take.",
+   "en": "Bostic Volcano, the{nl}only volcano on{nl}this continent. Be{nl}extremely careful{nl}where you step.",
    "max": 65535
   },
   {
@@ -179,7 +179,7 @@
   {
    "id": "System/BaseName/DungeonName:014.desc",
    "jp": "アルシスからヴィンジ{nl}ー村、紅鏡の砂漠、{nl}コーンパルや星の坑道{nl}を繋ぐ街道。{nl}人とドワーフたちが協{nl}力し、最近出来た。",
-   "en": "A highway linking{nl}Arsis to Vinjee{nl}Village, the Red{nl}Mirror Desert,{nl}Cornpal and the Star{nl}Mine. Humans and{nl}dwarves teamed up to{nl}build it recently.",
+   "en": "A highway linking{nl}Arsis to Vinjee{nl}Village, the Red{nl}Mirror Desert,{nl}Cornpal and the Star{nl}Mine. Humans and{nl}Dwarves teamed up to{nl}build it recently.",
    "max": 65535
   },
   {
@@ -191,7 +191,7 @@
   {
    "id": "System/BaseName/DungeonName:015.desc",
    "jp": "魔境。{nl}エルフの、しかもごく{nl}少数の者しか、道がわ{nl}からない、とてもとて{nl}も深い森。{nl}魔物の原種も徘徊して{nl}おり、踏み入るのなら{nl}ば、それ相応の準備が{nl}必要だ。",
-   "en": "The Magic Wilds. A{nl}very, very deep{nl}forest whose paths{nl}only elves know, and{nl}only a few of them.{nl}Primeval monsters{nl}roam here, so{nl}prepare well before{nl}you set foot inside.",
+   "en": "The Magic Wilds. A{nl}very, very deep{nl}forest. Only a{nl}handful of Elves{nl}know the way.{nl}Primeval monsters{nl}roam here, so{nl}prepare well before{nl}you set foot inside.",
    "max": 65535
   },
   {
@@ -407,7 +407,7 @@
   {
    "id": "System/BaseName/DungeonName:033.desc",
    "jp": "魔界の門の近くにある{nl}氷で出来た洞窟。{nl}ウォルフの裂け穴の奥{nl}にあるため、中には強{nl}大な魔物で支配されて{nl}おり、うかつに踏み込{nl}むのは危険。",
-   "en": "A cave of ice near{nl}the Demon Gate.{nl}Lying deep past{nl}Wolf's Rift, it is{nl}ruled by mighty{nl}monsters, so{nl}blundering in is{nl}very dangerous.",
+   "en": "An ice cave near{nl}the Demon Gate,{nl}deep in Wolf's Rift.{nl}Mighty monsters{nl}rule the cave, so{nl}it's dangerous to{nl}rush in without{nl}looking first.",
    "max": 65535
   },
   {
@@ -455,7 +455,7 @@
   {
    "id": "System/BaseName/DungeonName:037.desc",
    "jp": "謎の迷宮。{nl}つい最近見つかった迷{nl}宮で、中がどうなって{nl}いるのか未だ解明され{nl}ておらず、中で迷子に{nl}なると非常に厄介だ。",
-   "en": "The Mystery{nl}Labyrinth. Found{nl}only recently, its{nl}insides are still{nl}uncharted, and{nl}getting lost in{nl}there would be a{nl}real headache.",
+   "en": "The Mystery{nl}Labyrinth was only{nl}recently discovered.{nl}No one has mapped{nl}it yet, so getting{nl}lost in there{nl}would be a real{nl}headache.",
    "max": 65535
   },
   {
@@ -479,7 +479,7 @@
   {
    "id": "System/BaseName/DungeonName:039.desc",
    "jp": "魔界の門の近くにある{nl}氷で出来た洞窟。{nl}ウォルフの裂け穴の奥{nl}にあるため、中は強大{nl}な魔物で支配されてお{nl}り、うかつに踏み込む{nl}のは危険。",
-   "en": "A cave of ice near{nl}the Demon Gate.{nl}Lying deep past{nl}Wolf's Rift, it is{nl}ruled by mighty{nl}monsters, so{nl}blundering in is{nl}very dangerous.",
+   "en": "An ice cave near{nl}the Demon Gate,{nl}deep in Wolf's Rift.{nl}Mighty monsters{nl}rule the cave, so{nl}it's dangerous to{nl}rush in without{nl}looking first.",
    "max": 65535
   },
   {

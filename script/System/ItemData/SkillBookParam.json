@@ -95,7 +95,7 @@
   {
    "id": "System/ItemData/SkillBookParam:015",
    "jp": "魔導書・天地の裁き",
-   "en": "Mage: Judgment",
+   "en": "Mage: Sky & Earth",
    "max": 65535
   },
   {
@@ -299,7 +299,7 @@
   {
    "id": "System/ItemData/SkillBookParam:049",
    "jp": "錬銀・物質の理",
-   "en": "Silvercraft Lore",
+   "en": "Silvercraft Matter",
    "max": 65535
   },
   {
@@ -413,7 +413,7 @@
   {
    "id": "System/ItemData/SkillBookParam:068",
    "jp": "獣撃・妹の助力",
-   "en": "Beast: Sis Assist",
+   "en": "Beast: Sera's Aid",
    "max": 65535
   },
   {
@@ -725,19 +725,19 @@
   {
    "id": "System/ItemData/SkillBookParam:120",
    "jp": "星術・初級",
-   "en": "Basic Star Arts",
+   "en": "Basic Arts",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:121",
    "jp": "星術・中級",
-   "en": "Adept Star Arts",
+   "en": "Intermediate Arts",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:122",
    "jp": "星術・上級",
-   "en": "Expert Star Arts",
+   "en": "Advanced Arts",
    "max": 65535
   },
   {

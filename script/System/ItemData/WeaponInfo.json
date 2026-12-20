@@ -59,7 +59,7 @@
   {
    "id": "System/ItemData/WeaponInfo:009",
    "jp": "魔法の膜により装備者を守る",
-   "en": "Protects its wielder with{nl}a film of magic",
+   "en": "Protects its wielder with{nl}a magical barrier",
    "max": 65535
   },
   {
@@ -113,7 +113,7 @@
   {
    "id": "System/ItemData/WeaponInfo:018",
    "jp": "眠りと仲裁を司る杖",
-   "en": "A staff that presides over{nl}sleep and peacemaking",
+   "en": "A staff that governs{nl}sleep and reconciliation",
    "max": 65535
   },
   {
@@ -191,7 +191,7 @@
   {
    "id": "System/ItemData/WeaponInfo:031",
    "jp": "赤色を強く反射する石で作った剣",
-   "en": "A sword made of a stone{nl}that strongly reflects red",
+   "en": "A sword of stone that reflects{nl}a brilliant red",
    "max": 65535
   },
   {
@@ -221,7 +221,7 @@
   {
    "id": "System/ItemData/WeaponInfo:036",
    "jp": "リーチは短いが殺傷能力の高い剣",
-   "en": "A sword with short reach{nl}but great killing power",
+   "en": "A deadly sword despite{nl}its short reach",
    "max": 65535
   },
   {
@@ -233,7 +233,7 @@
   {
    "id": "System/ItemData/WeaponInfo:038",
    "jp": "歩兵部隊用。断ち切るための刀剣",
-   "en": "Infantry issue. A blade{nl}made for hacking through",
+   "en": "An infantry blade{nl}made for cleaving",
    "max": 65535
   },
   {
@@ -251,7 +251,7 @@
   {
    "id": "System/ItemData/WeaponInfo:041",
    "jp": "エルフによって作られた剣",
-   "en": "A sword forged by elves",
+   "en": "A sword forged by Elves",
    "max": 65535
   },
   {
@@ -383,7 +383,7 @@
   {
    "id": "System/ItemData/WeaponInfo:063",
    "jp": "錬銀術師のために作られた銃",
-   "en": "A gun made for{nl}silver alchemists",
+   "en": "A gun made for{nl}Silver Alchemists",
    "max": 65535
   },
   {
@@ -395,7 +395,7 @@
   {
    "id": "System/ItemData/WeaponInfo:065",
    "jp": "敵の急所を的確に撃ち抜く",
-   "en": "Precisely pierces the{nl}enemy's weak spots",
+   "en": "Shoots straight through{nl}an enemy's vital spots",
    "max": 65535
   },
   {
@@ -449,13 +449,13 @@
   {
    "id": "System/ItemData/WeaponInfo:074",
    "jp": "翠鉛石で作られた儀式用の斧",
-   "en": "A ceremonial axe made{nl}of jade ore",
+   "en": "A ceremonial axe made{nl}of green lead ore",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:075",
    "jp": "巨大な紅鉛石を削りだして作った斧",
-   "en": "An axe hewn from a huge{nl}block of crimson ore",
+   "en": "An axe hewn from a huge{nl}block of crimson lead ore",
    "max": 65535
   },
   {
@@ -551,7 +551,7 @@
   {
    "id": "System/ItemData/WeaponInfo:091",
    "jp": "握りこむようにして扱う",
-   "en": "Wielded clenched in the fist",
+   "en": "Held tightly in a clenched fist",
    "max": 65535
   },
   {
@@ -599,7 +599,7 @@
   {
    "id": "System/ItemData/WeaponInfo:099",
    "jp": "野良猫の爪。盗む確率が上がる",
-   "en": "A stray cat's claws.{nl}Raises steal chance",
+   "en": "A stray cat's claws.{nl}Makes stealing easier",
    "max": 65535
   },
   {
@@ -635,7 +635,7 @@
   {
    "id": "System/ItemData/WeaponInfo:105",
    "jp": "ブーメランを使い易くしたもの",
-   "en": "A boomerang tuned to{nl}be easier to use",
+   "en": "A boomerang designed{nl}for easier handling",
    "max": 65535
   },
   {

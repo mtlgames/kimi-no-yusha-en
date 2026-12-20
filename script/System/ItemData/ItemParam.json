@@ -341,7 +341,7 @@
   {
    "id": "System/ItemData/ItemParam:056",
    "jp": "エクスピル",
-   "en": "Exp Pill",
+   "en": "Experience Pill",
    "max": 65535
   },
   {
@@ -479,7 +479,7 @@
   {
    "id": "System/ItemData/ItemParam:079",
    "jp": "コカトリスタンプ",
-   "en": "Cockatrice Print",
+   "en": "Cockatrice Stamp",
    "max": 65535
   },
   {
@@ -659,61 +659,61 @@
   {
    "id": "System/ItemData/ItemParam:109",
    "jp": "勲章・仁",
-   "en": "Medal of Kindness",
+   "en": "Kindness Medal",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemParam:110",
    "jp": "勲章・知",
-   "en": "Medal of Wisdom",
+   "en": "Wisdom Medal",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemParam:111",
    "jp": "勲章・義",
-   "en": "Medal of Justice",
+   "en": "Justice Medal",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemParam:112",
    "jp": "勲章・礼",
-   "en": "Medal of Courtesy",
+   "en": "Courtesy Medal",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemParam:113",
    "jp": "勲章・信",
-   "en": "Medal of Faith",
+   "en": "Trust Medal",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemParam:114",
    "jp": "勲章・忠",
-   "en": "Medal of Loyalty",
+   "en": "Loyalty Medal",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemParam:115",
    "jp": "勲章・孝",
-   "en": "Medal of Piety",
+   "en": "Filial Piety Medal",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemParam:116",
    "jp": "勲章・悌",
-   "en": "Medal of Kinship",
+   "en": "Fraternity Medal",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemParam:117",
    "jp": "勲章・勇",
-   "en": "Medal of Valor",
+   "en": "Valor Medal",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemParam:118",
    "jp": "勲章・和",
-   "en": "Medal of Harmony",
+   "en": "Harmony Medal",
    "max": 65535
   }
  ]

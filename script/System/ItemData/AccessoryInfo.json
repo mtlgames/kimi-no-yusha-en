@@ -185,7 +185,7 @@
   {
    "id": "System/ItemData/AccessoryInfo:030",
    "jp": "勝負運が強くなり、{nl}クリティカル率も上がる",
-   "en": "Improves your luck in a fight{nl}and raises the critical rate",
+   "en": "Improves your luck in battle{nl}and raises critical hit chance",
    "max": 65535
   },
   {
@@ -203,7 +203,7 @@
   {
    "id": "System/ItemData/AccessoryInfo:033",
    "jp": "身につけると{nl}力が沸いてくるベルト",
-   "en": "A belt that makes strength{nl}well up in whoever wears it",
+   "en": "A belt that fills its wearer{nl}with a surge of strength",
    "max": 65535
   },
   {
@@ -221,7 +221,7 @@
   {
    "id": "System/ItemData/AccessoryInfo:036",
    "jp": "風を具現化した模様の指輪。{nl}先制攻撃の確率が上がる",
-   "en": "A ring bearing the wind's shape.{nl}Raises the first-strike chance",
+   "en": "A ring with a wind motif.{nl}Raises the first-strike chance",
    "max": 65535
   },
   {
@@ -257,7 +257,7 @@
   {
    "id": "System/ItemData/AccessoryInfo:042",
    "jp": "エルフ族が作った{nl}能力を高めるブローチ",
-   "en": "An elf-made brooch that{nl}enhances your abilities",
+   "en": "An elven brooch that{nl}enhances your abilities",
    "max": 65535
   },
   {
@@ -281,7 +281,7 @@
   {
    "id": "System/ItemData/AccessoryInfo:046",
    "jp": "とても禍々しい悪魔の触角",
-   "en": "Truly sinister devil antennae",
+   "en": "Truly sinister demon antennae",
    "max": 65535
   },
   {
@@ -311,13 +311,13 @@
   {
    "id": "System/ItemData/AccessoryInfo:051",
    "jp": "魔力のこもった糸で編まれた帽子。{nl}装備者の魔力を増幅する",
-   "en": "A hat woven from magic-infused{nl}thread. Amplifies wearer's magic",
+   "en": "A hat woven of enchanted thread.{nl}Amplifies the wearer's magic",
    "max": 65535
   },
   {
    "id": "System/ItemData/AccessoryInfo:052",
    "jp": "装備者はコカトリスに負けない{nl}速さを得る",
-   "en": "The wearer gains speed that{nl}rivals even a cockatrice",
+   "en": "The wearer's speed rivals{nl}that of a cockatrice",
    "max": 65535
   },
   {
@@ -329,7 +329,7 @@
   {
    "id": "System/ItemData/AccessoryInfo:054",
    "jp": "コカトリスの魂の集積体。{nl}装備者の戦闘ＥＸＰが１．５倍",
-   "en": "A mass of cockatrice souls.{nl}Wearer gets 1.5x battle EXP",
+   "en": "A mass of cockatrice souls.{nl}The wearer earns 1.5x battle EXP",
    "max": 65535
   },
   {

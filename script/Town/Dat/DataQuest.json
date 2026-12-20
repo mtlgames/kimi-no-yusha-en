@@ -5,7 +5,7 @@
   {
    "id": "Town/Dat/DataQuest:00.title",
    "jp": "恵みの森の魔物退治",
-   "en": "Bountiful Forest Cleanup",
+   "en": "Bountiful Forest Hunt",
    "max": 255
   },
   {
@@ -65,13 +65,13 @@
   {
    "id": "Town/Dat/DataQuest:03.summary",
    "jp": "試しの遺跡に大量発生したコウモリとゴブリンを３匹ずつ狩る。",
-   "en": "Hunt 3 each of the Bats and Goblins{nl}swarming the Trial Ruins.",
+   "en": "Hunt 3 Bats and 3 Goblins{nl}in the Trial Ruins.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:03.detail",
    "jp": "試しの遺跡に魔物が大量{nl}発生。このままにしては{nl}おけない、退治せよ！{nl}★コウモリとゴブリンを{nl}各３匹倒す。",
-   "en": "Monsters are swarming{nl}the Trial Ruins.{nl}This can't go on--{nl}wipe them out!{nl}* Defeat 3 each of{nl}Bats and Goblins.",
+   "en": "Monsters are swarming{nl}the Trial Ruins.{nl}This can't go on--{nl}wipe them out!{nl}* Defeat 3 Bats{nl}and 3 Goblins.",
    "max": 255
   },
   {
@@ -167,7 +167,7 @@
   {
    "id": "Town/Dat/DataQuest:09.title",
    "jp": "年に一度、願いの丘で",
-   "en": "Once a Year, on the Hill",
+   "en": "On the Hill of Wishes...",
    "max": 255
   },
   {
@@ -233,7 +233,7 @@
   {
    "id": "Town/Dat/DataQuest:12.detail",
    "jp": "ティピカ地方の街外れの{nl}洞窟に巣食う盗賊団を退{nl}治してほしい。{nl}誰一人として成功してい{nl}ない難しい依頼だ。",
-   "en": "Wipe out the bandits{nl}nesting in the{nl}Outskirts Cave in the{nl}Typica region. A tough{nl}job no one's managed{nl}to pull off yet.",
+   "en": "Wipe out the bandits{nl}holed up in the{nl}Outskirts Cave in the{nl}Typica region. A tough{nl}job no one's managed{nl}to pull off yet.",
    "max": 255
   },
   {
@@ -269,7 +269,7 @@
   {
    "id": "Town/Dat/DataQuest:14.detail",
    "jp": "母ドワーフの用事が済む{nl}まで子ドワーフの面倒を{nl}見てほしいとの依頼。{nl}簡単そうで難しいかも{nl}しれないぞ！",
-   "en": "Watch a dwarf child{nl}until its dwarf mother{nl}finishes her errands.{nl}Sounds easy, but it{nl}might be harder than{nl}you think!",
+   "en": "Watch a dwarf child{nl}until their mother{nl}finishes her errands.{nl}Sounds easy, but it{nl}might be harder than{nl}you think!",
    "max": 255
   },
   {
@@ -293,7 +293,7 @@
   {
    "id": "Town/Dat/DataQuest:16.title",
    "jp": "星の鉱石と鍛冶師見習い",
-   "en": "Apprentice and Star Ore",
+   "en": "Star Ore & a Young Smith",
    "max": 255
   },
   {
@@ -359,7 +359,7 @@
   {
    "id": "Town/Dat/DataQuest:19.detail",
    "jp": "港町バシャーンの住人達{nl}にお弁当を配って欲しい{nl}との依頼。弁当屋オフク{nl}ーロの愛情弁当をお客様{nl}に届けてあげよう。",
-   "en": "Deliver lunches to{nl}folks in the port town{nl}of Bashaan. Bring them{nl}lunch shop Ofukuro's{nl}love-filled lunches!",
+   "en": "Bring Ofukuro's box{nl}lunches to folks in{nl}the port of Bashaan.{nl}Made with love, just{nl}like Mom's!",
    "max": 255
   },
   {
@@ -401,7 +401,7 @@
   {
    "id": "Town/Dat/DataQuest:22.title",
    "jp": "お宝は星の記憶？",
-   "en": "A Star Memory Treasure?",
+   "en": "The Loot? A Star Memory?",
    "max": 255
   },
   {
@@ -437,7 +437,7 @@
   {
    "id": "Town/Dat/DataQuest:24.title",
    "jp": "人形トムの誘拐事件簿",
-   "en": "The Tom Kidnapping Case",
+   "en": "Tom the Doll: Kidnapped!",
    "max": 255
   },
   {
@@ -485,7 +485,7 @@
   {
    "id": "Town/Dat/DataQuest:26.detail",
    "jp": "ファルコンに新規オープ{nl}ンした店を手伝う依頼。{nl}その店では何か、斬新な{nl}商品を売り出そうとして{nl}いるらしい…。",
-   "en": "Help out a shop that{nl}just opened in Falcon.{nl}It seems the shop is{nl}about to launch some{nl}novel new product...",
+   "en": "Help out a shop that{nl}just opened in Falcon.{nl}It seems the shop is{nl}about to launch a{nl}daring new product...",
    "max": 255
   },
   {
@@ -557,7 +557,7 @@
   {
    "id": "Town/Dat/DataQuest:30.detail",
    "jp": "静穏の平原に現れた、{nl}魔物を退治してくれ！{nl}★ゴブリンウルフ、{nl}プテラノドン、ダーク{nl}コンドルを各３匹倒す。",
-   "en": "Defeat the monsters on{nl}the Serene Plains!{nl}* Defeat 3 each of{nl}Goblin Wolves,{nl}Pteranodons and Dark{nl}Condors.",
+   "en": "Defeat the monsters on{nl}the Serene Plains!{nl}* Defeat 3 Goblin{nl}Wolves, 3 Pteranodons{nl}and 3 Dark Condors.",
    "max": 255
   },
   {
@@ -569,7 +569,7 @@
   {
    "id": "Town/Dat/DataQuest:31.summary",
    "jp": "ヴィンジー村で行われるじゃんけん大会で{nl}優勝者に与えられるアテナ像の入手",
-   "en": "Win the Athena Statue awarded to the{nl}winner of Vinjee Village's{nl}rock-paper-scissors tournament.",
+   "en": "Win Vinjee Village's{nl}rock-paper-scissors tournament{nl}to claim the Athena Statue.",
    "max": 255
   },
   {
@@ -599,7 +599,7 @@
   {
    "id": "Town/Dat/DataQuest:33.title",
    "jp": "美食家貴族の限りない欲望",
-   "en": "A Gourmet Noble's Hunger",
+   "en": "Noble's Endless Appetite",
    "max": 255
   },
   {
@@ -617,7 +617,7 @@
   {
    "id": "Town/Dat/DataQuest:34.title",
    "jp": "開運！女神像入手作戦！",
-   "en": "Luck Up! Goddess Statue!",
+   "en": "Operation: Lady Luck!",
    "max": 255
   },
   {
@@ -629,7 +629,7 @@
   {
    "id": "Town/Dat/DataQuest:34.detail",
    "jp": "誰にでも幸運を与える女{nl}神像がどうしても欲しい{nl}依頼人。{nl}その像は、ボスティック{nl}火山にあるらしいが…。",
-   "en": "The client is dying{nl}for a goddess statue{nl}that brings anyone{nl}luck. It's said to be{nl}in Bostic Volcano,{nl}but...",
+   "en": "The client is dying{nl}for the Lady Luck{nl}Statue. It brings{nl}good luck to anyone.{nl}They say it's in{nl}Bostic Volcano...",
    "max": 255
   },
   {
@@ -659,7 +659,7 @@
   {
    "id": "Town/Dat/DataQuest:36.summary",
    "jp": "空を飛べない子供に空の飛び方を教える",
-   "en": "Teach a kid who can't fly to fly.",
+   "en": "Teach a struggling kid how to fly.",
    "max": 255
   },
   {
@@ -719,7 +719,7 @@
   {
    "id": "Town/Dat/DataQuest:39.detail",
    "jp": "謎の迷宮にある癒しの石{nl}を入手しろとの依頼。{nl}内部は複雑な構造になっ{nl}ている。迷子にならない{nl}ように注意しよう。",
-   "en": "Get the Healing Stone{nl}from the Mystery{nl}Labyrinth. Its insides{nl}are a tangled maze,{nl}so don't get lost!",
+   "en": "Get the Healing Stone{nl}from the Mystery{nl}Labyrinth. Its paths{nl}twist and turn,{nl}so don't get lost!",
    "max": 255
   },
   {
@@ -731,7 +731,7 @@
   {
    "id": "Town/Dat/DataQuest:40.summary",
    "jp": "ファルコンの街で行われるミスコンで{nl}優勝者に与えられるティアラを魔物の手から守る。",
-   "en": "Guard the tiara for the winner of{nl}Falcon's beauty pageant from the{nl}clutches of monsters.",
+   "en": "Protect the winner's tiara from{nl}monsters at Falcon's{nl}beauty pageant.",
    "max": 255
   },
   {
@@ -743,7 +743,7 @@
   {
    "id": "Town/Dat/DataQuest:41.title",
    "jp": "ハイム一味の華麗なる作戦",
-   "en": "Heim's Splendid Scheme",
+   "en": "Heim Gang's Grand Scheme",
    "max": 255
   },
   {

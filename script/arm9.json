@@ -160,7 +160,7 @@
   {
    "id": "arm9:0eefe0",
    "jp": "クリアデータ",
-   "en": "Clear Data"
+   "en": "Completed Game Data"
   },
   {
    "id": "arm9:0eeff0",
@@ -250,7 +250,7 @@
   {
    "id": "arm9:0ef39c",
    "jp": "%c%c%s%c%cが入っていた。{nl}しかし、アイテムが持ちきれなかった。",
-   "en": "The chest held %c%c%s%c%c,{nl}but you can't carry any more items."
+   "en": "The chest held %c%c%s%c%c,{nl}but you had no room to carry it."
   },
   {
    "id": "arm9:0ef3dc",
@@ -475,7 +475,7 @@
   {
    "id": "arm9:0f01c8",
    "jp": "不思議な光を放つ謎の宝珠{nl}勇者に関するキロクのようだが…",
-   "en": "A mysterious Orb with a strange glow.{nl}It seems to hold a record of a Hero..."
+   "en": "A mysterious Orb with a strange glow.{nl}It seems to tell of a Hero..."
   },
   {
    "id": "arm9:0f0200",
@@ -555,7 +555,7 @@
   {
    "id": "arm9:0f04b0",
    "jp": "装備個数が所持個数を超えています",
-   "en": "You don't own enough to equip that."
+   "en": "You don't have that many to equip."
   },
   {
    "id": "arm9:0f04d4",
@@ -650,7 +650,7 @@
   {
    "id": "arm9:0f28b8",
    "jp": "獲得経験値",
-   "en": "EXP Gained"
+   "en": "Experience Gained"
   },
   {
    "id": "arm9:0f4680",
@@ -730,7 +730,7 @@
   {
    "id": "arm9:0f64a8",
    "jp": "星技使用禁止トラップのため{nl}星技を使うことができません",
-   "en": "A skill-blocking trap means{nl}Star Skills can't be used."
+   "en": "A trap is preventing you{nl}from using Star Skills."
   },
   {
    "id": "arm9:0f64e0",
@@ -805,7 +805,7 @@
   {
    "id": "arm9:0f7f5c",
    "jp": "通常攻撃か星技攻撃",
-   "en": "Attack or Star Skill"
+   "en": "Normal or Star Skill"
   },
   {
    "id": "arm9:0f7f70",
@@ -825,7 +825,7 @@
   {
    "id": "arm9:0f8634",
    "jp": "【装備：%s】",
-   "en": "Equip %s"
+   "en": "Gear: %s"
   },
   {
    "id": "arm9:0f8644",
@@ -835,7 +835,7 @@
   {
    "id": "arm9:0f8660",
    "jp": "【装備：%s】",
-   "en": "Equip %s"
+   "en": "Gear: %s"
   },
   {
    "id": "arm9:0f8670",
@@ -920,7 +920,7 @@
   {
    "id": "arm9:0f8978",
    "jp": "が追加されました{nl}クリアデータを保存し、{nl}つづきから始めてください",
-   "en": " added!{nl}Save your clear data, then{nl}start from Continue."
+   "en": " added!{nl}Save your completed game, then{nl}choose Continue."
   },
   {
    "id": "arm9:0f8a68",
