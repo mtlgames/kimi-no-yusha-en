@@ -97,3 +97,45 @@ def test_apply_english_into_temp_tree(tree, tmp_path):
     # same file size for prefixed replacement; field repadded with the u16 length updated
     assert len(out) == len(orig) + len(b"Status") - 10
     assert "Status".encode() in out
+
+
+def test_arm9_relocation_uses_resident_autoload_block(tree):
+    import struct
+    import extract_text
+    orig = (tree / "arm9.bin").read_bytes()
+    fields = extract_text.parse_arm9(orig)
+    assert len(fields) == 205
+    # Pick 'はい' (0x020eeb74, 4 bytes) and replace with a longer string -> must relocate into 3rd autoload block
+    f = next(x for x in fields if x.id == "arm9:0eeb74")
+    assert f.jp == "はい"
+    new_bytes = b"Longer relocated arm9 test string"
+    out = extract_text._apply_arm9(orig, fields, {f.id: new_bytes})
+    # ModuleParams at 0x0BA0: autoload_start/end updated to 3 entries (0x24 bytes)
+    al_s, al_e, al_d, bss_s, bss_e = struct.unpack_from("<5I", out, extract_text.ARM9_MODPARAMS)
+    assert al_e - al_s == 36
+    assert (al_d, bss_s, bss_e) == (0x020FAF60, 0x020FAF60, 0x02215540)
+    # 3rd autoload entry loads at static_bss_end (0x02215540) with 32-byte aligned size, bss=0
+    e0 = struct.unpack_from("<3I", out, al_s - extract_text.ARM9_BASE)
+    e1 = struct.unpack_from("<3I", out, al_s - extract_text.ARM9_BASE + 12)
+    e2 = struct.unpack_from("<3I", out, al_s - extract_text.ARM9_BASE + 24)
+    assert e0 == (0x01FF8000, 0x320, 0)
+    assert e1 == (0x027E0000, 0x60, 0x20)
+    assert e2[0] == 0x02215540 and e2[1] >= len(new_bytes) + 1 and e2[1] % 32 == 0 and e2[2] == 0
+    # OS_GetInitArenaLo(MAIN) raised past our resident block
+    arena_lo = struct.unpack_from("<I", out, extract_text.ARM9_ARENA_LO_OFF)[0]
+    assert arena_lo == 0x02215540 + e2[1]
+    # Pointer word updated to 0x02215540 and original .rodata bytes zeroed
+    for ref in f.refs:
+        assert struct.unpack_from("<I", out, ref - extract_text.ARM9_BASE)[0] == 0x02215540
+    assert out[f.offset:f.offset + len(f.raw)] == b"\0" * len(f.raw)
+    assert out[extract_text.ARM9_AUTOLOAD_OFF:extract_text.ARM9_AUTOLOAD_OFF + len(new_bytes) + 1] == new_bytes + b"\0"
+
+
+def test_export_boxes_covers_all_entries(tmp_path):
+    import export_boxes
+    out = tmp_path / "text.tsv"
+    n = export_boxes.export(out)
+    assert n == 20782
+    lines = out.read_text(encoding="utf-8").splitlines()
+    assert len(lines) == 20782
+    assert all(len(l.split("\t")) == 4 for l in lines)

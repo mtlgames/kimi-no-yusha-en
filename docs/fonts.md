@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `_Data/Font/Font.NFTR` (in ROM) | Built-in original game font (11x11 1bpp NFTR, 7,111 glyphs, 95/95 ASCII 0x20-0x7E with 6 px advance, JP 12 px advance) | Original ROM asset (not distributed; patch keeps it unmodified) | n/a (already in base ROM) | All in-game dialogue, menus, descriptions, popups, battle UI | None (stock 6 px ASCII matches all 28 `strlen * 6` centering/sizing routines in arm9) |

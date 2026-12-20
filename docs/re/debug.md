@@ -16,7 +16,8 @@ scene manager instead. Tools: `tools/debug/warp.lua` (scenes), `tools/debug/scen
 - EVENT -> EVENT does not reload: warp.lua passes through the town (via) before requesting an event.
 
 ## Scene variables
-- `0x02209A6E` u8 chapter 0..24 (save block `0x02209170` + 0x8FE), read by the chapter card proc.
+- `0x02209A6E` u8 chapter 0..24 (save block `0x02209170` + 0x8FE), read by the chapter card proc and `ev(9, ...)` chapter events (set to 1 during `via` town to play `Chapter01`).
+- `0x022090EC` u32 EpilogueList unlock bitmask (bits 0..9; writing `0xFF, 0x03` unlocks all 10 epilogues on `epilogue_list`).
 - `0x0220C098` town request: [0] 1, [4] facility (0 menu, 1 guild, 2 square/travel, 3 item shop, 4 weapon shop,
   5 book shop, 6 quest board, 7 wraps to 0), [5] town 0..12 (13 leaves the sky backdrop).
 - `0x0220B748` field request: [4] 0, [5] dungeon, [6] floor, [7] [8] entry. Entry 0,0 loads every dungeon in the

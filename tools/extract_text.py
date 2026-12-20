@@ -115,7 +115,7 @@ ENEMY_AI = {
     "Battle/Enemy/Enemy_59_00.dat": [0x680, 0x698, 0x6B0, 0x834, 0x84C, 0x864],
     "Battle/Enemy/Enemy_66_00.dat": [0x88C, 0x914, 0x99C, 0xA24],
 }
-ARM9_LO, ARM9_HI = 0x020EBBF0, 0x020FADB0
+ARM9_LO, ARM9_HI = 0x020EBBF0, 0x020FAF60
 ARM9_BASE = 0x02000000
 # placeholders that stay as they are and are not queued for translation
 PLACEHOLDERS = {"None", "-1"}
@@ -349,8 +349,7 @@ def _arm9_canonical(d):
     out = []
     for addr in sorted(ptrs):
         off = addr - ARM9_BASE
-        prev = d[off - 1] if off > 0 else 0
-        if prev != 0:
+        if off % 4 != 0:
             continue
         z = d.find(b"\0", off, ARM9_HI - ARM9_BASE)
         if z < 0:
@@ -555,7 +554,17 @@ def rebuild_with_fields(data, fields, edits):
     return bytes(buf)
 
 
+ARM9_MODPARAMS = 0x00000BA0
+ARM9_AUTOLOAD_OFF = 0x000FB2E0
+ARM9_AUTOLOAD_END = 0x000FB2F8
+ARM9_AUTOLOAD_DATA = 0x020FAF60
+ARM9_BSS_END = 0x02215540
+ARM9_ARENA_LO_OFF = 0x00006C70
+
+
 def _apply_arm9(data, fields, edits):
+    if not edits:
+        return bytes(data)
     buf = bytearray(data)
     by_id = {f.id: f for f in fields}
     append = []
@@ -566,14 +575,37 @@ def _apply_arm9(data, fields, edits):
         else:
             append.append((f, new))
     if append:
-        # relocate longer strings to aligned space appended to arm9 and patch every pointer word
+        # Relocate longer strings into a 3rd NitroSDK resident autoload block at static_bss_end
+        # (0x02215540) and raise OS_GetInitArenaLo(MAIN) so crt0 BSS zeroing never wipes them
+        # and the heap starts past our resident block.
+        al_s, al_e, al_d, bss_s, bss_e = struct.unpack_from("<5I", buf, ARM9_MODPARAMS)
+        assert (al_s, al_e, al_d, bss_s, bss_e) == (
+            ARM9_BASE + ARM9_AUTOLOAD_OFF, ARM9_BASE + ARM9_AUTOLOAD_END,
+            ARM9_AUTOLOAD_DATA, ARM9_AUTOLOAD_DATA, ARM9_BSS_END
+        ), f"unexpected arm9 moduleParams: {(al_s, al_e, al_d, bss_s, bss_e)}"
+        arena_lo = struct.unpack_from("<I", buf, ARM9_ARENA_LO_OFF)[0]
+        assert arena_lo == ARM9_BSS_END, f"unexpected arena_lo {arena_lo:#x}"
+        blob = bytearray()
         for f, new in append:
-            while len(buf) % 4:
-                buf.append(0)
-            new_off = len(buf)
-            buf += new + b"\0"
+            while len(blob) % 4:
+                blob.append(0)
+            ram_addr = ARM9_BSS_END + len(blob)
+            blob += new + b"\0"
             for ref in f.refs:
-                struct.pack_into("<I", buf, ref - ARM9_BASE, ARM9_BASE + new_off)
+                struct.pack_into("<I", buf, ref - ARM9_BASE, ram_addr)
+            # Zero original slot so jp_left sees no orphaned JP bytes if referenced
+            buf[f.offset:f.offset + len(f.raw)] = b"\0" * len(f.raw)
+        while len(blob) % 32:
+            blob.append(0)
+        orig_table = bytes(buf[ARM9_AUTOLOAD_OFF:ARM9_AUTOLOAD_END])
+        del buf[ARM9_AUTOLOAD_OFF:]
+        buf += blob
+        new_al_s = ARM9_BASE + len(buf)
+        buf += orig_table
+        buf += struct.pack("<3I", ARM9_BSS_END, len(blob), 0)
+        new_al_e = ARM9_BASE + len(buf)
+        struct.pack_into("<II", buf, ARM9_MODPARAMS, new_al_s, new_al_e)
+        struct.pack_into("<I", buf, ARM9_ARENA_LO_OFF, ARM9_BSS_END + len(blob))
     return bytes(buf)
 
 
@@ -764,7 +796,7 @@ def check(tree, script_dir=None):
     arm9_canon = {}
     for addr in ptrs:
         off = addr - ARM9_BASE
-        if off <= 0 or arm9_data[off - 1] != 0:
+        if off % 4 != 0:
             continue
         z = arm9_data.find(b"\0", off, ARM9_HI - ARM9_BASE)
         if z < 0:

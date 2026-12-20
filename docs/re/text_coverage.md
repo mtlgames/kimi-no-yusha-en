@@ -43,10 +43,10 @@ Check: `python -X utf8 tools/phase4_check.py` runs the build (identity), the ext
 | `Town/Dat/DataMessage.dat` | u16 count 35; 256-byte fields | 35 | 35 | 1,583 |
 | `Town/Dat/DataQuest.dat` | u16 count 49; stride 824: three 256-byte fields at +0, +298, +554 | 147 | 147 | 7,962 |
 | `Battle/Enemy/Enemy_59_00.dat`, `Enemy_66_00.dat` | inline 20-byte message slots in enemy AI scripts (6 and 4 offsets) | 10 | 10 | 156 |
-| `arm9.bin` | canonical NUL-terminated strings in 0x020EBBF0-0x020FADB0 referenced by aligned pointer words | 181 | 181 | 2,800 |
+| `arm9.bin` | canonical 4-byte-aligned NUL-terminated strings in `0x020EBBF0-0x020FAF60` referenced by aligned pointer words | 205 | 205 | 3,144 |
 
-Totals: 24,681 parsed text fields, 20,758 JSON entries (empty fields and placeholders are not queued;
-placeholders `None` / `-1` stay unchanged), 861 JSON files (4.16 MB).
+Totals: 24,705 parsed text fields, 20,782 JSON entries (empty fields and placeholders are not queued;
+placeholders `None` / `-1` stay unchanged), 861 JSON files.
 
 Fixed-width `max` is `width - 1` bytes (NUL terminator reserved) and lengthened English is rejected by the
 build. Script strings are u8-length prefixed (structural max 255); u16-length tables have structural max
@@ -82,10 +82,11 @@ is preserved.
 ## Excluded non-text
 
 - `arm9.bin`: 912 ASCII-only referenced strings (file paths, `_Data/...` names, class names, printf
-  templates, English system tokens) are code data. In the system-message range, 189 canonical non-ASCII
-  strings decode as text; 8 are PUA control-glyph strings only (bytes F8F2/F8F3) and are excluded; the
-  remaining 181 are extracted. `arm7.bin` has no text. (The unrelated code bytes that `jpcount` catches in
-  the text range are not pointer-referenced strings.)
+  templates, English system tokens) are code data. In the system-message range (`0x020EBBF0-0x020FAF60`),
+  213 canonical 4-byte-aligned non-ASCII strings decode as text; 8 are PUA control-glyph strings only (bytes
+  F8F2/F8F3) and are excluded; the remaining 205 are extracted (24 recovered in phase 5 after dropping the
+  `prev == 0` filter that skipped strings after vtables and raising `ARM9_HI` to `0x020FAF60`). `arm7.bin`
+  has no text.
 - Graphics/audio/font assets (`*.NCGR/NCLR/NSCR/NCER/NCBR/NANR/NAR/NSBMD/NSBTX/NSBTP/NFTRA/...`) are
   binary; their visual Japanese is the phase-1 graphics survey (`docs/re/graphics.md`), not SJIS text.
 - Three non-text data binaries that a loose SJIS scan can misread: `Battle/Sprite/BattleSystemSprite.dat`,
@@ -98,11 +99,12 @@ is preserved.
 `python -X utf8 tools/extract_text.py apply [TREE]` writes every non-empty `en` from `script/**/*.json` into
 an unpacked tree (called by `build.py` after `romfs.unpack`): script members through
 `script_fmt.rebuild`, fixed fields re-padded to width with NUL, prefixed fields with recomputed u8/u16 length,
-arm9 strings overwritten in place when they fit and appended to arm9 with pointer words patched when longer
-(arm9 relocation is exercised in phase 5/7; phase 4 only has empty `en`).
+arm9 strings overwritten in place when they fit and relocated to a 3rd NitroSDK resident autoload block at
+`0x02215540` (with `moduleParams` at `0x02000BA0` and `OS_GetInitArenaLo(MAIN)` at `0x02006C70` updated,
+pointer words patched, and vacated `.rodata` bytes zeroed) when longer.
 
-## Open
+## Resolved in phase 5
 
-- Escape-code meanings (`{esc:01}`, `{esc:03}`, `{esc:0F}`...) are still the phase-1 guesses; the
-  byte-exact tokens are preserved. Phase 5 width measurements and the marker build will pin them down.
-- Old-layout dead files: see above. ~60 members mentioned in phase 1 are these 50 plus small/zero members.
+- Escape-code meanings (`1B 01`..`1B 10`) verified by disassembling `0x020202B0` (see `docs/re/script.md`).
+- All 32 UI text groups measured in-game with proof shots (`docs/boxes.tsv`, `tools/export_boxes.py`, `tools/phase5_check.py`).
+- `DataQuest.dat` `+0x12A` (`summary`) is unreferenced in `arm9.bin`; `0x0205A690` uses an 8-byte stack buffer (`sp+8`) for stat bonus signs (`＋`/`－`).
