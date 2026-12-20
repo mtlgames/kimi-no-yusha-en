@@ -28,4 +28,5 @@ message is the report.
 Each issue one line: `id - JP gist - problem - suggested EN` (keep every {esc:XX}/{nl}/%s code; dialogue lines at
 most 36 characters, at most 3 lines).
 ### Assessment
-N entries read. `ok` (no Critical/Important) | `issue` - one sentence why.
+The line starts with the bare word, no bold or backticks: `ok` (no Critical/Important) or `issue`, then
+` - ` one sentence why, then `(N entries read)`. Example: `ok - The voices hold. (250 entries read)`
