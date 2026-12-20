@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/02:0004f",
    "jp": "はぁー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物には会うし{esc:09}{esc:20}…{esc:09}{esc:02}歩くたびにコケるし{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なんなのよ、もうーーー！！",
-   "en": "",
+   "en": "Haaah..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Monsters{esc:09}{esc:20}...{esc:09}{esc:02}tripping every step{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Ugh, what is going on here!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/02:000bc",
    "jp": "た、助けてもらってありがとう{nl}ございます。{nl}僕一人だったら死んでました！",
-   "en": "",
+   "en": "Th-thank you for saving me.{nl}I'd have died if I were alone!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/02:0013e",
    "jp": "良かったね。{nl}それじゃ、行こう。",
-   "en": "",
+   "en": "I'm glad you're okay.{nl}Well then, let's go.",
    "max": 255,
    "op": "msg"
   }

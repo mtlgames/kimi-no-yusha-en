@@ -5,91 +5,91 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/03:00066",
    "jp": "逃さぬ！",
-   "en": "",
+   "en": "Thou shalt not escape!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/03:0014f",
    "jp": "今の魔物で最後のはずじゃ。{nl}うむ。討ちもらしは無かろう。",
-   "en": "",
+   "en": "That should be the last of the{nl}monsters. Hmm, verily, none escaped.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/03:001b1",
    "jp": "ちょっと待って。{nl}なにか落ちてるわよ。",
-   "en": "",
+   "en": "Wait a sec.{nl}Something's on the ground.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/03:001ed",
    "jp": "{esc:03}メンタルネックレス{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained a{nl}{esc:03}Mental Necklace{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/03:00247",
    "jp": "敵の補給部隊か…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どちらにしても、{nl}気づかれずに済んだようだな。",
-   "en": "",
+   "en": "An enemy supply unit...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Either way, it seems we{nl}went unnoticed.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/03:002d3",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}そろそろね。",
-   "en": "",
+   "en": "{esc:09}{esc:09}..{esc:09}{esc:20}.{esc:09}{esc:02}It's almost time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/03:0031c",
    "jp": "よし、いいだろう。{nl}火口まで降りて、一気に突入する。",
-   "en": "",
+   "en": "Right, that will do.{nl}We head down to the crater and{nl}storm in all at once.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/03:00396",
    "jp": "ますます暑くなってきたわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物といい、暑さといい、{nl}まるでジゴクね。",
-   "en": "",
+   "en": "It's getting hotter and hotter{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What with the monsters and the heat,{nl}this place is a living hell.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/03:00410",
    "jp": "確かに、魔王の居場所としては{nl}相応しい場所かもしれんな。",
-   "en": "",
+   "en": "Indeed, it may be a fitting{nl}place for the Demon King to dwell.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/03:0045f",
    "jp": "魔王ね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}フン、そんなやつ{nl}いてもいなくても関係ないわよ。",
-   "en": "",
+   "en": "The Demon King, huh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hmph, whether he's here or not,{nl}it makes no difference to me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/03:004b9",
    "jp": "作戦も始まっちゃってるんだし、{nl}誰が相手でも、倒すしかないんでしょ？",
-   "en": "",
+   "en": "The operation's already started,{nl}so whoever it is, we just have to{nl}beat them, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/03:00514",
    "jp": "そうだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あとは、フェイスや兵士たちが{nl}どれだけ持ちこたえてくれるか…。",
-   "en": "",
+   "en": "Right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The rest depends on how long Face{nl}and the soldiers can hold out...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/03:0059d",
    "jp": "うん。フェイスたちも{nl}がんばってくれてるんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちも急ごう！",
-   "en": "",
+   "en": "Yeah. Face and everyone are{nl}doing their best for us{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's hurry too!",
    "max": 255,
    "op": "msg"
   }

@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon14/Floor00/DungeonTalk.dat/01:00042",
    "jp": "タンゴ、足跡があるよ。",
-   "en": "",
+   "en": "Tango, there are footprints.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon14/Floor00/DungeonTalk.dat/01:00083",
    "jp": "ええ{esc:09}{esc:20}。{esc:09}{esc:02}おそらく、{nl}奥に逃げ込んだんでしょう。{nl}行きましょう。",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02} He most likely fled{nl}deeper inside.{nl}Let us go.",
    "max": 255,
    "op": "msg"
   }

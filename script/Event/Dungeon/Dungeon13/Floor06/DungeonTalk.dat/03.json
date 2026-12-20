@@ -5,140 +5,140 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:00030",
    "jp": "なんとか、脱出{esc:09}{esc:20}…{esc:09}{esc:02}成功か。",
-   "en": "",
+   "en": "Somehow, our escape{esc:09}{esc:20}...{esc:09}{esc:02}succeeded.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:0005b",
    "jp": "もうダメかと思ったわ…。",
-   "en": "",
+   "en": "I thought we were done for...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:0007e",
    "jp": "ごめんね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクのせいで、みんなをあぶない目に{nl}あわせちゃって。",
-   "en": "",
+   "en": "I'm sorry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Because of me, everyone ended up{nl}in danger.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:000cf",
    "jp": "今さら、なに言ってるのよ。",
-   "en": "",
+   "en": "What are you saying at this point?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:000f4",
    "jp": "ワンダさんについて行くって{nl}決めたのは、{nl}わたしたち自身じゃない。",
-   "en": "",
+   "en": "We're the ones who{nl}decided to follow you,{nl}Wanda-san.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:0013f",
    "jp": "それに、魔王退治の旅をしてるんだから{nl}これくらいのことであやまってたら{nl}キリがないわよ？",
-   "en": "",
+   "en": "Besides, we're out to defeat the{nl}Demon King. If you apologize for{nl}this much, you'll never be done!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:001a0",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}うん。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Okay.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:001bb",
    "jp": "それと、グレイにも{esc:09}{esc:20}…{esc:09}{esc:02}ごめん。",
-   "en": "",
+   "en": "And to you too, Gray{esc:09}{esc:20}...{esc:09}{esc:02}sorry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:001ea",
    "jp": "…なんの話だ？",
-   "en": "",
+   "en": "...What are you talking about?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:00203",
    "jp": "探し物、見つけられなかったね。",
-   "en": "",
+   "en": "We didn't find what you were after.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:0022c",
    "jp": "{esc:09}{esc:09}………{esc:09}{esc:02}フッ。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:02}Heh.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:0024b",
    "jp": "…あんな物は、もう用済みだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もともと、そこまでこだわって{nl}いたわけではない。",
-   "en": "",
+   "en": "...I no longer need that thing{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I was never that attached{nl}to it in the first place.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:002aa",
    "jp": "なによ、その言い方。{nl}もとはと言えば、あんたのせいでしょ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}少しは反省しなさいよ！",
-   "en": "",
+   "en": "What's with that attitude?{nl}This is your fault to begin with{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Show a little remorse!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:0030d",
    "jp": "くだらん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、お人好しだというんだ。",
-   "en": "",
+   "en": "Foolishness..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is why I call you softhearted.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:0034b",
    "jp": "そもそも、{nl}オレからなにかを頼んだ覚えなどない。",
-   "en": "",
+   "en": "Besides, I do not recall{nl}asking you for anything.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:00385",
    "jp": "ムキーーッ！{nl}なんでこいつはいつもこうなのよー！？",
-   "en": "",
+   "en": "Grrrrrrr!{nl}Why is this guy always like this!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:003c1",
    "jp": "ティオさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんなに暴れるとあぶないですよ。",
-   "en": "",
+   "en": "Tio-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thrashing like that is dangerous.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:00401",
    "jp": "そうだよティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}しっかりつかまってないと{nl}落ちちゃうよ？",
-   "en": "",
+   "en": "That's right, Tio-chan{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If you don't hold on tight,{nl}you'll fall off, you know?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:00452",
    "jp": "それにしても{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なかなかよい眺めじゃの{esc:09}{esc:20}。{esc:09}{esc:02}{nl}砦につくのが、惜しいくらいじゃ。",
-   "en": "",
+   "en": "Be that as it may{esc:09}{esc:20}...{esc:09}{esc:02}{nl}'tis quite a fine view{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Almost a pity to reach the fort.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:004b5",
    "jp": "ほんと、気持ちいいわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まるで…風になったみたい。",
-   "en": "",
+   "en": "It really does feel great{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Like...I've become the wind.",
    "max": 255,
    "op": "msg"
   },
@@ -152,14 +152,14 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:00518",
    "jp": "（さようなら…）",
-   "en": "",
+   "en": "(Goodbye...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:00533",
    "jp": "（さようなら{esc:09}{esc:20}……{esc:09}{esc:02}姉さん）",
-   "en": "",
+   "en": "(Goodbye{esc:09}{esc:20}......{esc:09}{esc:02}Sister.)",
    "max": 255,
    "op": "msg"
   }

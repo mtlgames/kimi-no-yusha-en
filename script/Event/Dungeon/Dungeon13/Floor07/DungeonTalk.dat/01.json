@@ -5,84 +5,84 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:00060",
    "jp": "きゃあ！？",
-   "en": "",
+   "en": "Eek!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:00092",
    "jp": "ティオちゃん、大丈夫？",
-   "en": "",
+   "en": "Tio-chan, are you okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:000d6",
    "jp": "ええ{esc:09}{esc:20}…{esc:09}{esc:02}大丈夫だけど…。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}...{esc:09}{esc:02}I'm fine, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:0010c",
    "jp": "なぁんで、こんなに{nl}注意してるのにコケるのよーー！！",
-   "en": "",
+   "en": "Whyyy do I keep tripping when{nl}I'm being so careful!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:0017b",
    "jp": "さっきも言ったが、{nl}注意力不足だからだろう。",
-   "en": "",
+   "en": "As I said before,{nl}it's probably a lack of attention.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:001be",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}そういうタンゴさんこそ、{nl}さっきっから{nl}ポロポロ物を落とすわよね？",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Says you, Tango-san. You've{nl}been dropping things left and{nl}right for a while now, haven't you?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:00220",
    "jp": "注意力が足りないんじゃないの？",
-   "en": "",
+   "en": "Isn't that a lack of attention?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:00256",
    "jp": "そんなことは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あ…あれ{esc:09}{esc:20}？{esc:09}{esc:02}　俺のペンが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ポ、ポケットに穴が！",
-   "en": "",
+   "en": "Nonsense..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Wh...what{esc:09}{esc:20}?{esc:09}{esc:02} My pen..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Th-there's a hole in my pocket!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:002ea",
    "jp": "ほんっとに、すいません！！{nl}僕がこんなに運が悪いばかりに…。",
-   "en": "",
+   "en": "I'm really, truly sorry!!{nl}It's all because I'm so unlucky...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:0033d",
    "jp": "ふふふふ。{nl}人のことは、言えないわねえ。",
-   "en": "",
+   "en": "Fufufufu.{nl}You're one to talk, huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:003a4",
    "jp": "{esc:09}{esc:09}………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…姉さま{esc:09}{esc:20}…{esc:09}{esc:02}変な声が…。",
-   "en": "",
+   "en": "{esc:09}{esc:09}..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Sister{esc:09}{esc:20}...{esc:09}{esc:02}a weird voice...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:00419",
    "jp": "……あら{esc:09}{esc:20}？{esc:09}{esc:02}　…あなたたち{esc:09}{esc:20}？{esc:09}{esc:02}{nl}グダグダ言い合ってる余裕は{nl}なさそうねぇ？",
-   "en": "",
+   "en": "......Oh my{esc:09}{esc:20}?{esc:09}{esc:02} ...You two{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Seems we've got no time{nl}for bickering, hmm?",
    "max": 255,
    "op": "msg"
   }

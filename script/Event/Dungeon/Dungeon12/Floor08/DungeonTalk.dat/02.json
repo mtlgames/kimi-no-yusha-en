@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:00048",
    "jp": "ぐ{esc:09}{esc:20}…{esc:09}{esc:02}うぅ…。",
-   "en": "",
+   "en": "Gh{esc:09}{esc:20}...{esc:09}{esc:02}ugh...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:000b6",
    "jp": "やった{esc:09}{esc:20}！{esc:09}{esc:02}　頭が倒れたぞ！！",
-   "en": "",
+   "en": "We did it{esc:09}{esc:20}!{esc:09}{esc:02} The boss is down!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:000e3",
    "jp": "こ、これで解放される！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そして、{esc:05}妖精の森{esc:01}も平和になるぞ！",
-   "en": "",
+   "en": "W-we're free!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And the {esc:05}Fairy Forest{esc:01}'ll have peace!",
    "max": 255,
    "op": "msg"
   },
@@ -33,21 +33,21 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:001af",
    "jp": "気は済んだかしら？",
-   "en": "",
+   "en": "Feel better now?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:001cc",
    "jp": "…済んだ。",
-   "en": "",
+   "en": "...I do.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:001ee",
    "jp": "ふふ。それならよかった。",
-   "en": "",
+   "en": "Hehe. Good, then.",
    "max": 255,
    "op": "msg"
   },
@@ -61,70 +61,70 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:00270",
    "jp": "あーあー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}戻って来ちゃったのね、トム。",
-   "en": "",
+   "en": "Aw, great..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So you came back, Tom.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:002b9",
    "jp": "せっかく、毒吐き人形が{nl}いなくなったと思って、せいせい{nl}してたのに。",
-   "en": "",
+   "en": "And I was so relieved to be rid of{nl}that trash-talking doll, too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:00313",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}毒吐き……。",
-   "en": "",
+   "en": "{esc:09}{esc:09}..{esc:09}{esc:20}.{esc:09}{esc:02}Trash-talking...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:00349",
    "jp": "やいやい！　そこの{nl}ワガママバカアホトンマ法使い{esc:09}{esc:20}！{esc:09}{esc:02}{nl}言ってくれるじゃねえか！！",
-   "en": "",
+   "en": "Hey, hey! You there, you spoiled,{nl}dumb, dopey, dim-witch{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You got a lotta nerve sayin' that!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:003b5",
    "jp": "かちーん！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}な、なんですってっー！",
-   "en": "",
+   "en": "Grrrr!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Wh-what did you just say!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:003f8",
    "jp": "セラ、オレが捕まってる最中に、{nl}この女にいじめられなかったか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}コイツは、顔も性格も悪いからなっ！",
-   "en": "",
+   "en": "Sera, while they had me, did this{nl}gal pick on ya{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Ugly mug, ugly attitude, this one!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:00478",
    "jp": "何言ってるのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あんただって、隙を見て自分で{nl}逃げればいいじゃないの！！",
-   "en": "",
+   "en": "What are you talking about{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You could've just escaped on your{nl}own when they weren't looking!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:0050f",
    "jp": "ティ、ティオさん。{nl}逃げれるわけ、ありませんよ…。",
-   "en": "",
+   "en": "T-Tio-san.{nl}There's no way he could escape...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:0054b",
    "jp": "ティオちゃん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}またトムに人格があると{nl}思い込んじゃってる。",
-   "en": "",
+   "en": "Tio-chan..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}She's convinced Tom has a mind{nl}of his own again.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:005c8",
    "jp": "ア、アホらしい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺たちは街に戻りましょう…。",
-   "en": "",
+   "en": "H-how idiotic..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let us head back to town...",
    "max": 255,
    "op": "msg"
   }

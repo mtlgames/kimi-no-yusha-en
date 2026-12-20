@@ -12,63 +12,63 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:0008c",
    "jp": "ティオちゃん、どうかした？",
-   "en": "",
+   "en": "Tio-chan, what's wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:000be",
    "jp": "ええ。なんだか、{nl}さっきからコケなくなった気が…。",
-   "en": "",
+   "en": "Well. It kind of feels like I{nl}haven't tripped for a while now...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00107",
    "jp": "それとタンゴさんも{nl}物を落とさなくなったわね。",
-   "en": "",
+   "en": "And Tango-san, you've stopped{nl}dropping things too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00170",
    "jp": "…修行の成果だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あと{esc:09}{esc:20}……{esc:09}{esc:02}ポケットも縫っておいた。",
-   "en": "",
+   "en": "...The fruit of my training{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Also{esc:09}{esc:20}...{esc:09}{esc:02}I sewed up my pocket.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:001c9",
    "jp": "どんな修行よ…。",
-   "en": "",
+   "en": "What kind of training is that...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00216",
    "jp": "あ、ティオちゃん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あれ見て！　宝箱があるよ！",
-   "en": "",
+   "en": "Ah, Tio-chan{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Look! There's a treasure chest!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00293",
    "jp": "あら、本当だわ。{nl}も、もしかして…{nl}これの中に女神像が…？",
-   "en": "",
+   "en": "Oh, you're right.{nl}C-could it be...{nl}the Lady Luck Statue's in there...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00307",
    "jp": "は、早く開けてみましょう！！",
-   "en": "",
+   "en": "L-let's open it, quick!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00344",
    "jp": "{esc:03}幸運の女神像{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained the{nl}{esc:03}Lady Luck Statue{esc:01}!",
    "max": 255,
    "op": "caption"
   },
@@ -82,203 +82,203 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00401",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}どうした？",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}What is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00420",
    "jp": "ねぇ{esc:09}{esc:20}…{esc:09}{esc:02}なんだか、{nl}とても嫌な予感がするんだけど…。",
-   "en": "",
+   "en": "Hey{esc:09}{esc:20}...{esc:09}{esc:02}I have a really{nl}bad feeling about this...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00471",
    "jp": "そうだな。キミの予感は的中だ。",
-   "en": "",
+   "en": "Yes. Your hunch is spot on.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:004a7",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00514",
    "jp": "ま、魔物っ！？",
-   "en": "",
+   "en": "M-monsters!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00569",
    "jp": "依頼人さん、離れないで！",
-   "en": "",
+   "en": "Mr. Client, stay close!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:0058c",
    "jp": "は、はい！！",
-   "en": "",
+   "en": "Y-yes!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:005df",
    "jp": "てぇぇええい{esc:0F}{esc:0E}{esc:10}！！",
-   "en": "",
+   "en": "Hyaaaah{esc:0F}{esc:0E}{esc:10}!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:0065a",
    "jp": "勇者様！！",
-   "en": "",
+   "en": "Hero!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00692",
    "jp": "いたたた…。",
-   "en": "",
+   "en": "Owowow...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:006da",
    "jp": "ワ、ワンダさん！？{nl}な{esc:09}{esc:20}…{esc:09}{esc:02}コケるなんて{esc:09}{esc:20}…{esc:09}{esc:02}まさか…！！",
-   "en": "",
+   "en": "W-Wanda-san!?{nl}Wh{esc:09}{esc:20}...{esc:09}{esc:02}you tripped{esc:09}{esc:20}...{esc:09}{esc:02}no way...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00757",
    "jp": "だ、大丈夫ですかっ！",
-   "en": "",
+   "en": "A-are you all right!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00783",
    "jp": "へ、平気だよ…。{nl}ちょっと痛かったけど…。",
-   "en": "",
+   "en": "I-I'm fine...{nl}It hurt a little, though...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00807",
    "jp": "しまった！{esc:09}{esc:20}！{esc:09}{esc:02}　依頼人、逃げろっ！！",
-   "en": "",
+   "en": "Blast!{esc:09}{esc:20}!{esc:09}{esc:02} Client, run!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00878",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:008a8",
    "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}うわ…。",
-   "en": "",
+   "en": "W{esc:09}{esc:20}...{esc:09}{esc:02}whoa...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:008f9",
    "jp": "（ま、間に合わない！！）",
-   "en": "",
+   "en": "(I-I won't make it!!)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00981",
    "jp": "きゃ！？",
-   "en": "",
+   "en": "Eek!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:009c3",
    "jp": "ティオちゃん！",
-   "en": "",
+   "en": "Tio-chan!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00a1e",
    "jp": "う、うわぁああああ！！",
-   "en": "",
+   "en": "W-waaaaaaah!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00ac1",
    "jp": "うっそー…。",
-   "en": "",
+   "en": "No waaay...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00afb",
    "jp": "あらあら…。",
-   "en": "",
+   "en": "Oh my, oh my...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00b43",
    "jp": "こんなことって{esc:09}{esc:20}…{esc:09}{esc:02}{nl}あるんですね…。",
-   "en": "",
+   "en": "So things like this{esc:09}{esc:20}...{esc:09}{esc:02}{nl}really do happen...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00ba8",
    "jp": "まさか、上から落ちてきたもので{nl}魔物が消滅するとは…。",
-   "en": "",
+   "en": "I never imagined the monsters would{nl}be destroyed by something falling{nl}from above...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00bf5",
    "jp": "たぶん、これのおかげよ！{nl}すごいわね。この女神像！",
-   "en": "",
+   "en": "It must be thanks to this!{nl}This Lady Luck Statue is amazing!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00c3e",
    "jp": "うーむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}依頼人の不幸が、魔物に伝染した{nl}だけなのかもしれないな…。",
-   "en": "",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Perhaps the client's misfortune just{nl}rubbed off on the monsters...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00cc6",
    "jp": "まあ、いいじゃない？{nl}依頼人さん、はい、女神像。",
-   "en": "",
+   "en": "Well, who cares, right?{nl}Here, Mr. Client, your statue.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00d31",
    "jp": "あ、はい{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Ah, okay{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00d74",
    "jp": "あ！？",
-   "en": "",
+   "en": "Ah!?",
    "max": 255,
    "op": "msg"
   },
@@ -292,196 +292,196 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00e17",
    "jp": "タンゴ…！",
-   "en": "",
+   "en": "Tango...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00e39",
    "jp": "勇者様、お気をつけください。",
-   "en": "",
+   "en": "Please be careful, Hero.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00e60",
    "jp": "うん。手がすべっちゃって…。",
-   "en": "",
+   "en": "Yeah. My hand slipped...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00e94",
    "jp": "じゃあ、もう一度…{esc:09}{esc:20}。{esc:09}{esc:02}はい！",
-   "en": "",
+   "en": "Okay, one more time..{esc:09}{esc:20}.{esc:09}{esc:02} Here!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00ef2",
    "jp": "はいぃぃ{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Okaaay{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00f75",
    "jp": "あぶないっ！！",
-   "en": "",
+   "en": "Look out!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00fb7",
    "jp": "ナイスキャッチだよ、ティオちゃん！！",
-   "en": "",
+   "en": "Nice catch, Tio-chan!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00ff3",
    "jp": "ナイスキャッチじゃなーい！！",
-   "en": "",
+   "en": "Don't \"nice catch\" me!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:01027",
    "jp": "なにやってんのよ！！",
-   "en": "",
+   "en": "What are you doing!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:01053",
    "jp": "えへへ…{esc:09}{esc:20}。{esc:09}{esc:02}渡そうとすると、{nl}なぜか手がすべるんだよね。",
-   "en": "",
+   "en": "Ehehe..{esc:09}{esc:20}.{esc:09}{esc:02} Whenever I try to hand{nl}it over, my hand slips somehow.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:010a8",
    "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　ま、まさか…。",
-   "en": "",
+   "en": "Huh...{esc:09}{esc:20}?{esc:09}{esc:02} D-don't tell me...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:01102",
    "jp": "すいません！{nl}た、たぶん！　僕のせいです！",
-   "en": "",
+   "en": "I'm sorry!{nl}I-it's probably all my fault!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:01167",
    "jp": "じゃあ、もう一回…。",
-   "en": "",
+   "en": "Okay, one more time...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:01193",
    "jp": "え、ええ…。",
-   "en": "",
+   "en": "Y-yes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:011b7",
    "jp": "えい！",
-   "en": "",
+   "en": "Hup!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:011fc",
    "jp": "あ！！",
-   "en": "",
+   "en": "Ah!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:0120d",
    "jp": "わぁ！？",
-   "en": "",
+   "en": "Whoa!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:01277",
    "jp": "す、すいません…。",
-   "en": "",
+   "en": "S-sorry...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:012a1",
    "jp": "大丈夫だよ。さ、もう一度…。",
-   "en": "",
+   "en": "It's okay. Now, once more...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:01304",
    "jp": "ねぇ{esc:09}{esc:20}…{esc:09}{esc:02}これ、いつまで続くの…？",
-   "en": "",
+   "en": "Hey{esc:09}{esc:20}...{esc:09}{esc:02}how long will this go on...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:01335",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}俺に聞くな。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Don't ask me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:01398",
    "jp": "や{esc:09}{esc:20}…{esc:09}{esc:02}やっと終わったわね。",
-   "en": "",
+   "en": "F{esc:09}{esc:20}...{esc:09}{esc:02}finally, it's over.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:013f4",
    "jp": "見て、あんなにうれしそうにしてるよ。",
-   "en": "",
+   "en": "Look, he looks so happy.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:0144f",
    "jp": "これで{esc:09}{esc:20}…{esc:09}{esc:02}僕にも幸運が！！",
-   "en": "",
+   "en": "Now{esc:09}{esc:20}...{esc:09}{esc:02}even I'll have good luck!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:014a6",
    "jp": "（幸運なんて訪れるのかしら…？）",
-   "en": "",
+   "en": "(Will he really get lucky...?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:014f7",
    "jp": "うわーい！！",
-   "en": "",
+   "en": "Yaaay!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:01534",
    "jp": "（まぁ、いっか…）",
-   "en": "",
+   "en": "(Well, whatever...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:0155e",
    "jp": "さ、帰りましょう。",
-   "en": "",
+   "en": "Come on, let's head back.",
    "max": 255,
    "op": "msg"
   }

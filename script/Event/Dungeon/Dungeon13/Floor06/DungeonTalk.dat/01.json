@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:0003a",
    "jp": "…久しく見ぬ来客{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何者かと思ったが…人間とはな。",
-   "en": "",
+   "en": "...Visitors, long unseen{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I wondered who...but mere humans.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:0007e",
    "jp": "ほう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}すると外の軍勢は囮というわけか…。",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}So the army outside is a decoy...",
    "max": 255,
    "op": "msg"
   },
@@ -26,133 +26,133 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:000f4",
    "jp": "…しかも、よもやおまえまで一緒に{nl}現れるとはな{esc:09}{esc:20}。{esc:09}{esc:02}予想外{esc:09}{esc:20}…{esc:09}{esc:02}{nl}まさにイレギュラーと言えよう。",
-   "en": "",
+   "en": "...And I never imagined you would{nl}appear with them{esc:09}{esc:20}.{esc:09}{esc:02} Unforeseen{esc:09}{esc:20}...{esc:09}{esc:02}{nl}An anomaly, truly.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:00172",
    "jp": "キサマが隠し持つ{esc:09}{esc:20}物{esc:09}{esc:02}{nl}…返してもらいに来た。",
-   "en": "",
+   "en": "You're hiding{esc:09}{esc:20} something{esc:09}{esc:02}.{nl}...I've come to take it back.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:001ae",
    "jp": "ほぅ…{esc:09}{esc:20}…{esc:09}{esc:02}やはり、狙いは宝珠か{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、タダでくれてやるわけには{nl}いかぬ。",
-   "en": "",
+   "en": "Oho..{esc:09}{esc:20}.{esc:09}{esc:02}so it is the Orb you seek{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But I shall not simply hand it{nl}over for nothing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:0020f",
    "jp": "欲しいと言うのなら、{nl}力ずくで来るがいい！",
-   "en": "",
+   "en": "If you want it,{nl}come and take it by force!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:00250",
    "jp": "なるほど。{nl}それが、キサマらのルールか{esc:09}{esc:20}…{esc:09}{esc:02}面白い。",
-   "en": "",
+   "en": "I see.{nl}So those are your rules{esc:09}{esc:20}...{esc:09}{esc:02}amusing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:002c0",
    "jp": "キミに用があるのは、{nl}グレイだけじゃないよ。",
-   "en": "",
+   "en": "Gray isn't the only one{nl}with business with you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:002f6",
    "jp": "ボクたちは、キミを止めるため、{nl}外の戦いを終わらせるために{nl}ここまで来たんだ。",
-   "en": "",
+   "en": "We came all this way to stop you,{nl}and to end the fighting outside.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:00350",
    "jp": "笑止{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それこそ、{nl}力ずくで止めてみせるがいい。",
-   "en": "",
+   "en": "Laughable{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Then try stopping me{nl}by force, if you can.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:00391",
    "jp": "おまえたちの目論見通り、{nl}我を倒せば指揮はみだれ、戦いは{nl}即座に終わりを迎えるであろう。",
-   "en": "",
+   "en": "Just as you plan, if you defeat me,{nl}my command will crumble and the{nl}battle will end at once.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:003f2",
    "jp": "もっとも、倒せればの話だがな。",
-   "en": "",
+   "en": "That is, if you can defeat me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:00449",
    "jp": "勇者様。やつの言う通りです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}互いにゆずれない立場だと言うならば、{nl}戦って止めるしかありません！",
-   "en": "",
+   "en": "Hero. He is right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If neither side can give ground,{nl}we have no choice but to fight!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:004e8",
    "jp": "そうよ{esc:09}{esc:20}！{esc:09}{esc:02}　話してわかるくらいなら、{nl}最初から{esc:05}レイングレイ{esc:01}の砦を{nl}襲ったりしないわ。",
-   "en": "",
+   "en": "Exactly{esc:09}{esc:20}!{esc:09}{esc:02} If talking would work,{nl}they'd never have attacked the{nl}{esc:05}Raingray{esc:01} fortress to begin with.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:00552",
    "jp": "勇者{esc:09}{esc:20}…{esc:09}{esc:02}勇者だと{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ハハハハハハハハ…これは傑作だ。",
-   "en": "",
+   "en": "Hero{esc:09}{esc:20}...{esc:09}{esc:02}a Hero, you say{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Hahahahahahahaha...this is rich.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:0059e",
    "jp": "ダゴンキングやフォイヴォスを{nl}倒した相手が、まさかこのような{nl}子供とは！",
-   "en": "",
+   "en": "To think the ones who defeated{nl}Dagon King and Foivos are mere{nl}children like these!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:005ef",
    "jp": "いや、だがその事実、{nl}甘く見るわけにはいくまい。",
-   "en": "",
+   "en": "No...even so, that fact{nl}cannot be taken lightly.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:00629",
    "jp": "人の世に希望をもたらす者ならば、{nl}ことごとく打ち滅ぼし{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Any who bring hope to the world of{nl}men shall be utterly destroyed{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:0066f",
    "jp": "間近に復活を控える王への{nl}供物とさせてもらうとしよう！！",
-   "en": "",
+   "en": "and offered up to our King, whose{nl}revival draws near!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:006df",
    "jp": "そんなこと、させやしない。{nl}キミは、ボクたちが倒す！",
-   "en": "",
+   "en": "I won't let you do that.{nl}We're going to defeat you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:0072a",
    "jp": "ここで{esc:09}{esc:20}……{esc:09}{esc:02}必ずっ！！",
-   "en": "",
+   "en": "Right here{esc:09}{esc:20}...{esc:09}{esc:02}I swear it!!",
    "max": 255,
    "op": "msg"
   }

@@ -82,182 +82,182 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:003cf",
    "jp": "それにそれに{esc:09}{esc:20}…{esc:09}{esc:02}{nl}森には魔物だっているじゃない！{nl}あぶなくて、寝てられないわ！！",
-   "en": "",
+   "en": "And besides{esc:09}{esc:20}...{esc:09}{esc:02}{nl}there are monsters in the forest!{nl}It's too dangerous to sleep here!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:0045c",
    "jp": "ティオちゃん。{nl}それくらい我慢しよう。{nl}たまには野宿も楽しいよ。",
-   "en": "",
+   "en": "Tio-chan.{nl}Let's put up with that much.{nl}Sleeping outdoors is fun sometimes!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:004a9",
    "jp": "やっぱり我慢する",
-   "en": "",
+   "en": "Put up with it after all",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:004bb",
    "jp": "村に戻ることを主張する",
-   "en": "",
+   "en": "Insist on going back to the village",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:004ec",
    "jp": "本当はフカフカのベッドじゃなきゃ{nl}眠れないけど{esc:09}{esc:20}…{esc:09}{esc:02}イヤだけど仕方ないわ。{nl}わたしはソルシィエなんですもの！",
-   "en": "",
+   "en": "Honestly, I can't sleep without a{nl}fluffy bed{esc:09}{esc:20}...{esc:09}{esc:02}I hate this, but fine.{nl}I am a Sorciere, after all!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00590",
    "jp": "うむ。当然の答えだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どちらにせよ、今から一人で戻るのは{nl}危険すぎる。",
-   "en": "",
+   "en": "Hm. The only proper answer{esc:09}{esc:20}.{esc:09}{esc:02}{nl}In any case, going back alone now{nl}would be far too dangerous.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00617",
    "jp": "その通りよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに一晩くらい眠れなくたって{nl}死んだりしないわよ。",
-   "en": "",
+   "en": "Exactly{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Besides, one sleepless night{nl}never killed anybody, hon.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:0069b",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}別にいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}死ねば、好きなだけ眠れる…。",
-   "en": "",
+   "en": "{esc:09}{esc:09}..{esc:09}{esc:20}.{esc:09}{esc:02}I don't mind{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Once you're dead, you can sleep{nl}as much as you like...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:006f4",
    "jp": "う…。",
-   "en": "",
+   "en": "Urk...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00736",
    "jp": "みんな一緒だもん。{nl}ティオちゃんなら、大丈夫。{nl}我慢できるよ。",
-   "en": "",
+   "en": "We're all together, after all.{nl}You'll be fine, Tio-chan.{nl}You can handle it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:0078a",
    "jp": "そうよ。ワンダさんの言うとおり{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、最初から我慢するって{nl}言ってるでしょ。",
-   "en": "",
+   "en": "Exactly. Just like Wanda-san says{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I've been saying all along{nl}that I'll put up with it, haven't I?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00819",
    "jp": "ティオさん、本当にごめんなさい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そ、それと、理解してくれて{nl}{esc:02}ありがとうございます{esc:01}！",
-   "en": "",
+   "en": "Tio-san, I'm truly sorry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A-and, for understanding,{nl}{esc:02}thank you so much{esc:01}!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:008b9",
    "jp": "こ、こんなところで野宿するより{nl}村に戻りましょうよ。{nl}そうよ、絶対にそうすべきだわ！",
-   "en": "",
+   "en": "I-instead of camping out here,{nl}let's go back to the village.{nl}Yes, we absolutely should!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00944",
    "jp": "魔物の心配をしているなら、{nl}安心してください。",
-   "en": "",
+   "en": "If it's the monsters you're worried{nl}about, rest assured.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:0097c",
    "jp": "泉までは、入って来ないんです。",
-   "en": "",
+   "en": "They never come near the spring.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:009d3",
    "jp": "ほぅ{esc:09}{esc:20}？{esc:09}{esc:02}　ガーディアンの存在だけが{nl}理由ではあるまい。{nl}なるほど、一種の聖域というわけか。",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} The guardian can't be{nl}the only reason. I see, so it's{nl}a sanctuary of sorts.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00a6a",
    "jp": "いくら魔物が襲って来なくても{nl}地面はかたいし……。",
-   "en": "",
+   "en": "Even if the monsters don't attack,{nl}the ground is still hard...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00ab3",
    "jp": "それに、あったかくてフカフカのベッド{nl}じゃなきゃ、眠れな～～い！",
-   "en": "",
+   "en": "Besides, I can't sleeeep without{nl}a warm, fluffy bed!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00b2b",
    "jp": "やれやれ、とんだワガママ女だな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}地面がかたくなくてどうすんだよ？{nl}あったり前だろーが！",
-   "en": "",
+   "en": "Sheesh, what a spoiled brat{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What good's ground that ain't hard?{nl}That's just how it is, dummy!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00ba1",
    "jp": "かたいのが嫌だってんなら、{nl}軟水の泉にでも沈めてやろうか？",
-   "en": "",
+   "en": "If ya hate hard so much, how 'bout{nl}I dunk ya in the soft-water spring?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00bf2",
    "jp": "これが本当のウォーターベッ{esc:09}{esc:20}ド{esc:09}{esc:02}ってな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ほれほれ！{nl}どうなんだ{esc:09}{esc:20}？{esc:09}{esc:02}　どうするんだっ！？",
-   "en": "",
+   "en": "Now that's a real water be{esc:09}{esc:20}d{esc:09}{esc:02}, ha{esc:09}{esc:20}!{esc:09}{esc:02}{nl}C'mon, c'mon!{nl}Well{esc:09}{esc:20}?{esc:09}{esc:02} Whaddaya say!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00c96",
    "jp": "ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここの草なら、フカフカだよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}この場所、ティオちゃんにあげるね。",
-   "en": "",
+   "en": "Tio-chan{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The grass here is fluffy, see{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You can have this spot, Tio-chan.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00d0c",
    "jp": "そんなの嫌よ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…変な虫がいるかもしれないじゃない。",
-   "en": "",
+   "en": "No way{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...There might be weird bugs in it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00d83",
    "jp": "ティオ、あきらめろ。{nl}すぐに慣れる。",
-   "en": "",
+   "en": "Give up, Tio.{nl}You'll get used to it soon enough.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00dbe",
    "jp": "いやあああぁぁぁぁぁぁぁぁあああ！{nl}そんな生活、なれたくなーーい！！",
-   "en": "",
+   "en": "Nooooooooooooooooo!{nl}I don't wanna get used to that!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00e3a",
    "jp": "でも、村までの距離を考えると{nl}今から引き返しても、夜までに{nl}着けるかどうか。",
-   "en": "",
+   "en": "But given how far the village is,{nl}even if we turned back now, I'm not{nl}sure we'd make it by nightfall.",
    "max": 255,
    "op": "msg"
   },
@@ -271,77 +271,77 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00eea",
    "jp": "夜道は、魔物も増えるので{nl}ティオ様一人では、危険だ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}と、この人も申しておりますわ～。",
-   "en": "",
+   "en": "Monsters swarm the roads at night,{nl}so going alone is too dangerous{esc:09}{esc:20}!{esc:09}{esc:02}{nl}...or so says my husband, Tio-sama!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00f8a",
    "jp": "とにかく、ワガママはそこまでだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺たちの旅は、どんどん厳しく{nl}なっていくだろう…。",
-   "en": "",
+   "en": "Anyway, enough of your selfishness{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Our journey will only get harder{nl}from here on...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00ffc",
    "jp": "この程度で音をあげているようでは{nl}これから先、{nl}従者としてやってはいけないぞ！",
-   "en": "",
+   "en": "If this is enough to make you whine,{nl}you'll never cut it as a servant{nl}on the road ahead!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:01081",
    "jp": "マー{esc:09}{esc:20}。{esc:09}{esc:02}ママーマ！！",
-   "en": "",
+   "en": "Maa{esc:09}{esc:20}.{esc:09}{esc:02} Mamaa-ma!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:010b3",
    "jp": "マーまで…。",
-   "en": "",
+   "en": "Even you, Maa...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:010d7",
    "jp": "うう。わかったわよ。{nl}我慢するわよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}我慢すればいいんでしょ！",
-   "en": "",
+   "en": "Ugh. Fine.{nl}I'll put up with it..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That's what you all want, isn't it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:01169",
    "jp": "ああは言ったものの、{nl}屋根もないところで{nl}一夜を明かすだなんて…。",
-   "en": "",
+   "en": "I said that, but{nl}spending a whole night with{nl}no roof over my head...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:011b4",
    "jp": "{esc:05}リバーヒル{esc:01}で優雅に生活してた頃には{nl}想像もしなかったわ。",
-   "en": "",
+   "en": "Back when I lived in luxury in{nl}{esc:05}Riverhill{esc:01}, I never imagined this.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:01207",
    "jp": "はぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっぱり、勇者さまの旅に{nl}ついて来たのは失敗だったかしら。",
-   "en": "",
+   "en": "Sigh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Maybe tagging along on the Hero's{nl}journey was a mistake after all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:01269",
    "jp": "わたしって本当に、{nl}なんて不幸な少女なのかしら…。",
-   "en": "",
+   "en": "Truly, what an unfortunate{nl}young lady I am...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:012b2",
    "jp": "星の神様{esc:09}{esc:20}…{esc:09}{esc:02}お願い、{nl}わたしを救ってー！",
-   "en": "",
+   "en": "God of the stars{esc:09}{esc:20}...{esc:09}{esc:02}please,{nl}save meee!",
    "max": 255,
    "op": "msg"
   }

@@ -5,189 +5,189 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00044",
    "jp": "はわ{esc:09}{esc:20}…{esc:09}{esc:02}あ、あたしの顔に{nl}なにかついてますか？",
-   "en": "",
+   "en": "Hawa{esc:09}{esc:20}...{esc:09}{esc:02}i-is there something{nl}on my face?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:000a5",
    "jp": "違うわよ。{nl}そうじゃなくて！",
-   "en": "",
+   "en": "No, no.{nl}That's not it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:000cb",
    "jp": "ただ、リュネートさんって、{nl}思ってたより全然スゴいんだなって、{nl}そう思っただけよ。",
-   "en": "",
+   "en": "I was just thinking, Lunate-san,{nl}you're way more amazing than{nl}I thought, that's all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00133",
    "jp": "ええっ！？",
-   "en": "",
+   "en": "Whaaat!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00155",
    "jp": "そ、そんな、あたしなんて生まれてから{nl}１５０年くらいしか経っていない{nl}まだまだ若僧のヒヨっ子ですよ！",
-   "en": "",
+   "en": "Wh-what? I've only been alive about{nl}150 years! I'm still just a young,{nl}green little fledgling!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:001f3",
    "jp": "ふぅん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ねぇ、それじゃティオちゃんは何歳？",
-   "en": "",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hey, then how old are you, Tio-chan?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00240",
    "jp": "じゅ、１４歳だけど{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なによ、いきなり…。",
-   "en": "",
+   "en": "F-fourteen, why{esc:09}{esc:20}?{esc:09}{esc:02}{nl}What's this all of a sudden...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00289",
    "jp": "ふぅん、１４歳かぁ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:09}{esc:09}………{esc:09}{esc:20}…{esc:09}{esc:02}はぁ。",
-   "en": "",
+   "en": "Hmm, fourteen, huh{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}*sigh*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:002d8",
    "jp": "なんなのよ、そのため息は！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}失礼ね！",
-   "en": "",
+   "en": "What's with that sigh!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}How rude!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00341",
    "jp": "そうか、そういうことか！",
-   "en": "",
+   "en": "I see, so that's it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00371",
    "jp": "タンゴさん？{nl}いきなりどうしたのよ。",
-   "en": "",
+   "en": "Tango-san?{nl}What's gotten into you?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:003ac",
    "jp": "ずっと考えていたのだが、{nl}この{esc:05}魔境{esc:01}にいるという{nl}先代の従者の正体…。",
-   "en": "",
+   "en": "I've been wondering all along{nl}who the previous Hero's servant{nl}in the {esc:05}Magic Wilds{esc:01} might be...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:0040a",
    "jp": "エルフではないのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それなら、千年以上生きていたとしても{nl}不思議はない。",
-   "en": "",
+   "en": "Could it be an Elf{esc:09}{esc:20}?{esc:09}{esc:02}{nl}If so, living over a thousand years{nl}would be no surprise.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00496",
    "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}お話中にすいません。",
-   "en": "",
+   "en": "Um{esc:09}{esc:20}...{esc:09}{esc:02}sorry to interrupt.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:004c3",
    "jp": "あたしたちエルフ族は、{nl}そ、その従者にはなれないんですが…。",
-   "en": "",
+   "en": "We Elves, um, c-can't become{nl}that kind of servant, though...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00516",
    "jp": "どういう意味だ？",
-   "en": "",
+   "en": "What do you mean?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:0053e",
    "jp": "あぅ{esc:09}{esc:20}…{esc:09}{esc:02}すいません、ごめんなさいっ！",
-   "en": "",
+   "en": "Auu{esc:09}{esc:20}...{esc:09}{esc:02}I'm sorry, I'm so sorry!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00573",
    "jp": "た、体質的に、その{esc:09}{esc:20}…{esc:09}{esc:02}ま、魔物の気に{nl}弱くなる時期があって、だから{esc:09}{esc:20}…{esc:09}{esc:02}はぅ。{nl}本当にごめんなさいっ！",
-   "en": "",
+   "en": "B-by nature, um{esc:09}{esc:20}...{esc:09}{esc:02}there are times{nl}monster aura affects us, so{esc:09}{esc:20}...{esc:09}{esc:02}{nl}hauu. I'm really sorry!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00628",
    "jp": "ねぇ、リュネート。{nl}どうして、あやまってるの？",
-   "en": "",
+   "en": "Hey, Lunate.{nl}Why are you apologizing?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:0066d",
    "jp": "そうよ。{nl}たしかにタンゴさんは、目つきが悪くて{nl}怖いと思うけど、基本的には無害よ？",
-   "en": "",
+   "en": "Exactly. Tango-san may glare and{nl}look scary, but he's basically{nl}harmless, you know?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:006f6",
    "jp": "ティオ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミは、俺をなんだと思っている！",
-   "en": "",
+   "en": "Tio..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just what do you take me for!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00741",
    "jp": "しかし、{nl}先代従者がエルフでもないとしたら{nl}一体……。",
-   "en": "",
+   "en": "But if the previous Hero's servant{nl}isn't an Elf either, then{nl}who could it be......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:007da",
    "jp": "な、な、なに{esc:09}{esc:20}…{esc:09}{esc:02}今の{esc:09}{esc:09}……{esc:09}{esc:20}？{esc:09}{esc:02}{nl}チラッと見えた気がするけど…。",
-   "en": "",
+   "en": "Wh-wh-what{esc:09}{esc:20}...{esc:09}{esc:02}was that{esc:09}{esc:09}...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I think I caught a glimpse of it...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:0085e",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}ええ。{nl}{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}かなり大きい{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "{esc:09}{esc:09}..{esc:09}{esc:20}.{esc:09}{esc:02}Yes.{nl}{esc:09}{esc:09}..{esc:09}{esc:20}.{esc:09}{esc:02}Very big{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:008a4",
    "jp": "それ以上、言わないで{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ちょっと待ってよ{esc:09}{esc:20}…{esc:09}{esc:02}この樹海って、{nl}あんなのまで棲んでるの？",
-   "en": "",
+   "en": "Don't say another word{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Hold on{esc:09}{esc:20}...{esc:09}{esc:02} Do things like that{nl}live in this forest too?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:0093d",
    "jp": "は、はい！{nl}前にもなんどか、見たことがあります。",
-   "en": "",
+   "en": "Y-yes!{nl}I've seen it a few times before.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:009a2",
    "jp": "ふむ{esc:09}{esc:20}…{esc:09}{esc:02}かなりの大物じゃな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}刃王クジラでも、あれほどの{nl}大きさのものは、滅多におらぬ。",
-   "en": "",
+   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02}a mighty one indeed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Rare is the Blade King Whale that{nl}grows to such a size.",
    "max": 255,
    "op": "msg"
   },
