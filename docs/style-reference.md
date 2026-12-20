@@ -20,7 +20,7 @@ that carry them. Overall register: light, playful fantasy comedy in natural mode
 | Dranco | only nods (コクリ) | Narrated: "*nod*". |
 | Heim | ワタシ; ～わ; bossy, tsundere | Haughty vampire: "Hmph! Don't get the wrong idea!", "How dare you!" |
 | Sebastian | ～でげす | Servile, rustic: "Yes'm!", "Right away, ma'am, yessir!" |
-| Beige Bats | ボク; ～キー | Squeaky: end lines with "Kee!" |
+| Beige Bats | ボク; ～キー | Squeaky: end sentences with ", kee" ("Zip it, kee!") |
 | Face | オレ; ～ぜ, ～ねぇ | Laid-back, wry mercenary: "Heh.", "Relax.", easygoing slang. |
 | Captain Zip, Guild Master | オレ; ～だぜ | Gruff, friendly: "Ha! Leave it to me!", blunt. |
 | Kana | 私; ～わ; gentle | Gentle, mature, a little sad: calm full sentences. |

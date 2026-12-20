@@ -124,7 +124,7 @@
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:005c9",
    "jp": "セ、セバスのせいだキー。{nl}こいつにそそのかされたキー。",
-   "en": "I-It's Sebas's fault, kee.{nl}He put me up to it, kee.",
+   "en": "I-it's Sebas's fault, kee!{nl}He put me up to it, kee!",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:00648",
    "jp": "ボクのせいじゃないキー。",
-   "en": "It's not my fault, kee.",
+   "en": "It's not my fault, kee!",
    "max": 255,
    "op": "msg"
   },

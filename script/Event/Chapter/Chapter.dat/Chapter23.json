@@ -12,7 +12,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:0009d",
    "jp": "だが、照準を変えたはずのプロキオンの{nl}照準は変わっておらず、{nl}未だ稼動していた。",
-   "en": "They thought they had changed{nl}Procyon's target. But it was still{nl}active and aimed at the same spot.",
+   "en": "But Procyon, which should have been{nl}retargeted, was still aimed at the{nl}same spot, and still active.",
    "max": 255,
    "op": "msg"
   },
@@ -89,7 +89,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:004d7",
    "jp": "そういえば、グレイさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さよならって{esc:09}{esc:20}…{esc:09}{esc:02}言ってた…。",
-   "en": "Come to think of it, Gray-san{esc:09}{esc:20}...{esc:09}{esc:02}{nl}He said{esc:09}{esc:20}...{esc:09}{esc:02}goodbye...",
+   "en": "That's right, Gray-san{esc:09}{esc:20}...{esc:09}{esc:02}{nl}He said{esc:09}{esc:20}...{esc:09}{esc:02} \"Farewell\"...",
    "max": 255,
    "op": "msg"
   },

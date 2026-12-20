@@ -614,7 +614,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:01e62",
    "jp": "誰かが傷ついてからじゃ遅いんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに、このままじゃ取り返しの{nl}つかないことになるかもしれない。",
-   "en": "Once someone's hurt, it's too late{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And if this goes on, something{nl}terrible might happen.",
+   "en": "Once someone's hurt, it's too late{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And if this goes on, it could turn{nl}into something we can never undo.",
    "max": 255,
    "op": "msg"
   },

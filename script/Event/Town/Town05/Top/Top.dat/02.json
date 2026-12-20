@@ -33,7 +33,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:00133",
    "jp": "ハッキリと申せ。{nl}お主は、男の子じゃろう？",
-   "en": "Speak plainly!{nl}Thou art a boy, art thou not?",
+   "en": "Speak plainly!{nl}You are a boy, are you not?",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:0052b",
    "jp": "そなた、家はどこじゃ？",
-   "en": "Boy, where is thy home?",
+   "en": "And you, boy. Where is your home?",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:00756",
    "jp": "そ、そなたの勘違いじゃろう。",
-   "en": "Th-thou art surely mistaken.",
+   "en": "Y-you must be mistaken.",
    "max": 255,
    "op": "msg"
   },
@@ -376,7 +376,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:00f98",
    "jp": "そ、そなた{esc:09}{esc:20}…{esc:09}{esc:02}なぜ、わらわに{nl}ついて行きたいのじゃ？",
-   "en": "Y-you{esc:09}{esc:20}...{esc:09}{esc:02}why dost thou{nl}wish to follow me?",
+   "en": "Y-you{esc:09}{esc:20}...{esc:09}{esc:02}why do you wish{nl}to come with me?",
    "max": 255,
    "op": "msg"
   },
@@ -446,7 +446,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:012a4",
    "jp": "また、ここに帰ってくる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その時に、立派になったそなたに{nl}会うのが楽しみなのじゃ。",
-   "en": "I shall return here one day{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I look forward to seeing thee{nl}grown into a fine young man.",
+   "en": "I shall return here one day{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I look forward to seeing you{nl}grown into a fine young man.",
    "max": 255,
    "op": "msg"
   },
@@ -509,7 +509,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:01524",
    "jp": "け…結婚{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ま…ませたことを言うのでは{nl}ないのじゃ！！",
-   "en": "M-marry{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Th-thou art far too young{nl}for such talk!!",
+   "en": "M-marry{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Y-you are far too young{nl}for such talk!!",
    "max": 255,
    "op": "msg"
   },
