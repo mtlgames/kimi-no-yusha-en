@@ -509,7 +509,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:01483",
    "jp": "ええ。僕はあなたに雪を見せます{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そして、あなたがここに戻るまで、{nl}せめて、この村の思い出だけでも…。",
-   "en": "Yes. I'll show you snow{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So that until you come home,{nl}you'll at least have this memory...",
+   "en": "Yes. I'll show you snow{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So until you come back, you'll have{nl}at least a memory of this village...",
    "max": 255,
    "op": "msg"
   },
@@ -565,7 +565,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:01689",
    "jp": "さ、外に行きましょう。{nl}雪{esc:09}{esc:20}…{esc:09}{esc:02}見せてくれるんでしょ？",
-   "en": "L-let's go outside.{nl}Snow{esc:09}{esc:20}...{esc:09}{esc:02} you'll show me, right?",
+   "en": "Come on, let's go outside.{nl}You'll show me{esc:09}{esc:20}...{esc:09}{esc:02}the snow, right?",
    "max": 255,
    "op": "msg"
   },
@@ -726,7 +726,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:01cae",
    "jp": "あたしは{esc:09}{esc:20}…{esc:09}{esc:02}このまま…！",
-   "en": "I{esc:09}{esc:20}...{esc:09}{esc:02}I was fine like this...!",
+   "en": "I{esc:09}{esc:20}...{esc:09}{esc:02}I was ready to{nl}just stay like this...!",
    "max": 255,
    "op": "msg"
   },
@@ -824,7 +824,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:02172",
    "jp": "いいの{esc:09}{esc:20}！{esc:09}{esc:02}　ああいうわからず屋には{nl}はっきり言ったほうがいいの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さぁ、行くわよっ！",
-   "en": "It's fine{esc:09}{esc:20}!{esc:09}{esc:02} With stubborn types like{nl}her, it's better to be blunt{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Now, let's go!",
+   "en": "It's fine{esc:09}{esc:20}!{esc:09}{esc:02} When someone's that{nl}stubborn, you have to be blunt{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Now, let's go!",
    "max": 255,
    "op": "msg"
   },
@@ -873,7 +873,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:023ec",
    "jp": "雪{esc:09}{esc:20}…{esc:09}{esc:02}かしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}でも、随分小さい雪ねえ。",
-   "en": "Is that{esc:09}{esc:20}...{esc:09}{esc:02}snow{esc:09}{esc:20}?{esc:09}{esc:02}{nl}My, these are awfully small flakes.",
+   "en": "Is that{esc:09}{esc:20}...{esc:09}{esc:02}snow{esc:09}{esc:20}?{esc:09}{esc:02}{nl}But wow, those flakes are tiny.",
    "max": 255,
    "op": "msg"
   },
@@ -1006,7 +1006,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:028b3",
    "jp": "そんなの、どうでもいいの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなたの気持ちがうれしかった{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あたし{esc:09}{esc:20}！{esc:09}{esc:02}　うれしかったの！！",
-   "en": "That doesn't matter{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Your kindness made me happy{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I{esc:09}{esc:20}!{esc:09}{esc:02} I was so happy!!",
+   "en": "That doesn't matter{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'm just happy you cared{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I{esc:09}{esc:20}!{esc:09}{esc:02} I was so happy!!",
    "max": 255,
    "op": "msg"
   },
@@ -1020,7 +1020,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:02987",
    "jp": "あたし、勇気を出して生きてみる{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あの小さな雪のように！",
-   "en": "I'll find the courage to live{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Just like that little snow!",
+   "en": "I'll find the courage to live{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Just like those tiny snowflakes!",
    "max": 255,
    "op": "msg"
   },

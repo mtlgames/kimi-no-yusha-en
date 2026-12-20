@@ -212,4 +212,4 @@ EventSubBG_34.NCGR@s6	Awakened Star Skill 07	rect=16,114,118,13 find=1 size=11 a
 EventSubBG_36.NCGR@frame		rect=4,0,162,9 fill=lin
 EventSubBG_36.NCGR@wall		rect=10,9,105,31 fill=copy:0,34
 EventSubBG_36.NCGR@wall2		rect=115,9,51,31 fill=copy:-60,34
-EventSubBG_36.NCGR@title	Teleport Circle	rect=10,9,2,2 style=title fill=copy:0,34 box=10,3,150,34 size=20 dx=2
+EventSubBG_36.NCGR@title	Warp Circle	rect=10,9,2,2 style=title fill=copy:0,34 box=10,3,150,34 size=20 dx=2

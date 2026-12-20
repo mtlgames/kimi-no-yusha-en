@@ -34,6 +34,12 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ハイム | Heim | | | Haim |
 | セバスチャン | Sebastian | | | |
 | セバス | Sebas | | Heim's nickname for Sebastian | |
+| バルア | Barua | | wizard (Quest_047); バルア様 = Barua-sama | |
+| フォーリーアン | Folian | | Vinjee; villagers call her アン様 "An-sama" | |
+| ラッド | Rad | | | |
+| ロヴィッサ | Lovisa | | | |
+| ジュリアーノ | Giuliano | | | |
+| カイロス | Kairos | | the god of time | |
 | リッヂモンド | Ridgemond | | Tio's family name | Ridgmond |
 | ドワーフ | Dwarf / Dwarves / dwarven | | Dranco's people (look like cats) | |
 | エルフ | Elf / Elves / elven | | | |
@@ -136,7 +142,14 @@ previous Hero's servant; 英雄 lowercase "hero" (not the title); 鍵技 "Key Sk
 |---|---|---|---|---|
 | 勇者 | Hero | | title; 勇者様 = "Hero" (no -sama on a title); 星の勇者 = Star Hero; 先代勇者 = previous Hero | Brave |
 | 魔王 | Demon King | | | Demon Lord, Maou |
-| 蒼鉛石 | Bismuth | | ore in item names: Bismuth Sword, Bismuth Plate | Azure Lead, Blue Lead |
+| 蒼鉛石 | Blue Lead | | one of a colour series of ores in item names (翠鉛石 Green Lead, 紅鉛石 Red Lead): Blue Lead Sword, Blue Lead Plate | Azure Lead, Bismuth |
+| リジェネーター | Regenerator | | dungeon save/heal point | |
+| 転送魔方陣 | warp circle | | lowercase in prose; "Warp Circle" as a title | Teleport Circle |
+| コカトリス | Cockatrice | | Cockatrice Stamp(s) | |
+| 大騎士 | Grand Knight | | Face's rank, capitalised | |
+| ハニィ像 | Honey Statue | | Vinjee | |
+| ミスコン | pageant | | "beauty pageant" / "the pageant"; Pageant Staff | |
+| マーマー | Maa | | Maa's cry; never "Ma" | Ma |
 | 四天王 | Four Heavenly Kings | | | Big Four |
 | 神 | God | | the god who rules Midiarias (神様 too) | |
 | 星鍵 | Star Key | | the hero's weapon | |

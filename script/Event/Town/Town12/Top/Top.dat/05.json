@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:00039",
    "jp": "銀のふもと{nl}ヴィンジー村",
-   "en": "At the Silver Foot{nl}Vinjee Village",
+   "en": "Silver Foothills{nl}Vinjee Village",
    "max": 255,
    "op": "caption"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:00c74",
    "jp": "アタシたちの偽者{esc:09}{esc:20}…{esc:09}{esc:02}ってのも{nl}気になるしね？",
-   "en": "Plus, these fakes of us{esc:09}{esc:20}...{esc:09}{esc:02}{nl}have me curious, y'know?",
+   "en": "Besides, our impostors{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'm dying to know who they are!",
    "max": 255,
    "op": "msg"
   },
@@ -285,14 +285,14 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:00d6e",
    "jp": "おまえこそチンタラ歩きやがって{esc:09}{esc:20}！{esc:09}{esc:02}{nl}運動不足なんじゃねえか？{nl}このオレの強靭な足腰を見習え！",
-   "en": "You're the one draggin' your feet{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Ain't ya gettin' enough exercise?{nl}Learn from my mighty legs, pal!",
+   "en": "You're the one draggin' your feet{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What, ya outta shape?{nl}Get legs as tough as mine, pal!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:00dd9",
    "jp": "何いっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}って、そもそもおまえには見習う{nl}足腰自体ないだろうがっ！",
-   "en": "What{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Wait, you don't even have any{nl}legs to learn from!!",
+   "en": "What{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Hold on, you don't even have{nl}any legs to begin with!!",
    "max": 255,
    "op": "msg"
   },
@@ -432,7 +432,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:0142d",
    "jp": "オレのこの顔を見ても信用できねえか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}この純真な瞳を見やがれ！{nl}てめぇの目は腐ってんじゃねぇのか？",
-   "en": "You still doubt me after seein' this{nl}face{esc:09}{esc:20}?{esc:09}{esc:02} Look into these innocent eyes!{nl}Are your eyeballs rotten, pal?!",
+   "en": "Still don't trust this face{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Get a load of these innocent eyes!{nl}Are your eyes busted or what, pal?!",
    "max": 255,
    "op": "msg"
   },
@@ -530,14 +530,14 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:0196f",
    "jp": "オエエエエェェェ～！{nl}このオッサンの顔が見苦しい！{nl}吐きそうだあ～～っ！",
-   "en": "Hurrrrrk~!{nl}This geezer's mug is so ugly{nl}I'm gonna spit up my lunch!!",
+   "en": "Hurrrrrk!{nl}This geezer's mug is so ugly{nl}I'm gonna spit up my lunch!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:019c0",
    "jp": "だから、その吐くじゃねぇ！！{nl}おまえら！　いい加減にしろっ！",
-   "en": "Not that kind of spitting!!{nl}You lot! Knock it off already!",
+   "en": "I meant spit it out, not up!!{nl}You lot! Knock it off already!",
    "max": 255,
    "op": "msg"
   },
@@ -579,14 +579,14 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:01b9d",
    "jp": "詳しく聞き込みしてわかったけど、{nl}アロマさんとセラさんの容姿とは{nl}大きく違うわね。",
-   "en": "After asking around in detail, it's{nl}clear they look totally different{nl}from Aroma-san and Sera-san.",
+   "en": "From all our asking around, it's{nl}clear they look nothing like{nl}Aroma-san and Sera-san.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:01bf8",
    "jp": "ああ。{nl}手配書の先入観に騙されていたようだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}時間をかけたかいがあったな。",
-   "en": "Right.{nl}The wanted notice misled us{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Taking our time paid off.",
+   "en": "Right. It seems the poster had{nl}us all prejudiced{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Taking our time paid off.",
    "max": 255,
    "op": "msg"
   },
@@ -754,7 +754,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:02425",
    "jp": "ああ。実はこの村で最近出没している{nl}泥棒について聞きたいんだが…。",
-   "en": "Yes. I'd like to ask you about the{nl}thief who has been appearing in{nl}this village lately...",
+   "en": "Yes. I would like to ask about{nl}the thefts that have plagued{nl}this village lately...",
    "max": 255,
    "op": "msg"
   },
@@ -775,7 +775,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:02535",
    "jp": "その泥棒は二人組のネコミミ獣人{esc:09}{esc:20}。{esc:09}{esc:02}{nl}メイド服のような服装で、{nl}人形を持っていたそうなのだが…。",
-   "en": "The thieves were a pair of cat-eared{nl}Beastkin{esc:09}{esc:20}.{esc:09}{esc:02} Dressed in something{nl}like maids, with a doll, I hear...",
+   "en": "The thieves: two cat-eared Beastkin{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They wore something like maid{nl}outfits and had a doll, I hear...",
    "max": 255,
    "op": "msg"
   },
@@ -838,7 +838,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:02873",
    "jp": "とても、高価なものですし、{nl}盗みの手口から考えても{nl}その泥棒の仕業だという話です。",
-   "en": "It's very valuable, and judging{nl}by how it was stolen, they say it{nl}was the work of that thief.",
+   "en": "It's very valuable, and judging{nl}by how it was stolen, they say it{nl}was the work of those thieves.",
    "max": 255,
    "op": "msg"
   },
@@ -859,7 +859,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:0296e",
    "jp": "あ、さてはてめぇ、急ぎ働きか！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}またオレに黙って、宝石なんぞ{nl}盗みやがって{esc:0F}{esc:10}",
-   "en": "Oh, so you pulled a side job, huh!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Stealin' jewels again without{nl}tellin' me{esc:0F}{esc:10}",
+   "en": "Oh, so you pulled a smash-and-grab!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Stealin' jewels again without{nl}tellin' me{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -880,7 +880,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:02a61",
    "jp": "ともかく、これでハッキリした{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえたちのお陰で、俺たちの{nl}仲間が捕まったということがな。",
-   "en": "At any rate, this makes it clear{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It is your doing that our{nl}companions were arrested.",
+   "en": "At any rate, this settles it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You are the reason our{nl}companions were arrested.",
    "max": 255,
    "op": "msg"
   },
@@ -901,7 +901,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:02bb4",
    "jp": "逃がすもんですか{esc:09}{esc:20}！{esc:09}{esc:02}{nl}マジックドライバーの追い足を{nl}甘くみないことね。",
-   "en": "You're not getting away{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Don't underestimate how fast{nl}a Magic Driver can chase!",
+   "en": "You're not getting away{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You think you can outrun{nl}a Magic Driver? Think again!",
    "max": 255,
    "op": "msg"
   },
@@ -943,7 +943,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:02d94",
    "jp": "冗談！？{nl}やってもいない罪を認めるほど{nl}お人好しなんかじゃないわよ。",
-   "en": "As if!{nl}I'm not sweet enough to confess{nl}to a crime I never committed.",
+   "en": "As if!{nl}I'm no pushover. I won't confess{nl}to a crime I never committed.",
    "max": 255,
    "op": "msg"
   },
@@ -957,7 +957,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:02e86",
    "jp": "ふぅ{esc:09}{esc:20}…{esc:09}{esc:02}なんとか間に合ったか。",
-   "en": "*phew*{esc:09}{esc:20}...{esc:09}{esc:02}it seems we made it.",
+   "en": "*phew*{esc:09}{esc:20}...{esc:09}{esc:02} Just in time, it seems.",
    "max": 255,
    "op": "msg"
   },
@@ -1090,7 +1090,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:03523",
    "jp": "独特の歪みとか、目のくぼみ具合とか{nl}まるで邪神みたいな顔しやがって、{nl}著作権侵害で訴えんぞ！",
-   "en": "That warped look, them sunken eyes,{nl}Ya look just like some evil god!{nl}That's copyright infringement, pal!",
+   "en": "That warped look, them sunken eyes!{nl}Ya look just like some evil god!{nl}I'll sue for copyright infringement!",
    "max": 255,
    "op": "msg"
   },
@@ -1160,7 +1160,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:038db",
    "jp": "あらあら、ご苦労様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ今度は、心を入れ替えるために{nl}囚人の格好でもしてくるといいわ。",
-   "en": "My, my, how hard you worked{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Next time, to turn over a new leaf,{nl}try dressing up as a prisoner.",
+   "en": "My, my, what a lot of effort{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Next time, try prison stripes.{nl}They might help you reform.",
    "max": 255,
    "op": "msg"
   },
@@ -1209,7 +1209,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:03bda",
    "jp": "どうして、大人しく捕まっていたの？",
-   "en": "So why did you go along so quietly?",
+   "en": "So why did you just stay locked up?",
    "max": 255,
    "op": "msg"
   },
@@ -1251,7 +1251,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:03e37",
    "jp": "ちょ、ちょっと待ってよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}アタシは、そんなつもりじゃないって{nl}さっきから言ってるでしょう。",
-   "en": "H-hey, hold on{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I keep telling you, that's not{nl}what I meant!",
+   "en": "H-hey, hold on{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I keep telling you, it's not like{nl}I did it for you guys!",
    "max": 255,
    "op": "msg"
   },

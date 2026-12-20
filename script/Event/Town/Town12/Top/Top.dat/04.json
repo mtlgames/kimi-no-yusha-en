@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:0004c",
    "jp": "銀のふもと{nl}ヴィンジー村",
-   "en": "At the Silver Foot{nl}Vinjee Village",
+   "en": "Silver Foothills{nl}Vinjee Village",
    "max": 255,
    "op": "caption"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:00331",
    "jp": "ティオちゃん、あそこにある像、{nl}ティオちゃんにそっくりだよ。",
-   "en": "Tio-chan, that statue over there{nl}looks just like you, Tio-chan.",
+   "en": "Tio-chan, look at that statue!{nl}It looks just like you!",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:005f8",
    "jp": "なにをバカなことを言っている{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっさと誤解を解け。{nl}でないと、見まわりにも行けん。",
-   "en": "What foolishness is this{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Clear up this misunderstanding now,{nl}or we can't even go on patrol.",
+   "en": "Enough of this nonsense{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Clear up this misunderstanding now,{nl}or we cannot even start our patrol.",
    "max": 255,
    "op": "msg"
   },
@@ -194,7 +194,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:0093f",
    "jp": "{esc:0F}{esc:10}って、不発ーーー！？",
-   "en": "{esc:0F}{esc:10}Wait, a duuud?!",
+   "en": "{esc:0F}{esc:10}Wait, it fiiizzled!?",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:00cec",
    "jp": "それよりも、この村に来た客人を、{nl}おもてなしせんとな。",
-   "en": "More to the point, we must show the{nl}guests in our village a good time.",
+   "en": "Never mind that, we've guests, eh?{nl}Best show them some hospitality.",
    "max": 255,
    "op": "msg"
   },
@@ -376,7 +376,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:01007",
    "jp": "え、ええ…{esc:09}{esc:20}。{esc:09}{esc:02}わかったけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}あなた、話をするなら{nl}ちゃんと、目を見て話しなさい。",
-   "en": "O-okay..{esc:09}{esc:20}.{esc:09}{esc:02} I get it, but{esc:09}{esc:20}...{esc:09}{esc:02}{nl}if you're going to talk to someone,{nl}look them properly in the eye.",
+   "en": "O-okay..{esc:09}{esc:20}.{esc:09}{esc:02} I get it, but{esc:09}{esc:20}...{esc:09}{esc:02}{nl}when you talk to someone,{nl}look them in the eye.",
    "max": 255,
    "op": "msg"
   },
@@ -425,7 +425,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:01207",
    "jp": "それより、アン様{esc:09}{esc:20}！{esc:09}{esc:02}{nl}魔物を{esc:09}{esc:20}…{esc:09}{esc:02}魔物を倒してください！{nl}お願いしますっ！！",
-   "en": "More importantly, An-sama{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The monster{esc:09}{esc:20}...{esc:09}{esc:02}defeat the monster!{nl}Please, I beg you!!",
+   "en": "Never mind that, An-sama{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The monster{esc:09}{esc:20}...{esc:09}{esc:02}please defeat it!{nl}Please, I'm begging you!!",
    "max": 255,
    "op": "msg"
   },
@@ -565,7 +565,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:017db",
    "jp": "パパとママを殺した{esc:09}{esc:20}…{esc:09}{esc:02}魔物！",
-   "en": "It killed Mommy and Daddy{esc:09}{esc:20}...{esc:09}{esc:02}{nl}That monster!",
+   "en": "It's the monster{esc:09}{esc:20}...{esc:09}{esc:02}{nl}that killed Mommy and Daddy!",
    "max": 255,
    "op": "msg"
   },
@@ -635,7 +635,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:01b76",
    "jp": "大丈夫よ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と言いたいところだけど、{nl}この数はまずいわ。",
-   "en": "I'm fine..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}is what I'd like to say, but{nl}there are way too many of them.",
+   "en": "It'll be okay..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}is what I'd like to say, but{nl}there are way too many of them.",
    "max": 255,
    "op": "msg"
   },
@@ -901,7 +901,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:026ec",
    "jp": "自分の力量と相手の力量を{nl}推し量れないわけでもないだろう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}だから半人前だと言ってるんだ。",
-   "en": "It's not as if you can't gauge your{nl}strength against your opponent's{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That is why I call you half-baked.",
+   "en": "Surely you can judge your own{nl}strength against a foe's{esc:09}{esc:20}?{esc:09}{esc:02}{nl}This is why I call you a novice.",
    "max": 255,
    "op": "msg"
   },
@@ -1034,7 +1034,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:02c69",
    "jp": "って言っても、{nl}主にまわりが助けてくれたんだけどね。",
-   "en": "Mind you, it was mostly{nl}the others who helped me out.",
+   "en": "Mind you, my friends{nl}did most of the work.",
    "max": 255,
    "op": "msg"
   },
@@ -1069,7 +1069,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:02dea",
    "jp": "大切なのは強さじゃなくて、勇気{esc:09}{esc:20}。{esc:09}{esc:02}{nl}私のこの目には、お姉ちゃんが{nl}アン様に見えるわ！",
-   "en": "What matters isn't strength, it's{nl}courage{esc:09}{esc:20}.{esc:09}{esc:02} And to these eyes{nl}of mine, you look like An-sama!",
+   "en": "Courage matters more than strength{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And in my eyes, miss,{nl}you look like An-sama!",
    "max": 255,
    "op": "msg"
   }
