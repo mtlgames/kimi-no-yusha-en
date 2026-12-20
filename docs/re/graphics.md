@@ -27,7 +27,7 @@ TownObjCommon): **edit both**. No compression on any graphics file.
 | Group | Screen | Source files | Kind | Japanese | Notes |
 |---|---|---|---|---|---|
 | title-menu | title | Title/Obj/TitleObjM.NCBR + .NCGR | OBJ | はじめから, つづきから, ギャラリー, エピローグ | twin files |
-| logo | title, intro, staff roll, world map detail | Title/Obj/TitleObjS_Logo.NCBR + .NCGR, SpecialScene/Sprite/SpecialScene_11_22.NCBR, StaffRoll/Sprite/Image_00.NCBR, World/Detail/DetailImage/DirectObj_00.NCGR | OBJ/BG | キミの勇者 (+ small "KIMINO YUSHA") | D5: no official English logo known -> redraw as English logo |
+| logo | title, intro, staff roll, world map detail | Title/Obj/TitleObjS_Logo.NCBR + .NCGR, SpecialScene/Sprite/SpecialScene_11_22.NCBR, StaffRoll/Sprite/Image_00.NCBR, World/Detail/DetailImage/DirectObj_00.NCGR | OBJ/BG | キミの勇者 (+ small "KIMINO YUSHA") | D5/D11: no official English logo, already carries "KIMINO YUSHA" -> kept Japanese (`gfx/kept_jp.tsv`); do not redraw |
 | intro-text | cold-boot intro | SpecialScene/Sprite/SpecialScene_11_00.NCBR, _11_02.NCBR | OBJ | 天地に星抱く中空の地平 ミディアリアス… 最後の勇者の冒険を 今、ここに記そう | script text "遥か昔――" is separate (font) |
 | chapter-cards | chapter start | Chapter/ChapterMainObj.NCGR (第 / 話 / 最終), Chapter/ChapterTitleObj_00..24.NCBR | OBJ | 25 chapter titles | `第N話` digits are separate tiles: English needs "Chapter N" layout |
 | chapter-end | chapter clear | ChapterEnd/Bg/ChapterEndBgM.NCGR (入手アイテム), ChapterEndBgS_NN_MM.NCGR (39 files) | BG | the same 25 titles, several variants per chapter | one title per chapter, re-used across variants |

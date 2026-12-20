@@ -65,7 +65,7 @@ EventSubBG_08.NCGR@e1	Ice	rect=136,60,58,20 box=140,60,54,20 style=elem
 EventSubBG_08.NCGR@e2	Thunder	rect=136,88,58,22 box=140,88,54,22 style=elem
 EventSubBG_08.NCGR@e3	Wind	rect=136,118,58,22 box=140,118,54,22 style=elem
 EventSubBG_07.NCGR@title	Star Art{nl}Elements	rect=10,9,118,30 style=title fill=img:EventSubBG_02.NCGR box=8,2,120,34 size=15 lead=15 dx=3
-EventSubBG_08.NCGR@e4	All Elements	rect=136,146,70,22 box=138,146,56,22 style=elem size=10
+EventSubBG_08.NCGR@e4	All Elements	rect=136,146,70,22 box=136,146,68,22 style=elem size=9
 #style	btn	find=1 size=12 wght=Black align=c ink=#838383 edge=#5a2000
 #style	btns	find=1 size=12 wght=Black align=c ink=#ffffff edge=#ac3900
 EventSubBG_09.NCGR@b0	Rest	rect=52,48,56,14 box=44,47,72,16 style=btn
@@ -82,9 +82,9 @@ EventSubBG_11.NCGR@q1	May I Take Your Order?	rect=9,37,146,16 find=1 size=12 ali
 EventSubBG_11.NCGR@q2	Youth Potion	rect=9,59,146,18 find=1 size=12 align=l ink=#ffffff shadow=#201000 box=10,59,146,18
 EventSubBG_11.NCGR@lim	No Limit	rect=156,59,60,18 find=1 size=12 align=c ink=#ffffff shadow=#201000 box=158,59,56,18
 EventSubBG_12.NCGR@name	May I Take Your Order?	rect=6,9,140,18 find=1 size=12 align=l ink=#ffffff shadow=#201000 box=8,9,140,18
-EventSubBG_12.NCGR@h1	Quest Details	rect=14,37,80,17 find=1 size=11 wght=Black ink=#ffffff edge=#8b3908 align=c
+EventSubBG_12.NCGR@h1	Quest Details	rect=14,37,80,17 find=1 size=10 wght=Black ink=#ffffff edge=#8b3908 align=c
 EventSubBG_12.NCGR@desc	Help a short-handed{nl}shop. In place of the{nl}staff, go take orders{nl}from the townsfolk of{nl}Riverhill.	rect=113,50,133,74 find=1 size=12 lead=15 align=l ink=#ffffff shadow=#201000 box=117,50,127,74
-EventSubBG_12.NCGR@h2	Reward	rect=14,135,56,17 find=1 size=11 wght=Black ink=#ffffff edge=#8b3908 align=c
+EventSubBG_12.NCGR@h2	Reward	rect=14,135,56,17 find=1 size=10 wght=Black ink=#ffffff edge=#8b3908 align=c
 EventSubBG_12.NCGR@r1	Herb	rect=43,153,100,17 find=1 size=12 align=l ink=#ffffff shadow=#201000 box=44,153,100,17
 EventSubBG_12.NCGR@n1	x3	rect=180,153,40,17 find=1 size=12 align=r ink=#ffffff shadow=#201000 box=180,153,28,17
 EventSubBG_12.NCGR@r2	Saint's Cross	rect=43,171,100,17 find=1 size=12 align=l ink=#ffffff shadow=#201000 box=44,171,100,17
@@ -133,6 +133,8 @@ EventSubBG_34.NCGR@pl1	Tio	style=plate1
 EventSubBG_34.NCGR@pl2	Wanda	style=plate2
 EventSubBG_35.NCGR@pl1	Tio	style=plate1
 EventSubBG_35.NCGR@pl2	Wanda	style=plate2
+EventSubBG_35.NCGR@tag	List	rect=10,5,38,11 size=9 wght=Black align=c ink=#52209c fill=flat:#ffffff
+EventSubBG_35.NCGR@skill	Poison	rect=76,50,76,18 find=1 fill=inpaint size=12 align=l ink=#f6f6f6
 EventSubBG_22.NCGR@lab	Order	rect=112,30,42,10 find=1 size=8 wght=Black align=c ink=#f6f6f6 edge=#521894 box=112,30,42,10
 EventSubBG_23.NCGR@tag	Order	rect=10,5,38,11 size=9 wght=Black align=c ink=#52209c fill=flat:#ffffff
 EventSubBG_23.NCGR@n1	Tio	rect=15,30,66,16 find=1 size=12 align=l ink=#f6f6f6 box=16,30,66,16
@@ -197,18 +199,28 @@ EventSubBG_31.NCGR@rSpirit	Spirit	rect=56,110,52,13 style=stats
 EventSubBG_31.NCGR@rSpeed	Speed	rect=56,124,52,13 style=stats
 EventSubBG_31.NCGR@rDexterity	Dexterity	rect=56,138,52,13 style=stats
 EventSubBG_31.NCGR@rLuck	Luck	rect=56,152,52,13 style=stats
-EventSubBG_31.NCGR@title	Star Memory	rect=10,9,118,22 style=title size=17 box=8,3,108,28 fill=img:EventSubBG_32.NCGR dx=2
+# 31/32: the item list behind the popup shows the left of a Japanese name (戦…) in the row and the message box: rebuilt
+# per column from the row colour above and below, the message box flat (the popup border at x=48 stays).
+EventSubBG_32.NCGR@frag1		rect=31,49,17,11 fill=col
+EventSubBG_32.NCGR@frag2		rect=31,162,17,11 fill=flat:#413118
+EventSubBG_31.NCGR@frag1		rect=31,49,17,11 fill=col
+EventSubBG_31.NCGR@frag2		rect=31,162,17,11 fill=flat:#413118
+EventSubBG_31.NCGR@title	Star Memory	rect=10,9,118,22 style=title size=17 box=8,3,116,28 fill=img:EventSubBG_32.NCGR dx=2
 EventSubBG_33.NCGR@strip		rect=2,0,121,10 fill=lin
 EventSubBG_33.NCGR@title	Awakened{nl}Star Skill	rect=4,10,118,28 style=title fill=copy:0,30 box=4,1,84,36 size=15 lead=16 dx=2
 EventSubBG_33.NCGR@lab	List	rect=152,30,26,9 find=1 pad=1 size=8 wght=Black align=c ink=#f6f6f6 edge=#521894
 EventSubBG_34.NCGR@tag	List	rect=10,5,38,11 size=9 wght=Black align=c ink=#52209c fill=flat:#ffffff
-EventSubBG_34.NCGR@s0	Astral Venom	rect=16,30,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,30,118,13
-EventSubBG_34.NCGR@s1	Astral Slumber	rect=16,44,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,44,118,13
-EventSubBG_34.NCGR@s2	Astral Seal	rect=16,58,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,58,118,13
-EventSubBG_34.NCGR@s3	Astral Dark Mist	rect=16,72,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,72,118,13
-EventSubBG_34.NCGR@s4	Astral Paralysis	rect=16,86,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,86,118,13
-EventSubBG_34.NCGR@s5	Awakened Star Skill 06	rect=16,100,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,100,118,13
-EventSubBG_34.NCGR@s6	Awakened Star Skill 07	rect=16,114,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,114,118,13
+# 34: the whole Japanese list (7 rows, glyph tops y=32+15k, x 17..99) is inpainted first, then the rows are drawn on
+# the same 15 px pitch inside the panel (x 13..135; the scroll gems start at x=136).
+#style	skl34	fill=none size=10 align=l ink=#f6f6f6
+EventSubBG_34.NCGR@clr		rect=13,29,123,107 fill=inpaint
+EventSubBG_34.NCGR@s0	Astral Venom	rect=17,30,116,13 style=skl34
+EventSubBG_34.NCGR@s1	Astral Slumber	rect=17,45,116,13 style=skl34
+EventSubBG_34.NCGR@s2	Astral Seal	rect=17,60,116,13 style=skl34
+EventSubBG_34.NCGR@s3	Astral Dark Mist	rect=17,75,116,13 style=skl34
+EventSubBG_34.NCGR@s4	Astral Paralysis	rect=17,90,116,13 style=skl34
+EventSubBG_34.NCGR@s5	Awakened Star Skill 06	rect=17,105,116,13 style=skl34
+EventSubBG_34.NCGR@s6	Awakened Star Skill 07	rect=17,120,116,13 style=skl34
 EventSubBG_36.NCGR@frame		rect=4,0,162,9 fill=lin
 EventSubBG_36.NCGR@wall		rect=10,9,105,31 fill=copy:0,34
 EventSubBG_36.NCGR@wall2		rect=115,9,51,31 fill=copy:-60,34

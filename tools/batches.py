@@ -174,6 +174,13 @@ BOXES = {
 }
 CENTER_BYTES = 220  # centred narration: TextWindow::Center adds 1B 0C 1B x 1B y per line into a 256 B buffer
 
+# id -> cells: entries allowed past their box's measured width ONLY because phase 7 widens that box (D4: engine work
+# before abbreviating; docs/decisions.md D15). Phase 7 cannot pass until the widening is built and shot in the emulator;
+# if it fails, shorten these and empty the table.
+WIDENED = {
+    "System/ItemData/ItemParam:096": 20,  # Red Tower of God Orb: battle item list 18 -> 20 cells (count moved right)
+}
+
 
 def limit_label(entry):
     cells, rows = box_limit(entry)
@@ -182,6 +189,7 @@ def limit_label(entry):
 
 def box_limit(entry):
     cells, rows = BOXES.get(entry.get("box"), (0, 0))
+    cells = max(cells, WIDENED.get(entry.get("id"), 0)) if cells else cells
     return cells, max(rows, len(lines(entry["jp"]))) if cells else 0
 
 

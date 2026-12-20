@@ -134,7 +134,7 @@ prologue's セイケン is the holy sword, and later scenes (Dungeon21) joke on 
 Not enforced (inflected or contextual): イレギュラー anomaly/anomalies (Zeros' word for the party); 族長 Chief
 (merfolk); 姉さま/姉さん "Sister" (Sera to Aroma), Gray: "Sis" to her face, "my sister" about her; じい "Gramps",
 お嬢様 "milady" / "young lady" (Tio's retainer); 大陸 "the mainland" in dialogue, but "this continent" when the
-Higher God means the whole floating land; 門 alone "the Gate"; 依頼人 "Client"; 雪使い snow wielder; 先代の従者 the
+Higher God means the whole floating land; 門 alone "the Gate"; 依頼人 "client" (lowercase common noun, D16); 雪使い snow wielder; 先代の従者 the
 previous Hero's servant; 英雄 lowercase "hero" (not the title); 鍵技 "Key Skill" in prose, "Key: X" in the
 18-cell skill-book names (SkillBookParam).
 

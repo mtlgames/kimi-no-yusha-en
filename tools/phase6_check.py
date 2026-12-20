@@ -2,8 +2,12 @@
 1. `batches.py lint`: every JP line has English (or a script/keep_jp.txt reason) and every line passes check.
 2. Every batch work/tl/bNNN.tsv is in a review row of docs/reviews.tsv (name, batches, status) whose status is
    `approved` (no Critical/Important) or `fixed` (its Critical/Important applied with batches.py fix).
+   A batch flag says nothing about each finding, so also `tools/review_audit.py`: every Critical/Important finding
+   in work/review/r_*.md changed its line after the review or has a reasoned docs/review_dispositions.tsv row.
 3. Story pass: `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts` (every chapter ok/fixed, current).
-4. Graphics: `tools/gfx.py coverage` (every docs/re/graphics_survey.tsv row redrawn in English or kept Japanese).
+4. Graphics: `tools/gfx_verify.py`: every docs/re/graphics_survey.tsv row redrawn or kept Japanese (coverage), no
+   output still reads as Japanese (OCR, cached in gfx/ocr_cache.tsv, waivers gfx/ocr_waivers.tsv), and no redraw
+   changes pixels outside its declared rects (waivers gfx/rect_waivers.tsv).
 
     python -X utf8 tools/phase6_check.py
 """
@@ -44,9 +48,10 @@ def main():
     r = reviews()
     print(f"[{'ok' if r else 'FAIL'}] reviews (docs/reviews.tsv)")
     ok &= r
+    ok &= run("review findings (each Critical/Important applied or ruled)", PY + ["tools/review_audit.py"])
     ok &= run("story pass", PY + [str(Path(SKILL) / "scripts/qa_gate.py"), "check", "work/qa/story/manifest.tsv",
                                   "work/qa/story/verdicts"])
-    ok &= run("graphics coverage", PY + ["tools/gfx.py", "coverage"])
+    ok &= run("graphics (coverage, OCR, rects)", PY + ["tools/gfx_verify.py"])
     return 0 if ok else 1
 
 

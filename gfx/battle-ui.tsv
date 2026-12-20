@@ -28,6 +28,7 @@ BattleSystemSprite.NCBR@order	Order	micro rect=30,28,36,9
 BattleSystemSprite.NCBR@list	List	micro rect=66,28,23,9
 BattleSystemSprite.NCBR@auto	Auto	micro rect=89,28,24,9
 BattleSystemSprite.NCBR@run	Run	micro rect=113,28,28,10
+BattleSystemSprite.NCBR@stolen	Stolen	micro rect=184,73,50,11
 # Result screen
 BattleResultBgM.NCGR@gained	Gained	result rect=12,33,30,17 x=14 base=45 shadow=2 underline=47
 BattleResultBgM.NCGR@exp	Experience	result rect=60,47,40,16 x=70 base=59 shadow=2

@@ -33,14 +33,16 @@ MICRO = {  # 3x5 glyphs, rows top to bottom
     "J": ("001", "001", "001", "101", "010"), "M": ("101", "111", "111", "101", "101"),
     "R": ("110", "101", "110", "101", "101"), "U": ("101", "101", "101", "101", "111"),
     "Y": ("101", "101", "010", "010", "010"), " ": ("000", "000", "000", "000", "000"),
-    "P": ("110", "101", "110", "100", "100"), "i": ("1", "1", "1", "1", "1"),  # i = narrow I (1 px)
+    "P": ("110", "101", "110", "100", "100"),
 }
 
 
 def micro_cols(text):
+    """Capitals only: I is the 3 px serifed glyph everywhere (a 1 px narrow I read as a stray stroke and was dropped;
+    the committed field and menu sprites use the serifed one)."""
     cols = []
-    for i, ch in enumerate(text):
-        g = MICRO[ch] if ch in MICRO else MICRO[ch.upper()]
+    for i, ch in enumerate(text.upper()):
+        g = MICRO[ch]
         for k in range(len(g[0])):
             cols.append([g[row][k] for row in range(5)])
         if i < len(text) - 1:
@@ -49,10 +51,10 @@ def micro_cols(text):
 
 
 def do_S(px, W, H, pal, english, opts):
-    """3x5 capitals (narrow I) with a 1 px drop shadow (+1,+1), left aligned at rect x, rows dy..dy+4 inside rect."""
+    """3x5 capitals with a 1 px drop shadow (+1,+1), left aligned at rect x, rows dy..dy+4 inside rect."""
     rx, ry, rw, rh = rect(opts["rect"])
     ink, sh = int(opts["ink"]), int(opts["shadow"])
-    glyph = micro_cols(english.upper().replace("I", "i"))
+    glyph = micro_cols(english)
     gw = len(glyph[0])
     x0, y0 = rx + int(opts.get("dx", 0)), ry + int(opts.get("dy", 5))
     for y in range(ry, ry + rh):

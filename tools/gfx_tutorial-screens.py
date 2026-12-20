@@ -14,7 +14,8 @@ Keys
   box=x,y,w,h      where the new text goes (default: the found/cleared box)
   fill=lin|col|img:NAME|flat:#hex   how the cleared area is repainted: lin = interpolate left/right edge colours per row,
                    col = top/bottom per column, img:NAME = same pixels of another original image (e.g. the untitled twin),
-                   flat = one colour
+                   flat = one colour, inpaint[:dark|:yellow] = rebuild only the text pixels from the art around them,
+                   none = clear nothing (an earlier row cleared the area)
   size=9 wght=SemiBold track=0 gap=3   Nunito, hinted, no antialiasing
   ink=#hex or #top:#bottom (vertical gradient)  edge=#hex (1 px outline)  shadow=#hex (1 px down-right)
   align=l|c|r  dx= dy=  italic=1 (shear)  lead=10 ({nl} breaks lines)
@@ -179,6 +180,8 @@ def clear(cv, box, fill, others):
         for y in range(y0, y0 + h):
             for x in range(x0, x0 + w):
                 new[(x, y)] = cv.px[(y + dy) * cv.w + x + dx]
+    elif fill == "none":  # an earlier row already cleared this area: draw only
+        pass
     elif fill.startswith("flat:"):
         i = cv.nearest(hexrgb(fill[5:]))
         for y in range(y0, y0 + h):
