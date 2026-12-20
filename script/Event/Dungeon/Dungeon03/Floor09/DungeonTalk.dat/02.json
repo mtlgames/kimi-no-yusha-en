@@ -5,42 +5,42 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:00048",
    "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}はぁ…。",
-   "en": "",
+   "en": "Huff{esc:09}{esc:20}...{esc:09}{esc:02} huff...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:00094",
    "jp": "大丈夫…？",
-   "en": "",
+   "en": "Are you okay...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:000ac",
    "jp": "大丈夫じゃ。{nl}ワシをお主らと一緒にするな。",
-   "en": "",
+   "en": "I'm fine.{nl}Don't lump me in with you lot.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:0012a",
    "jp": "まだ生きてたか…。",
-   "en": "",
+   "en": "It's still alive...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:00188",
    "jp": "待つんじゃ！{nl}そいつはワシがトドメを刺す！",
-   "en": "",
+   "en": "Hold it!{nl}I'll be the one to finish it off!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:001cc",
    "jp": "…なぜ？",
-   "en": "",
+   "en": "...Why?",
    "max": 255,
    "op": "msg"
   },
@@ -54,70 +54,70 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:00242",
    "jp": "タンゴ、やらせてあげて。",
-   "en": "",
+   "en": "Tango, let him do it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:00272",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}わかりました。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Understood.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:002d9",
    "jp": "お主にやられた、{nl}友の苦しみ{esc:09}{esc:20}…{esc:09}{esc:02}味わうのじゃ！！",
-   "en": "",
+   "en": "The pain you dealt{nl}my old friend{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Now you'll taste it!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:0038c",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}友の苦しみ…？",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}His friend's pain...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:003cf",
    "jp": "うん…{esc:09}{esc:20}。{esc:09}{esc:02}多分{esc:09}{esc:20}…{esc:09}{esc:02}おじいさんは{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}...{esc:09}{esc:02} Maybe{esc:09}{esc:20}...{esc:09}{esc:02} the old man{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:0043a",
    "jp": "ただの醜い復讐じゃ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}数十年前に、{nl}こいつに友をやられてな…。",
-   "en": "",
+   "en": "Just an ugly bit of revenge{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Decades ago,{nl}this beast took my friend from me...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:004bc",
    "jp": "なぜ、それを俺たちに隠していた？",
-   "en": "",
+   "en": "Why did you hide that from us?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:004e7",
    "jp": "お主ら子供には{nl}見せたくなかったからのぅ…。",
-   "en": "",
+   "en": "Because I didn't want you children{nl}to see it, eh...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:0051d",
    "jp": "今のワシは醜いじゃろ？",
-   "en": "",
+   "en": "I'm an ugly sight right now, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:0056c",
    "jp": "ただの嫌なおじいさんかと思ってたけど{nl}違ったのね…。",
-   "en": "",
+   "en": "I thought you were just a grumpy{nl}old man, but I was wrong...",
    "max": 255,
    "op": "msg"
   },
@@ -131,7 +131,7 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:005fb",
    "jp": "さて{esc:09}{esc:20}…{esc:09}{esc:02}ワシの復讐も終わった。{nl}街に戻るとするかのぅ。",
-   "en": "",
+   "en": "Well{esc:09}{esc:20}...{esc:09}{esc:02} my revenge is done.{nl}Shall we head back to town, eh?",
    "max": 255,
    "op": "msg"
   }

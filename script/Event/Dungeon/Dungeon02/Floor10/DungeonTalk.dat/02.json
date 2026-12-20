@@ -5,42 +5,42 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/02:0004b",
    "jp": "これで砂漠化は止まるかな？",
-   "en": "",
+   "en": "Will the desert stop spreading now?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/02:0007d",
    "jp": "そうね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さ、街に戻りましょう。{nl}早く涼しいところに行きたいわー…。",
-   "en": "",
+   "en": "Probably{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come on, let's head back to town.{nl}I wanna get somewhere cool, fast...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/02:00103",
    "jp": "ティオ、避けろっ！！",
-   "en": "",
+   "en": "Tio, get out of the way!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/02:0012f",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/02:0018c",
    "jp": "きゃあ！",
-   "en": "",
+   "en": "Kyaaah!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/02:00210",
    "jp": "ちょ、ちょっと…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}どういうことよ！！{nl}あの魔物…倒したはずじゃ…！",
-   "en": "",
+   "en": "W-wait a minute{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What's going on here!!{nl}I thought we beat that monster...!",
    "max": 255,
    "op": "msg"
   }

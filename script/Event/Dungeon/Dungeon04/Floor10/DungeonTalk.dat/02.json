@@ -5,28 +5,28 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0004b",
    "jp": "これで襲われる人も{nl}少なくなると思います{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすが勇者様ですね。",
-   "en": "",
+   "en": "That should mean fewer people{nl}get attacked{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Splendid work, Hero.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:000a9",
    "jp": "タンゴ、違うよ。{nl}みんなで力を合わせた結果だよ。",
-   "en": "",
+   "en": "No, Tango.{nl}We did it by working together.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:000e3",
    "jp": "そうですね。",
-   "en": "",
+   "en": "Indeed, you're right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00107",
    "jp": "それじゃ、戻ろうか。",
-   "en": "",
+   "en": "Okay, should we head back?",
    "max": 255,
    "op": "msg"
   },
@@ -40,322 +40,322 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:001e7",
    "jp": "偵察によると、勇者たちは{nl}この奥にいるキー。",
-   "en": "",
+   "en": "Our scouting says the Hero and{nl}the rest are up ahead, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00240",
    "jp": "だ、だげんど、ベージュコウモリ、{nl}どうするでげす～？",
-   "en": "",
+   "en": "B-but, Beige Bat, what're we{nl}gonna do, sir?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0028b",
    "jp": "セバス！　頭を使うキー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}頭がでかいのは伊達か？　キー！！",
-   "en": "",
+   "en": "Sebas! Use your head, kee{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Is your big head just for show? Kee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:002d7",
    "jp": "うぅ…{esc:09}{esc:20}。{esc:09}{esc:02}そ、そうでげすね～…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あっしなら、待ち伏せするで{nl}げすかね～…。",
-   "en": "",
+   "en": "Ooh{esc:09}{esc:20}...{esc:09}{esc:02}L-lemme see, now{esc:09}{esc:20}...{esc:09}{esc:02}{nl}If it were me, I reckon I'd lay{nl}an ambush, yessir...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00347",
    "jp": "セバスにしてはいいセンいってるキー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だけど、ちょっと足りないキー。",
-   "en": "",
+   "en": "Not bad for you, Sebas, kee{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But it's not quite enough, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0039d",
    "jp": "す、すまんでげす…。",
-   "en": "",
+   "en": "S-sorry, sir...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:003bc",
    "jp": "いいか？　キー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者たちが来る前にあの入り口を{nl}ふさいでしまうキー。",
-   "en": "",
+   "en": "Listen up, kee{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Before the Hero and the rest come,{nl}we seal off that entrance, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00420",
    "jp": "そしたら、勇者たちは出られず、{nl}餓えに苦しんだ末に死ぬキー！",
-   "en": "",
+   "en": "Then the Hero and co. can't get out,{nl}and they'll starve to death, kee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00466",
    "jp": "あわよくば、その岩の下敷きに{nl}なればよいキー。",
-   "en": "",
+   "en": "With any luck, they'll get crushed{nl}under the rocks, too, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0049e",
    "jp": "おぉ{esc:09}{esc:20}！{esc:09}{esc:02}　ベージュコウモリ、{nl}さえてるでげす{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっそくやるでげすよ！",
-   "en": "",
+   "en": "Ooh{esc:09}{esc:20}!{esc:09}{esc:02} Beige Bat,{nl}that's real clever, yessir{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Let's get to it right away!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0054a",
    "jp": "はー…。出口はまだかしら。{nl}早く帰りたいわぁ。",
-   "en": "",
+   "en": "Haah... Where's the exit already?{nl}I wanna go hooome.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:005a5",
    "jp": "ティオ、もうすぐ外だからと言って、{nl}油断はするな{esc:09}{esc:20}。{esc:09}{esc:02}なにがあるか{nl}わからないんだからな。",
-   "en": "",
+   "en": "Tio, don't drop your guard just{nl}because we're almost out{esc:09}{esc:20}.{esc:09}{esc:02} You never{nl}know what might happen.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00619",
    "jp": "はいはい…。",
-   "en": "",
+   "en": "Yeah, yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0063d",
    "jp": "（もう！　タンゴさんって{nl}　じいみたい…小言ばっかり！）",
-   "en": "",
+   "en": "(Ugh! Tango-san's like some old{nl}geezer... Nag, nag, nag!)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0068c",
    "jp": "俺がそんなに口うるさいか？",
-   "en": "",
+   "en": "Am I really such a nag?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:006be",
    "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　な、なによ…？",
-   "en": "",
+   "en": "Wh{esc:09}{esc:20}?{esc:09}{esc:02} Wh-what do you mean...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:006f2",
    "jp": "顔に書いてある。",
-   "en": "",
+   "en": "It's written all over your face.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0071a",
    "jp": "わ、わたし、タンゴさんがじいみたい{nl}なんて思ってないわよ！",
-   "en": "",
+   "en": "I-I do NOT think you're like some{nl}old geezer, Tango-san!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0076b",
    "jp": "…全く{esc:09}{esc:20}…{esc:09}{esc:02}キミにはもっと{nl}従者としての自覚を{nl}持ってもらいたいんだがな…。",
-   "en": "",
+   "en": "...Honestly{esc:09}{esc:20}...{esc:09}{esc:02}I do wish you'd{nl}be a little more aware of your{nl}duty as a servant...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:007d1",
    "jp": "もう！　なによー！！",
-   "en": "",
+   "en": "Ugh! What's THAT supposed to mean!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00821",
    "jp": "二人とも、ほら、出口は{nl}すぐそこだから、ケンカしない。",
-   "en": "",
+   "en": "Come on, you two, the exit's{nl}right there. No fighting.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00861",
    "jp": "ティオちゃんは{nl}ボクの後ろにいてね。",
-   "en": "",
+   "en": "Tio-chan, you stay{nl}behind me, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0089c",
    "jp": "なんなのよ、もう。{nl}めんどくさいわねえ…。",
-   "en": "",
+   "en": "What's with you all of a sudden?{nl}What a pain...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0090d",
    "jp": "セバス、準備はいいか？　キー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そろそろ勇者たちが来るキー。",
-   "en": "",
+   "en": "Sebas, you ready? Kee{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The Hero and the rest will be here{nl}any minute, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0095b",
    "jp": "いいでげす～。",
-   "en": "",
+   "en": "Ready, yessir!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00997",
    "jp": "いいでげすが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ベージュコウモリも手伝うでげす～…。",
-   "en": "",
+   "en": "Ready I am, but{esc:09}{esc:20}...{esc:09}{esc:02}{nl}you oughta help too, Beige Bat...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:009ea",
    "jp": "嫌キー。",
-   "en": "",
+   "en": "No way, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:009fd",
    "jp": "重いでげすよ～…。",
-   "en": "",
+   "en": "It's heavy, yessir...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00a27",
    "jp": "来たキー！！{nl}セバス、行くキー！",
-   "en": "",
+   "en": "They're here, kee!!{nl}Sebas, go, kee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00a75",
    "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}ううぉぉぉぉおおお！！",
-   "en": "",
+   "en": "Ngh{esc:09}{esc:20}...{esc:09}{esc:02}nnnRAAAAAAAGH!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00aee",
    "jp": "やったキー！",
-   "en": "",
+   "en": "We did it, kee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00b31",
    "jp": "や、やったでげすか…？",
-   "en": "",
+   "en": "D-did we do it, sir...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00b5f",
    "jp": "見に行くキー。",
-   "en": "",
+   "en": "Let's go see, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00bcc",
    "jp": "これなら、勇者たちもキー…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}セバス、よくやったキー。",
-   "en": "",
+   "en": "That'll fix the Hero and co., kee{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Good job, Sebas, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00c21",
    "jp": "で、でもベージュコウモリ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者たちが怪我をしてしまったら{nl}かわいそうでげすよ？",
-   "en": "",
+   "en": "B-but, Beige Bat{esc:09}{esc:20}...{esc:09}{esc:02}{nl}if the Hero and them get hurt,{nl}that'd be a cryin' shame, sir.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00c84",
    "jp": "なにを言ってるキー！{nl}そのために岩を落としたんだキー！",
-   "en": "",
+   "en": "What're you saying, kee!{nl}That's why we dropped the rock, kee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00cca",
    "jp": "キミたちの仕業だったんだね。",
-   "en": "",
+   "en": "So it was you guys who did it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00cfe",
    "jp": "あぶないじゃない！{nl}なんてことするのよ！！",
-   "en": "",
+   "en": "That was dangerous!{nl}What do you think you're doing?!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00d42",
    "jp": "この声は…{esc:09}{esc:20}！{esc:09}{esc:02}　勇者！！",
-   "en": "",
+   "en": "That voice{esc:09}{esc:20}!{esc:09}{esc:02} The Hero!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00d9d",
    "jp": "あんなの落としちゃ、あぶないよ。{nl}もう、やっちゃダメだからね？",
-   "en": "",
+   "en": "Dropping that is really dangerous.{nl}Don't do it again, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00de5",
    "jp": "うるさいキー！{nl}その通りだキー！{nl}あぶなくしたかったキー！",
-   "en": "",
+   "en": "Shut up, kee!{nl}That's right, kee!{nl}We WANTED it dangerous, kee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00e59",
    "jp": "そうよ！　どういうつもりよ！！{nl}あんなもん、落として{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あやうく死ぬところだったじゃない！",
-   "en": "",
+   "en": "Yeah! What's the big idea?!{nl}Dropping something like that{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I almost died, you know!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00ed1",
    "jp": "それが狙いだったキー！！",
-   "en": "",
+   "en": "That was the whole idea, kee!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00f25",
    "jp": "キミたちは{esc:09}{esc:20}…{esc:09}{esc:02}本当、こりないんだな…。",
-   "en": "",
+   "en": "You lot{esc:09}{esc:20}...{esc:09}{esc:02}never learn, do you...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00f69",
    "jp": "黙れ、メガネキー！！",
-   "en": "",
+   "en": "Shut it, Four-Eyes, kee!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00fb9",
    "jp": "ベ、ベージュコウモリ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これは…やばいでげすよ～…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}囲まれてるでげす～…。",
-   "en": "",
+   "en": "B-Beige Bat{esc:09}{esc:20}...{esc:09}{esc:02}{nl}this is...real bad, ain't it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We're surrounded, sir...",
    "max": 255,
    "op": "msg"
   },
@@ -369,98 +369,98 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01061",
    "jp": "セバス、ガンバルキー！",
-   "en": "",
+   "en": "Sebas, do your best, kee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01082",
    "jp": "む、ムリでげす！{nl}それよりも、逃げないと{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "N-no way, sir!{nl}Never mind that, we gotta run{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:010ba",
    "jp": "セバス、あとはヨロシクキー！{nl}おまえが勇者を食い止めるキー！",
-   "en": "",
+   "en": "Sebas, I'm counting on you, kee!{nl}You hold off the Hero, kee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01100",
    "jp": "ええっ？{nl}そ、それはひどいでげすっ！",
-   "en": "",
+   "en": "Whaaat?{nl}Th-that's just cruel, sir!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0112e",
    "jp": "セバス…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえのことは忘れないキー！{nl}さよならだキー…。",
-   "en": "",
+   "en": "Sebas{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'll never forget you, kee!{nl}Farewell, kee...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:011a9",
    "jp": "……う{esc:09}{esc:20}、{esc:09}{esc:02}うう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}べ、ベージュコウモリー！　あっしを{nl}置いて行かないでげすよ～！",
-   "en": "",
+   "en": "......Ooh{esc:09}{esc:20},{esc:09}{esc:02} ooooh{esc:09}{esc:20}...{esc:09}{esc:02}{nl}B-Beige Baaat! Don't you go{nl}leavin' me behind, sirrr!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01247",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}はぁ。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}*sigh*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01286",
    "jp": "い、一体、なんだったのよ…？",
-   "en": "",
+   "en": "Wh-what on earth was that...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:012db",
    "jp": "面白かったね！",
-   "en": "",
+   "en": "That was fun!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01301",
    "jp": "面白くないわよ{esc:09}{esc:20}！{esc:09}{esc:02}　こっちはあやうく、{nl}岩の下敷きになるところだったのよ！",
-   "en": "",
+   "en": "It was NOT fun{esc:09}{esc:20}!{esc:09}{esc:02} I nearly got{nl}squashed flat under those rocks!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01368",
    "jp": "大丈夫だよ。{nl}岩が落ちる前にあれだけかけ声が{nl}聞こえれば{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "It's okay.{nl}With all that shouting before the{nl}rocks fell{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:013e2",
    "jp": "誰でも事前に気づく。",
-   "en": "",
+   "en": "Anyone would have seen it coming.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0140e",
    "jp": "え？{nl}あなたたち、とっくに気づいてたの？{nl}ひ、ひどいわ！",
-   "en": "",
+   "en": "Huh?{nl}You two knew all along?{nl}Th-that's so mean!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01480",
    "jp": "だからティオちゃんが怪我しないように{nl}ボクの後ろに行ってもらったんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…さて、そろそろギルドに行こう。",
-   "en": "",
+   "en": "That's why I had you stay behind me,{nl}Tio-chan, so you wouldn't get hurt{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Okay, let's head to the Guild.",
    "max": 255,
    "op": "msg"
   }

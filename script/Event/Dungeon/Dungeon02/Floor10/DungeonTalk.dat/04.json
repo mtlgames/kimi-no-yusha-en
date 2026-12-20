@@ -5,84 +5,84 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:0004f",
    "jp": "はぁー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もう復活したりしないわよねー…？",
-   "en": "",
+   "en": "Haaah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It won't come back again, riight...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:0009a",
    "jp": "多分しないと思うよ。{nl}消滅しちゃったしね。",
-   "en": "",
+   "en": "I don't think so.{nl}It vanished completely, after all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:000db",
    "jp": "ならいいけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ねぇ、なんであの魔物が{nl}本体だってわかったの？",
-   "en": "",
+   "en": "If you say so{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Hey, how'd you know that monster{nl}was the real one?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:0015d",
    "jp": "それはあの偽物の魔物に負わせた傷が{nl}致命傷だったからだ。",
-   "en": "",
+   "en": "Because the wounds we dealt the fake{nl}were fatal ones.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:001ac",
    "jp": "致命傷を負わせたのに、{nl}元気に動き回れるなんて{nl}どう考えてもおかしいだろう？",
-   "en": "",
+   "en": "Even with fatal wounds,{nl}it was moving around just fine.{nl}That makes no sense, does it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:00201",
    "jp": "え、ええ…。",
-   "en": "",
+   "en": "Y-yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:00225",
    "jp": "それで考えたんだ。",
-   "en": "",
+   "en": "So I reasoned it out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:0024f",
    "jp": "これは偽物{esc:09}{esc:20}…{esc:09}{esc:02}つまり、{nl}本体は別にあるのではないかとな。",
-   "en": "",
+   "en": "That it was a fake{esc:09}{esc:20}...{esc:09}{esc:02} meaning{nl}the real one might be elsewhere.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:002c8",
    "jp": "そう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}案の定、捜してみれば{nl}近くに砂漠の王の{esc:05}本体{esc:01}がいたんだよ。",
-   "en": "",
+   "en": "Right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And sure enough, when we looked,{nl}the {esc:05}real{esc:01} Desert King was close by.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:0032a",
    "jp": "な、なるほど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}全然気がつかなかったわ。",
-   "en": "",
+   "en": "I-I see{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I didn't notice a thing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:00373",
    "jp": "砂漠の王も倒したし、{nl}キロクもつけたし、街に戻ろうか？",
-   "en": "",
+   "en": "We beat the Desert King, and it's{nl}on record. Shall we go back to town?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:003c0",
    "jp": "そうね。あー{esc:09}{esc:20}…{esc:09}{esc:02}{nl}早く戻ってお風呂に入りたーい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}暑くてもう、嫌だわー…。",
-   "en": "",
+   "en": "Yeah. Ahh{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I wanna go back and have a baaath{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'm so done with this heat...",
    "max": 255,
    "op": "msg"
   }

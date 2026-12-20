@@ -5,196 +5,196 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:0004f",
    "jp": "なにかいるわ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}みんな、気をつけて！！",
-   "en": "",
+   "en": "Something's there!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Everyone, be careful!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:000b3",
    "jp": "あん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんじゃ…騒々しい。",
-   "en": "",
+   "en": "Hmm{esc:09}{esc:20}?{esc:09}{esc:02}{nl}What's all this racket, eh...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:000f1",
    "jp": "ドワーフだわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もしかしてあなたが、{nl}ここに住んでいる鍛冶師さん？",
-   "en": "",
+   "en": "A dwarf{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Could you be the smith{nl}who lives down here?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00149",
    "jp": "ああ、その通り{esc:09}{esc:20}。{esc:09}{esc:02}{nl}長年ここで鍛冶師をやっとる、{nl}ドラムと言う者じゃが…。",
-   "en": "",
+   "en": "Aye, that I am{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Name's Drum. I've been smithing{nl}down here for many a long year...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:001a2",
    "jp": "おまえさんたちこそ、{nl}こんなところになんの用じゃ？",
-   "en": "",
+   "en": "And what business might you lot{nl}have in a place like this, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:0020c",
    "jp": "話を聞きました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたが、古い時代から生き続ける{nl}鍛冶師で、その腕前は大陸一だと。",
-   "en": "",
+   "en": "We've heard about you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A smith alive since ancient times,{nl}the finest on the continent.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00274",
    "jp": "そんなことは聞いとらん。{nl}ワシは、なんの用じゃと聞いておる！",
-   "en": "",
+   "en": "I didn't ask about that.{nl}I asked what you want, sonny!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:002ca",
    "jp": "…はい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}実は、あなたに直していただきたい{nl}武器があって、ここまで来ました。",
-   "en": "",
+   "en": "...Yes{esc:09}{esc:20}.{esc:09}{esc:02}{nl}In truth, we came all this way to{nl}ask you to repair a weapon.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00355",
    "jp": "これなんだけど{esc:09}{esc:20}…{esc:09}{esc:02}直るかな？",
-   "en": "",
+   "en": "It's this one{esc:09}{esc:20}...{esc:09}{esc:02}can you fix it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00385",
    "jp": "ほぅ…ほう{esc:09}{esc:20}！{esc:09}{esc:02}　これは…すごいぞ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}全くもってすばらしい。{nl}今まで見たこともない金属じゃ。",
-   "en": "",
+   "en": "Oho... Oho{esc:09}{esc:20}!{esc:09}{esc:02} Why, this is...amazing{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Simply marvelous. A metal I've{nl}never seen in all my days.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00424",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ということは？",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Meaning?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:0044a",
    "jp": "…ダメじゃな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}直し方の見当もつかん。",
-   "en": "",
+   "en": "...No good{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Haven't the foggiest how to fix it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00482",
    "jp": "せめて、この武器を作った素材が{nl}見つかれば、補強することくらいは{nl}出来るかもしれんのじゃが…。",
-   "en": "",
+   "en": "If I could at least find what this{nl}weapon's made of, I might manage{nl}to reinforce it, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:004e9",
    "jp": "かすかに感じる神々しさ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}恐らく、この世界にある金属では{nl}ないじゃろう…。",
-   "en": "",
+   "en": "I sense a faint divinity in it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Most likely it's no metal to be{nl}found in this world...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00572",
    "jp": "へぇ、そんなことまでわかるなんて{nl}キミって、結構すごいんだね。",
-   "en": "",
+   "en": "Wow, you can tell all that?{nl}You're pretty amazing!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:005e8",
    "jp": "鍛冶師にも無理か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}では一体、何者なら{nl}この星鍵を直せるというのだ。",
-   "en": "",
+   "en": "Not even a smith can do it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Then who on earth could possibly{nl}repair this Star Key?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00642",
    "jp": "その武器の生成には、なにやら特別な{nl}力が使われているようじゃな。",
-   "en": "",
+   "en": "Seems some special power was used{nl}in the making of that weapon, eh.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:0068c",
    "jp": "それを直せる者がおるとすれば、{nl}その武器をよく知る者、あるいは{nl}作り出した者だけじゃろうな…。",
-   "en": "",
+   "en": "If anyone can fix it, it'd be one{nl}who knows that weapon well, or the{nl}one who made it, I'd wager...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00721",
    "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　そんなこと言われても{nl}勇者さまより星鍵に詳しい人なんて、{nl}神様くらいしかいないじゃない。",
-   "en": "",
+   "en": "Ugh{esc:09}{esc:20}!{esc:09}{esc:02} Easy for you to say! Who'd{nl}know the Star Key better than the{nl}Hero? God, maybe, and that's it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:007c0",
    "jp": "あら～{esc:09}{esc:20}…{esc:09}{esc:02}皆さまには、無駄なお時間を{nl}とらせてしまいましたわね。{nl}本当に申しわけありませんわ。",
-   "en": "",
+   "en": "Oh my{esc:09}{esc:20}...{esc:09}{esc:02}I'm afraid we've wasted{nl}all your precious time, my dears.{nl}I'm terribly sorry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:0085b",
    "jp": "そんなことないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}鍛冶師さんでも、直せないってことは{nl}わかったんでしょ？",
-   "en": "",
+   "en": "Not at all{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We found out that even a smith{nl}can't fix it, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:008e4",
    "jp": "まぁ{esc:09}{esc:20}…{esc:09}{esc:02}大陸一のドワーフの鍛冶師に{nl}直せないなら、ほかの鍛冶師でも{nl}まず無理ということでしょうが…。",
-   "en": "",
+   "en": "Well{esc:09}{esc:20}...{esc:09}{esc:02}if the continent's finest{nl}dwarf smith can't fix it, no other{nl}smith likely can, I suppose...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00967",
    "jp": "うん！{nl}だから、次は鍛冶師さん以外の方法を{nl}探していこうよ。",
-   "en": "",
+   "en": "Yeah!{nl}So next, let's look for some way{nl}besides a smith.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:009da",
    "jp": "ワンダさんって、前向きっていうか{nl}お気楽っていうか…………{esc:09}{esc:20}…{esc:09}{esc:02}ふぅ。",
-   "en": "",
+   "en": "Wanda-san, you're so positive...{nl}or maybe just carefree...{esc:09}{esc:20}...{esc:09}{esc:02}*sigh*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00a3b",
    "jp": "いいわ。次の方法を探しましょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それで、どこに向かえばいいの？",
-   "en": "",
+   "en": "Fine. Let's find another way{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So, where should we head?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00abb",
    "jp": "…書庫{esc:09}{esc:20}…{esc:09}{esc:02}伝承{esc:09}{esc:20}…{esc:09}{esc:02}武器に詳しい人間{esc:09}{esc:20}。{esc:09}{esc:02}{nl}情報が残されていそうな場所は{nl}ふむ…{esc:09}{esc:20}…{esc:09}{esc:02}{esc:05}ファミル{esc:01}だな。",
-   "en": "",
+   "en": "...Archives{esc:09}{esc:20}...{esc:09}{esc:02}lore{esc:09}{esc:20}...{esc:09}{esc:02}weapon experts{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A place likely to hold such records{nl}is, hmm...{esc:09}{esc:20}...{esc:09}{esc:02}{esc:05}Famil{esc:01}, I'd say.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00b4b",
    "jp": "よしそれでは船長に、星海を越えて{nl}{esc:05}ファミル城{esc:01}を目指してくれるように{nl}頼むとしよう。",
-   "en": "",
+   "en": "Right, then let's ask the captain to{nl}cross the Star Sea and set course{nl}for {esc:05}Famil Castle{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00bba",
    "jp": "わかったわ。{nl}それじゃ、戻りましょう。",
-   "en": "",
+   "en": "Got it.{nl}Let's head back, then.",
    "max": 255,
    "op": "msg"
   }

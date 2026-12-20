@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor00/DungeonTalk.dat/01:0004f",
    "jp": "へぇ～ここにあるのね。{nl}ドキドキしてきたわ。",
-   "en": "",
+   "en": "Ooh, so it's in here.{nl}My heart's pounding already!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor00/DungeonTalk.dat/01:00085",
    "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}魔物もいますので{nl}離れないでくださいね。",
-   "en": "",
+   "en": "Um{esc:09}{esc:20}...{esc:09}{esc:02}there are monsters here,{nl}so please stay close to us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor00/DungeonTalk.dat/01:000d2",
    "jp": "わかってるわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そのための護衛なんだから{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さー！　行くわよ！",
-   "en": "",
+   "en": "I know{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That's what I hired guards for{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Now then! Let's go!",
    "max": 255,
    "op": "msg"
   }

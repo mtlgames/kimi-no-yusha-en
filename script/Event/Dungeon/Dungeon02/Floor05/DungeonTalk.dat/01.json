@@ -5,77 +5,77 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:00044",
    "jp": "ここを越えれば街はすぐそこね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ…ノドがかわいたー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お風呂入りたいぃぃ！！",
-   "en": "",
+   "en": "Once we're past this, town's close{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ugh... I'm so thirsty{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I want a baaath!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:000d0",
    "jp": "マー…。",
-   "en": "",
+   "en": "Maa...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:000f0",
    "jp": "マーもノドが渇いたの？　わたしもよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ、早く次の街に着かないかしら…？",
-   "en": "",
+   "en": "Are you thirsty too, Maa? Me too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ahh, are we at the next town yet...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:0017d",
    "jp": "ねぇ、ティオちゃん？{nl}なにかな、あれ。",
-   "en": "",
+   "en": "Hey, Tio-chan?{nl}What's that over there?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:001bc",
    "jp": "なによ………！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}オ、オ、オアシスぅっ！！？？",
-   "en": "",
+   "en": "What.........!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}A-a-an oasiiis!!??",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:00222",
    "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　ティオちゃん！？",
-   "en": "",
+   "en": "Hey{esc:09}{esc:20}!{esc:09}{esc:02} Tio-chan!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:002b9",
    "jp": "あれ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…なにもないじゃない！！",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...There's nothing here!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:0030b",
    "jp": "蜃気楼{esc:0F}{esc:10}{nl}街の幻だったみたいだね。",
-   "en": "",
+   "en": "A mirage{esc:0F}{esc:10}{nl}Seems it was a vision of a town.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:00380",
    "jp": "はぁ…{esc:09}{esc:20}…{esc:09}{esc:02}なにもかもが幻{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうせ、ここに見える魔物も{nl}幻かなにかなんでしょ！",
-   "en": "",
+   "en": "Sigh...{esc:09}{esc:20}...{esc:09}{esc:02} It's all an illusion{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I bet these monsters I'm seeing{nl}are illusions too, or something!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:0040e",
    "jp": "それは、多分本物じゃないかな。",
-   "en": "",
+   "en": "Um, I think those are probably real.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:00486",
    "jp": "えぇぇぇえええ！",
-   "en": "",
+   "en": "Whaaaaaat!",
    "max": 255,
    "op": "msg"
   }

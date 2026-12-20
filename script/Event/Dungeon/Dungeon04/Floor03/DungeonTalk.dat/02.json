@@ -5,91 +5,91 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00047",
    "jp": "やりましたわ～。{nl}皆さまの強さに感激した{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人も申しておりますわ～。",
-   "en": "",
+   "en": "We did it, how lovely!{nl}Your strength truly moves me{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Or so my husband says, too!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:000c4",
    "jp": "こ、こいつ強すぎよ！{nl}死ぬかと思ったわ…。",
-   "en": "",
+   "en": "Th-that thing was way too strong!{nl}I thought I was gonna die...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00126",
    "jp": "確かに、規格外の強さだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一体何が魔物をここまで{nl}凶暴化させたというのか？",
-   "en": "",
+   "en": "Indeed, it was abnormally strong{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What on earth could have made{nl}a monster this savage?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:0018e",
    "jp": "……ん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}これは{esc:0F}{esc:0E}{esc:10}！？",
-   "en": "",
+   "en": "......Hm{esc:09}{esc:20}?{esc:09}{esc:02}{nl}What's this{esc:0F}{esc:0E}{esc:10}!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:001c7",
    "jp": "それって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうよ！　やっぱり星の記憶！！",
-   "en": "",
+   "en": "Is that{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Yes! I knew it! A Star Memory!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00211",
    "jp": "{esc:03}戦士の記憶{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Warrior Memory{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00298",
    "jp": "{esc:09}{esc:08}先代の力を借りても…この様か…{esc:09}{esc:20}。{nl}{esc:09}{esc:08}く…このようなところで{esc:09}{esc:20}…{nl}{esc:09}{esc:08}朽ち…果て…ようと…は…。",
-   "en": "",
+   "en": "{esc:09}{esc:08}Even with my predecessor's power...{nl}{esc:09}{esc:08}this is all...{esc:09}{esc:20}. Ngh...that here{esc:09}{esc:20}...{nl}{esc:09}{esc:08}I should...wither...and...fall...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:0030b",
    "jp": "{esc:09}{esc:08}次代の勇者…に…我が力を…。",
-   "en": "",
+   "en": "{esc:09}{esc:08}To the next...Hero...my power...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00379",
    "jp": "先代の力{esc:09}{esc:20}？{esc:09}{esc:02}　借りる{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どういうことだ。",
-   "en": "",
+   "en": "A predecessor's power{esc:09}{esc:20}?{esc:09}{esc:02} Borrowed{esc:09}{esc:20}?{esc:09}{esc:02}{nl}What does that mean?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:003c9",
    "jp": "勇者が負けたようなこと言ってるけど、{nl}まぁ、いいわ{esc:09}{esc:20}。{esc:09}{esc:02}こうして星の記憶が{nl}手に入ったんですもの！",
-   "en": "",
+   "en": "It sounds like a Hero lost, but{nl}whatever{esc:09}{esc:20}.{esc:09}{esc:02} The point is, we got{nl}ourselves a Star Memory!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00445",
    "jp": "その通り、勇者様が負けることなど{nl}あるものか{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そう、今の俺たちのようにな。",
-   "en": "",
+   "en": "Precisely. A Hero would never{nl}be defeated{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Just as we were not, just now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:004d0",
    "jp": "あの～皆さま{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なにをするにも、一度街に戻ることを{nl}おすすめしたいのですが～。",
-   "en": "",
+   "en": "Um, everyone{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Whatever you do, might I suggest{nl}we first return to town, my dears?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:0055e",
    "jp": "うん。そうだね。{nl}さぁ、みんな街に{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Yeah, you're right.{nl}Okay, everyone, back to town{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -103,98 +103,98 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00626",
    "jp": "先ほどの戦いの影響か！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}崩れる前に、通り抜けなくては！！",
-   "en": "",
+   "en": "Is it from that last battle!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We must get through before it{nl}collapses!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:006a0",
    "jp": "いいえ、ここはうかつに動かず、{nl}安全なところでやり過ごすべきだ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}と、この人が申しておりますわ～。",
-   "en": "",
+   "en": "No, we mustn't move rashly. We{nl}should wait it out somewhere safe!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}...Or so my husband says, dears!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00716",
    "jp": "急いで通りぬける",
-   "en": "",
+   "en": "Hurry through",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00728",
    "jp": "安全にやり過ごす",
-   "en": "",
+   "en": "Wait it out safely",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:0076b",
    "jp": "平気、平気{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そんな簡単に崩れたりしないわよ。{nl}さっさと街まで戻りましょう。",
-   "en": "",
+   "en": "It's fine, it's fine{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's not gonna collapse that easily.{nl}Let's just hurry back to town.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00803",
    "jp": "ティオちゃん！！　上っ！！！",
-   "en": "",
+   "en": "Tio-chan!! Look up!!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00857",
    "jp": "くっ………！！",
-   "en": "",
+   "en": "Ngh.........!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:008e7",
    "jp": "ティオ{esc:09}{esc:20}！{esc:09}{esc:02}　無事か！？",
-   "en": "",
+   "en": "Tio{esc:09}{esc:20}!{esc:09}{esc:02} Are you all right!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00951",
    "jp": "え、え{esc:09}{esc:20}？{esc:09}{esc:02}　ははは{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたし、生きてるみたい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…たぶん。",
-   "en": "",
+   "en": "Wh-what{esc:09}{esc:20}?{esc:09}{esc:02} Ha ha ha{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Looks like I'm still alive{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...I think.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:009d8",
    "jp": "よかった。{nl}ボク、本当にホッとしたよ。",
-   "en": "",
+   "en": "Thank goodness.{nl}I was really, really worried.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00a18",
    "jp": "ワンダさん…。",
-   "en": "",
+   "en": "Wanda-san...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00a3e",
    "jp": "あの、タンゴさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}文句ばかり言ってた、わたしなのに{nl}その…助けてくれてありがとう。",
-   "en": "",
+   "en": "Um, Tango-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}After all my complaining, you still{nl}...um... thanks for saving me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00ad1",
    "jp": "……な！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}い、いや、気にする必要はない。{nl}従者として当然のことをしたまでだ。",
-   "en": "",
+   "en": "......Wha!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}N-no, there's no need to mention it.{nl}I only did my duty as a servant.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00b92",
    "jp": "なるほど、{nl}鉱山で暮らすドワーフ族の意見だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}従って損はあるまい。",
-   "en": "",
+   "en": "I see.{nl}Dwarves live in the mines{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It can't hurt to take their advice.",
    "max": 255,
    "op": "msg"
   },
@@ -208,28 +208,28 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00c58",
    "jp": "この勇者の祠は、硬い岩でできていて{nl}簡単には崩れることはない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人も申しておりますわ。",
-   "en": "",
+   "en": "This Hero's Shrine is made of hard{nl}rock and won't easily collapse{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Or so my husband says, too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00d3e",
    "jp": "それで{esc:09}{esc:20}？{esc:09}{esc:02}{nl}みんな無事なのは良かったけど、{nl}道が完全にふさがれてるわね。",
-   "en": "",
+   "en": "So{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I'm glad everyone's okay, but the{nl}path is totally blocked off.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00db5",
    "jp": "ほんとだ。{nl}すっかり生き埋めだね。",
-   "en": "",
+   "en": "You're right.{nl}We're buried alive in here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00e0c",
    "jp": "街のドワーフたちが、{nl}気づいてくれればいいが…。",
-   "en": "",
+   "en": "If only the dwarves in town{nl}would notice...",
    "max": 255,
    "op": "msg"
   },
@@ -243,91 +243,91 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00eb6",
    "jp": "お任せください{esc:09}{esc:20}！{esc:09}{esc:02}　この程度の岩、{nl}一人でも、どかしてみせましょう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}と、この人が申しておりますわ。",
-   "en": "",
+   "en": "Leave it to me{esc:09}{esc:20}!{esc:09}{esc:02} I can move rocks{nl}like these all by myself{esc:09}{esc:20}!{esc:09}{esc:02}{nl}...Or so my husband says.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00f94",
    "jp": "すごい馬鹿力！",
-   "en": "",
+   "en": "Whoa, what brute strength!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00fad",
    "jp": "大したものだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どこかの取り得のないやつとは{nl}大違いだな。",
-   "en": "",
+   "en": "Impressive{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Quite unlike a certain someone{nl}with no redeeming qualities.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00ffa",
    "jp": "なによ！！",
-   "en": "",
+   "en": "Excuse me?!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:01050",
    "jp": "さささ。皆さま、{nl}気をつけてお通りくださいまし。",
-   "en": "",
+   "en": "Now, now. Everyone, please{nl}mind your step as you pass.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:010aa",
    "jp": "一時はどうなることかと思ったけど、{nl}ドワーフの言うことを聞いて正解ね。",
-   "en": "",
+   "en": "For a moment there I was worried,{nl}but trusting the dwarves was smart.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:01107",
    "jp": "あら、ワンダさん。{nl}どうかしたの？",
-   "en": "",
+   "en": "Oh, Wanda-san.{nl}What's the matter?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:01161",
    "jp": "うん、このキラキラした石。{nl}さっきの岩の下に落ちてたんだ。",
-   "en": "",
+   "en": "Um, this sparkly stone. It was{nl}lying under that rock just now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:011d0",
    "jp": "聖銀ですか。",
-   "en": "",
+   "en": "Holy silver, is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:011e7",
    "jp": "それほど珍しい物ではありませんが、{nl}換金すれば、旅の資金になるでしょう。",
-   "en": "",
+   "en": "It's not especially rare, but sold,{nl}it will help fund our travels.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:01249",
    "jp": "そっか。{nl}それなら、タンゴに渡しておくよ。{nl}あとはお願いするね。",
-   "en": "",
+   "en": "I see.{nl}Then I'll give it to you, Tango.{nl}I'll leave the rest to you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:0129f",
    "jp": "{esc:03}７５０ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}750 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:012da",
    "jp": "さぁ、今度こそ街に戻ろう。",
-   "en": "",
+   "en": "Okay, back to town. For real now.",
    "max": 255,
    "op": "msg"
   }

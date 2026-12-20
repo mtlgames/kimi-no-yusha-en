@@ -145,14 +145,14 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/02:005d8",
    "jp": "ああ、大歓迎だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}待ってるからな。",
-   "en": "",
+   "en": "Of course, you're more than welcome{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We'll be waiting for you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/02:00619",
    "jp": "うん！{nl}ティオちゃん、マー、行こう！",
-   "en": "",
+   "en": "Okay!{nl}Tio-chan, Maa, let's go!",
    "max": 255,
    "op": "msg"
   }

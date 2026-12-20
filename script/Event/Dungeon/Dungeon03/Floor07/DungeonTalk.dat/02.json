@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/02:00038",
    "jp": "く{esc:09}{esc:20}…{esc:09}{esc:02}くそっ{esc:09}{esc:20}！{esc:09}{esc:02}　覚えてろっ！！{nl}いつか、仕返ししてやるっ！",
-   "en": "",
+   "en": "D{esc:09}{esc:20}...{esc:09}{esc:02}Damn it{esc:09}{esc:20}!{esc:09}{esc:02} Remember this!!{nl}I'll get back at you someday!",
    "max": 255,
    "op": "msg"
   },
@@ -19,56 +19,56 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/02:00108",
    "jp": "勇者様、気にすることはありません。",
-   "en": "",
+   "en": "Hero, pay it no mind.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/02:00142",
    "jp": "ああいう輩は、大抵、{nl}あのような捨て台詞を吐いていきます。",
-   "en": "",
+   "en": "Riffraff like that usually{nl}spit out a parting shot like that.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/02:00186",
    "jp": "うん…{esc:09}{esc:20}。{esc:09}{esc:02}そうだけど{esc:09}{esc:20}…{esc:09}{esc:02}結局、{nl}戦わなきゃいけないんだね。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} I know, but{esc:09}{esc:20}...{esc:09}{esc:02} in the end,{nl}we still had to fight, didn't we.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/02:001e3",
    "jp": "それは仕方ありません。{nl}戦わねばわからないこともあります。",
-   "en": "",
+   "en": "That cannot be helped.{nl}Some things can only be understood{nl}through fighting.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/02:00234",
    "jp": "うん…。",
-   "en": "",
+   "en": "Yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/02:00254",
    "jp": "ですが…早く{esc:09}{esc:20}…{esc:09}{esc:02}{nl}戦わなくていいような{nl}世の中にしたい…ですね。",
-   "en": "",
+   "en": "But... soon{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I would like to make a world{nl}where no one has to fight... truly.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/02:002b0",
    "jp": "…そうだね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、がんばろうね、みんな！",
-   "en": "",
+   "en": "...Yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So let's do our best, everyone!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/02:0031f",
    "jp": "ええ。もちろんよ！",
-   "en": "",
+   "en": "Yes. Of course!",
    "max": 255,
    "op": "msg"
   }

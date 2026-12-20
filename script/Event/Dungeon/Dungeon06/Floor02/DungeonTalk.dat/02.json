@@ -5,84 +5,84 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:00044",
    "jp": "勝ったからいいけど、なんだったのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ここの魔物は、フェイスってやつが{nl}倒したはずなんでしょう？",
-   "en": "",
+   "en": "We won, fine, but what WAS that{esc:09}{esc:20}!?{esc:09}{esc:02}{nl}Wasn't that Face guy supposed to{nl}have beaten the monster here?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:000d5",
    "jp": "それよりもその強さだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今までの魔物とはケタ違い。{nl}星の記憶の影響だとは思うのだが…。",
-   "en": "",
+   "en": "More notable is its strength{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Far beyond any monster till now.{nl}The Star Memory's doing, I suspect.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:00167",
    "jp": "うん。{nl}多分、これのせいだよ。",
-   "en": "",
+   "en": "Yeah.{nl}Probably because of these.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:0019f",
    "jp": "{esc:03}黒魔術師の記憶{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Black Mage Memory{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:001cf",
    "jp": "{esc:03}騎士の記憶{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Knight Memory{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:00211",
    "jp": "星の記憶よね…ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}{nl}どうして、それが２個もあるのよ！？",
-   "en": "",
+   "en": "Star Memories, right... Hey, wait{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Why are there TWO of them!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:0028d",
    "jp": "まったく{esc:09}{esc:20}…{esc:09}{esc:02}{nl}どこまで短慮な頭をしている。{nl}少しは自分で考えろ！",
-   "en": "",
+   "en": "Honestly{esc:09}{esc:20}...{esc:09}{esc:02}{nl}How rash can one head be?{nl}Think for yourself for once!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:002ec",
    "jp": "なんですってー！？",
-   "en": "",
+   "en": "Excuse me!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:00316",
    "jp": "まず、考えられることは一つ。{nl}簡単な足し算だ。",
-   "en": "",
+   "en": "There's one obvious explanation.{nl}Simple addition.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:0035b",
    "jp": "た、足し算？",
-   "en": "",
+   "en": "A-addition?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:0037f",
    "jp": "ああ。フェイスが倒した分を{nl}もう１匹の魔物が飲み込んだ可能性だ。",
-   "en": "",
+   "en": "Yes. That another monster swallowed{nl}the one Face defeated.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:003d6",
    "jp": "そんな{esc:09}{esc:20}…{esc:09}{esc:02}もしそうなら、{nl}放っておいたフェイスさんに{nl}責任があるんじゃない！",
-   "en": "",
+   "en": "No way{esc:09}{esc:20}...{esc:09}{esc:02}If that's true, then{nl}Face-san is to blame for{nl}leaving it lying around!",
    "max": 255,
    "op": "msg"
   },

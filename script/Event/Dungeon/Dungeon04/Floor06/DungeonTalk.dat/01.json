@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00044",
    "jp": "あ、ここです！{nl}ここで星の鉱石が採れるんです。",
-   "en": "",
+   "en": "Oh, here it is!{nl}This is where you can mine star ore.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0009c",
    "jp": "わかったわ。{nl}それじゃ掘りましょう。",
-   "en": "",
+   "en": "Got it.{nl}Then let's start digging.",
    "max": 255,
    "op": "msg"
   },
@@ -26,7 +26,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0014a",
    "jp": "あなた…？",
-   "en": "",
+   "en": "Dear...?",
    "max": 255,
    "op": "msg"
   },
@@ -40,77 +40,77 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:001bb",
    "jp": "ドランコも奥さんも掘ろうよ！{nl}結構楽しいよ！",
-   "en": "",
+   "en": "Dranco, Missus, come dig with us!{nl}It's really fun!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00211",
    "jp": "はい～。{nl}あなた、行きましょう。",
-   "en": "",
+   "en": "Oh, all right!{nl}Come along, dear.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00269",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:002b6",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ないわね。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Nothing here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:002f8",
    "jp": "それらしいものはあるが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}これでは使い物にならないな…。",
-   "en": "",
+   "en": "There's something like it, but{esc:09}{esc:20}...{esc:09}{esc:02}{nl}it's of no use in this state...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00373",
    "jp": "困りましたわね～。",
-   "en": "",
+   "en": "Oh dear, what a pickle.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:003c1",
    "jp": "このままじゃ{esc:09}{esc:20}…{esc:09}{esc:02}ボクは…。",
-   "en": "",
+   "en": "At this rate{esc:09}{esc:20}...{esc:09}{esc:02}I'll never...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:003f9",
    "jp": "あきらめるのは、まだ早いですわ～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオ様、タンゴ様、{nl}あちらも掘ってみましょう？",
-   "en": "",
+   "en": "It's too soon to give up, dear{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tio-sama, Tango-sama,{nl}shall we try digging over there?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0048c",
    "jp": "じゃあ、ワンダさんとドランコさんは{nl}こっちをお願いね。",
-   "en": "",
+   "en": "Then Wanda-san, Dranco-san,{nl}you two take this spot, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:004fa",
    "jp": "では、向こうに行ってみるか。",
-   "en": "",
+   "en": "Well then, let's try over there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00564",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   },
@@ -131,42 +131,42 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00628",
    "jp": "試されているのはなんじゃ？",
-   "en": "",
+   "en": "What is it they're testing, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0065a",
    "jp": "ぞ、族長！{esc:09}{esc:20}？{esc:09}{esc:02}　しゃ、しゃべって{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Ch-Chief!{esc:09}{esc:20}?{esc:09}{esc:02} Y-you're talking{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0068f",
    "jp": "どうすれば一人前になれる？",
-   "en": "",
+   "en": "How does one become a true smith?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:006c1",
    "jp": "さ、最高の武器を作ることです…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そのために、星の鉱石が{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "B-by making the finest weapon{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And for that, I need star ore{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0071e",
    "jp": "ふむ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}では、いい鉱物で作った武器こそ{nl}最高の武器か？",
-   "en": "",
+   "en": "Hmm{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So a weapon made of fine ore{nl}is the finest weapon, is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00765",
    "jp": "いい鉱物で作ったからといって{nl}お主の持っている技術が{nl}認められるのか？",
-   "en": "",
+   "en": "Just because you used fine ore,{nl}does that prove the skill you{nl}possess, my boy?",
    "max": 255,
    "op": "msg"
   },
@@ -180,28 +180,28 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:007dd",
    "jp": "族長…{esc:09}{esc:20}。{esc:09}{esc:02}もう、戻りましょう。",
-   "en": "",
+   "en": "Chief{esc:09}{esc:20}.{esc:09}{esc:02} Let's go back now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0084c",
    "jp": "ねぇ、みんな{esc:09}{esc:20}！{esc:09}{esc:02}　戻るよー！！",
-   "en": "",
+   "en": "Hey, everyone{esc:09}{esc:20}!{esc:09}{esc:02} We're heading back!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0089b",
    "jp": "え{esc:09}{esc:09}？{esc:09}{esc:02}　なに{esc:09}{esc:20}？{esc:09}{esc:02}　もう鉱石見つけたの？",
-   "en": "",
+   "en": "Huh{esc:09}{esc:09}?{esc:09}{esc:02} What{esc:09}{esc:20}?{esc:09}{esc:02} You found ore already?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00906",
    "jp": "はい{esc:09}{esc:20}。{esc:09}{esc:02}これで依頼は終了です。{nl}街に{esc:09}{esc:20}…{esc:09}{esc:02}戻りましょう。",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02} That completes the request.{nl}Let's{esc:09}{esc:20}...{esc:09}{esc:02}head back to town.",
    "max": 255,
    "op": "msg"
   }

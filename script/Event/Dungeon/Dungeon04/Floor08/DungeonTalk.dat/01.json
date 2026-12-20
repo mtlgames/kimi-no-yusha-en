@@ -5,42 +5,42 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:00077",
    "jp": "うーん…いないわね…。",
-   "en": "",
+   "en": "Hmm... He's not here...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:000bb",
    "jp": "ここまで来る間に、{nl}とくにそれらしい痕跡はなかったが。",
-   "en": "",
+   "en": "On our way here, I saw no sign{nl}of him whatsoever.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:00108",
    "jp": "でも{esc:09}{esc:20}…{esc:09}{esc:02}これだけ捜していないんじゃ…。",
-   "en": "",
+   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}if we've searched this much...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:0014c",
    "jp": "どこかに隠れておるかもしれん。{nl}もう一度、ちゃんと捜してみるのは{nl}どうじゃ？",
-   "en": "",
+   "en": "He may be hiding somewhere.{nl}Shall we search once more, and{nl}properly this time?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:001ae",
    "jp": "そ、そうね…。{nl}みんな、もう一度捜しましょ{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "R-right...{nl}Everyone, let's search agai{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:0020c",
    "jp": "わぁぁぁ！！{nl}誰か助けてえええぇぇっ！",
-   "en": "",
+   "en": "Waaaah!!{nl}Somebody heeelp meeeee!",
    "max": 255,
    "op": "msg"
   },
@@ -54,42 +54,42 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:00264",
    "jp": "向こうじゃ！",
-   "en": "",
+   "en": "Over there!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:002d3",
    "jp": "うう…。{nl}だ、誰か…助けて！",
-   "en": "",
+   "en": "Ugh...{nl}S-somebody... help me!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:002ff",
    "jp": "伏せるのじゃ！",
-   "en": "",
+   "en": "Get down!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:003bc",
    "jp": "そなた{esc:09}{esc:20}…{esc:09}{esc:02}無事か…？",
-   "en": "",
+   "en": "Thou{esc:09}{esc:20}...{esc:09}{esc:02}art unharmed...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:0040d",
    "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}うん…。",
-   "en": "",
+   "en": "Y{esc:09}{esc:20}...{esc:09}{esc:02}yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:00439",
    "jp": "ケガをしておるな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちょっと見せるのじゃ。",
-   "en": "",
+   "en": "You are injured{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come, let me have a look.",
    "max": 255,
    "op": "msg"
   },
@@ -103,28 +103,28 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:00505",
    "jp": "なんじゃ{esc:09}{esc:20}？{esc:09}{esc:02}　人の顔をじーっと見て。",
-   "en": "",
+   "en": "What is it{esc:09}{esc:20}?{esc:09}{esc:02} Why stare so at my face?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:0053c",
    "jp": "べ、別に…。",
-   "en": "",
+   "en": "N-no reason...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:0058f",
    "jp": "（あら…{esc:09}{esc:20}？{esc:09}{esc:02}　もしかして…）",
-   "en": "",
+   "en": "(Oho{esc:09}{esc:20}?{esc:09}{esc:02} Could it be...?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:005c9",
    "jp": "ふむ。少年も見つかったし、{nl}めでたしめでたしじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}バシャーン{esc:01}へ戻るぞ。",
-   "en": "",
+   "en": "Hmm. The boy is found; all's well{nl}that ends well{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Back to {esc:05}Bashaan{esc:01} we go.",
    "max": 255,
    "op": "msg"
   }

@@ -5,56 +5,56 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:0004f",
    "jp": "みんな、ケガはない？",
-   "en": "",
+   "en": "Everyone, is anybody hurt?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:0006e",
    "jp": "ええ。大丈夫よ。",
-   "en": "",
+   "en": "Nope. We're fine.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:000c5",
    "jp": "キミたちも大丈夫？",
-   "en": "",
+   "en": "Are you guys okay too?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:000e2",
    "jp": "あ、ああ…。",
-   "en": "",
+   "en": "Y-yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:00106",
    "jp": "もう大丈夫だとは思うけど、{nl}残党がいるかもしれないから{nl}気をつけてね。",
-   "en": "",
+   "en": "I think it's safe now, but{nl}there might be stragglers left,{nl}so be careful, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:00162",
    "jp": "おまえ{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "You{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:00186",
    "jp": "じゃあ、ボクたちは行くね。",
-   "en": "",
+   "en": "Well, we'll be going now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:001f1",
    "jp": "お、おい…。",
-   "en": "",
+   "en": "H-hey...",
    "max": 255,
    "op": "msg"
   },

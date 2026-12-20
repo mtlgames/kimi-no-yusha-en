@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:00044",
    "jp": "とうちゃーく{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ギルドのおじさんのためにがんばろう！",
-   "en": "",
+   "en": "We're heeere{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Let's do our best for the Guild guy!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:00097",
    "jp": "それと、グレイのためにもね。",
-   "en": "",
+   "en": "And for Gray, too.",
    "max": 255,
    "op": "msg"
   },
@@ -26,35 +26,35 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:00127",
    "jp": "それはいいけど…。",
-   "en": "",
+   "en": "That's fine, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:00151",
    "jp": "また、暗くて{nl}狭くて汚いところなのね。{nl}うえー…。",
-   "en": "",
+   "en": "It's another dark, cramped,{nl}dirty place.{nl}Blech...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:001ba",
    "jp": "彼{esc:09}{esc:20}…{esc:09}{esc:02}グレイのセリフではないが、{nl}嫌なら外で待てばいいだろう。",
-   "en": "",
+   "en": "Not to sound like him{esc:09}{esc:20}...{esc:09}{esc:02} like Gray,{nl}but if you don't like it,{nl}you can wait outside.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:0023b",
    "jp": "それは、もっと嫌！",
-   "en": "",
+   "en": "That's even worse!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:00265",
    "jp": "わたしは{nl}勇者さまのソルシィエなんだから{nl}当然、ついて行くわよ。",
-   "en": "",
+   "en": "I am{nl}the Hero's Sorciere, after all.{nl}Of course I'm coming.",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:00369",
    "jp": "あ、ちょっと、みんな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}先に行かないでよ。{nl}んもう！",
-   "en": "",
+   "en": "Ah, hey, everyone{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Don't go on ahead without me.{nl}Ugh, honestly!",
    "max": 255,
    "op": "msg"
   }

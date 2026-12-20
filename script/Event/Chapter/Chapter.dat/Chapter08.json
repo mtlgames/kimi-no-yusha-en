@@ -5,56 +5,56 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter08:00042",
    "jp": "魔王軍との最前線へ{nl}向かうことにしたワンダたちは{nl}漆黒の森を目指す。",
-   "en": "",
+   "en": "To reach the front line against the{nl}Demon King's army, Wanda's party{nl}headed into the Pitch-Black Forest.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter08:0008f",
    "jp": "だが、その途中、森でフェイスから{nl}魔物の凶暴化の原因が、上空に浮かぶ{nl}黒雲だという話を聞いた一行は{esc:0F}{esc:10}",
-   "en": "",
+   "en": "On the way, in the forest, Face told{nl}them a black cloud floating overhead{nl}was driving the monsters wild{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter08:0013b",
    "jp": "黒雲の発生している方角にある、{nl}港町バシャーンへ向かうのだった。",
-   "en": "",
+   "en": "so the party headed for Bashaan, a{nl}port town in the direction the{nl}black cloud was coming from.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter08:001c2",
    "jp": "星海の港町{nl}バシャーン",
-   "en": "",
+   "en": "Star Sea Port Town{nl}Bashaan",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter08:00201",
    "jp": "ここが星海の港町{esc:05}バシャーン{esc:01}ね。",
-   "en": "",
+   "en": "So this is {esc:05}Bashaan{esc:01}, the port{nl}town on the Star Sea.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter08:0023b",
    "jp": "街道からずっと黒雲を見てたけど、{nl}やっぱり、この辺りに{nl}間違いなさそうだわ。",
-   "en": "",
+   "en": "I've been watching that black cloud{nl}all along the road. It's definitely{nl}around here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter08:002b3",
    "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}あの黒雲の発生源、{nl}一刻も早くつきとめなくては…。",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02} We must find the source of{nl}that black cloud, and quickly...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter08:0030a",
    "jp": "無駄に歩きまわっても仕方ないし、{nl}町の人に聞いた方が早そうね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっそく、行きましょう。",
-   "en": "",
+   "en": "No point wandering around aimlessly.{nl}Asking the locals would be faster{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's get going.",
    "max": 255,
    "op": "msg"
   }

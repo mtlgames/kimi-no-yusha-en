@@ -5,91 +5,91 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00044",
    "jp": "ねぇ、そろそろ休憩しない？",
-   "en": "",
+   "en": "Hey, isn't it time we took a break?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00089",
    "jp": "そうだね。大分歩いたし、{nl}いったん、ここで休もう。",
-   "en": "",
+   "en": "Yeah. We've walked a long way.{nl}Let's rest here for a bit.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:0011f",
    "jp": "ハイム様がいないのに{nl}それはマズイでげすよ！",
-   "en": "",
+   "en": "With Heim-sama gone, that's{nl}a bad idea, no sir!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00162",
    "jp": "なにいってるキー。{nl}いないからこそチャンスなのキー。",
-   "en": "",
+   "en": "What're you saying, kee?{nl}Her being gone is our chance, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:001a0",
    "jp": "ど、どういうことでげす？",
-   "en": "",
+   "en": "Wh-whaddaya mean by that, sir?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:001c3",
    "jp": "ハイム様がいない間に{nl}勇者を倒せば、ボクたちは{nl}ハイム様に認められるキー。",
-   "en": "",
+   "en": "If we beat the Hero while{nl}Heim-sama's away, Heim-sama will{nl}finally see what we're worth, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00216",
    "jp": "そ、そうでげすかね…？",
-   "en": "",
+   "en": "Y-ya reckon so, sir...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00244",
    "jp": "そうキー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それにハイム様、{nl}とっても喜ぶと思うキー。",
-   "en": "",
+   "en": "I reckon so, kee{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Plus, I bet Heim-sama would{nl}be really happy, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:0028b",
    "jp": "ハイム様が…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}な、ならさっそく{nl}勇者たちを倒しにいくでげすよ！",
-   "en": "",
+   "en": "Heim-sama would{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Th-then let's go beat the Hero{nl}and the rest right now, yessir!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00312",
    "jp": "（ニヤリ）",
-   "en": "",
+   "en": "*smirk*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00327",
    "jp": "（これでヒマ潰しができるキー！）",
-   "en": "",
+   "en": "(This'll kill some time, kee!)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:003cd",
    "jp": "勇者様…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この奥です。",
-   "en": "",
+   "en": "Hero{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's just ahead.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00417",
    "jp": "じゃあ、みんな、行ってみよう。",
-   "en": "",
+   "en": "Okay, everyone, let's go see.",
    "max": 255,
    "op": "msg"
   }

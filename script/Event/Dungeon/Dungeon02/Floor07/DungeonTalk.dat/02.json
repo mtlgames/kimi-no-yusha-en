@@ -5,35 +5,35 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/02:0004b",
    "jp": "いきなり現れるなんて卑怯よー…。",
-   "en": "",
+   "en": "Jumping out at us is so unfair...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/02:00083",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}魔物に言っても無意味だと思うが？",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}I doubt monsters will listen.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/02:000f8",
    "jp": "大丈夫{esc:09}{esc:20}？{esc:09}{esc:02}　もう怖くないよ？",
-   "en": "",
+   "en": "Are you okay{esc:09}{esc:20}?{esc:09}{esc:02} It's all safe now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/02:00125",
    "jp": "う、うん…。",
-   "en": "",
+   "en": "Y-yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/02:0016d",
    "jp": "あぶないし、離れたら困るから{nl}おねえさんと手をつなぎましょう。",
-   "en": "",
+   "en": "It's risky, and we can't lose you,{nl}so hold hands with your big sis.",
    "max": 255,
    "op": "msg"
   },
@@ -47,35 +47,35 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/02:0020b",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/02:0025d",
    "jp": "お兄ちゃん、手、つないでいい？",
-   "en": "",
+   "en": "Big brother, can I hold your hand?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/02:00295",
    "jp": "{esc:09}{esc:09}……………{esc:09}{esc:20}…{esc:09}{esc:02}勝手にしろ。",
-   "en": "",
+   "en": "{esc:09}{esc:09}...............{esc:09}{esc:20}...{esc:09}{esc:02}Suit yourself.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/02:002d1",
    "jp": "ありがとう！",
-   "en": "",
+   "en": "Thank you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/02:00301",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ふん。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Hmph.",
    "max": 255,
    "op": "msg"
   }

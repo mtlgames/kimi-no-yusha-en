@@ -5,42 +5,42 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor10/DungeonTalk.dat/02:0004b",
    "jp": "ケガはないですか？",
-   "en": "",
+   "en": "Are you hurt at all?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor10/DungeonTalk.dat/02:00075",
    "jp": "ええ{esc:09}{esc:20}。{esc:09}{esc:02}ありがとう。{nl}優秀な護衛ね。",
-   "en": "",
+   "en": "No{esc:09}{esc:20}.{esc:09}{esc:02} Thank you.{nl}What a capable bodyguard.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor10/DungeonTalk.dat/02:000ba",
    "jp": "い、いいえ…。{nl}そんなことは…。",
-   "en": "",
+   "en": "N-no...{nl}I'm really not...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor10/DungeonTalk.dat/02:00115",
    "jp": "あれ{esc:09}{esc:20}？{esc:09}{esc:02}　フィジェ、照れてる？",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} Fije, are you blushing?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor10/DungeonTalk.dat/02:00151",
    "jp": "か！　か…らかわないでください…。",
-   "en": "",
+   "en": "P-! P-please...don't tease me...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor10/DungeonTalk.dat/02:0018b",
    "jp": "も、もう、戻りましょう。{nl}皆さん。",
-   "en": "",
+   "en": "L-let's head back now,{nl}everyone.",
    "max": 255,
    "op": "msg"
   }

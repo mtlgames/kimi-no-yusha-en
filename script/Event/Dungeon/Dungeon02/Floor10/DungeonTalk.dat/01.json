@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/01:0004f",
    "jp": "いたわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}きっとあれが砂漠の王だわっ！{nl}見るからに強そうね…。",
-   "en": "",
+   "en": "There it is{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That must be the Desert King!{nl}It sure looks strong...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/01:0009e",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんなに簡単に見つかるだろうか…。",
-   "en": "",
+   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Is it truly this easy to find...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/01:0010a",
    "jp": "ティオちゃん、タンゴ、{nl}とにかく行ってみよう。",
-   "en": "",
+   "en": "Tio-chan, Tango,{nl}let's go check it out anyway.",
    "max": 255,
    "op": "msg"
   }

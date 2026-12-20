@@ -5,42 +5,42 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:00044",
    "jp": "話し合いで解決できるといいな。",
-   "en": "",
+   "en": "I hope we can talk this out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:00090",
    "jp": "えぇ！？",
-   "en": "",
+   "en": "Whaat!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:000b0",
    "jp": "どうしたの{esc:09}{esc:20}？{esc:09}{esc:02}　ティオちゃん。",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} What is it, Tio-chan?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:000ec",
    "jp": "盗賊に話し合いって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}話が通じる相手じゃないわよ！",
-   "en": "",
+   "en": "Talk with bandits...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You can't reason with their kind!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:0013f",
    "jp": "でも、ボクはやってみるよ。{nl}人同士が争っても無意味なだけだし…。",
-   "en": "",
+   "en": "But I'm going to try.{nl}People fighting people is no use...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:00196",
    "jp": "そう…ね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うまくいくといいわね。",
-   "en": "",
+   "en": "I... guess so{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hope it works out.",
    "max": 255,
    "op": "msg"
   },
@@ -54,91 +54,91 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:00253",
    "jp": "ドランコ{esc:09}{esc:20}？{esc:09}{esc:02}　どうかしたのか？",
-   "en": "",
+   "en": "Dranco{esc:09}{esc:20}?{esc:09}{esc:02} What's the matter?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:0028f",
    "jp": "ふー！！",
-   "en": "",
+   "en": "Hssss!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:002a2",
    "jp": "これは…。",
-   "en": "",
+   "en": "This is...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:002ec",
    "jp": "うん{esc:09}{esc:20}…{esc:09}{esc:02}囲まれた{esc:09}{esc:20}…{esc:09}{esc:02}ね。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}...{esc:09}{esc:02} we're surrounded{esc:09}{esc:20}...{esc:09}{esc:02} huh.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:0034c",
    "jp": "えぇ！？",
-   "en": "",
+   "en": "Whaat!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:0036c",
    "jp": "出てきたらどう！！",
-   "en": "",
+   "en": "Come on out!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:003c0",
    "jp": "へへへ{esc:09}{esc:20}…{esc:09}{esc:02}。気づくの早いな…。",
-   "en": "",
+   "en": "Heh heh heh{esc:09}{esc:20}...{esc:09}{esc:02} Sharp little ones...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:00412",
    "jp": "ねぇ、キミたち、{nl}この遺跡から出て行ってくれないかな？",
-   "en": "",
+   "en": "Hey, you guys,{nl}would you mind leaving these ruins?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:0045f",
    "jp": "嫌だ。ヒヒヒ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おかしなことを言うな、ボウズ。",
-   "en": "",
+   "en": "Nope. Hee hee hee{esc:09}{esc:20}...{esc:09}{esc:02}{nl}What a funny thing to say, kid.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:004ae",
    "jp": "…ほかの人たちを{nl}襲ったりしないで{esc:09}{esc:20}！{esc:09}{esc:02}{nl}みんなが困ってるんだ。",
-   "en": "",
+   "en": "...Don't attack{nl}other people{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You're causing everyone trouble.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:00508",
    "jp": "なぁに、ふざけたこと言ってやがんだ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おまえら、やっちまえ！！{nl}ガキだからって容赦すんな！！",
-   "en": "",
+   "en": "Quit yer foolin' around{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Get 'em, boys!!{nl}Kids or not, no mercy!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:005ac",
    "jp": "おう！！",
-   "en": "",
+   "en": "You got it!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/01:005f5",
    "jp": "…く！",
-   "en": "",
+   "en": "...Ngh!",
    "max": 255,
    "op": "msg"
   }

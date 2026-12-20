@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/02:00067",
    "jp": "キミは誰？",
-   "en": "",
+   "en": "Who are you?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/02:000a7",
    "jp": "ワンダさん、{nl}幽霊なんだから言っても無駄よ！",
-   "en": "",
+   "en": "Wanda-san,{nl}it's a ghost! No use talking to it!",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/02:0019a",
    "jp": "来たね！{nl}負けないよ！",
-   "en": "",
+   "en": "Here it comes!{nl}I won't lose!",
    "max": 255,
    "op": "msg"
   }

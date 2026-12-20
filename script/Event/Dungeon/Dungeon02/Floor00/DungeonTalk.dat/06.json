@@ -5,28 +5,28 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/06:00044",
    "jp": "相変わらず暑いわねぇー…。{nl}本当にこの中を探すのー…？",
-   "en": "",
+   "en": "Still so hooot...{nl}Do we really have to search here...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/06:000a7",
    "jp": "俺は何ともない。{nl}文句を言っても始まらないしな。",
-   "en": "",
+   "en": "It doesn't bother me.{nl}Complaining gets us nowhere anyway.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/06:000ee",
    "jp": "そりゃ、タンゴさんは{nl}慣れているんでしょうけど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしはお嬢様なんですからね。",
-   "en": "",
+   "en": "Sure, you might be used to it,{nl}Tango-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But I'm a proper young lady, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/06:00180",
    "jp": "暑いだけじゃなく、{nl}ここは迷いやすいから、{nl}気をつけて行こうね。",
-   "en": "",
+   "en": "It's not just hot,{nl}it's easy to get lost here too,{nl}so let's be careful.",
    "max": 255,
    "op": "msg"
   }

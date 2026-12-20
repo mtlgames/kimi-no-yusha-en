@@ -85,6 +85,17 @@ Dry-run a line with `python -X utf8 tools/batches.py fit "text{nl}more" --id <id
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and report it.
 
+## Conventions settled in earlier batches (follow them)
+- Honorifics follow the JP exactly: Tio says "Wanda-san"/"Tango-san" only where the JP has さん; Wanda says
+  "Tio-chan"; the Missus uses -sama; Sebastian "Heim-sama"; Silk's ティオ殿 = "Lady Tio". Titles take none.
+- Party-join captions: "X joined the party!" (not "has joined").
+- Ellipsis around a pause: `…{esc:09}{esc:20}。{esc:09}{esc:02}` -> `..{esc:09}{esc:20}.{esc:09}{esc:02}` (shows "..." with
+  the last dot slow); never a four-dot ellipsis.
+- The long-dash codes count 2 cells each: `{esc:0F}{esc:0E}{esc:10}` = 6 cells of the line.
+- Voices: Beige Bats end sentences ", kee"; Sebastian's でげす -> rustic "yessir/ma'am"; Maa says "Maa!".
+- 魔王様 from minions: "Lord Demon King" or "His Majesty"; 魔族 = demon(s); 上級魔族 = high demon.
+- 大陸 = "the mainland" in dialogue (Riverhill and Dink are on an island), "the continent" in prologue narration.
+
 ## Mistakes reviewers caught in earlier batches
 - (none yet)
 

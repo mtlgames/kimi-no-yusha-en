@@ -121,6 +121,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 Stat names (not enforced by check: the same kana are everyday words, うん = "yeah"): ＨＰ HP, ＳＰ SP, ちから
 Strength, ちえ Intellect, まもり Defense, こころ Spirit, すばやさ Speed, きようさ Dexterity, うん Luck. Use exactly
 these when the JP names the stat (item descriptions: "Strength +5").
+聖剣 / セイケン (not enforced: a pun): "holy sword". 聖剣 (holy sword) and 星鍵 (Star Key) are both read "seiken"; the
+prologue's セイケン is the holy sword, and later scenes (Dungeon21) joke on the two. Keep the joke landing in English
+(e.g. "holy sword" vs "Star Key" mixed up as near-homophones is impossible: make the joke about the name).
 星術 (not enforced: 18-cell book names drop it): "Star Art" in prose and descriptions.
 
 | JP | EN | max | notes | Avoid |
@@ -135,6 +138,11 @@ these when the JP names the stat (item descriptions: "Strength +5").
 | 宝珠 | Orb | | | |
 | ギルド | Guild | | | |
 | 勇者様 | Hero | | a title: no -sama | |
+| 勇者さん | Hero | | a title: no -san | |
+| 浮翼 | float-wing | | the airship part stolen in ch1 | |
+| 魔将軍 | Demon General | | | |
+| 魔王様 | Demon King | | a title: no -sama ("Lord Demon King" from minions is fine) | |
+| 神様 | God | | a title: no -sama | |
 | 星の従者 | Star Servant | | 従者 alone: servant | Squire |
 | 星技 | Star Skill | | 覚醒星技 Awakened Star Skill (combo names may use "Astral X") | Star Art |
 | 星書 | Star Tome | | | |

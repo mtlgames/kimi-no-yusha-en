@@ -5,378 +5,378 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00047",
    "jp": "人魚族のシルクから、{nl}魔物に従っている理由を聞いた{nl}ワンダたち。",
-   "en": "",
+   "en": "Wanda and the others heard from Silk{nl}of the Merfolk why her people obeyed{nl}the monsters.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00090",
    "jp": "シルクを助けることを決意した{nl}一行だが、実力を試したいと言われ、{nl}シルクと戦うことになった。",
-   "en": "",
+   "en": "Resolved to help Silk, the party was{nl}then asked to prove their strength,{nl}and ended up fighting her.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:000f5",
    "jp": "シルクに実力を認められた一行は{nl}人質が囚われている潮騒の洞窟へと{nl}向かった。",
-   "en": "",
+   "en": "Having earned Silk's respect, the{nl}party went to the Tidal Cave, where{nl}the hostages were held.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:0014a",
    "jp": "魔物に囚われていた人質を救出し、{nl}魔物が占拠する人魚族の神殿へと{nl}向かう準備をするのだった。",
-   "en": "",
+   "en": "They freed the monsters' hostages{nl}and prepared to head for the{nl}monster-occupied Merfolk Temple.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:0020b",
    "jp": "あの雲{esc:09}{esc:20}…{esc:09}{esc:02}{nl}まだ湧き出しているわね。",
-   "en": "",
+   "en": "That cloud{esc:09}{esc:20}...{esc:09}{esc:02}{nl}It's still pouring out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:0024c",
    "jp": "いい加減、晴れてくれないかしら{esc:09}{esc:20}。{esc:09}{esc:02}{nl}空がこんなにうす暗いままじゃ{nl}気分が沈んできちゃうわ。",
-   "en": "",
+   "en": "I wish it would clear up already{esc:09}{esc:20}.{esc:09}{esc:02}{nl}With the sky this gloomy, I can't{nl}help feeling down.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:002d8",
    "jp": "気を落としている場合か{esc:09}{esc:20}！{esc:09}{esc:02}{nl}その雲を止めることが、{nl}俺たちの役目なのだぞ。",
-   "en": "",
+   "en": "Is this any time to mope{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Stopping that cloud is{nl}our duty, remember.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:0033e",
    "jp": "それはそうだけど。{nl}こんな空を見てたら、{nl}やる気だってなくなるわよ。",
-   "en": "",
+   "en": "I know that. But looking at a sky{nl}like this, anyone would lose{nl}their motivation.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:003bc",
    "jp": "うむ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この土地の人々の気持ち、{nl}少しは理解できたようじゃの？",
-   "en": "",
+   "en": "Mm{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So thou hast come to grasp a little{nl}of how the folk here feel, hmm?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:0040b",
    "jp": "あ……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ごめん。",
-   "en": "",
+   "en": "Oh....{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Sorry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:0043c",
    "jp": "そういえば、シルクさん。{nl}あなたは、村に残らなくてよかったの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}また、魔物に襲われたりしたら…。",
-   "en": "",
+   "en": "Say, Silk-san. Was it okay for you{nl}to leave the village{esc:09}{esc:20}?{esc:09}{esc:02}{nl}What if monsters attack again...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:004ba",
    "jp": "今の魔物どもに、{nl}村を襲う余裕はないじゃろう。{nl}全ては、お主らのおかげじゃ。",
-   "en": "",
+   "en": "The monsters now have no strength{nl}to spare for attacking the village.{nl}It is all thanks to thee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:0051c",
    "jp": "しかし、残りの魔物を{nl}神殿に集結させるとは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}敵もバカではなさそうじゃな。",
-   "en": "",
+   "en": "Still, to gather the remaining{nl}monsters in the temple{esc:09}{esc:20}...{esc:09}{esc:02}{nl}The foe is no fool, it seems.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:005a5",
    "jp": "ああ。俺たちが思っているより{nl}手強い相手かもしれん。",
-   "en": "",
+   "en": "Yes. They may be tougher{nl}than we think.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00625",
    "jp": "おい、人魚だぜ…。",
-   "en": "",
+   "en": "Hey, it's a mermaid...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00670",
    "jp": "ああ、魔物とつるんでたやつらが{nl}よく、この町に顔を出せたもんだ。",
-   "en": "",
+   "en": "Yeah. Can't believe the ones who{nl}sided with monsters dare show their{nl}faces in this town.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:006eb",
    "jp": "この人殺しめ！",
-   "en": "",
+   "en": "Murderer!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00711",
    "jp": "おい、声がでかいぞ。{nl}聞こえるって！",
-   "en": "",
+   "en": "Hey, keep your voice down.{nl}She'll hear you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:0076e",
    "jp": "ちょっと、あんたたち{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Hey, you people{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:007c0",
    "jp": "構うでない！",
-   "en": "",
+   "en": "Leave them be!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:007e4",
    "jp": "われら一族の不手際で、{nl}人死にが出たのは事実じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}正論では仕方あるまい…。",
-   "en": "",
+   "en": "It is true that lives were lost{nl}through my people's blunder{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They speak only the truth...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:0084e",
    "jp": "でも、人質がいたってこと、{nl}ちゃんと説明したんでしょう？",
-   "en": "",
+   "en": "But you explained about the{nl}hostages properly, didn't you?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00890",
    "jp": "だったら、仕方ないことだって{nl}わかるはずじゃない！",
-   "en": "",
+   "en": "Then they should understand{nl}it couldn't be helped!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:008fe",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}理屈ではね。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}In theory.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00955",
    "jp": "そうね。{nl}頭ではわかっていても、気持ちが{nl}抑えきれないときがあるわ。",
-   "en": "",
+   "en": "True.{nl}Even if your head gets it, sometimes{nl}your heart just can't hold back.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:009d0",
    "jp": "元の関係に戻るには、{nl}それなりの時間が必要ということじゃ。",
-   "en": "",
+   "en": "Returning to how things were will{nl}take a fair bit of time, I say.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00a42",
    "jp": "（納得いかない{esc:09}{esc:20}、{esc:09}{esc:02}{nl}　納得いかないけど{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}どうしよう）",
-   "en": "",
+   "en": "(I can't accept this{esc:09}{esc:20},{esc:09}{esc:02}{nl}I can't, but{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}what should I do?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00a95",
    "jp": "やっぱり納得がいかない",
-   "en": "",
+   "en": "I still can't accept this",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00aad",
    "jp": "なにも言わない",
-   "en": "",
+   "en": "Say nothing",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00ad6",
    "jp": "（やっぱり、納得いかないわ）",
-   "en": "",
+   "en": "(No, I just can't accept this.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00b0a",
    "jp": "ちょっと、あなたたち{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっきの言葉、{nl}取り消してちょうだい！！",
-   "en": "",
+   "en": "Hey, you there{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Take back what you said just now!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00b89",
    "jp": "な、なんだよ、あんた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに{esc:09}{esc:20}…{esc:09}{esc:02}さっきの言葉だ？",
-   "en": "",
+   "en": "Wh-what's your problem{esc:09}{esc:20}?{esc:09}{esc:02}{nl}And{esc:09}{esc:20}...{esc:09}{esc:02}what did I say just now?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00c04",
    "jp": "人殺しのことか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}本当の話じゃねぇか！！",
-   "en": "",
+   "en": "You mean \"murderer\"{esc:09}{esc:20}?{esc:09}{esc:02}{nl}It's the truth, ain't it!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00c4b",
    "jp": "でも、それは…！",
-   "en": "",
+   "en": "But that's...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00c94",
    "jp": "ティオ殿、もうよいのじゃ。",
-   "en": "",
+   "en": "Lady Tio, enough.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00cc6",
    "jp": "そなたたちは、町の者か{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…色々とすまなかったの。",
-   "en": "",
+   "en": "You are townsfolk, I take it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...I am sorry for everything.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00d17",
    "jp": "お主たちには迷惑をかけた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おって、族長も謝罪にくるはずじゃ。{nl}無論、責めを逃がれるつもりはない。",
-   "en": "",
+   "en": "We have caused you much trouble{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Our chief shall come to apologize{nl}soon. Nor shall we shirk the blame.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00dc3",
    "jp": "ちっ…{esc:09}{esc:20}…{esc:09}{esc:02}行くぞ！",
-   "en": "",
+   "en": "Tch...{esc:09}{esc:20}...{esc:09}{esc:02}Let's go!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00e1c",
    "jp": "あ、ああ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まったく、神殿行きのさわぎといい、{nl}近頃のガキは、どうかしてるぞ…。",
-   "en": "",
+   "en": "Y-yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}First the temple fuss, now this.{nl}Kids these days, I swear...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00ecb",
    "jp": "ちょっと、待ちなさいよ！",
-   "en": "",
+   "en": "Hey, wait right there!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00eee",
    "jp": "もうよいのじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そなたが、我らのために怒ってくれた。{nl}わらわには、それだけで充分じゃ。",
-   "en": "",
+   "en": "Enough{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thou didst grow angry for our sake.{nl}That alone is enough for me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00f64",
    "jp": "でも…。",
-   "en": "",
+   "en": "But...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00f84",
    "jp": "一族を代表して、{esc:02}礼{esc:01}を言わせてもらう。",
-   "en": "",
+   "en": "On behalf of my clan, my {esc:02}thanks{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:01005",
    "jp": "大丈夫。ティオちゃんの気持ちは、{nl}ちゃんと伝わってるよ？",
-   "en": "",
+   "en": "It's okay. Your feelings got{nl}through, Tio-chan. You know?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:01047",
    "jp": "う、うん。",
-   "en": "",
+   "en": "Y-yeah.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:0109b",
    "jp": "しかし、先ほどの町人{esc:09}{esc:20}。{esc:09}{esc:02}{nl}神殿に行く者がいるような言い方{nl}だったが{esc:09}{esc:20}…{esc:09}{esc:02}まさかな。",
-   "en": "",
+   "en": "Still, those townsfolk just now{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They talked as if someone was going{nl}to the temple{esc:09}{esc:20}...{esc:09}{esc:02}surely not.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:01131",
    "jp": "聞きちがいじゃないわよ？{nl}ちゃ～んと、この耳で聞いたもの。",
-   "en": "",
+   "en": "I didn't mishear it, y'know?{nl}I heard it with my own two eaaars.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:01182",
    "jp": "誰だろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}町の人に詳しい話を聞いてみようよ。",
-   "en": "",
+   "en": "I wonder who it is{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's ask around town for details.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:011d6",
    "jp": "（わたしが怒っても仕方ないわよね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　シルクさんも、{nl}　正論だって言ってたし）",
-   "en": "",
+   "en": "(Me getting mad won't help, I guess{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Silk-san did say{nl}they were in the right.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:01271",
    "jp": "まったく、近頃はこの町にも{nl}おかしなやつらが増えたもんだ。",
-   "en": "",
+   "en": "Sheesh, this town's got more{nl}weirdos than ever lately.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:012b5",
    "jp": "ああ、さっきの変なガキか。{nl}神殿に行こうだなんて、{nl}どうかしてるぜ。",
-   "en": "",
+   "en": "Yeah, like that weird kid earlier.{nl}Wantin' to go to the temple?{nl}Totally nuts.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:01367",
    "jp": "なんの話だろう？",
-   "en": "",
+   "en": "What are they talking about?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:013a2",
    "jp": "神殿に行く者がいるとか{nl}言っていたようですが…。",
-   "en": "",
+   "en": "It sounded as though someone{nl}means to go to the temple...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:013e9",
    "jp": "気になりますね。{nl}情報を集めてみましょう。",
-   "en": "",
+   "en": "It is concerning.{nl}Let us gather some information.",
    "max": 255,
    "op": "msg"
   }

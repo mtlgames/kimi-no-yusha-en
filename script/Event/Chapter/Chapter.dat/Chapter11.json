@@ -5,133 +5,133 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00040",
    "jp": "黒雲を払うため、フローディアへ{nl}向かったが、村人からの協力は{nl}得られなかったワンダたち。",
-   "en": "",
+   "en": "To clear away the black cloud, Wanda{nl}and friends went to Flordia, but{nl}the villagers would not help them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:000b7",
    "jp": "だが、諦めずに黒雲を払う手がかりを{nl}求め、風の遺跡へと足を運んだが、{nl}入り口は開かず、中に入れなかった。",
-   "en": "",
+   "en": "Undeterred, they sought a clue to{nl}lifting the cloud at the Wind Ruins,{nl}but the entrance would not open.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:0013e",
    "jp": "そんな一行の前に、フィジェが協力者と{nl}して現れ、入り口を開けるため、{nl}妖精の森へ向かう。",
-   "en": "",
+   "en": "Then Fije appeared to help them, and{nl}to open the entrance, the party set{nl}out for the Fairy Forest.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:0019f",
    "jp": "泉を守るガーディアンを撃破した一行は{nl}儀式のため、妖精の森で{nl}ひと晩過ごすことになった。",
-   "en": "",
+   "en": "Having beaten the spring's guardian,{nl}the party had to spend the night in{nl}the Fairy Forest for the ritual.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00255",
    "jp": "……………ん…ぁ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ぁれ…{esc:09}{esc:20}？{esc:09}{esc:02}　ワンダさんがいない……？",
-   "en": "",
+   "en": "...Mm...ah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Huh...{esc:09}{esc:20}?{esc:09}{esc:02} Wanda-san's gone...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:002b5",
    "jp": "（ま、どうせすぐ戻ってくるでしょ）",
-   "en": "",
+   "en": "(Eh, he'll be back soon anyway.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00321",
    "jp": "ん……。",
-   "en": "",
+   "en": "Mmm...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00334",
    "jp": "（なんか眠れない、{nl}　それに…{esc:09}{esc:20}…{esc:09}{esc:02}ワンダさん、{nl}　ちょっと遅すぎるわね）",
-   "en": "",
+   "en": "(I just can't sleep.{nl}Besides.{esc:09}{esc:20}..{esc:09}{esc:02} Wanda-san is{nl}taking way too long.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:003be",
    "jp": "もー！　どこに行ったのよ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あっ！？",
-   "en": "",
+   "en": "Ugh! Where did he go!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Oh!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00403",
    "jp": "（いっけない{esc:09}{esc:20}…{esc:09}{esc:02}みんな寝てるんだった。{nl}　起こさないよう、気をつけなきゃ）",
-   "en": "",
+   "en": "(Oops{esc:09}{esc:20}...{esc:09}{esc:02} everyone's asleep.{nl}Better be careful not to wake them.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00476",
    "jp": "（ええと、見張りのタンゴさんは{nl}　気づいてないみたいだし、{nl}　反対側{esc:09}{esc:20}…{esc:09}{esc:02}泉の奥のほうかしら？）",
-   "en": "",
+   "en": "(Let's see. Tango-san, on watch,{nl}didn't notice, so the other side{esc:09}{esc:20}...{esc:09}{esc:02}{nl}beyond the spring, maybe?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00530",
    "jp": "相変わらずお人好しだし、{nl}なに考えてるかわからないし、本っ当に{nl}世話がやける勇者さまだわ…。",
-   "en": "",
+   "en": "Soft-hearted as always, and I never{nl}know what he's thinking. Honestly,{nl}what a high-maintenance Hero...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:005a0",
    "jp": "まったく、どこに行って{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Honestly, where could he have{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:005d6",
    "jp": "あれ、泉の上に誰かいる{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なにあれ…精霊{esc:09}{esc:20}…{esc:09}{esc:02}かしら……？",
-   "en": "",
+   "en": "Huh, is someone above the spring{esc:09}{esc:20}?{esc:09}{esc:02}{nl}What is that? A spirit{esc:09}{esc:20}...{esc:09}{esc:02} maybe...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00659",
    "jp": "（あ…）",
-   "en": "",
+   "en": "(Ah...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:0069c",
    "jp": "あははは…！",
-   "en": "",
+   "en": "Ahahaha...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:006b3",
    "jp": "（ワンダさん{esc:09}{esc:20}！{esc:09}{esc:02}　きれい……）",
-   "en": "",
+   "en": "(Wanda-san{esc:09}{esc:20}!{esc:09}{esc:02} How beautiful...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:006e2",
    "jp": "（でも{esc:09}{esc:20}…{esc:09}{esc:02}どうしてだろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　ワンダさんの存在が、{nl}　とても遠く感じる）",
-   "en": "",
+   "en": "(But{esc:09}{esc:20}...{esc:09}{esc:02} why is that{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Wanda-san feels so very{nl}far away.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00741",
    "jp": "（勇者だから{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　ううん、違う…{esc:09}{esc:20}…{esc:09}{esc:02}もっと{esc:09}{esc:20}…{esc:09}{esc:02}別の理由）",
-   "en": "",
+   "en": "(Because he's the Hero{esc:09}{esc:20}?{esc:09}{esc:02}{nl}No, it's not that.{esc:09}{esc:20}..{esc:09}{esc:02} It's{nl}something{esc:09}{esc:20}...{esc:09}{esc:02} else entirely.)",
    "max": 255,
    "op": "msg"
   },
@@ -145,147 +145,147 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:007bc",
    "jp": "（もしかして{esc:09}{esc:20}…{esc:09}{esc:02}{nl}　ワンダさんは、どこか遠い星から{nl}　来たのかもしれない……）",
-   "en": "",
+   "en": "(Maybe{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Wanda-san came here from some{nl}faraway star...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00819",
    "jp": "（もう…{esc:09}{esc:20}…{esc:09}{esc:02}戻ろう）",
-   "en": "",
+   "en": "(I should.{esc:09}{esc:20}..{esc:09}{esc:02} go back.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:0086f",
    "jp": "ティ{esc:09}{esc:20}…{esc:09}{esc:02}ち{esc:09}{esc:09}……{esc:09}{esc:02}。",
-   "en": "",
+   "en": "Ti{esc:09}{esc:20}...{esc:09}{esc:02}ch{esc:09}{esc:09}...{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00898",
    "jp": "マー…。",
-   "en": "",
+   "en": "Maa...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:008ab",
    "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}ん…。",
-   "en": "",
+   "en": "Mm{esc:09}{esc:20}...{esc:09}{esc:02}nn...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:008c8",
    "jp": "マーマー…。",
-   "en": "",
+   "en": "Maa maa...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:008df",
    "jp": "ティオちゃんってば！",
-   "en": "",
+   "en": "Tio-chan, come on!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:0093a",
    "jp": "ん{esc:09}{esc:20}…{esc:09}{esc:02}まぶし…。",
-   "en": "",
+   "en": "Mm{esc:09}{esc:20}...{esc:09}{esc:02} So bright...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:0097e",
    "jp": "やっと起きてくれたね。{nl}おはよう、ティオちゃん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}みんな、もう待ちくたびれてるよ。",
-   "en": "",
+   "en": "You're finally awake.{nl}Good morning, Tio-chan{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Everyone's tired of waiting.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:009ee",
    "jp": "ええっ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そうだ、フィジェさんの儀式は！？",
-   "en": "",
+   "en": "Whaaat{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Wait, what about Fije-san's ritual!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00a5b",
    "jp": "すでに終わっている{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まったく、いつまで寝ているつもりだ。{nl}キミは。",
-   "en": "",
+   "en": "It is already over{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Honestly. Just how long did you{nl}intend to sleep?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00abd",
    "jp": "えぇ～！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんで起こしてくれなかったのよ！{nl}初めて聞く魔法の儀式だったのに…。",
-   "en": "",
+   "en": "Whaaat!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Why didn't you wake me up?!{nl}I'd never heard of that ritual...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00b4c",
    "jp": "あのね{esc:09}{esc:20}。{esc:09}{esc:02}みんなが寝てるうちに{nl}全部終わっちゃったみたいなんだ。{nl}だから、誰も見てないんだよ。",
-   "en": "",
+   "en": "See{esc:09}{esc:20}.{esc:09}{esc:02} It was all over and done{nl}while everybody was asleep.{nl}So nobody saw it at all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00bc6",
    "jp": "タンゴは起きてたみたいだけど…。",
-   "en": "",
+   "en": "I think Tango was awake, though...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00c1c",
    "jp": "ええ、俺は見張りですから{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ただ、説明出来るほどながめている{nl}ヒマはありませんでした。",
-   "en": "",
+   "en": "Yes, I was on watch, after all{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But I lacked the time to observe it{nl}closely enough to describe it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00cae",
    "jp": "ふーん。{nl}それじゃ、しょうがないわね。",
-   "en": "",
+   "en": "Hmm.{nl}Well, I guess that can't be helped.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00d0c",
    "jp": "あ、おはようございます。{nl}ティオさんも、出発の準備は{nl}済みましたか？",
-   "en": "",
+   "en": "Oh, good morning.{nl}Are you ready to set off too,{nl}Tio-san?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00d66",
    "jp": "それより、フィジェさん。{nl}儀式のほうは、{nl}本当に大丈夫なんでしょうね？",
-   "en": "",
+   "en": "More importantly, Fije-san.{nl}Are you sure the ritual{nl}really went all right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00db5",
    "jp": "失敗しましたじゃ、許さないわよ？",
-   "en": "",
+   "en": "Don't you dare tell me it failed!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00de0",
    "jp": "はい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}無事に済ませることができました。{nl}あとは、遺跡の扉を開くだけです。",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I was able to finish it safely.{nl}All that's left is the ruins' door.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00e48",
    "jp": "うんうん。それならいいわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあ、遺跡まで一気に戻るわよ！",
-   "en": "",
+   "en": "Good, good. Then all's well{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Now, back to the ruins, full speed!",
    "max": 255,
    "op": "msg"
   }

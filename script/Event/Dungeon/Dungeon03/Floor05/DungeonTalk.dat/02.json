@@ -5,42 +5,42 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/02:00047",
    "jp": "ふむ…{esc:09}{esc:20}…{esc:09}{esc:02}やはりこいつが{nl}目的の魔物だったようだな。",
-   "en": "",
+   "en": "Hm...{esc:09}{esc:20}...{esc:09}{esc:02}As expected, this was{nl}the monster we were after.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/02:000ab",
    "jp": "やったね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これでギルドのおじさんも大喜びだよ。",
-   "en": "",
+   "en": "We did it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The Guild guy will be thrilled now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/02:0011b",
    "jp": "フッ…{esc:09}{esc:20}。{esc:09}{esc:02}依頼とやらも{nl}これで終わりと言うわけか。",
-   "en": "",
+   "en": "Heh{esc:09}{esc:20}...{esc:09}{esc:02} So this so-called job{nl}is over now, is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/02:00188",
    "jp": "ほんと{esc:09}{esc:20}？{esc:09}{esc:02}　ほんとに終わったの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}これで、やっと街に帰れるのね？",
-   "en": "",
+   "en": "Really{esc:09}{esc:20}?{esc:09}{esc:02} It's really over{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We can finally go back to town?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/02:0020b",
    "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物退治のキロクも完了している。{nl}もう、ここに用はないだろう。",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Our kill is already on record.{nl}We have no further business here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/02:00272",
    "jp": "ほら、みんな急いで！{nl}さっさと街に戻るわよー。",
-   "en": "",
+   "en": "Come on, everyone, hurry!{nl}We're heading back to town, pronto!",
    "max": 255,
    "op": "msg"
   }

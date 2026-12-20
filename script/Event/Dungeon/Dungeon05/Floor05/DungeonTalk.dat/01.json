@@ -5,91 +5,91 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00059",
    "jp": "あっ！？　あの人たちよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やっと追いついたわ！！",
-   "en": "",
+   "en": "Ah!? It's them{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We finally caught up!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:000d9",
    "jp": "さっすが高額賞金首…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}結構、やるじゃない！",
-   "en": "",
+   "en": "Just what you'd expect from a big{nl}bounty{esc:09}{esc:20}.{esc:09}{esc:02} You're pretty tough!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00124",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}ウザイやつ。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Annoying.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:0015a",
    "jp": "女子供相手に調子乗ってんじゃねーぞ。{nl}おいおい、話を聞けよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}っていうか、耳ついてんのかコイツ。",
-   "en": "",
+   "en": "Don't get cocky pickin' on dames 'n'{nl}kids! Oi, listen when I'm talkin'{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Does this guy even HAVE ears?!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:001f7",
    "jp": "邪魔だ…。",
-   "en": "",
+   "en": "Out of my way...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:0024a",
    "jp": "あぶない、さがって！",
-   "en": "",
+   "en": "Look out, get back!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00267",
    "jp": "自分が盾になる",
-   "en": "",
+   "en": "Shield them yourself",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00277",
    "jp": "一緒に避ける",
-   "en": "",
+   "en": "Dodge together",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00291",
    "jp": "はぁぁ！！",
-   "en": "",
+   "en": "Haaah!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:003c6",
    "jp": "ふぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あぶなかった。",
-   "en": "",
+   "en": "Phew{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That was close.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:003fd",
    "jp": "た、助かったわ{esc:09}{esc:20}。{esc:09}{esc:02}だけど{nl}あなた、自分の命は大事にした方が{nl}いいわよ。",
-   "en": "",
+   "en": "Th-thanks, you saved me{esc:09}{esc:20}.{esc:09}{esc:02} But{nl}you oughta take better care of your{nl}own life, you know.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:0045f",
    "jp": "それと{esc:09}{esc:20}…{esc:09}{esc:02}{nl}獲物の横取りは許さないわよ？",
-   "en": "",
+   "en": "And{esc:09}{esc:20}...{esc:09}{esc:02}{nl}no poaching our prey, got it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:004f3",
    "jp": "ふぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あぶなかった。",
-   "en": "",
+   "en": "Phew{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That was close.",
    "max": 255,
    "op": "msg"
   },
@@ -103,322 +103,322 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00595",
    "jp": "今のは、助かっちゃったわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:02}ありがとね{esc:01}、小さな戦士さん。",
-   "en": "",
+   "en": "You really saved me back there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:02}Thanks{esc:01}, little warrior.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00617",
    "jp": "でも、{nl}獲物の横取りは許さないわよ？",
-   "en": "",
+   "en": "But{nl}no poaching our prey, got it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00677",
    "jp": "そういうこった{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あれはオレたちの獲物で、横取り禁止{esc:09}{esc:20}！{esc:09}{esc:02}{nl}口出し無用、手出しも厳禁だぜ！",
-   "en": "",
+   "en": "That's right{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That's our prey. No poachin'{esc:09}{esc:20}!{esc:09}{esc:02}{nl}No buttin' in, and hands off, pal!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:006f3",
    "jp": "うん。{nl}横取りしなければいいんでしょ。",
-   "en": "",
+   "en": "Okay.{nl}So we just can't steal it, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:0074f",
    "jp": "勇者様{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そんな勝手な言い分、{nl}気にする必要はありません。",
-   "en": "",
+   "en": "Hero{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You needn't heed such selfish{nl}demands.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:007c0",
    "jp": "なるほど。{nl}キサマが勇{esc:09}{esc:20}…{esc:09}{esc:02}者。",
-   "en": "",
+   "en": "I see.{nl}So YOU are the He{esc:09}{esc:20}...{esc:09}{esc:02}ro.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:007ee",
    "jp": "だが、いかに勇者と言えど、{nl}ワシの計画の邪魔はさせぬ！！",
-   "en": "",
+   "en": "But Hero or not, I shall not let{nl}you meddle in my plans!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00853",
    "jp": "そんな話は関係ないんだ。",
-   "en": "",
+   "en": "None of that matters.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00883",
    "jp": "キミを止めるのが、ボクの役目だ。{nl}悪いことは、もう止めさせてもらうよ！",
-   "en": "",
+   "en": "Stopping you is my job.{nl}I'm putting an end to your evil!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:008d3",
    "jp": "ならば、ワシはキサマを倒して{nl}生き続けるまでよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これからも同じようにな！！",
-   "en": "",
+   "en": "Then I shall simply crush you and{nl}live on{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just as I always have!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:0095c",
    "jp": "盛り上がってるところ悪いんだけど{nl}先客の存在を、{nl}無視しないで欲しいわね？",
-   "en": "",
+   "en": "Sorry to spoil your big moment,{nl}but don't go ignoring the ones{nl}who got here first, hm?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:009d5",
    "jp": "ククク{esc:09}{esc:20}…{esc:09}{esc:02}ワシの敵は勇者のみ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}キサマらの相手は、我が側近どもが{nl}務めてくれようぞ{esc:09}{esc:20}！{esc:09}{esc:02}　ゆけい！",
-   "en": "",
+   "en": "Kukuku{esc:09}{esc:20}...{esc:09}{esc:02}My only foe is the Hero{esc:09}{esc:20}!{esc:09}{esc:02}{nl}My retainers shall deal with{nl}the likes of you{esc:09}{esc:20}!{esc:09}{esc:02} Go forth!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00aa3",
    "jp": "くっ……！？",
-   "en": "",
+   "en": "Ngh......!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00ae3",
    "jp": "……姉さま！！",
-   "en": "",
+   "en": "......Sister!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00b32",
    "jp": "勇者様{esc:09}{esc:20}。{esc:09}{esc:02}これはチャンスです。{nl}冷たいようですが、ザコの相手は{nl}引き受けてもらいましょう！",
-   "en": "",
+   "en": "Hero{esc:09}{esc:20}.{esc:09}{esc:02} This is our chance.{nl}It may seem cold, but let them{nl}handle the small fry!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00ba8",
    "jp": "でも！！",
-   "en": "",
+   "en": "But!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00be9",
    "jp": "確か、賞金稼ぎって言ってたわね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そう簡単には負けないわよ！",
-   "en": "",
+   "en": "They said they're bounty hunters{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They won't go down that easily!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00c64",
    "jp": "それに、あの憎き魔族を{nl}早く倒してしまえばいい{nl}だけなのですわ～。",
-   "en": "",
+   "en": "Besides, we need only defeat{nl}that hateful demon quickly,{nl}my dears!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00cdd",
    "jp": "この相手は間違いなく強敵です{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おそらくは、魔王と同じ時代に生まれた{nl}上級魔族！！",
-   "en": "",
+   "en": "This foe is surely a mighty one{esc:09}{esc:20}!{esc:09}{esc:02}{nl}A high demon, likely born in the{nl}same age as the Demon King!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00d4d",
    "jp": "わかったよ{esc:09}{esc:20}…{esc:09}{esc:02}みんな、行こう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}（ごめん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　もう少しだけ、がんばって！）",
-   "en": "",
+   "en": "Okay{esc:09}{esc:20}...{esc:09}{esc:02}everyone, let's go{esc:09}{esc:20}!{esc:09}{esc:02}{nl}(I'm sorry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just hang on a little longer!)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00dc5",
    "jp": "悪い力、悪い想い…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここで終わりにするんだ！",
-   "en": "",
+   "en": "Evil power, evil hearts{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It all ends here!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00e69",
    "jp": "やったわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたしたちの勝利よ！",
-   "en": "",
+   "en": "We did it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Victory is ours!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00ebb",
    "jp": "ぐぅ{esc:09}{esc:20}…{esc:09}{esc:02}おのれ、おのれ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一つなりとも{esc:09}{esc:20}…{esc:09}{esc:02}{nl}宝珠さえ手に入れておれば…！！",
-   "en": "",
+   "en": "Grr{esc:09}{esc:20}...{esc:09}{esc:02}curse you, curse you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If only I'd gotten{esc:09}{esc:20}...{esc:09}{esc:02}{nl}even a single Orb...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00f4f",
    "jp": "宝珠だと{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…まさか！？",
-   "en": "",
+   "en": "An Orb, you say{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...It can't be!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:00faf",
    "jp": "その宝珠って、コレのことかしら{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふぅん…。{nl}あなた、こんな物探してたんだ？",
-   "en": "",
+   "en": "By \"Orb,\" would you mean this{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Hmm...{nl}So this is what you were after?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01035",
    "jp": "ぬぅ{esc:09}{esc:20}…{esc:09}{esc:02}キサマが隠し持っていたのか！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}見つからぬわけだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よこせ！　そいつをワシによこせい！",
-   "en": "",
+   "en": "Nngh{esc:09}{esc:20}...{esc:09}{esc:02}YOU had it hidden away!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}No wonder I couldn't find it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Give it here! Hand it over to me!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:010fd",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まだ動けるなんて怖い怖い。{nl}どうする？　渡しちゃおっか？",
-   "en": "",
+   "en": "Oh my{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Still moving? Scary, scary!{nl}What do you say? Should we give it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:0115b",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}イ{esc:09}{esc:20}・{esc:09}{esc:02}ヤ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}パルジィ・ピット！！",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}N{esc:09}{esc:20}.{esc:09}{esc:02}O{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Paralysis Pit!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:011ed",
    "jp": "！！！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}動か{esc:09}{esc:20}…{esc:09}{esc:02}ぬ、体が…{esc:09}{esc:20}…{esc:09}{esc:02}ぬぅぅ！",
-   "en": "",
+   "en": "!!!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Can't{esc:09}{esc:20}...{esc:09}{esc:02}move...my body{esc:09}{esc:20}...{esc:09}{esc:02}nnngh!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01266",
    "jp": "ビンゴォ！",
-   "en": "",
+   "en": "Bingooo!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:012a4",
    "jp": "トラップだと！？　いつの間に…。",
-   "en": "",
+   "en": "A trap!? When did she...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:012f8",
    "jp": "{esc:09}{esc:09}………………{esc:09}{esc:02}ッ！",
-   "en": "",
+   "en": "{esc:09}{esc:09}............{esc:09}{esc:02}Ngh!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:0133e",
    "jp": "そうか{esc:09}{esc:20}…{esc:09}{esc:02}キミの言う宝珠って{nl}この星の記憶のことだったんだね？",
-   "en": "",
+   "en": "I see{esc:09}{esc:20}...{esc:09}{esc:02}the Orbs you're after{nl}are these Star Memories, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:0138c",
    "jp": "そうか、キサマらも探していたわけか。{nl}しかし{esc:09}{esc:20}…{esc:09}{esc:02}星の記憶とはな…{esc:09}{esc:20}…{esc:09}{esc:02}ククッ。{nl}なんと、こっけいな話ではないか。",
-   "en": "",
+   "en": "I see, so you sought them as well.{nl}But{esc:09}{esc:20}...{esc:09}{esc:02}Star Memories{esc:09}{esc:20}...{esc:09}{esc:02}heh heh.{nl}What a comical tale that is!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01440",
    "jp": "どういう意味だ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それから、おまえの計画とやらを{nl}話してもらおうか。",
-   "en": "",
+   "en": "What do you mean!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}And while you're at it, tell us{nl}about this \"plan\" of yours.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01497",
    "jp": "キサマらが星の記憶と呼ぶ宝珠…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あれは、まさしく記憶{esc:09}{esc:20}…{esc:09}{esc:02}そして力の塊。{nl}ククッ{esc:09}{esc:20}…{esc:09}{esc:02}その顔、やはり知らぬのか。",
-   "en": "",
+   "en": "The Orbs you call Star Memories{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Memories, yes{esc:09}{esc:20}...{esc:09}{esc:02}and lumps of power.{nl}Heh{esc:09}{esc:20}...{esc:09}{esc:02}that face. You didn't know.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01553",
    "jp": "それくらい知ってるわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}星の記憶は、昔の勇者さまの力が{nl}結晶化したものよ！{esc:09}{esc:20}！{esc:09}{esc:02}　……多分。",
-   "en": "",
+   "en": "I know that much{esc:09}{esc:20}!{esc:09}{esc:02}{nl}A Star Memory is the crystallized{nl}power of a past Hero!{esc:09}{esc:20}!{esc:09}{esc:02} ...I think.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:015c4",
    "jp": "その通り{esc:09}{esc:20}…{esc:09}{esc:02}かつて戦いに敗れ、{nl}死んでいった勇者のなれの果てだ。",
-   "en": "",
+   "en": "Indeed{esc:09}{esc:20}...{esc:09}{esc:02}the remnants of Heroes{nl}who once lost in battle and died.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01640",
    "jp": "（バカな！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　絶対の存在たる{nl}　勇者様が敗れるものか！）",
-   "en": "",
+   "en": "(Absurd!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}The Hero is an absolute being!{nl}As if a Hero could ever lose!)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:016c1",
    "jp": "そんな話はどうでもいいよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それより、キミはそれを集めて{nl}なにをするつもりだったの？",
-   "en": "",
+   "en": "I don't care about that{esc:09}{esc:20}.{esc:09}{esc:02}{nl}More importantly, what were you{nl}going to do by collecting them?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01726",
    "jp": "ククククク{esc:09}{esc:20}…{esc:09}{esc:02}簡単な話だ。{nl}より多くの宝珠を集め、{nl}その力を我が物に！",
-   "en": "",
+   "en": "Kukukukuku{esc:09}{esc:20}...{esc:09}{esc:02}It is simple.{nl}Gather ever more Orbs, and make{nl}their power my own!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:0177b",
    "jp": "そんなことのために…。",
-   "en": "",
+   "en": "All that, just for this...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:017c8",
    "jp": "なるほど。星の記憶は、{nl}無差別に力を与える物だということか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あの坑道にいた魔物のように…。",
-   "en": "",
+   "en": "I see. So Star Memories give power{nl}to anyone, without discrimination{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Like the monster in that mine...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01855",
    "jp": "なるほどな。オンブに抱っこ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうやって他人のフンドシを{nl}締めようってワケか{esc:09}{esc:20}…{esc:09}{esc:02}ダセェ！！",
-   "en": "",
+   "en": "Oh, I get it. A total freeloader{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So ya wanna wrestle in some other{nl}guy's undies, huh{esc:09}{esc:20}...{esc:09}{esc:02} LAME!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:018d3",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}クズ{esc:09}{esc:20}。{nl}{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}小っちゃいわ。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Scum{esc:09}{esc:20}.{nl}{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}So petty.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01946",
    "jp": "やっぱり、あの魔物の暴走は、{nl}こいつの仕業だったのね。ううん{esc:09}{esc:20}…{esc:09}{esc:02}{nl}きっと{esc:05}コーンパル{esc:01}を襲ったのも！！",
-   "en": "",
+   "en": "I knew it. That monster rampage{nl}was this guy's doing. No{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I bet he attacked {esc:05}Cornpal{esc:01} too!!",
    "max": 255,
    "op": "msg"
   },
@@ -432,182 +432,182 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01a13",
    "jp": "そんなことのために、{nl}街を襲ったのか！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}と、この人も怒ってますわ～！！",
-   "en": "",
+   "en": "Just for that, you would{nl}attack a town!?{esc:09}{esc:20}!{esc:09}{esc:02}{nl}...My husband is furious, too!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01a9c",
    "jp": "さて、長話は…{esc:09}{esc:20}…{esc:09}{esc:02}ここまでだ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…勇者よ、死ねぇい！！！",
-   "en": "",
+   "en": "Now, enough{esc:09}{esc:20}...{esc:09}{esc:02}talk!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}...Hero, DIE!!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01b41",
    "jp": "あらら{esc:09}{esc:20}…{esc:09}{esc:02}トラップ脱出？{nl}やっぱり、時間稼ぎだったのね。",
-   "en": "",
+   "en": "Oh my{esc:09}{esc:20}...{esc:09}{esc:02}out of the trap?{nl}So it WAS just stalling for time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01bbf",
    "jp": "あきらめる気がないなら…。{nl}いっけぇーーーーーっ！！！！",
-   "en": "",
+   "en": "If you won't give up...{nl}Here goooooes!!!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01c3c",
    "jp": "グァァァアアアア！",
-   "en": "",
+   "en": "GWAAAAAAAARGH!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01d69",
    "jp": "……………ふぅ。",
-   "en": "",
+   "en": "...............Phew.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01da7",
    "jp": "やった{esc:09}{esc:20}！{esc:09}{esc:02}{nl}すごいわ、ワンダさん！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなたは、やっぱり勇{esc:0F}{esc:10}",
-   "en": "",
+   "en": "We did it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Amazing, Wanda-san!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You really are the He{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01e3a",
    "jp": "こら、あなたたち！！",
-   "en": "",
+   "en": "Hey, you lot!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01e66",
    "jp": "よくも、アタシたちの獲物を、{nl}横取りしてくれたわね！",
-   "en": "",
+   "en": "How dare you steal our prey{nl}right out from under us!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01eb1",
    "jp": "………横暴ね。",
-   "en": "",
+   "en": ".........So high-handed.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01ed7",
    "jp": "オレたちが大人しくしてりゃ{nl}調子に乗りやがって！{nl}何様のつもりか知らねぇが、",
-   "en": "",
+   "en": "We play nice, and you get cocky!{nl}I dunno who ya think ya are, but",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01f39",
    "jp": "人様のモンに手を出しておいて{nl}ワビの一つもなしなんて、{nl}どういうつもりじゃい！！",
-   "en": "",
+   "en": "ya swipe other folks' stuff and{nl}don't even say sorry? What's the{nl}big idea, huh?!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01f9f",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}だって。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}he says.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:01ff5",
    "jp": "うっるさいわね～…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}少しは状況を考えなさいよ！{nl}仕方ないことくらい、わかるでしょ！",
-   "en": "",
+   "en": "Ugh, shut uuup{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Think about the situation a little!{nl}You know it couldn't be helped!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:02067",
    "jp": "おおっ！{esc:09}{esc:20}？{esc:09}{esc:02}　正論でかなわないから、{nl}今度は逆ギレか？{nl}顔と一緒で、見苦しい女はヤダね～。",
-   "en": "",
+   "en": "Ooh!{esc:09}{esc:20}?{esc:09}{esc:02} Can't win the argument,{nl}so now ya throw a tantrum? Ugly{nl}face, ugly attitude. Yeesh!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:020dd",
    "jp": "きぃ～～～っ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あんた、なんでチビのくせに{nl}そんなにナマイキなのよ！",
-   "en": "",
+   "en": "Grrrrrr!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Why are you so cheeky when{nl}you're such a little shrimp?!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:02160",
    "jp": "ティオちゃん、相手は人形だよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}恥ずかしいよぅ…。",
-   "en": "",
+   "en": "Tio-chan, it's a doll, you know{esc:09}{esc:20}?{esc:09}{esc:02}{nl}This is so embarrassing...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:021ca",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}バカみたい。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}How stupid.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:0223c",
    "jp": "さて、あの連中は放っておくとして、{nl}キミたちと交渉をしたいのだが。",
-   "en": "",
+   "en": "Now, leaving those two aside,{nl}I'd like to negotiate with you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:02295",
    "jp": "交渉って魔物の賞金のことかしら{esc:09}{esc:20}。{esc:09}{esc:02}{nl}アタシたちにゆずってくれるとか…ね？",
-   "en": "",
+   "en": "About the monster bounty, I take it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Like, you'll let us have it... hm?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:022ed",
    "jp": "そうだ。条件次第では、{nl}全額ゆずっても構わない。",
-   "en": "",
+   "en": "Yes. Depending on the terms, you{nl}may have the full amount.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:02334",
    "jp": "その条件は{esc:09}{esc:20}…{esc:09}{esc:02}{nl}キミたちの持っている、星の記憶だ。",
-   "en": "",
+   "en": "The terms are{esc:09}{esc:20}...{esc:09}{esc:02}{nl}the Star Memory you're holding.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:02383",
    "jp": "星の記{esc:0F}{esc:0E}{esc:10}ああ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっきの宝石みたいなやつのことね？",
-   "en": "",
+   "en": "Star Mem{esc:0F}{esc:0E}{esc:10}Oh{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You mean that jewel-ish thing?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:023d8",
    "jp": "俺たちに渡してくれないだろうか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それと引きかえなら、{nl}賞金の権利をゆずろう。",
-   "en": "",
+   "en": "Would you hand it over to us{esc:09}{esc:20}?{esc:09}{esc:02}{nl}In exchange, we'll give you{nl}the rights to the bounty.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:02444",
    "jp": "う～ん…{esc:09}{esc:20}。{esc:09}{esc:02}気になることは多いけど{nl}宝石としては、値打ちがなさそうだし{nl}…{esc:09}{esc:20}…{esc:09}{esc:02}いいわ。",
-   "en": "",
+   "en": "Hmmm{esc:09}{esc:20}.{esc:09}{esc:02} I'm curious about a lot,{nl}but it doesn't look worth much as{nl}a jewel{esc:09}{esc:20}...{esc:09}{esc:02}so okay.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:024bc",
    "jp": "というわけで、交渉成立ね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっそくギルドに向かいましょう。{nl}しっかり同行してもらうわよ？",
-   "en": "",
+   "en": "So, we've got a deal{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's head to the Guild right away.{nl}You're coming with us, got it?",
    "max": 255,
    "op": "msg"
   }

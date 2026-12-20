@@ -5,56 +5,56 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:0004f",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}いないわね。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}She's not here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00070",
    "jp": "ああ…。",
-   "en": "",
+   "en": "No...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:000b4",
    "jp": "…もう一度よく捜してみよう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}見落としてるところもあると思うし。",
-   "en": "",
+   "en": "...Let's look again, carefully{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I bet we missed some spots.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00113",
    "jp": "そうね{esc:09}{esc:20}…{esc:09}{esc:02}って、あら？{nl}グレイさんは…？",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}...{esc:09}{esc:02} Hm? Wait,{nl}where's Gray-san...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00184",
    "jp": "…ふん{esc:09}{esc:20}。{esc:09}{esc:02}付き合いきれん。",
-   "en": "",
+   "en": "...Hmph{esc:09}{esc:20}.{esc:09}{esc:02} I have had enough of this.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:001d2",
    "jp": "グス{esc:09}{esc:20}…{esc:09}{esc:02}グス…。",
-   "en": "",
+   "en": "Sniff{esc:09}{esc:20}...{esc:09}{esc:02} sniff...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00200",
    "jp": "子供…{esc:09}{esc:20}？{esc:09}{esc:02}　ということは{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "A child...{esc:09}{esc:20}?{esc:09}{esc:02} Which means{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00231",
    "jp": "ふえ…？",
-   "en": "",
+   "en": "Wha...?",
    "max": 255,
    "op": "msg"
   },
@@ -68,21 +68,21 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00270",
    "jp": "お、おい！　近寄るな！{nl}裾を握るな。放せ！",
-   "en": "",
+   "en": "H-hey! Stay back!{nl}Do not hold my coat. Let go!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:002a6",
    "jp": "うぅ…。",
-   "en": "",
+   "en": "Uuu...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:002c8",
    "jp": "…ちっ{esc:09}{esc:20}。{esc:09}{esc:02}勝手にしろ。",
-   "en": "",
+   "en": "...Tch{esc:09}{esc:20}.{esc:09}{esc:02} Suit yourself.",
    "max": 255,
    "op": "msg"
   },
@@ -96,42 +96,42 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:0032c",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ついて来い。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Follow me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:0034d",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:003a0",
    "jp": "あーもう！！{nl}一体、どこにいるのよぉーーー！！",
-   "en": "",
+   "en": "Ugh, seriously!!{nl}Where on earth could she beeee!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:003f8",
    "jp": "グレイは…大丈夫だとして{esc:09}{esc:20}…{esc:09}{esc:02}{nl}女の子のほうが心配だよ…。",
-   "en": "",
+   "en": "Gray... can take care of himself{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but I'm worried about the girl...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:0046e",
    "jp": "ええ…。",
-   "en": "",
+   "en": "Yes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:0048e",
    "jp": "今度はあっちのほうを捜してみよう。",
-   "en": "",
+   "en": "Let's try looking over there next.",
    "max": 255,
    "op": "msg"
   },
@@ -152,56 +152,56 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:005af",
    "jp": "…ふん。",
-   "en": "",
+   "en": "...Hmph.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:006d6",
    "jp": "いない…？",
-   "en": "",
+   "en": "Gone...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00711",
    "jp": "こわいよぉ…！！　うわぁぁん！！",
-   "en": "",
+   "en": "I'm scared...!! Waaaaah!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:0075f",
    "jp": "…ちっ。",
-   "en": "",
+   "en": "...Tch.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00772",
    "jp": "うぅ…グスグス…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こわいよぉ…！！",
-   "en": "",
+   "en": "Uuu... sniff, sniff{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'm so scared...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:007a8",
    "jp": "うるさい…。",
-   "en": "",
+   "en": "Be quiet...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:007bf",
    "jp": "うぅ…グスグス…。",
-   "en": "",
+   "en": "Uuu... sniff, sniff...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:007e9",
    "jp": "泣いても、何も変わらない…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}黙って、前を向いて歩き続けろ。",
-   "en": "",
+   "en": "Crying changes nothing{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Hush, look ahead, and keep walking.",
    "max": 255,
    "op": "msg"
   },
@@ -215,35 +215,35 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00853",
    "jp": "{esc:09}{esc:09}…………{esc:09}{esc:20}…{esc:09}{esc:02}う…うん…。",
-   "en": "",
+   "en": "{esc:09}{esc:09}............{esc:09}{esc:20}...{esc:09}{esc:02}O... okay...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:008be",
    "jp": "もう大体の場所は捜したわよね？",
-   "en": "",
+   "en": "We've covered most places, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:008e7",
    "jp": "ああ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どこにもいなかったな。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}She was nowhere to be found.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00926",
    "jp": "まさか…魔物に…？",
-   "en": "",
+   "en": "Don't tell me... a monster...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00974",
    "jp": "…まだあきらめるのは早いよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もう少し捜そう。",
-   "en": "",
+   "en": "...It's too early to give up{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's look a little more.",
    "max": 255,
    "op": "msg"
   },
@@ -257,105 +257,105 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00a51",
    "jp": "あ…！！",
-   "en": "",
+   "en": "Ah...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00a7b",
    "jp": "うう…。",
-   "en": "",
+   "en": "Uuu...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00aae",
    "jp": "{esc:09}{esc:09}……………{esc:09}{esc:20}…{esc:09}{esc:02}立て。",
-   "en": "",
+   "en": "{esc:09}{esc:09}...............{esc:09}{esc:20}...{esc:09}{esc:02}Stand up.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00ad7",
    "jp": "ふえ…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00b3b",
    "jp": "…行くぞ。",
-   "en": "",
+   "en": "...Come on.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00b5d",
    "jp": "…うん！",
-   "en": "",
+   "en": "...Okay!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00bae",
    "jp": "ねぇ、一回街に戻らない{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もしかしたら、自力で{nl}戻ったのかもしれないわ。",
-   "en": "",
+   "en": "Hey, should we head back to town{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Maybe she made it back{nl}on her own.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00c18",
    "jp": "…そうだね。{nl}じゃあ、一回、街に戻ろうか。",
-   "en": "",
+   "en": "...Yeah.{nl}Let's go back to town for now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00c59",
    "jp": "あ、ワンダさん、あれっ！！",
-   "en": "",
+   "en": "Ah, Wanda-san, look!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00caf",
    "jp": "あ！？　グレイ{esc:0F}{esc:0E}{esc:10}{nl}と、女の子！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}無事だったんだ！！",
-   "en": "",
+   "en": "Oh!? Gray{esc:0F}{esc:0E}{esc:10}{nl}and the girl!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}She's okay!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00d35",
    "jp": "…向こうにいた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}カン違いするなよ。{nl}あくまでついでだ。",
-   "en": "",
+   "en": "...She was over there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do not get the wrong idea.{nl}It was merely on my way.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00db4",
    "jp": "見つけてくれたんだね！",
-   "en": "",
+   "en": "You found her for us!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00e00",
    "jp": "よくグレイさんが{nl}見捨てないで連れてきたわね。",
-   "en": "",
+   "en": "Wow, Gray-san actually brought her{nl}back instead of abandoning her.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00e84",
    "jp": "ねぇ、あなた、大丈夫？{nl}どこもケガしてない？",
-   "en": "",
+   "en": "Hey, are you okay?{nl}You're not hurt anywhere?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00eba",
    "jp": "う、うん…。",
-   "en": "",
+   "en": "Y-yeah...",
    "max": 255,
    "op": "msg"
   },
@@ -369,70 +369,70 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00f34",
    "jp": "ティオちゃん{esc:09}{esc:20}？{esc:09}{esc:02}　どうかした？",
-   "en": "",
+   "en": "Tio-chan{esc:09}{esc:20}?{esc:09}{esc:02} What's wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00f70",
    "jp": "ううん{esc:09}{esc:20}。{esc:09}{esc:02}なんでもないわ。{nl}ただ…。",
-   "en": "",
+   "en": "Nah{esc:09}{esc:20}.{esc:09}{esc:02} It's nothing.{nl}It's just...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00fa4",
    "jp": "ただ…？",
-   "en": "",
+   "en": "Just...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00fc4",
    "jp": "この子がグレイさんの服を掴んでるのを{nl}見ると、親のあとをくっついてくる{nl}小鳥みたいに見えてね、ふふっ。",
-   "en": "",
+   "en": "She's clinging to Gray-san's coat{nl}like a little chick tagging along{nl}after its parent. Hehe.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:01040",
    "jp": "あ、そうだね。確かにそれっぽいね。",
-   "en": "",
+   "en": "Oh, you're right. She really does.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:010a6",
    "jp": "（こいつら…）",
-   "en": "",
+   "en": "(These people...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:010fb",
    "jp": "でも、見つかってよかった…！",
-   "en": "",
+   "en": "But I'm glad we found her...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:0112f",
    "jp": "そうですね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっそく母親のところに{nl}連れて行きましょう。",
-   "en": "",
+   "en": "Indeed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let us take her to her{nl}mother right away.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:011a8",
    "jp": "そうね。{nl}早く会わせてあげましょう。",
-   "en": "",
+   "en": "Right.{nl}Let's get them back together, quick.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:0123c",
    "jp": "魔物か…。ウサ晴らしに{nl}ちょうどいい。{nl}叩き斬ってやる！",
-   "en": "",
+   "en": "Monsters... Good. Just what I need{nl}to vent my anger.{nl}I will cut you down!",
    "max": 255,
    "op": "msg"
   }

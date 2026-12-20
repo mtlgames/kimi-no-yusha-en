@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/01:00042",
    "jp": "なんだか最近、どこかに潜ってばかりな{nl}気がするわ{esc:09}{esc:20}。{esc:09}{esc:02}ソルシィエなんだから、{nl}もっと華やかに活躍したいのに。",
-   "en": "",
+   "en": "Lately it feels like we're always{nl}diving into holes{esc:09}{esc:20}.{esc:09}{esc:02} As a Sorciere,{nl}I deserve more glamorous work!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/01:000db",
    "jp": "どうしたティオ？{nl}遅れているぞ。",
-   "en": "",
+   "en": "What's wrong, Tio?{nl}You're falling behind.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/01:00115",
    "jp": "はいはーい！",
-   "en": "",
+   "en": "Yeah, yeah, coming!",
    "max": 255,
    "op": "msg"
   }

@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:0003e",
    "jp": "この遺跡の魔物、予想以上に手強いな。",
-   "en": "",
+   "en": "The monsters in these ruins are{nl}tougher than I expected.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:0008d",
    "jp": "みんな、油断しないで行こう！{nl}ティオちゃんはとくにね。",
-   "en": "",
+   "en": "Everyone, stay sharp!{nl}Especially you, Tio-chan.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:000f8",
    "jp": "うるさいわね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}一言余計なのよ。",
-   "en": "",
+   "en": "Oh, shut up{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Nobody asked for that last part.",
    "max": 255,
    "op": "msg"
   },
@@ -33,70 +33,70 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:00166",
    "jp": "そんなことより、ワンダさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…あの人{esc:09}{esc:20}、{esc:09}{esc:02}ちょっと怪しくない？",
-   "en": "",
+   "en": "More importantly, Wanda-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...That guy{esc:09}{esc:20},{esc:09}{esc:02} isn't he kinda shady?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:001cc",
    "jp": "あの人って誰のこと？",
-   "en": "",
+   "en": "That guy? Who do you mean?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:001eb",
    "jp": "グレイさんよ、グレイさん。{nl}わたしの女のカンが、そう言ってるわ！",
-   "en": "",
+   "en": "Gray-san! Who else?{nl}My woman's intuition says so!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:00267",
    "jp": "…おい。",
-   "en": "",
+   "en": "...Hey.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:00290",
    "jp": "きゃあ！？",
-   "en": "",
+   "en": "Eek!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:002b9",
    "jp": "いきなり、なによ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}脅かさないでよねー！",
-   "en": "",
+   "en": "What's with you all of a sudden!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Don't scare me like that!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:00305",
    "jp": "口よりも足を動かせ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…遅れているぞ。",
-   "en": "",
+   "en": "Move your feet, not your mouth{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...You are falling behind.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:00376",
    "jp": "な、なんなのよー！",
-   "en": "",
+   "en": "Wh-what is with him?!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:003b3",
    "jp": "まぁまぁ、ティオちゃん。{nl}ほら、早く先に進もう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ね？",
-   "en": "",
+   "en": "Now, now, Tio-chan.{nl}Come on, let's keep going{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:0040a",
    "jp": "わかってるわよ！",
-   "en": "",
+   "en": "I know that!",
    "max": 255,
    "op": "msg"
   }
