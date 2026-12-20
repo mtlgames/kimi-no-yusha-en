@@ -5,577 +5,577 @@
   {
    "id": "System/BaseName/DungeonName:000.name",
    "jp": "試しの遺跡",
-   "en": "",
+   "en": "Trial Ruins",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:000.desc",
    "jp": "大昔からある遺跡。{nl}近隣の町ではここが{nl}試験会場とされたり、{nl}子供たちの遊び場にも{nl}なっていたりする。",
-   "en": "",
+   "en": "Ruins dating from{nl}ancient times.{nl}Nearby towns use{nl}them as an exam{nl}site, and children{nl}play here too.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:001.name",
    "jp": "街外れの洞窟",
-   "en": "",
+   "en": "Outskirts Cave",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:001.desc",
    "jp": "街外れの洞窟。{nl}外れにあるということ{nl}もあって、この近辺の{nl}住人たちは普段{nl}近寄らず、魔物の{nl}棲みかになっている。",
-   "en": "",
+   "en": "The Outskirts Cave.{nl}Being on the edge of{nl}town, it's usually{nl}shunned by locals,{nl}and monsters have{nl}made it their den.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:002.name",
    "jp": "紅鏡の砂漠",
-   "en": "",
+   "en": "Red Mirror Desert",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:002.desc",
    "jp": "世の中でこの砂漠が一{nl}番太陽に近いのではな{nl}いかといわれているく{nl}らい暑い。{nl}暑い上に魔物も棲んで{nl}おり、この砂漠を越え{nl}るのならば覚悟が必要{nl}である。",
-   "en": "",
+   "en": "So hot that some say{nl}it's the place in{nl}the world closest to{nl}the sun. On top of{nl}the heat, monsters{nl}live here, so cross{nl}it only if you're{nl}ready for it.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:003.name",
    "jp": "荒廃の遺跡",
-   "en": "",
+   "en": "Ruins of Desolation",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:003.desc",
    "jp": "何千年も昔からある{nl}遺跡。{nl}今はもう荒廃しており{nl}誰も近寄らず、魔物た{nl}ちの棲みかになってい{nl}る。",
-   "en": "",
+   "en": "Ruins thousands of{nl}years old. Long{nl}since fallen to{nl}decay, they're{nl}shunned by all and{nl}have become a{nl}monster den.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:004.name",
    "jp": "星の坑道",
-   "en": "",
+   "en": "Star Mine",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:004.desc",
    "jp": "星の坑道。{nl}勇者の祠へと通じる坑{nl}道だが、ドワーフたち{nl}が鉱石を採取するため{nl}に使用している。{nl}そのため、魔物が出現{nl}するのはごく稀である{nl}が、用心するにこした{nl}ことはない。",
-   "en": "",
+   "en": "The Star Mine. It{nl}leads to the Hero's{nl}Shrine, but the{nl}dwarves use it to{nl}dig ore, so monsters{nl}appear only very{nl}rarely. Still, it{nl}never hurts to be on{nl}your guard.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:005.name",
    "jp": "慟哭の塔",
-   "en": "",
+   "en": "Tower of Lament",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:005.desc",
    "jp": "慟哭の塔。{nl}その昔、ここに魔物討{nl}伐にきた者たちが次々{nl}と魔物に倒された。{nl}沢山の者が、声をあげ{nl}て激しく悲しんだため{nl}慟哭の塔と名づけられ{nl}た。{nl}今も強力な魔物が内部{nl}を徘徊している。",
-   "en": "",
+   "en": "The Tower of Lament.{nl}Long ago, those who{nl}came here to slay{nl}monsters fell one by{nl}one. So many wept{nl}aloud in grief that{nl}it was named the{nl}Tower of Lament.{nl}Strong monsters{nl}still roam within.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:006.name",
    "jp": "暗紫の森",
-   "en": "",
+   "en": "Dark Violet Forest",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:006.desc",
    "jp": "暗紫の森。{nl}ティアンディリーから{nl}西にある森。{nl}森の割には深くはなく{nl}資源も豊富なため、近{nl}隣住人からは大切にさ{nl}れているが、魔物被害{nl}が絶えないため、訪れ{nl}る人は年々減少してい{nl}る。",
-   "en": "",
+   "en": "The Dark Violet{nl}Forest, west of{nl}Tiandilly. Not deep{nl}for a forest and{nl}rich in resources,{nl}it's dear to locals,{nl}but monster attacks{nl}never end, so fewer{nl}visit each year.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:007.name",
    "jp": "漆黒の森",
-   "en": "",
+   "en": "Pitch-Black Forest",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:007.desc",
    "jp": "漆黒の森。{nl}一年中、うっそうと茂{nl}っており、内部は暗い{nl}場所も多い。{nl}そのためか、いつしか{nl}人々は漆黒の森と呼ぶ{nl}ようになった。",
-   "en": "",
+   "en": "The Pitch-Black{nl}Forest. Thickly{nl}overgrown all year{nl}round, it's dark in{nl}many places inside.{nl}Perhaps that's why{nl}people came to call{nl}it by that name.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:008.name",
    "jp": "星海の海岸",
-   "en": "",
+   "en": "Star Sea Coast",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:008.desc",
    "jp": "星海の海岸。{nl}星海に面している砂浜{nl}で、晴れた日は住人た{nl}ちの散歩コースになっ{nl}ている。{nl}また、夜になると満天{nl}の星空が見える。",
-   "en": "",
+   "en": "The Star Sea Coast.{nl}A beach facing the{nl}Star Sea, it's a{nl}favorite stroll for{nl}locals on sunny{nl}days. At night, the{nl}sky is full of{nl}countless stars.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:009.name",
    "jp": "潮騒の洞窟",
-   "en": "",
+   "en": "Tidal Cave",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:009.desc",
    "jp": "洞窟内部にいても、潮{nl}騒が聞こえてくるため{nl}潮騒の洞窟と名づけら{nl}れた。{nl}海岸の奥にあるが、あ{nl}まり人は近づかない。{nl}魔物も出るため、警戒{nl}はしよう。",
-   "en": "",
+   "en": "You can hear the{nl}surf even inside, so{nl}it was named the{nl}Tidal Cave. It lies{nl}past the beach, but{nl}few go near.{nl}Monsters appear too,{nl}so stay alert.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:010.name",
    "jp": "人魚族の神殿",
-   "en": "",
+   "en": "Merfolk Temple",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:010.desc",
    "jp": "人魚族の神殿。{nl}人魚族たちによる、星{nl}の勇者を奉るための神{nl}殿。{nl}神聖な場所のため、不{nl}用意な行動は慎もう。",
-   "en": "",
+   "en": "The Merfolk Temple.{nl}A temple where the{nl}merfolk revere the{nl}Star Hero. It's a{nl}sacred place, so{nl}mind your manners.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:011.name",
    "jp": "風の遺跡",
-   "en": "",
+   "en": "Wind Ruins",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:011.desc",
    "jp": "この場所は{nl}風使いたちに、とても{nl}重要視されており、{nl}風使いたちでも滅多に{nl}踏み入ることが{nl}出来ない神聖な場所。",
-   "en": "",
+   "en": "A sacred place held{nl}in high regard by{nl}the windcallers.{nl}Even they can seldom{nl}set foot inside.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:012.name",
    "jp": "妖精の森",
-   "en": "",
+   "en": "Fairy Forest",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:012.desc",
    "jp": "妖精たちの住む不思議{nl}な森。{nl}風の遺跡のカギは{nl}この奥の泉にあり、{nl}ガーディアンに守られ{nl}ている。",
-   "en": "",
+   "en": "A mysterious forest{nl}where fairies live.{nl}The key to the Wind{nl}Ruins lies in the{nl}spring deep inside,{nl}protected by a{nl}guardian.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:013.name",
    "jp": "ボスティック火山",
-   "en": "",
+   "en": "Bostic Volcano",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:013.desc",
    "jp": "ボスティック火山。{nl}この大陸で唯一の火山{nl}である。{nl}火山のため、歩くとき{nl}は細心の注意を{nl}払おう。",
-   "en": "",
+   "en": "Bostic Volcano. The{nl}only volcano on this{nl}continent. It's a{nl}volcano, so watch{nl}every step you take.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:014.name",
    "jp": "街道",
-   "en": "",
+   "en": "Highway",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:014.desc",
    "jp": "アルシスからヴィンジ{nl}ー村、紅鏡の砂漠、{nl}コーンパルや星の坑道{nl}を繋ぐ街道。{nl}人とドワーフたちが協{nl}力し、最近出来た。",
-   "en": "",
+   "en": "A highway linking{nl}Arsis to Vinjee{nl}Village, the Red{nl}Mirror Desert,{nl}Cornpal and the Star{nl}Mine. Humans and{nl}dwarves teamed up to{nl}build it recently.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:015.name",
    "jp": "魔境",
-   "en": "",
+   "en": "Magic Wilds",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:015.desc",
    "jp": "魔境。{nl}エルフの、しかもごく{nl}少数の者しか、道がわ{nl}からない、とてもとて{nl}も深い森。{nl}魔物の原種も徘徊して{nl}おり、踏み入るのなら{nl}ば、それ相応の準備が{nl}必要だ。",
-   "en": "",
+   "en": "The Magic Wilds. A{nl}very, very deep{nl}forest whose paths{nl}only elves know, and{nl}only a few of them.{nl}Primeval monsters{nl}roam here, so{nl}prepare well before{nl}you set foot inside.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:016.name",
    "jp": "ウォルフの裂け穴",
-   "en": "",
+   "en": "Wolf's Rift",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:016.desc",
    "jp": "一般人が立ち入らない{nl}ように入り口には先代{nl}勇者が施した封印がさ{nl}れている。{nl}死の大地へと行くこと{nl}の出来る唯一の道。",
-   "en": "",
+   "en": "Its entrance bears a{nl}seal laid by the{nl}previous Hero to{nl}keep ordinary people{nl}out. The only way to{nl}reach the Dead Land.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:017.name",
    "jp": "死の大地",
-   "en": "",
+   "en": "Dead Land",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:017.desc",
    "jp": "死の大地。{nl}ウォルフの裂け穴と魔{nl}界の門の途中にある。{nl}魔界の門が近いため、{nl}この場所の魔物は、{nl}他と比べて遥かに強大{nl}だ。{nl}そのため、大地も荒れ{nl}果て、人の住めるよう{nl}な場所ではない。",
-   "en": "",
+   "en": "The Dead Land,{nl}between Wolf's Rift{nl}and the Demon Gate.{nl}Being so close to{nl}the Demon Gate, its{nl}monsters are far{nl}stronger than{nl}elsewhere. The land{nl}is ravaged, no place{nl}for people to live.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:018.name",
    "jp": "魔界の門",
-   "en": "",
+   "en": "Demon Gate",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:018.desc",
    "jp": "かつてはこの門から魔{nl}王が現れ、世界を奪お{nl}うとしていたが、先代{nl}勇者の力により、封印{nl}された門。",
-   "en": "",
+   "en": "The gate through{nl}which the Demon King{nl}once came to seize{nl}the world, until the{nl}previous Hero's{nl}power sealed it.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:019.name",
    "jp": "神の塔",
-   "en": "",
+   "en": "Tower of God",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:019.desc",
    "jp": "神が住まうとされてい{nl}る、神聖な塔。{nl}この神聖な場所を、{nl}人々はあがめている。",
-   "en": "",
+   "en": "A holy tower where{nl}God is said to{nl}dwell. People hold{nl}this sacred place in{nl}deep reverence.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:020.name",
    "jp": "煌きの森",
-   "en": "",
+   "en": "Glittering Forest",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:020.desc",
    "jp": "煌きの森。{nl}神の塔へと続く森。{nl}とても静かで、清浄な{nl}空気が流れているが、{nl}最近は魔物も出没する{nl}ようになった。",
-   "en": "",
+   "en": "The Glittering{nl}Forest. It leads to{nl}the Tower of God.{nl}Very quiet, with{nl}pure air flowing{nl}through it, but{nl}lately monsters have{nl}begun to appear.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:021.name",
    "jp": "街外れの遺跡",
-   "en": "",
+   "en": "Outskirts Ruins",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:021.desc",
    "jp": "遙か昔、星の勇者が降{nl}り立った地という噂が{nl}ある遺跡。{nl}勇者ファンが訪れたり{nl}もする、有名な場所。",
-   "en": "",
+   "en": "Ruins rumored to be{nl}where the Star Hero{nl}came down long ago.{nl}A famous spot,{nl}visited even by fans{nl}of the Hero.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:022.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:022.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:023.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:023.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:024.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:024.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:025.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:025.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:026.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:026.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:027.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:027.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:028.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:028.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:029.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:029.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:030.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:030.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:031.name",
    "jp": "幻の塔",
-   "en": "",
+   "en": "Phantom Tower",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:031.desc",
    "jp": "紅鏡の砂漠にごくまれに出現する塔。",
-   "en": "",
+   "en": "A tower that only{nl}very rarely appears{nl}in the{nl}Red Mirror Desert.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:032.name",
    "jp": "恵みの森",
-   "en": "",
+   "en": "Bountiful Forest",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:032.desc",
    "jp": "この森ではどの季節に{nl}なっても常になにかの{nl}実がなり、住人たちか{nl}らは重宝されている。",
-   "en": "",
+   "en": "No matter the{nl}season, something in{nl}this forest is{nl}always bearing{nl}fruit, so the locals{nl}find it a real{nl}treasure.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:033.name",
    "jp": "凍てついた洞窟",
-   "en": "",
+   "en": "Frozen Cave",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:033.desc",
    "jp": "魔界の門の近くにある{nl}氷で出来た洞窟。{nl}ウォルフの裂け穴の奥{nl}にあるため、中には強{nl}大な魔物で支配されて{nl}おり、うかつに踏み込{nl}むのは危険。",
-   "en": "",
+   "en": "A cave of ice near{nl}the Demon Gate.{nl}Lying deep past{nl}Wolf's Rift, it is{nl}ruled by mighty{nl}monsters, so{nl}blundering in is{nl}very dangerous.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:034.name",
    "jp": "安らぎの草原",
-   "en": "",
+   "en": "Restful Meadow",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:034.desc",
    "jp": "安らぎの草原。{nl}とても広く、どこを見{nl}渡しても草しか見えな{nl}い草原。{nl}また、近隣住人たちも{nl}たまにではあるが、こ{nl}こでピクニックなどを{nl}している。{nl}ただし、稀に魔物が出{nl}ることがある。",
-   "en": "",
+   "en": "The Restful Meadow.{nl}A vast meadow with{nl}nothing but grass as{nl}far as the eye can{nl}see. Locals come{nl}here now and then{nl}for picnics and{nl}such. Monsters do{nl}turn up on rare{nl}occasions, though.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:035.name",
    "jp": "静穏の平原",
-   "en": "",
+   "en": "Serene Plains",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:035.desc",
    "jp": "静穏の平原。{nl}普段はとても穏やかな{nl}平原で、魔物などいな{nl}いかのように思われる{nl}が、強力な魔物が出没{nl}するため、油断ならな{nl}い。",
-   "en": "",
+   "en": "The Serene Plains.{nl}Usually so calm{nl}you'd think no{nl}monsters lived here,{nl}but powerful ones do{nl}appear, so don't let{nl}your guard down.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:036.name",
    "jp": "時の遺跡",
-   "en": "",
+   "en": "Ruins of Time",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:036.desc",
    "jp": "時の遺跡。{nl}中は複雑な作りになっ{nl}ており、また、様々な{nl}仕掛けや謎があるため{nl}うかつに入り込むと出{nl}られなくなる。{nl}立ち入るのならば準備{nl}してからにしよう。",
-   "en": "",
+   "en": "The Ruins of Time.{nl}Inside, it's a{nl}complex maze full of{nl}traps and puzzles;{nl}stray in carelessly{nl}and you may never{nl}get out. Prepare{nl}before you enter.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:037.name",
    "jp": "謎の迷宮",
-   "en": "",
+   "en": "Mystery Labyrinth",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:037.desc",
    "jp": "謎の迷宮。{nl}つい最近見つかった迷{nl}宮で、中がどうなって{nl}いるのか未だ解明され{nl}ておらず、中で迷子に{nl}なると非常に厄介だ。",
-   "en": "",
+   "en": "The Mystery{nl}Labyrinth. Found{nl}only recently, its{nl}insides are still{nl}uncharted, and{nl}getting lost in{nl}there would be a{nl}real headache.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:038.name",
    "jp": "凍てついた洞窟",
-   "en": "",
+   "en": "Frozen Cave",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:038.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:039.name",
    "jp": "凍てついた洞窟",
-   "en": "",
+   "en": "Frozen Cave",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:039.desc",
    "jp": "魔界の門の近くにある{nl}氷で出来た洞窟。{nl}ウォルフの裂け穴の奥{nl}にあるため、中は強大{nl}な魔物で支配されてお{nl}り、うかつに踏み込む{nl}のは危険。",
-   "en": "",
+   "en": "A cave of ice near{nl}the Demon Gate.{nl}Lying deep past{nl}Wolf's Rift, it is{nl}ruled by mighty{nl}monsters, so{nl}blundering in is{nl}very dangerous.",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:040.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:040.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:041.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:041.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:042.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:042.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:043.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:043.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:044.name",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:044.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:045.name",
    "jp": "エントランス",
-   "en": "",
+   "en": "Entrance",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:045.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:046.name",
    "jp": "混沌への回廊",
-   "en": "",
+   "en": "Corridor to Chaos",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:046.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:047.name",
    "jp": "混沌への回廊",
-   "en": "",
+   "en": "Corridor to Chaos",
    "max": 65535
   },
   {
    "id": "System/BaseName/DungeonName:047.desc",
    "jp": "仮",
-   "en": "",
+   "en": "TBD",
    "max": 65535
   }
  ]

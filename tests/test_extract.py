@@ -14,8 +14,9 @@ ROM = ROOT / "rom" / "Kimi no Yusha (Japan).nds"
 
 @pytest.fixture(scope="module")
 def tree(tmp_path_factory):
-    # Build tree if the repo's work tree exists (fast); otherwise unpack the dump once.
-    fast = ROOT / "work" / "build_fs"
+    # The pristine unpack (work/extract_fs, from extract_text.py extract) if it exists (fast); otherwise unpack the
+    # dump once. Never work/build_fs: build.py writes the English into it.
+    fast = ROOT / "work" / "extract_fs"
     if (fast / "arm9.bin").is_file():
         return fast
     if not ROM.is_file():
@@ -86,6 +87,8 @@ def test_apply_english_into_temp_tree(tree, tmp_path):
     t = tmp_path / "tree"
     (t / src_rel).parent.mkdir(parents=True)
     shutil.copyfile(tree / src_rel, t / src_rel)
+    for e in doc["entries"]:
+        e["en"] = ""  # only the one edit below (the script itself is translated by now)
     entry = next(e for e in doc["entries"] if e["jp"])
     entry["en"] = "Status"
     sdir = tmp_path / "script"

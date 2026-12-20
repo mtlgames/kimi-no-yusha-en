@@ -5,103 +5,103 @@
   {
    "id": "HelpList/HelpList:00.title",
    "jp": "ステータス",
-   "en": "",
+   "en": "Status",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:01.title",
    "jp": "状態異常",
-   "en": "",
+   "en": "Status Ailments",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:02.title",
    "jp": "リジェネーター",
-   "en": "",
+   "en": "Regenerators",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:03.title",
    "jp": "星書",
-   "en": "",
+   "en": "Star Tomes",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:04.title",
    "jp": "星術属性",
-   "en": "",
+   "en": "Star Art Elements",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:05.title",
    "jp": "ギルド",
-   "en": "",
+   "en": "Guild",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:06.title",
    "jp": "依頼一覧",
-   "en": "",
+   "en": "Quest List",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:07.title",
    "jp": "パーティー",
-   "en": "",
+   "en": "Party",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:08.title",
    "jp": "コンボシステム",
-   "en": "",
+   "en": "Combo System",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:09.title",
    "jp": "行動順番",
-   "en": "",
+   "en": "Turn Order",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:10.title",
    "jp": "上級星技",
-   "en": "",
+   "en": "Advanced Star Skills",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:11.title",
    "jp": "ストーリーピース",
-   "en": "",
+   "en": "Story Pieces",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:12.title",
    "jp": "転送魔方陣",
-   "en": "",
+   "en": "Warp Circles",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:13.title",
    "jp": "星の記憶",
-   "en": "",
+   "en": "Star Memory",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:13.body",
    "jp": "メニューのセッティングより{nl}「星の記憶」の装備が可能になりました",
-   "en": "",
+   "en": "You can now equip a \"Star Memory\"{nl}from Settings in the menu.",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:14.title",
    "jp": "覚醒星技",
-   "en": "",
+   "en": "Awakened Star Skills",
    "max": 65535
   },
   {
    "id": "HelpList/HelpList:14.body",
    "jp": "ヴァーユの結晶の力により、{nl}コンボシステム・「覚醒星技」が{nl}使用可能になりました",
-   "en": "",
+   "en": "Thanks to the Vayu Crystal's power,{nl}you can now use the combo system's{nl}\"Awakened Star Skills.\"",
    "max": 65535
   }
  ]

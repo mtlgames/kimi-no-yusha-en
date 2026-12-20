@@ -28,7 +28,7 @@ crystalline power sources.
 - **Fije Pronston** (フィジェ): girl, wind and snow user from Flordia; shy, polite (僕, です).
 - **Lunate Forester** (リュネート): elf girl, Elder Nigle's granddaughter; clumsy, stammering (はぅ), writes romance
   novels about a hero and his male servant.
-- **Haim** (ハイム): female vampire, leader of the Blackbird Squad (ブラックバード隊); bossy tsundere. With **Sebastian**
+- **Heim** (ハイム): female vampire, leader of the Blackbird Squad (ブラックバード隊); bossy tsundere. With **Sebastian**
   (セバスチャン, "Sebas", servile ～でげす) and the **Beige Bats** (ベージュコウモリ, squeaky ～キー). Joins in ch22.
 - **Ma** (マー): Tio's baby ancient dragon; says only "Maa".
 - **Face** (フェイス): male mercenary, later knight commander at Raingray; laid-back, blunt (～ぜ).
@@ -49,14 +49,14 @@ crystalline power sources.
   maddens monsters. Ch9-10: Bashaan; the mermaid Silk, Tidal Cave, Merfolk Temple (Foivos); Gray returns. Ch11-12:
   Flordia, Wind Ruins, Fairy Forest; Tio sees Wanda dance above the spring like a spirit; Fije clears the cloud and
   joins; Falcon, the front line. Ch13-15: Raingray fortress; Bostic Volcano; Zeros falls; the Star Key (星鍵) cracks.
-  Ch16-17: Haim shoots down the airship; Elf Village, Lunate joins; Magic Wilds; Kana and Duke repair the key and
+  Ch16-17: Heim shoots down the airship; Elf Village, Lunate joins; Magic Wilds; Kana and Duke repair the key and
   explain the seal at the Demon Gate. Ch18-20: Dead Land; Gray destroys revived Heavenly Kings; Nemesis Lord revives
   the Demon King; Wanda and Gray kill him. Ch21-23: Crystal City, the Tower of God; Gray, the real hero, smashes
   Wanda's (fake) key; Tio: Wanda is "my true hero"; Gray dies stopping Procyon; God appears, Wanda takes up Gray's Star
   Sword and defies God. Ch24: seven years later, Tio (a Sorcière in Riverhill) finds Wanda again.
 - Epilogues: Tango heads the alchemist guild; Dranco and the Missus run the Sword Inn; Aroma on her island; Sera
   teaches at Raingray (Face is her student); Tom farce; Silk wins a tournament; Fije teaches in Flordia; Lunate
-  reads her hero tale to children; Haim and the Blackbird Squad wait tables in a cafe.
+  reads her hero tale to children; Heim and the Blackbird Squad wait tables in a cafe.
 
 ## Story-pass units (batches.py chapters; every script file is in exactly one)
 ## Ch00-04 openings

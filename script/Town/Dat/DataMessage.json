@@ -5,211 +5,211 @@
   {
    "id": "Town/Dat/DataMessage:00",
    "jp": "本当にその依頼でいいんだな？",
-   "en": "",
+   "en": "You sure you want this quest?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:01",
    "jp": "残念だったな。{nl}あんたらが受けていた依頼は{nl}期限切れ、任務失敗だ。",
-   "en": "",
+   "en": "Tough luck.{nl}The quest you took has expired.{nl}Mission failed.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:02",
    "jp": "今、受けている依頼はやめて{nl}新しい依頼を受けるんだな？",
-   "en": "",
+   "en": "So you'll drop the quest you've got{nl}and take a new one, huh?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:03",
    "jp": "今、受けている依頼を中止するぞ。{nl}本当にいいんだな？",
-   "en": "",
+   "en": "I'm cancelin' your current quest.{nl}You really sure?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:04",
    "jp": "ご利用なさいますか？",
-   "en": "",
+   "en": "Would you like to stay the night?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:05",
    "jp": "料金が足りないようですが…？",
-   "en": "",
+   "en": "It seems you're a little short...?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:06",
    "jp": "ごゆっくりお休みください。",
-   "en": "",
+   "en": "Please, have a restful night.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:07",
    "jp": "おはようございます。{nl}ゆうべは、よく眠れましたか？",
-   "en": "",
+   "en": "Good morning.{nl}Did you sleep well last night?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:08",
    "jp": "いらっしゃいませ。{nl}冒険者の店、ギルドＩＮＮにようこそ！",
-   "en": "",
+   "en": "Hello there!{nl}Welcome to the Guild Inn, the{nl}adventurers' tavern!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:09",
    "jp": "おう、また来てくれ！",
-   "en": "",
+   "en": "Ha, come on back anytime!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:10",
    "jp": "また、いらしてくださいね。",
-   "en": "",
+   "en": "Please come again.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:11",
    "jp": "宿のご利用ですか？{nl}病気やケガの治療も、サービスさせて{nl}いただいております。",
-   "en": "",
+   "en": "Will you be staying with us?{nl}We also offer treatment for{nl}illness and injury.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:12",
    "jp": "ギルドからの依頼を紹介してやるよ。{nl}仕事が欲しけりゃ、オレに任せな。",
-   "en": "",
+   "en": "I'll hook you up with Guild quests.{nl}Want work? Leave it to me.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:13",
    "jp": "新しい依頼がきているぜ。{nl}ぜひとも挑戦してみてくれ。",
-   "en": "",
+   "en": "New quests just came in.{nl}Go on, give 'em a shot!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:14",
    "jp": "あんたらが受けていた依頼、{nl}期限が過ぎちまってるぜ？",
-   "en": "",
+   "en": "That quest you took on?{nl}The deadline's come and gone, pal.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:15",
    "jp": "悪いな、今のところ{nl}新しい依頼は入ってねぇんだ。",
-   "en": "",
+   "en": "Sorry, nothin' new{nl}on the board right now.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:16",
    "jp": "そろそろ出発されますか？",
-   "en": "",
+   "en": "Will you be setting out soon?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:17",
    "jp": "いらっしゃいませ～！{nl}お探しの道具は何かな？",
-   "en": "",
+   "en": "Welcome, welcome!{nl}What item can I help you find?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:18",
    "jp": "いらっしゃいませ～！{nl}新商品、ぞくぞく入荷。{nl}見てみて、寄って、買っていってよ！",
-   "en": "",
+   "en": "Welcome, welcome!{nl}New stock's pouring in!{nl}Come look, browse, and buy!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:19",
    "jp": "またのご来店をお待ちしていまーす！",
-   "en": "",
+   "en": "Hope to see you again sooon!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:20",
    "jp": "回復道具にアクセサリー、{nl}商品のことなら、{nl}何でも説明してあげる。",
-   "en": "",
+   "en": "Recovery items, accessories...{nl}if it's on our shelves,{nl}I'll tell you all about it.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:21",
    "jp": "いらない物があれば、{nl}ジャンジャン買い取るわよ！",
-   "en": "",
+   "en": "Got stuff you don't need?{nl}I'll buy it all up, no problem!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:22",
    "jp": "はい、お帰りはあちらから～！",
-   "en": "",
+   "en": "Okay, the exit's right over there!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:23",
    "jp": "いらっしゃい。{nl}装備品のことなら、ウチが一番だ！{nl}好きなだけ見ていってくれ。",
-   "en": "",
+   "en": "Welcome.{nl}For gear, we're the best around!{nl}Look as long as you like.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:24",
    "jp": "おう、いらっしゃい。{nl}新しい装備が入ってるぜ。{nl}ゆっくり見ていってくれ！",
-   "en": "",
+   "en": "Hey, welcome!{nl}We've got new gear in.{nl}Take your time and look around!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:25",
    "jp": "まいどっ！{nl}また来てくれよな！",
-   "en": "",
+   "en": "Thanks a bunch!{nl}Come back again, ya hear!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:26",
    "jp": "武器と防具のことなら、まかせておけ。{nl}何でも教えてやる。",
-   "en": "",
+   "en": "Weapons and armor? Leave it to me.{nl}I'll tell you anything you need.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:27",
    "jp": "なんでも買い取らせてもらおう。{nl}遠慮なく、言ってくれ。",
-   "en": "",
+   "en": "I'll buy just about anything.{nl}Don't be shy, just say the word.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:28",
    "jp": "そうか、もう行くのか。",
-   "en": "",
+   "en": "I see. Heading out already?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:29",
    "jp": "いらっしゃい。{nl}魔法と奥義の専門店、{nl}星技書店へようこそ。",
-   "en": "",
+   "en": "Welcome.{nl}This is the Star Skill Bookshop,{nl}home of magic and secret arts.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:30",
    "jp": "あら、いらっしゃい。{nl}新しい星技書が入ってるわよ。{nl}ゆっくり見ていくといいわ。",
-   "en": "",
+   "en": "Oh, welcome.{nl}New Star Skill Books just came in.{nl}Do take your time, dear.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:31",
    "jp": "また、いらっしゃい？{nl}待ってるわ。",
-   "en": "",
+   "en": "You'll come again, won't you?{nl}I'll be waiting.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:32",
    "jp": "星技書の購入かしら？",
-   "en": "",
+   "en": "Buying a Star Skill Book, dear?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:33",
    "jp": "不要な物があれば、{nl}買い取らせてもらうわね。",
-   "en": "",
+   "en": "If you've anything you don't need,{nl}I'll gladly buy it from you.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:34",
    "jp": "あら、もう行っちゃうの？",
-   "en": "",
+   "en": "Oh my, leaving already?",
    "max": 255
   }
  ]

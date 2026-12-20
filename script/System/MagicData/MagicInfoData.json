@@ -5,493 +5,493 @@
   {
    "id": "System/MagicData/MagicInfoData:000",
    "jp": "【味方単体/ちえ】{nl}ひとりのＨＰを小回復する",
-   "en": "",
+   "en": "[One Ally/Intellect]{nl}Restores a little HP to one ally",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:001",
    "jp": "【味方単体/ちえ】{nl}ひとりのＨＰを中回復する",
-   "en": "",
+   "en": "[One Ally/Intellect]{nl}Restores a moderate amount of HP",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:002",
    "jp": "【味方単体】{nl}ひとりのＨＰを全回復する",
-   "en": "",
+   "en": "[One Ally]{nl}Fully restores one ally's HP",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:003",
    "jp": "【味方全体/ちえ】{nl}全員のＨＰを小回復する",
-   "en": "",
+   "en": "[All Allies/Intellect]{nl}Restores a little HP to everyone",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:004",
    "jp": "【味方全体】{nl}全員のＨＰを全回復する",
-   "en": "",
+   "en": "[All Allies]{nl}Fully restores everyone's HP",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:005",
    "jp": "【味方単体】{nl}戦闘不能者をＨＰ５０％で復活",
-   "en": "",
+   "en": "[One Ally]{nl}Revives a fallen ally at 50% HP",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:006",
    "jp": "【味方単体】{nl}戦闘不能者をＨＰ全回復で復活",
-   "en": "",
+   "en": "[One Ally]{nl}Revives a fallen ally at full HP",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:007",
    "jp": "【味方全体】{nl}戦闘不能者全員をＨＰ５０％で復活",
-   "en": "",
+   "en": "[All Allies]{nl}Revives all the fallen at 50% HP",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:008",
    "jp": "【味方単体】{nl}ひとりの毒状態を治す",
-   "en": "",
+   "en": "[One Ally]{nl}Cures one ally of poison",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:009",
    "jp": "【味方単体】{nl}ひとりの暗闇状態を治す",
-   "en": "",
+   "en": "[One Ally]{nl}Cures one ally of blindness",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:010",
    "jp": "【味方単体】{nl}ひとりを眠りから覚ます",
-   "en": "",
+   "en": "[One Ally]{nl}Wakes one ally from sleep",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:011",
    "jp": "【味方単体】{nl}ひとりの封印状態を解く",
-   "en": "",
+   "en": "[One Ally]{nl}Breaks the seal on one ally",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:012",
    "jp": "【味方単体】{nl}ひとりの麻痺状態を治す",
-   "en": "",
+   "en": "[One Ally]{nl}Cures one ally of paralysis",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:013",
    "jp": "【味方単体】{nl}ひとりの全ステータス異常を治す",
-   "en": "",
+   "en": "[One Ally]{nl}Cures one ally of all ailments",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:014",
    "jp": "【味方全体】{nl}全員の全ステータス異常を治す",
-   "en": "",
+   "en": "[All Allies]{nl}Cures all allies of all ailments",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:015",
    "jp": "【敵単体(小)/火属性/ちえ】{nl}炎の矢が敵を貫く",
-   "en": "",
+   "en": "[One Foe (Low)/Fire/Intellect]{nl}A flame arrow pierces the foe",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:016",
    "jp": "【敵単体(中)/火属性/ちえ】{nl}炎の球体を放つ",
-   "en": "",
+   "en": "[One Foe (Mid)/Fire/Intellect]{nl}Hurls a sphere of fire",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:017",
    "jp": "【敵単体(大)/火属性/ちえ】{nl}渦巻く炎がすべてを焼き尽くす",
-   "en": "",
+   "en": "[One Foe (High)/Fire/Intellect]{nl}Swirling flames incinerate all",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:018",
    "jp": "【敵全体(小)/火属性/ちえ】{nl}熱爆発が広範囲に広がる",
-   "en": "",
+   "en": "[All Foes (Low)/Fire/Intellect]{nl}A heat blast engulfs a wide area",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:019",
    "jp": "【敵全体(大)/火属性/ちえ】{nl}炎の環が敵を取り囲む",
-   "en": "",
+   "en": "[All Foes (High)/Fire/Intellect]{nl}A fire ring encircles the foes",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:020",
    "jp": "【敵単体(小)/氷属性/ちえ】{nl}氷の矢が敵を貫く",
-   "en": "",
+   "en": "[One Foe (Low)/Ice/Intellect]{nl}An ice arrow pierces the foe",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:021",
    "jp": "【敵単体(中)/氷属性/ちえ】{nl}氷の柱が敵を突き上げる",
-   "en": "",
+   "en": "[One Foe (Mid)/Ice/Intellect]{nl}An ice pillar strikes from below",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:022",
    "jp": "【敵単体(大)/氷属性/ちえ】{nl}空気中の水分が結晶化しダメージ",
-   "en": "",
+   "en": "[One Foe (High)/Ice/Intellect]{nl}Airborne ice crystals strike",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:023",
    "jp": "【敵全体(小)/氷属性/ちえ】{nl}氷の塊が敵に降り注ぐ",
-   "en": "",
+   "en": "[All Foes (Low)/Ice/Intellect]{nl}Chunks of ice rain down on foes",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:024",
    "jp": "【敵全体(大)/氷属性/ちえ】{nl}極度の温度変化による冷凍攻撃",
-   "en": "",
+   "en": "[All Foes (High)/Ice/Intellect]{nl}A sudden cold snap freezes foes",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:025",
    "jp": "【敵単体(小)/風属性/ちえ】{nl}風の矢が敵を貫く",
-   "en": "",
+   "en": "[One Foe (Low)/Wind/Intellect]{nl}A wind arrow pierces the foe",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:026",
    "jp": "【敵単体(中)/風属性/ちえ】{nl}竜巻を発生させて敵を巻き込む",
-   "en": "",
+   "en": "[One Foe (Mid)/Wind/Intellect]{nl}Engulfs the foe in a tornado",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:027",
    "jp": "【敵単体(大)/風属性/ちえ】{nl}刃よりも鋭い真空波が敵を襲う",
-   "en": "",
+   "en": "[One Foe (High)/Wind/Intellect]{nl}A razor-sharp vacuum wave hits",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:028",
    "jp": "【敵全体(小)/風属性/ちえ】{nl}大きな竜巻を発生させて攻撃",
-   "en": "",
+   "en": "[All Foes (Low)/Wind/Intellect]{nl}Raises a huge tornado to attack",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:029",
    "jp": "【敵全体(大)/風属性/ちえ】{nl}地を這う風の渦は全てを飲み込む",
-   "en": "",
+   "en": "[All Foes (High)/Wind/Intellect]{nl}A creeping vortex swallows all",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:030",
    "jp": "【敵単体(小)/雷属性/ちえ】{nl}雷の矢が敵を貫く",
-   "en": "",
+   "en": "[One Foe (Low)/Bolt/Intellect]{nl}A thunder arrow pierces the foe",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:031",
    "jp": "【敵単体(中)/雷属性/ちえ】{nl}雷球が敵を包み込む",
-   "en": "",
+   "en": "[One Foe (Mid)/Bolt/Intellect]{nl}A lightning orb engulfs the foe",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:032",
    "jp": "【敵単体(大)/雷属性/ちえ】{nl}雷電が敵を周囲から切り刻む",
-   "en": "",
+   "en": "[One Foe (High)/Bolt/Intellect]{nl}Bolts cut the foe from all sides",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:033",
    "jp": "【敵全体(小)/雷属性/ちえ】{nl}無数の雷電が敵に突き刺さる",
-   "en": "",
+   "en": "[All Foes (Low)/Bolt/Intellect]{nl}Countless bolts pierce the foes",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:034",
    "jp": "【敵全体(大)/雷属性/ちえ】{nl}激しい落雷が敵全体を襲う",
-   "en": "",
+   "en": "[All Foes (High)/Bolt/Intellect]{nl}Fierce lightning hits all foes",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:035",
    "jp": "【味方単体】{nl}ひとりのちからを上げる",
-   "en": "",
+   "en": "[One Ally]{nl}Raises one ally's Strength",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:036",
    "jp": "【味方単体】{nl}ひとりのまもりを上げる",
-   "en": "",
+   "en": "[One Ally]{nl}Raises one ally's Defense",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:037",
    "jp": "【味方単体】{nl}ひとりのちえを上げる",
-   "en": "",
+   "en": "[One Ally]{nl}Raises one ally's Intellect",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:038",
    "jp": "【味方単体】{nl}ひとりのこころを上げる",
-   "en": "",
+   "en": "[One Ally]{nl}Raises one ally's Spirit",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:039",
    "jp": "【味方単体】{nl}ひとりのすばやさを上げる",
-   "en": "",
+   "en": "[One Ally]{nl}Raises one ally's Speed",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:040",
    "jp": "【味方全体】{nl}全員のちからを上げる",
-   "en": "",
+   "en": "[All Allies]{nl}Raises all allies' Strength",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:041",
    "jp": "【味方全体】{nl}全員のまもりを上げる",
-   "en": "",
+   "en": "[All Allies]{nl}Raises all allies' Defense",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:042",
    "jp": "【味方全体】{nl}全員のちえを上げる",
-   "en": "",
+   "en": "[All Allies]{nl}Raises all allies' Intellect",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:043",
    "jp": "【味方全体】{nl}全員のこころを上げる",
-   "en": "",
+   "en": "[All Allies]{nl}Raises all allies' Spirit",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:044",
    "jp": "【味方全体】{nl}全員のすばやさを上げる",
-   "en": "",
+   "en": "[All Allies]{nl}Raises all allies' Speed",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:045",
    "jp": "【敵単体】{nl}敵１体のちからを下げる",
-   "en": "",
+   "en": "[One Foe]{nl}Lowers one foe's Strength",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:046",
    "jp": "【敵単体】{nl}敵１体のまもりを下げる",
-   "en": "",
+   "en": "[One Foe]{nl}Lowers one foe's Defense",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:047",
    "jp": "【敵単体】{nl}敵１体のちえを下げる",
-   "en": "",
+   "en": "[One Foe]{nl}Lowers one foe's Intellect",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:048",
    "jp": "【敵単体】{nl}敵１体のこころを下げる",
-   "en": "",
+   "en": "[One Foe]{nl}Lowers one foe's Spirit",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:049",
    "jp": "【敵単体】{nl}敵１体のすばやさを下げる",
-   "en": "",
+   "en": "[One Foe]{nl}Lowers one foe's Speed",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:050",
    "jp": "【敵単体】{nl}敵１体を毒状態にする",
-   "en": "",
+   "en": "[One Foe]{nl}Poisons one foe",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:051",
    "jp": "【敵単体】{nl}敵１体を暗闇状態にする",
-   "en": "",
+   "en": "[One Foe]{nl}Blinds one foe",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:052",
    "jp": "【敵単体】{nl}敵１体を眠り状態にする",
-   "en": "",
+   "en": "[One Foe]{nl}Puts one foe to sleep",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:053",
    "jp": "【敵単体】{nl}敵１体を封印状態にする",
-   "en": "",
+   "en": "[One Foe]{nl}Seals one foe",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:054",
    "jp": "【敵単体】{nl}敵１体を麻痺状態にする",
-   "en": "",
+   "en": "[One Foe]{nl}Paralyzes one foe",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:055",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:056",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:057",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:058",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:059",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:060",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:061",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:062",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:063",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:064",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:065",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:066",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:067",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:068",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:069",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:070",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:071",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:072",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:073",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:074",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:075",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:076",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:077",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:078",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:079",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:080",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   },
   {
    "id": "System/MagicData/MagicInfoData:081",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "max": 66
   }
  ]

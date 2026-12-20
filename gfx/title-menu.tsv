@@ -1,0 +1,11 @@
+# name	English	class and key=value options (rect = Japanese to clear, in PNG pixels; ink/edge = palette indices)
+# TitleObjM.NCGR: tiled twin, outline index 1. TitleObjM.NCBR: linear twin, same art but outline index 2.
+# c4 is the star cursor (no text). Rect 40,8,67,16 verified with rectcover on all 8 originals.
+TitleObjM.NCGR.c0	New Game	menu-button rect=40,8,67,16
+TitleObjM.NCGR.c1	Continue	menu-button rect=40,8,67,16
+TitleObjM.NCGR.c2	Gallery	menu-button rect=40,8,67,16
+TitleObjM.NCGR.c3	Epilogue	menu-button rect=40,8,67,16
+TitleObjM.NCBR.c0	New Game	menu-button rect=40,8,67,16 edge=2
+TitleObjM.NCBR.c1	Continue	menu-button rect=40,8,67,16 edge=2
+TitleObjM.NCBR.c2	Gallery	menu-button rect=40,8,67,16 edge=2
+TitleObjM.NCBR.c3	Epilogue	menu-button rect=40,8,67,16 edge=2

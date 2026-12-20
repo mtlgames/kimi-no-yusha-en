@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import check_rom  # noqa: E402
 import extract_text  # noqa: E402
+import gfx  # noqa: E402
 import romfs  # noqa: E402
 
 ORIGINAL = ROOT / "rom" / "Kimi no Yusha (Japan).nds"
@@ -26,6 +27,10 @@ def main():
     romfs.unpack(orig, TREE)
     # Write English from script/**/*.json into the unpacked tree (0 edits in phase 4 -> identity).
     n = extract_text.apply_edits(TREE)
+    # Re-import redrawn graphics text (gfx/out/<group>/*.png); nothing happens while gfx/out/ is empty.
+    g = gfx.apply(TREE)
+    if g:
+        print(f"applied graphics edits to {g} files")
     data = romfs.pack_tree(TREE, orig)
     if n:
         print(f"applied {n} translated text entries")

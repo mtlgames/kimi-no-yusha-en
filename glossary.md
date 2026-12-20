@@ -33,6 +33,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | リュネート | Lunate | | Lunate Forester | Lunette, Ryunate |
 | ハイム | Heim | | | Haim |
 | セバスチャン | Sebastian | | | |
+| セバス | Sebas | | Heim's nickname for Sebastian | |
+| リッヂモンド | Ridgemond | | Tio's family name | Ridgmond |
+| ドワーフ | Dwarf / Dwarves / dwarven | | Dranco's people (look like cats) | |
+| エルフ | Elf / Elves / elven | | | |
+| マジックドライバー | Magic Driver | | | |
+| ボスティック | Bostic | | | |
+| エルグ | Elk | | game animal | |
 | ギルドマスター | Guild Master | | | Guildmaster |
 | セラ | Sera | | Aroma's younger sister | |
 | トム | Tom | | Sera's doll | |
@@ -76,11 +83,45 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ファミル | Famil | | town | |
 | クリスタルシティー / クリスタルシティ | Crystal City | | town | |
 | ヴィンジー | Vinjee | | town (ヴィンジー村 = Vinjee Village) | |
+| コナ | Kona | | area | |
+| 風港 | Windport | | 風港ディンク Windport Dink | |
+| 試しの遺跡 | Trial Ruins | | dungeon | Ruins of Trial |
+| 街外れの洞窟 | Outskirts Cave | | dungeon | |
+| 紅鏡の砂漠 | Red Mirror Desert | | dungeon | |
+| 荒廃の遺跡 | Ruins of Desolation | | dungeon | |
+| 星の坑道 | Star Mine | | dungeon | |
+| 慟哭の塔 | Tower of Lament | | dungeon | |
+| 暗紫の森 | Dark Violet Forest | | dungeon | |
+| 漆黒の森 | Pitch-Black Forest | | dungeon | |
+| 潮騒の洞窟 | Tidal Cave | | dungeon | Tidesound Cave |
+| 人魚族の神殿 | Merfolk Temple | | dungeon | |
+| 風の遺跡 | Wind Ruins | | dungeon | |
+| 妖精の森 | Fairy Forest | | dungeon | |
+| ボスティック火山 | Bostic Volcano | | dungeon | |
+| 魔境 | Magic Wilds | | dungeon | |
+| ウォルフの裂け穴 | Wolf's Rift | | dungeon | |
+| 死の大地 | Dead Land | | dungeon | |
+| 魔界の門 | Demon Gate | | dungeon | |
+| 神の塔 | Tower of God | | dungeon | God Tower |
+| 煌きの森 | Glittering Forest | | dungeon | |
+| 街外れの遺跡 | Outskirts Ruins | | dungeon | |
+| 幻の塔 | Phantom Tower | | dungeon | |
+| 恵みの森 | Bountiful Forest | | dungeon | |
+| 凍てついた洞窟 | Frozen Cave | | dungeon | |
+| 安らぎの草原 | Restful Meadow | | dungeon | |
+| 静穏の平原 | Serene Plains | | dungeon | |
+| 時の遺跡 | Ruins of Time | | dungeon | |
+| 謎の迷宮 | Mystery Labyrinth | | dungeon | |
+| 混沌への回廊 | Corridor to Chaos | | dungeon | |
+| 永久氷壁 | Eternal Icewall | | | |
+| 勇者の祠 | Hero's Shrine | | | |
+| 灰色の城塞 | Gray Citadel | | Raingray's epithet | |
 
 ## Items / skills / terms
 Stat names (not enforced by check: the same kana are everyday words, うん = "yeah"): ＨＰ HP, ＳＰ SP, ちから
 Strength, ちえ Intellect, まもり Defense, こころ Spirit, すばやさ Speed, きようさ Dexterity, うん Luck. Use exactly
 these when the JP names the stat (item descriptions: "Strength +5").
+星術 (not enforced: 18-cell book names drop it): "Star Art" in prose and descriptions.
 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
@@ -89,10 +130,24 @@ these when the JP names the stat (item descriptions: "Strength +5").
 | 四天王 | Four Heavenly Kings | | | Big Four |
 | 神 | God | | the god who rules Midiarias (神様 too) | |
 | 星鍵 | Star Key | | the hero's weapon | |
-| 星の記憶 | Star Memory | | plural Star Memories | |
+| 星の記憶 | Star Memory / Star Memories | | | |
 | 星獣 | Star Beast | | | |
 | 宝珠 | Orb | | | |
 | ギルド | Guild | | | |
+| 勇者様 | Hero | | a title: no -sama | |
+| 星の従者 | Star Servant | | 従者 alone: servant | Squire |
+| 星技 | Star Skill | | 覚醒星技 Awakened Star Skill (combo names may use "Astral X") | Star Art |
+| 星書 | Star Tome | | | |
+| 星海 | Star Sea | | 星海の海岸 Star Sea Coast | Starsea |
+| 錬銀 | Silvercraft / silvercrafted | | material and craft; 錬銀術 silver alchemy | Truesilver |
+| 人魚族 | Merfolk | | | Mermaid tribe |
+| 魔界 | Demon Realm / Demon Gate | | 魔界の門 = Demon Gate | |
+| 魔王軍 | Demon King's army | | | |
+| 風使い | Windcaller | | | wind wielder |
+| 獣人 | Beastkin | | 獣人族 too | beastfolk |
+| アステル | Astel | | Star Beast | |
+| シュテルン | Stern | | Star Beast | |
+| メタモル | Metamor | | | |
 | ソルシィエ | Sorciere | | Tio's title: a sorceress who passed the trial (ASCII, no accent) | Sorceress |
 | 錬銀術師 | Silver Alchemist | | Tango's craft | |
 | ブラックバード隊 | Blackbird Squad | | Haim's unit | |

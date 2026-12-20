@@ -5,121 +5,121 @@
   {
    "id": "System/BaseName/AreaName:000.name",
    "jp": "ティピカ",
-   "en": "",
+   "en": "Typica",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:000.desc",
    "jp": "気候は温暖で、{nl}魔法都市リバーヒル、{nl}風港ディンクがある。{nl}大陸から離れているた{nl}め、田舎扱いされる。",
-   "en": "",
+   "en": "A region with a mild{nl}climate, home to{nl}Riverhill, the city{nl}of magic, and{nl}Windport Dink. Being{nl}far from the{nl}mainland, it's seen{nl}as the sticks.",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:001.name",
    "jp": "リベリカ",
-   "en": "",
+   "en": "Liberica",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:001.desc",
    "jp": "憩いの街アルシスと、{nl}ドワーフたちの住む街{nl}コーンパルがあり、{nl}また、この地方には砂{nl}漠がある。観光でこの{nl}地方を訪れるものも多{nl}いが、環境の厳しさに{nl}体調を壊すものもしば{nl}しば。体調管理には気{nl}をつけよう。",
-   "en": "",
+   "en": "Home to Arsis, the{nl}town of respite, and{nl}Cornpal, where the{nl}dwarves live. It{nl}also has a desert.{nl}Many come to{nl}sightsee, but the{nl}harsh climate often{nl}makes visitors ill.{nl}Mind your health.",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:002.name",
    "jp": "カティモール",
-   "en": "",
+   "en": "Catimor",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:002.desc",
    "jp": "交易の都市、{nl}ティアンディリーがあ{nl}り、どこへでも行きや{nl}すいためか、この地方{nl}を活動拠点として動い{nl}ている冒険者などが多{nl}い。",
-   "en": "",
+   "en": "Home to Tiandilly,{nl}the city of trade.{nl}Perhaps because it's{nl}easy to get anywhere{nl}from here, many{nl}adventurers make{nl}this region their{nl}base of operations.",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:003.name",
    "jp": "バリエダ",
-   "en": "",
+   "en": "Varieda",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:003.desc",
    "jp": "この地方は７～８割が{nl}海で占められている。{nl}水場が近いためか、こ{nl}の地方には、バシャー{nl}ン、ファルコン、ファ{nl}ミル、レイングレイな{nl}どの大都市が、集中し{nl}ている。",
-   "en": "",
+   "en": "70 to 80 percent of{nl}this region is sea.{nl}Perhaps because{nl}water is close at{nl}hand, big cities{nl}like Bashaan,{nl}Falcon, Famil and{nl}Raingray are{nl}clustered here.",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:004.name",
    "jp": "ムンド・ノーボ",
-   "en": "",
+   "en": "Mundo Novo",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:004.desc",
    "jp": "特にこれといって目立{nl}つものや、街、村はな{nl}い。山々に囲まれてい{nl}るということもあり、{nl}手付かずの自然が{nl}多い。",
-   "en": "",
+   "en": "There's nothing that{nl}stands out here: no{nl}towns, no villages.{nl}Ringed by mountains,{nl}it has plenty of{nl}untouched nature.",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:005.name",
    "jp": "コナ",
-   "en": "",
+   "en": "Kona",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:005.desc",
    "jp": "山に囲まれ、永久氷壁{nl}も近く、ここを訪れる{nl}人は少ない。{nl}また、強力な魔物も多{nl}く出現するため、充分{nl}注意したい。",
-   "en": "",
+   "en": "Ringed by mountains{nl}and near the Eternal{nl}Icewall, it sees few{nl}visitors. Many{nl}powerful monsters{nl}appear too, so take{nl}great care.",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:006.name",
    "jp": "マラゴジッペ",
-   "en": "",
+   "en": "Maragogype",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:006.desc",
    "jp": "地方の５割が森で占め{nl}られている。{nl}森の奥の方には、風使{nl}いの一族の村やエルフ{nl}の集落があったり、外{nl}界とあまり交流がない{nl}村が多い。",
-   "en": "",
+   "en": "Half the region is{nl}forest. Deep in the{nl}woods lie the{nl}windcallers'{nl}village, the{nl}Elf Village, and{nl}many other villages{nl}with little contact{nl}with the outside{nl}world.",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:007.name",
    "jp": "アマレロ",
-   "en": "",
+   "en": "Amarelo",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:007.desc",
    "jp": "冒険者ですら、容易に{nl}近づくことの出来ない{nl}未開の地が多く、また{nl}強大な魔物も出るため{nl}一般人は近づかない。{nl}興味本位で近づくのな{nl}らば、やめておいた方{nl}が懸命だ。",
-   "en": "",
+   "en": "Much of it is{nl}untamed land even{nl}adventurers struggle{nl}to reach, and{nl}fearsome monsters{nl}lurk, so ordinary{nl}folk avoid it. If{nl}you're merely{nl}curious, you'd be{nl}wise to stay away.",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:008.name",
    "jp": "ルマウン",
-   "en": "",
+   "en": "Rumaun",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:008.desc",
    "jp": "全てが謎に包まれた地{nl}方。{nl}永久氷壁があり、調査{nl}隊も途中で断念するほ{nl}ど、険しい地である。",
-   "en": "",
+   "en": "A region shrouded in{nl}mystery. It holds{nl}the Eternal Icewall,{nl}land so harsh that{nl}even survey teams{nl}give up partway.",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:009.name",
    "jp": "パーピュラセンス",
-   "en": "",
+   "en": "Purpurascens",
    "max": 65535
   },
   {
    "id": "System/BaseName/AreaName:009.desc",
    "jp": "神の塔と、{nl}クリスタルシティーが{nl}ある。{nl}この地方には、神の塔{nl}を見るために、多くの{nl}観光客が訪れる。",
-   "en": "",
+   "en": "Home to the Tower of{nl}God and Crystal{nl}City. Many tourists{nl}flock to this region{nl}to see the{nl}Tower of God.",
    "max": 65535
   }
  ]

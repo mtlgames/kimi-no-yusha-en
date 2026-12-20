@@ -5,883 +5,883 @@
   {
    "id": "Town/Dat/DataQuest:00.title",
    "jp": "恵みの森の魔物退治",
-   "en": "",
+   "en": "Bountiful Forest Cleanup",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:00.summary",
    "jp": "森で暴れている魔物の退治。",
-   "en": "",
+   "en": "Defeat the monsters rampaging in the{nl}forest.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:00.detail",
    "jp": "恵みの森で暴れている魔{nl}物に住民が困っている。{nl}一刻も早く、勇者たちの{nl}手で森の奥にいる強力な{nl}魔物を退治してくれ！",
-   "en": "",
+   "en": "Monsters are running{nl}wild in the Bountiful{nl}Forest, troubling the{nl}locals. Heroes, slay{nl}the mighty beast deep{nl}in the woods, fast!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:01.title",
    "jp": "ご注文は？",
-   "en": "",
+   "en": "May I Take Your Order?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:01.summary",
    "jp": "店が繁盛して人手が足りないお店の手伝いの一環として、お客様から注文を取って来よう。",
-   "en": "",
+   "en": "Business is booming and the shop is{nl}short-handed. Help out by taking{nl}orders from customers.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:01.detail",
    "jp": "人手が足りないお店のお{nl}手伝い。店員さんの代わ{nl}りに、リバーヒルの街人{nl}たちから注文を取ってき{nl}て欲しい。",
-   "en": "",
+   "en": "Help a short-handed{nl}shop. In place of the{nl}staff, go take orders{nl}from the townsfolk of{nl}Riverhill.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:02.title",
    "jp": "老魔女の野望",
-   "en": "",
+   "en": "The Old Witch's Ambition",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:02.summary",
    "jp": "依頼人のためにスライムが落とす{nl}スライム玉を２個取ってこよう。",
-   "en": "",
+   "en": "For the client, bring back 2 Slime{nl}Balls dropped by Slimes.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:02.detail",
    "jp": "ある老魔女の依頼。恵み{nl}の森で魔法の薬の材料を{nl}集めて欲しいとのこと。{nl}何か秘密がありそうだ…{nl}★スライム玉を２個入手",
-   "en": "",
+   "en": "An old witch wants{nl}ingredients for a{nl}magic potion from the{nl}Bountiful Forest.{nl}Something's fishy...{nl}* Get 2 Slime Balls",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:03.title",
    "jp": "魔を呼ぶ遺跡",
-   "en": "",
+   "en": "Ruins That Call Evil",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:03.summary",
    "jp": "試しの遺跡に大量発生したコウモリとゴブリンを３匹ずつ狩る。",
-   "en": "",
+   "en": "Hunt 3 each of the Bats and Goblins{nl}swarming the Trial Ruins.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:03.detail",
    "jp": "試しの遺跡に魔物が大量{nl}発生。このままにしては{nl}おけない、退治せよ！{nl}★コウモリとゴブリンを{nl}各３匹倒す。",
-   "en": "",
+   "en": "Monsters are swarming{nl}the Trial Ruins.{nl}This can't go on--{nl}wipe them out!{nl}* Defeat 3 each of{nl}Bats and Goblins.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:04.title",
    "jp": "ハーブに魅入られた男",
-   "en": "",
+   "en": "The Herb-Obsessed Man",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:04.summary",
    "jp": "特殊なやくそうを求めている依頼人。{nl}その彼のために、やくそうを探し出そう。",
-   "en": "",
+   "en": "A client is after a special herb.{nl}Track it down for him.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:04.detail",
    "jp": "恵みの森で特殊な何かを{nl}探している男。{nl}彼には何か企みがあるよ{nl}うだが…。{nl}気を付けて協力せよ！",
-   "en": "",
+   "en": "A man is searching for{nl}something special in{nl}the Bountiful Forest.{nl}He seems to be up to{nl}something... Help him,{nl}but be careful!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:05.title",
    "jp": "森のエルグの願い",
-   "en": "",
+   "en": "The Forest Elk's Wish",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:05.summary",
    "jp": "森を徘徊している強力な魔物。{nl}被害が出る前に倒してしまおう。",
-   "en": "",
+   "en": "A powerful monster roams the forest.{nl}Defeat it before anyone gets hurt.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:05.detail",
    "jp": "恵みの森を徘徊している{nl}強力な魔物。人間や動物{nl}たちに被害が出る前に、{nl}何とかして欲しい。{nl}魔物を追い払うのだ！",
-   "en": "",
+   "en": "A powerful monster{nl}roams the Bountiful{nl}Forest. Do something{nl}before people or{nl}animals get hurt.{nl}Drive the monster off!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:06.title",
    "jp": "宿屋の幽霊騒動",
-   "en": "",
+   "en": "Ghost Trouble at the Inn",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:06.summary",
    "jp": "宿屋に幽霊が出たっ！？{nl}怖がる店主からの依頼。{nl}早く幽霊をなんとかしてほしいとのこと。",
-   "en": "",
+   "en": "A ghost in the inn!?{nl}The scared innkeeper wants someone{nl}to deal with it, fast.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:06.detail",
    "jp": "アルシスの宿屋に幽霊が{nl}あらわれたとの噂。{nl}怖がる店主を助けるため{nl}に、出現する幽霊の正体{nl}を暴いて欲しい。",
-   "en": "",
+   "en": "Rumor says a ghost{nl}haunts the inn in{nl}Arsis. To help the{nl}scared innkeeper,{nl}uncover the ghost's{nl}true identity.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:07.title",
    "jp": "我ら魔物討伐隊！",
-   "en": "",
+   "en": "We Are Monster Hunters!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:07.summary",
    "jp": "街外れの洞窟で魔物が暴れている！{nl}別な地方にまで依頼が来るほどのことだ。{nl}早急に行って片付けて来よう！",
-   "en": "",
+   "en": "Monsters rampage in the Outskirts{nl}Cave! It's bad enough to send for{nl}outside help. Go clean it up, fast!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:07.detail",
    "jp": "ティピカ地方の街外れ{nl}の洞窟で魔物が暴れてい{nl}るとの話だ。{nl}街を守るために、協力し{nl}て魔物を倒してくれ。",
-   "en": "",
+   "en": "Monsters are said to{nl}be rampaging in the{nl}Outskirts Cave in the{nl}Typica region. Join{nl}forces and defeat them{nl}to protect the town.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:08.title",
    "jp": "メルを捜して…",
-   "en": "",
+   "en": "Searching for Mel...",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:08.summary",
    "jp": "恵みの森で行方不明になったメルの捜索。",
-   "en": "",
+   "en": "Search for Mel, who went missing in{nl}the Bountiful Forest.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:08.detail",
    "jp": "依頼人の家族のメルが恵{nl}みの森で行方不明に！？{nl}森には魔物がうろついて{nl}いる！メルを無事に連れ{nl}て帰ってきてくれ！",
-   "en": "",
+   "en": "Mel, a member of the{nl}client's family, went{nl}missing in the{nl}Bountiful Forest!?{nl}Monsters roam there!{nl}Bring Mel home safe!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:09.title",
    "jp": "年に一度、願いの丘で",
-   "en": "",
+   "en": "Once a Year, on the Hill",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:09.summary",
    "jp": "願いの丘まで依頼人を{nl}護衛しながら連れて行く。",
-   "en": "",
+   "en": "Escort the client safely to the{nl}Hill of Wishes.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:09.detail",
    "jp": "恋人たちが年に一度{nl}出会う場所“願いの丘”{nl}愛する二人を魔物から{nl}護衛し、無事に会わせて{nl}あげて欲しい。{nl}",
-   "en": "",
+   "en": "Lovers meet once a{nl}year on the \"Hill of{nl}Wishes.\" Escort the{nl}couple past monsters{nl}and see that they{nl}meet safe and sound.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:10.title",
    "jp": "幻の塔",
-   "en": "",
+   "en": "The Phantom Tower",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:10.summary",
    "jp": "砂漠に幻の塔があるというウサワがある。{nl}その真偽を確かめて欲しいとのことだ。",
-   "en": "",
+   "en": "Rumor has it there's a Phantom Tower{nl}in the desert. The client wants to{nl}know if it's true.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:10.detail",
    "jp": "砂漠に蜃気楼のように{nl}現れる神出鬼没の塔。{nl}その名は“幻の塔”{nl}幻の塔は本当に存在する{nl}のか、調べて欲しい。{nl}",
-   "en": "",
+   "en": "Like a mirage, a tower{nl}appears and vanishes{nl}in the desert. Its{nl}name: \"Phantom Tower.\"{nl}Does it really exist?{nl}Please find out.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:11.title",
    "jp": "アルシスの少女",
-   "en": "",
+   "en": "The Girl from Arsis",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:11.summary",
    "jp": "砂漠で迷子になった少女の捜索",
-   "en": "",
+   "en": "Find the girl lost in the desert.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:11.detail",
    "jp": "紅鏡の砂漠で一人の少女{nl}が迷子になった！{nl}このままでは、命が危な{nl}い！急いで少女を捜しだ{nl}してくれ！勇者たち！",
-   "en": "",
+   "en": "A girl is lost in the{nl}Red Mirror Desert!{nl}At this rate, her life{nl}is in danger! Hurry{nl}and find her, Heroes!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:12.title",
    "jp": "盗賊団大潜入",
-   "en": "",
+   "en": "Infiltrate the Bandits!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:12.summary",
    "jp": "人々を困らせている厄介な盗賊団を倒す。",
-   "en": "",
+   "en": "Defeat the nasty bandit gang that's{nl}been troubling everyone.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:12.detail",
    "jp": "ティピカ地方の街外れの{nl}洞窟に巣食う盗賊団を退{nl}治してほしい。{nl}誰一人として成功してい{nl}ない難しい依頼だ。",
-   "en": "",
+   "en": "Wipe out the bandits{nl}nesting in the{nl}Outskirts Cave in the{nl}Typica region. A tough{nl}job no one's managed{nl}to pull off yet.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:13.title",
    "jp": "ドワーフ達の苦悩",
-   "en": "",
+   "en": "The Dwarves' Plight",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:13.summary",
    "jp": "ドワーフたちを困らせている厄介な盗賊を、{nl}なんとかしよう。",
-   "en": "",
+   "en": "Do something about the pesky thieves{nl}troubling the dwarves.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:13.detail",
    "jp": "荒廃の遺跡の盗賊退治。{nl}平和を愛するドワーフた{nl}ちのために、盗賊を遺跡{nl}から追い払ってくれ！",
-   "en": "",
+   "en": "Rout the thieves in{nl}the Ruins of{nl}Desolation. For the{nl}sake of the peaceful{nl}dwarves, chase them{nl}out of the ruins!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:14.title",
    "jp": "子供のおもり大作戦",
-   "en": "",
+   "en": "Operation: Babysitter",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:14.summary",
    "jp": "子ドワーフのおもり。",
-   "en": "",
+   "en": "Babysit a dwarf child.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:14.detail",
    "jp": "母ドワーフの用事が済む{nl}まで子ドワーフの面倒を{nl}見てほしいとの依頼。{nl}簡単そうで難しいかも{nl}しれないぞ！",
-   "en": "",
+   "en": "Watch a dwarf child{nl}until its dwarf mother{nl}finishes her errands.{nl}Sounds easy, but it{nl}might be harder than{nl}you think!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:15.title",
    "jp": "忘れえぬ記憶",
-   "en": "",
+   "en": "Unforgettable Memories",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:15.summary",
    "jp": "荒廃の遺跡の奥まで依頼人を連れて行く",
-   "en": "",
+   "en": "Escort the client to the depths of{nl}the Ruins of Desolation.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:15.detail",
    "jp": "老人が目指す、思い出の{nl}場所…“荒廃の遺跡”{nl}元冒険者の彼にはどんな{nl}秘密が？彼を連れて遺跡{nl}の奥まで行って欲しい。",
-   "en": "",
+   "en": "An old ex-adventurer{nl}seeks a place from his{nl}past: the Ruins of{nl}Desolation. What is{nl}his secret? Take him{nl}deep into the ruins.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:16.title",
    "jp": "星の鉱石と鍛冶師見習い",
-   "en": "",
+   "en": "Apprentice and Star Ore",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:16.summary",
    "jp": "星の鉱石を入手すること",
-   "en": "",
+   "en": "Obtain some Star Ore.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:16.detail",
    "jp": "鍛冶師見習いのドワーフ{nl}からの依頼。{nl}最高の武器を作るために{nl}星の坑道にある星の鉱石{nl}を手に入れてくれ。",
-   "en": "",
+   "en": "A request from a dwarf{nl}apprentice smith. To{nl}forge the finest{nl}weapon, he needs Star{nl}Ore from the Star{nl}Mine. Fetch it!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:17.title",
    "jp": "星海の秘宝",
-   "en": "",
+   "en": "Treasure of the Star Sea",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:17.summary",
    "jp": "海のお宝を入手すること",
-   "en": "",
+   "en": "Find the treasure of the sea.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:17.detail",
    "jp": "潮騒の洞窟に眠っている{nl}といわれる、海の財宝を{nl}探してくる依頼だ。{nl}どんな宝物が眠っている{nl}のだろうか…。",
-   "en": "",
+   "en": "Find the sea treasure{nl}said to lie sleeping{nl}in the Tidal Cave.{nl}What sort of treasure{nl}could it be...?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:18.title",
    "jp": "小さな小さな王子さま",
-   "en": "",
+   "en": "The Tiny Little Prince",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:18.summary",
    "jp": "星の坑道にいる少年を発見すること",
-   "en": "",
+   "en": "Find the boy in the Star Mine.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:18.detail",
    "jp": "星の坑道の立ち入り禁止{nl}区域で、少年が行方不明{nl}になってしまった。この{nl}ままでは危険だ。早急に{nl}連れて帰ってくれ。",
-   "en": "",
+   "en": "A boy went missing in{nl}a restricted area of{nl}the Star Mine. He's in{nl}danger. Bring him{nl}back right away.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:19.title",
    "jp": "デリバリー・オブ・勇者",
-   "en": "",
+   "en": "Heroes' Delivery Service",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:19.summary",
    "jp": "お弁当を配る。",
-   "en": "",
+   "en": "Deliver box lunches.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:19.detail",
    "jp": "港町バシャーンの住人達{nl}にお弁当を配って欲しい{nl}との依頼。弁当屋オフク{nl}ーロの愛情弁当をお客様{nl}に届けてあげよう。",
-   "en": "",
+   "en": "Deliver lunches to{nl}folks in the port town{nl}of Bashaan. Bring them{nl}lunch shop Ofukuro's{nl}love-filled lunches!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:20.title",
    "jp": "勇者たちは名探偵？",
-   "en": "",
+   "en": "Heroes, Ace Detectives?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:20.summary",
    "jp": "誘拐された人たちの救出",
-   "en": "",
+   "en": "Rescue the kidnapped people.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:20.detail",
    "jp": "人が突然いなくなる事件{nl}が発生。どうやら魔物が{nl}絡んでいるらしい。潮騒{nl}の洞窟を調べ一刻も早く{nl}事件を解決してくれ。",
-   "en": "",
+   "en": "People are suddenly{nl}vanishing, and it{nl}seems monsters are{nl}involved. Search the{nl}Tidal Cave and solve{nl}the case, fast!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:21.title",
    "jp": "失われた魔力",
-   "en": "",
+   "en": "Lost Magic",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:21.summary",
    "jp": "バウバブを４匹倒してくる",
-   "en": "",
+   "en": "Go defeat 4 Baubabs.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:21.detail",
    "jp": "妖精の森に大量に魔物が{nl}出現した。{nl}聖なる森を汚すものを、{nl}即刻退治し森の治安を{nl}守って欲しい。",
-   "en": "",
+   "en": "A horde of monsters{nl}has appeared in the{nl}Fairy Forest. Destroy{nl}those who defile the{nl}sacred woods at once{nl}and keep it safe.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:22.title",
    "jp": "お宝は星の記憶？",
-   "en": "",
+   "en": "A Star Memory Treasure?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:22.summary",
    "jp": "漆黒の森でお宝を発見する",
-   "en": "",
+   "en": "Find the treasure in the Pitch-Black{nl}Forest.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:22.detail",
    "jp": "漆黒の森には財宝が眠っ{nl}ている…。{nl}その噂は真実なのか…。{nl}真偽を確かめるため、{nl}森の探索を行ってくれ！",
-   "en": "",
+   "en": "They say treasure lies{nl}in the Pitch-Black{nl}Forest... Is the rumor{nl}true...? Explore the{nl}forest to find out!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:23.title",
    "jp": "雪降る村の奇跡",
-   "en": "",
+   "en": "Snowy Village Miracle",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:23.summary",
    "jp": "ヴィンジー村を襲う魔物の退治",
-   "en": "",
+   "en": "Defeat the monsters attacking Vinjee{nl}Village.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:23.detail",
    "jp": "荒れ果てた村。{nl}かねてから魔物が出没、{nl}多くの被害が報告されて{nl}いる。勇者たちよ、村に{nl}光を取り戻すのだ！",
-   "en": "",
+   "en": "A village in ruins.{nl}Monsters have plagued{nl}it for a long time,{nl}causing much harm.{nl}Heroes, restore light{nl}to the village!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:24.title",
    "jp": "人形トムの誘拐事件簿",
-   "en": "",
+   "en": "The Tom Kidnapping Case",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:24.summary",
    "jp": "妖精の森に住み着いた盗賊の退治",
-   "en": "",
+   "en": "Drive out the thieves who settled in{nl}the Fairy Forest.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:24.detail",
    "jp": "妖精の森に盗賊が住み着{nl}き、住人たちが迷惑して{nl}いる。森から盗賊たちを{nl}追い払え！連中は手癖が{nl}悪いので注意するべし。",
-   "en": "",
+   "en": "Thieves have settled{nl}in the Fairy Forest,{nl}troubling the locals.{nl}Drive them out! They{nl}have sticky fingers,{nl}so watch your stuff.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:25.title",
    "jp": "レアアイテムを探せ！",
-   "en": "",
+   "en": "Find the Rare Item!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:25.summary",
    "jp": "新・勇者伝説旅立ち編の外伝集の入手",
-   "en": "",
+   "en": "Obtain the side-story collection for{nl}New Legend of the Hero: Departure.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:25.detail",
    "jp": "あるレアアイテムを買い{nl}逃してしまった依頼人。{nl}どんな手段を使っても{nl}手に入れてもらいたい。{nl}…その秘密とは？",
-   "en": "",
+   "en": "The client missed out{nl}on buying a rare item{nl}and wants it by any{nl}means necessary.{nl}...What's the secret?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:26.title",
    "jp": "世のため人のため～初級～",
-   "en": "",
+   "en": "Greater Good: Beginner",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:26.summary",
    "jp": "お店のお手伝いをする",
-   "en": "",
+   "en": "Help out at a shop.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:26.detail",
    "jp": "ファルコンに新規オープ{nl}ンした店を手伝う依頼。{nl}その店では何か、斬新な{nl}商品を売り出そうとして{nl}いるらしい…。",
-   "en": "",
+   "en": "Help out a shop that{nl}just opened in Falcon.{nl}It seems the shop is{nl}about to launch some{nl}novel new product...",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:27.title",
    "jp": "ギルドマスターのお願い",
-   "en": "",
+   "en": "The Guild Master's Favor",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:27.summary",
    "jp": "星海の海岸のある場所にお花を届けに行く",
-   "en": "",
+   "en": "Deliver flowers to a certain spot on{nl}the Star Sea Coast.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:27.detail",
    "jp": "ギルドマスター直々の{nl}依頼。星海の海岸の、{nl}あるところに花を置いて{nl}来て欲しいとのこと。",
-   "en": "",
+   "en": "A request from the{nl}Guild Master himself.{nl}He wants flowers left{nl}at a certain spot on{nl}the Star Sea Coast.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:28.title",
    "jp": "ＷＡＮＴＥＤ？従者様",
-   "en": "",
+   "en": "WANTED? Mr. Servant",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:28.summary",
    "jp": "泥棒の真犯人を見つけ、捕まえること",
-   "en": "",
+   "en": "Find and catch the real thief.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:28.detail",
    "jp": "ヴィンジー村に泥棒が{nl}現れた！？{nl}村の平和を脅かす悪党{nl}どもを懲らしめてくれ{nl}との依頼だ。",
-   "en": "",
+   "en": "A thief in Vinjee{nl}Village!? The client{nl}wants the crooks{nl}threatening the peace{nl}of the village taught{nl}a lesson.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:29.title",
    "jp": "星の坑道の戦い",
-   "en": "",
+   "en": "Battle of the Star Mine",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:29.summary",
    "jp": "星の坑道にいる強力な魔物の退治",
-   "en": "",
+   "en": "Defeat the powerful monster in the{nl}Star Mine.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:29.detail",
    "jp": "星の坑道の奥に強力な魔{nl}物が出現したとの噂が{nl}流れたらしい。{nl}噂を確かめ、真実ならば{nl}退治してくれ！",
-   "en": "",
+   "en": "Word is a powerful{nl}monster has appeared{nl}deep in the Star Mine.{nl}Check the rumor, and{nl}if true, defeat it!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:30.title",
    "jp": "小さなプレゼント",
-   "en": "",
+   "en": "A Little Present",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:30.summary",
    "jp": "静穏の平原で暴れている魔物の退治",
-   "en": "",
+   "en": "Defeat the monsters running wild on{nl}the Serene Plains.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:30.detail",
    "jp": "静穏の平原に現れた、{nl}魔物を退治してくれ！{nl}★ゴブリンウルフ、{nl}プテラノドン、ダーク{nl}コンドルを各３匹倒す。",
-   "en": "",
+   "en": "Defeat the monsters on{nl}the Serene Plains!{nl}* Defeat 3 each of{nl}Goblin Wolves,{nl}Pteranodons and Dark{nl}Condors.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:31.title",
    "jp": "大混乱！じゃんけん大会",
-   "en": "",
+   "en": "Rock-Paper-Scissors Riot",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:31.summary",
    "jp": "ヴィンジー村で行われるじゃんけん大会で{nl}優勝者に与えられるアテナ像の入手",
-   "en": "",
+   "en": "Win the Athena Statue awarded to the{nl}winner of Vinjee Village's{nl}rock-paper-scissors tournament.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:31.detail",
    "jp": "ヴィンジー村で行われる{nl}じゃんけん大会に勝ち、{nl}優勝商品を手に入れろ！{nl}知力、体力、そして運が{nl}求められる依頼だ！",
-   "en": "",
+   "en": "Win the rock-paper-{nl}scissors tournament in{nl}Vinjee Village and{nl}claim the prize! This{nl}job needs brains,{nl}brawn and luck!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:32.title",
    "jp": "狩る者と狩られる者",
-   "en": "",
+   "en": "Hunter and Hunted",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:32.summary",
    "jp": "魔境で狩りをしたい依頼人を{nl}そこまで護衛する依頼。{nl}かなり強い魔物も出るので注意が必要。",
-   "en": "",
+   "en": "Escort a client who wants to hunt in{nl}the Magic Wilds. Beware: some very{nl}strong monsters lurk there.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:32.detail",
    "jp": "普段は人が立ち入ること{nl}すらできない“魔境”{nl}その秘境の地で狩りを{nl}したいという依頼だ。{nl}彼を護衛して欲しい。",
-   "en": "",
+   "en": "Few can even set foot{nl}in the Magic Wilds,{nl}yet the client wants{nl}to hunt in that remote{nl}land. Please escort{nl}him there.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:33.title",
    "jp": "美食家貴族の限りない欲望",
-   "en": "",
+   "en": "A Gourmet Noble's Hunger",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:33.summary",
    "jp": "貴族からの依頼で魔物から取れる{nl}珍味がほしいとのことだ。",
-   "en": "",
+   "en": "A noble wants delicacies taken from{nl}monsters.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:33.detail",
    "jp": "美食家貴族の依頼だ。{nl}世界各地で食材を探せ！{nl}★コウモリの心臓、{nl}スライムの雫、ゴブリン{nl}の肉を、各３個入手。",
-   "en": "",
+   "en": "A gourmet noble's{nl}request. Scour the{nl}world for ingredients!{nl}* Get 3 each: Bat{nl}Heart, Slime Drop,{nl}Goblin Meat.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:34.title",
    "jp": "開運！女神像入手作戦！",
-   "en": "",
+   "en": "Luck Up! Goddess Statue!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:34.summary",
    "jp": "誰にでも幸運を与える女神像の入手",
-   "en": "",
+   "en": "Get the Lady Luck Statue, which{nl}brings good luck to anyone.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:34.detail",
    "jp": "誰にでも幸運を与える女{nl}神像がどうしても欲しい{nl}依頼人。{nl}その像は、ボスティック{nl}火山にあるらしいが…。",
-   "en": "",
+   "en": "The client is dying{nl}for a goddess statue{nl}that brings anyone{nl}luck. It's said to be{nl}in Bostic Volcano,{nl}but...",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:35.title",
    "jp": "錬銀術師の誇り",
-   "en": "",
+   "en": "Silver Alchemist's Pride",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:35.summary",
    "jp": "悪行を行っている錬銀術師を捕まえる",
-   "en": "",
+   "en": "Catch a crooked Silver Alchemist.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:35.detail",
    "jp": "アルシスで、力の代償に{nl}法外な対価をふっかける{nl}悪徳錬銀術師がいる。{nl}錬銀術協会から捕まえて{nl}欲しいとの依頼だ。",
-   "en": "",
+   "en": "In Arsis, a crooked{nl}Silver Alchemist sells{nl}power at crazy prices;{nl}the Silver Alchemy{nl}Society asks that he{nl}be caught.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:36.title",
    "jp": "大空に舞え！",
-   "en": "",
+   "en": "Soar Through the Sky!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:36.summary",
    "jp": "空を飛べない子供に空の飛び方を教える",
-   "en": "",
+   "en": "Teach a kid who can't fly to fly.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:36.detail",
    "jp": "静穏の平原で、空を飛ぶ{nl}練習をしているが、{nl}上手く飛べない魔術師の{nl}タマゴ。彼に飛び方を{nl}教えてあげて欲しい。",
-   "en": "",
+   "en": "On the Serene Plains,{nl}a mage in training is{nl}practicing flight, but{nl}he just can't get it{nl}right. Please teach{nl}him how to fly.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:37.title",
    "jp": "アルティメット・ウェポン",
-   "en": "",
+   "en": "Ultimate Weapon",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:37.summary",
    "jp": "煌きの森に行って、キラキラ石を採ってくる",
-   "en": "",
+   "en": "Fetch a Sparkly Stone from the{nl}Glittering Forest.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:37.detail",
    "jp": "“最強の武器”…それは{nl}究極の材料と鍛冶屋の腕{nl}が組み合わさった奇跡。{nl}煌きの森を探索せよ！{nl}★キラキラ石を１個入手",
-   "en": "",
+   "en": "\"The ultimate weapon\"{nl}--a miracle of the{nl}finest materials and a{nl}smith's skill. Explore{nl}the Glittering Forest!{nl}* Get 1 Sparkly Stone",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:38.title",
    "jp": "未来を映し出す鏡",
-   "en": "",
+   "en": "The Mirror of the Future",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:38.summary",
    "jp": "未来の鏡のある場所まで{nl}依頼人を連れて行く。",
-   "en": "",
+   "en": "Take the client to where the Mirror{nl}of the Future lies.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:38.detail",
    "jp": "慟哭の塔にあると言われ{nl}る“未来を映し出す鏡”{nl}本当に未来が見えるのか{nl}依頼人と共に、真偽を{nl}確かめてくれ！",
-   "en": "",
+   "en": "In the Tower of{nl}Lament, they say, is{nl}a \"Mirror of the{nl}Future.\" Does it work?{nl}Go with the client to{nl}learn the truth!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:39.title",
    "jp": "癒しの石と謎の迷宮",
-   "en": "",
+   "en": "Mystery Labyrinth Stone",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:39.summary",
    "jp": "謎の迷宮にある癒しの石を採ってくる。",
-   "en": "",
+   "en": "Fetch the Healing Stone from the{nl}Mystery Labyrinth.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:39.detail",
    "jp": "謎の迷宮にある癒しの石{nl}を入手しろとの依頼。{nl}内部は複雑な構造になっ{nl}ている。迷子にならない{nl}ように注意しよう。",
-   "en": "",
+   "en": "Get the Healing Stone{nl}from the Mystery{nl}Labyrinth. Its insides{nl}are a tangled maze,{nl}so don't get lost!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:40.title",
    "jp": "ミスコンを警備せよ！",
-   "en": "",
+   "en": "Guard the Pageant!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:40.summary",
    "jp": "ファルコンの街で行われるミスコンで{nl}優勝者に与えられるティアラを魔物の手から守る。",
-   "en": "",
+   "en": "Guard the tiara for the winner of{nl}Falcon's beauty pageant from the{nl}clutches of monsters.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:40.detail",
    "jp": "年に一度、ファルコンで{nl}開催されるミスコン。{nl}その優勝者に与えられる{nl}ティアラを守ってくれ。{nl}ミスコンを警備せよ！",
-   "en": "",
+   "en": "Falcon holds a beauty{nl}pageant once a year.{nl}Protect the tiara{nl}given to the winner.{nl}Guard the pageant!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:41.title",
    "jp": "ハイム一味の華麗なる作戦",
-   "en": "",
+   "en": "Heim's Splendid Scheme",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:41.summary",
    "jp": "暗紫の森の奥にある村を魔物の手から救う",
-   "en": "",
+   "en": "Save the village deep in the Dark{nl}Violet Forest from monsters.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:41.detail",
    "jp": "暗紫の森の奥の小さな村{nl}が魔物に襲われている。{nl}依頼を受けた勇者が向か{nl}った先は…？{nl}魔族の陰謀を暴け！",
-   "en": "",
+   "en": "Monsters are attacking{nl}a small village deep{nl}in the Dark Violet{nl}Forest. Where will the{nl}Hero end up...? Expose{nl}the demons' scheme!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:42.title",
    "jp": "ギルドマスターのお願い？",
-   "en": "",
+   "en": "Guild Master's Favor?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:42.summary",
    "jp": "スライム玉８個を入手する",
-   "en": "",
+   "en": "Obtain 8 Slime Balls.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:42.detail",
    "jp": "ギルドマスター直々の{nl}依頼。美容の為のクスリ{nl}の材料が欲しいらしい。{nl}…美容のクスリ？{nl}★スライム玉を８個入手",
-   "en": "",
+   "en": "A request from the{nl}Guild Master himself.{nl}He needs ingredients{nl}for a beauty potion.{nl}...A beauty potion?{nl}* Get 8 Slime Balls",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:43.title",
    "jp": "なぞなぞ博士からの挑戦",
-   "en": "",
+   "en": "Dr. Riddle's Challenge",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:43.summary",
    "jp": "なぞなぞ博士になぞなぞを出させなくする",
-   "en": "",
+   "en": "Stop Dr. Riddle from posing riddles.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:43.detail",
    "jp": "ヴィンジー村になぞなぞ{nl}を出しては、住人を困ら{nl}せているおじいさんがい{nl}る。迷惑者のおじいさん{nl}の暴走を止めて欲しい。",
-   "en": "",
+   "en": "An old man in Vinjee{nl}Village keeps bugging{nl}folks with riddles.{nl}Please put a stop to{nl}this pesky geezer's{nl}rampage.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:44.title",
    "jp": "お願いフォーリーアン",
-   "en": "",
+   "en": "Help Us, Folian",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:44.summary",
    "jp": "村を襲う魔物の退治",
-   "en": "",
+   "en": "Defeat the village-raiding monsters.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:44.detail",
    "jp": "村を襲う魔物がいて困っ{nl}ているヴィンジー村の住{nl}人たち。{nl}魔物の魔の手から村を守{nl}って欲しいとの依頼だ。",
-   "en": "",
+   "en": "The people of Vinjee{nl}Village are plagued by{nl}monster attacks. They{nl}want their village{nl}saved from the{nl}monsters' clutches.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:45.title",
    "jp": "強者を求めて",
-   "en": "",
+   "en": "Seeking the Strong",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:45.summary",
    "jp": "闘技大会に参加して優勝を目指そう",
-   "en": "",
+   "en": "Enter the tournament and aim to win!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:45.detail",
    "jp": "アルシスで開催される闘{nl}技大会。優勝者には莫大{nl}な賞金が与えられる。{nl}自分たちの腕を、存分に{nl}見せつけてやろう。",
-   "en": "",
+   "en": "Arsis is hosting a{nl}fighting tournament.{nl}The winner gets a{nl}huge cash prize. Show{nl}them what you've got!",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:46.title",
    "jp": "砂漠の王",
-   "en": "",
+   "en": "The Desert King",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:46.summary",
    "jp": "砂漠の王を倒す",
-   "en": "",
+   "en": "Defeat the Desert King.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:46.detail",
    "jp": "オアシスの砂漠化が急速{nl}に進むアルシスの街。{nl}いつしか、人は口々に{nl}その原因をこう噂した。{nl}“砂漠の王”の怒り…と",
-   "en": "",
+   "en": "In Arsis, the oasis is{nl}fast turning to sand.{nl}Before long, people{nl}began to whisper why:{nl}the wrath of the{nl}\"Desert King\"...",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:47.title",
    "jp": "大魔道師の陰謀",
-   "en": "",
+   "en": "The Archmage's Plot",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:47.summary",
    "jp": "謎の迷宮にある聖者の像を入手すること",
-   "en": "",
+   "en": "Get the Saint Statue from the{nl}Mystery Labyrinth.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:47.detail",
    "jp": "世界的に有名な魔法使い{nl}バルア様からの依頼。{nl}謎の迷宮のどこかに存在{nl}する聖者の像の入手が、{nl}今回の目的である…。",
-   "en": "",
+   "en": "A request from the{nl}world-famous wizard{nl}Barua-sama. The goal:{nl}find the Saint Statue{nl}somewhere in the{nl}Mystery Labyrinth...",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:48.title",
    "jp": "時の遺跡",
-   "en": "",
+   "en": "Ruins of Time",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:48.summary",
    "jp": "時の遺跡にある時の石版を入手すること",
-   "en": "",
+   "en": "Obtain the Tablet of Time from the{nl}Ruins of Time.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataQuest:48.detail",
    "jp": "時の遺跡の深くにある、{nl}時の石版の入手依頼。{nl}時を知る者だけが、その{nl}石版を手にすることがで{nl}きるらしい。",
-   "en": "",
+   "en": "Retrieve the Tablet of{nl}Time from deep in the{nl}Ruins of Time. They{nl}say only one who knows{nl}time may take hold of{nl}the tablet.",
    "max": 255
   }
  ]

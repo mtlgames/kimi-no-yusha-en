@@ -5,157 +5,157 @@
   {
    "id": "System/BaseName/TownName:000.name",
    "jp": "リバーヒル",
-   "en": "",
+   "en": "Riverhill",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:000.desc",
    "jp": "魔法都市リバーヒル。{nl}ここでは魔法が{nl}栄えており、魔法学校{nl}や魔法書を扱った{nl}大きな図書館がある。{nl}常に緑が生い茂って{nl}いる自然豊かな都市。",
-   "en": "",
+   "en": "Riverhill, city of{nl}magic. Magic thrives{nl}here, with a school{nl}of magic and a great{nl}library of{nl}spellbooks. A city{nl}rich in nature, lush{nl}and green all year.",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:001.name",
    "jp": "ディンク",
-   "en": "",
+   "en": "Dink",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:001.desc",
    "jp": "風港ディンク。{nl}ティピカ地方と大陸と{nl}を繋ぐ飛空船の港があ{nl}り、常に行き交う人が{nl}いるため、かなり栄え{nl}ている街。",
-   "en": "",
+   "en": "Windport Dink. With{nl}an airship port{nl}linking the Typica{nl}region to the{nl}mainland, it's{nl}always busy with{nl}travelers and quite{nl}prosperous.",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:002.name",
    "jp": "アルシス",
-   "en": "",
+   "en": "Arsis",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:002.desc",
    "jp": "憩いの街アルシス。{nl}リベリカ地方とティピ{nl}カ地方を繋いでいる、{nl}砂漠の近くにある街。{nl}ここは水資源が豊かで{nl}観光者、冒険者、商人{nl}などにとても重宝され{nl}ている。",
-   "en": "",
+   "en": "Arsis, town of{nl}respite. A town near{nl}the desert, linking{nl}the Liberica and{nl}Typica regions. Rich{nl}in water, it's a{nl}boon to tourists,{nl}adventurers and{nl}merchants alike.",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:003.name",
    "jp": "ティアンディリー",
-   "en": "",
+   "en": "Tiandilly",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:003.desc",
    "jp": "交易都市ティアンディ{nl}リー。{nl}この大陸の中心地にあ{nl}るため、各地方からの{nl}商人たちがこぞって{nl}集まり、商売をしてい{nl}るため、とても栄えて{nl}いる。",
-   "en": "",
+   "en": "Tiandilly, city of{nl}trade. It lies at{nl}the heart of the{nl}continent, so{nl}merchants from every{nl}region flock here to{nl}do business, making{nl}it a thriving city.",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:004.name",
    "jp": "コーンパル",
-   "en": "",
+   "en": "Cornpal",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:004.desc",
    "jp": "鉱山都市コーンパル。{nl}ドワーフ族たちが住む{nl}都市だが、人間たちと{nl}交流があり、少ないが{nl}人間も住んでいる。{nl}ドワーフたちは手先が{nl}器用で、彼らが作った{nl}武器はとても丈夫だと{nl}いわれている。",
-   "en": "",
+   "en": "Cornpal, the mining{nl}city. Home to{nl}dwarves, who trade{nl}with humans; a few{nl}humans live here{nl}too. Dwarves are{nl}deft with their{nl}hands, and their{nl}weapons are said to{nl}be very sturdy.",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:005.name",
    "jp": "バシャーン",
-   "en": "",
+   "en": "Bashaan",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:005.desc",
    "jp": "星海港町バシャーン。{nl}この大陸で唯一、海に{nl}面した町。{nl}近くには人魚族が住ん{nl}でおり、昔から共存し{nl}ている。",
-   "en": "",
+   "en": "Bashaan, the Star{nl}Sea port town. The{nl}only town on this{nl}continent facing the{nl}sea. Merfolk live{nl}nearby, and the two{nl}have long lived side{nl}by side.",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:006.name",
    "jp": "フローディア",
-   "en": "",
+   "en": "Flordia",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:006.desc",
    "jp": "風使いの村フローディ{nl}ア。{nl}風を導くことが出来る{nl}者…風使いの一族が住{nl}んでいる村。{nl}閉鎖的な村だが、多種{nl}族との交流はあるよう{nl}だ。",
-   "en": "",
+   "en": "Flordia, village of{nl}windcallers. Home to{nl}the windcaller clan,{nl}those who can guide{nl}the wind. A closed{nl}village, but it{nl}seems to deal with{nl}other races too.",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:007.name",
    "jp": "ファルコン",
-   "en": "",
+   "en": "Falcon",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:007.desc",
    "jp": "商業都市ファルコン。{nl}前線に近いため、{nl}武器、防具、アイテム{nl}などがかなり揃ってお{nl}り、騎士、兵士、商人{nl}を問わず、人で溢れか{nl}えり、活気に満ちてい{nl}る都市。",
-   "en": "",
+   "en": "Falcon, city of{nl}commerce. Close to{nl}the front, it's well{nl}stocked with{nl}weapons, armor and{nl}items, and it teems{nl}with knights,{nl}soldiers and{nl}merchants alike: a{nl}city full of life.",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:008.name",
    "jp": "レイングレイ",
-   "en": "",
+   "en": "Raingray",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:008.desc",
    "jp": "灰色の城塞レイングレ{nl}イ。{nl}魔王軍との最前線にあ{nl}る城塞。{nl}ここでは、常に魔王軍{nl}の行動に目を光らせ、{nl}なにかあれば、ファミ{nl}ルの騎士と協力して前{nl}線防衛にあたる。",
-   "en": "",
+   "en": "Raingray, the Gray{nl}Citadel. A fortress{nl}on the front line{nl}against the Demon{nl}King's army. It{nl}keeps constant watch{nl}on the army, and if{nl}anything happens, it{nl}holds the line with{nl}Famil's knights.",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:009.name",
    "jp": "エルフの集落",
-   "en": "",
+   "en": "Elf Village",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:009.desc",
    "jp": "エルフたちが住む村。{nl}日中でも、村には人影{nl}が少なく、通行人を捕{nl}まえるのは至難のワザ{nl}だ。",
-   "en": "",
+   "en": "A village where{nl}elves live. Even by{nl}day, few people are{nl}about, and catching{nl}a passerby is no{nl}easy feat.",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:010.name",
    "jp": "ファミル",
-   "en": "",
+   "en": "Famil",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:010.desc",
    "jp": "白亜の城ファミル。{nl}騎士たちで構成されて{nl}おり、レイングレイの{nl}方でなにかがあれば、{nl}駆けつけ、共闘するこ{nl}ともしばしば。{nl}また、騎士のためか、{nl}礼節を重んじている。",
-   "en": "",
+   "en": "Famil, the white{nl}castle. Its people{nl}are knights who{nl}often rush to fight{nl}alongside Raingray{nl}when trouble strikes{nl}there. Being{nl}knights, they also{nl}prize courtesy.",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:011.name",
    "jp": "クリスタルシティー",
-   "en": "",
+   "en": "Crystal City",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:011.desc",
    "jp": "希望の都クリスタルシ{nl}ティー。{nl}神の塔に一番近いため{nl}希望の都と呼ばれてお{nl}り、聖なる街とされて{nl}いる。",
-   "en": "",
+   "en": "Crystal City, the{nl}city of hope. Being{nl}closest to the{nl}Tower of God, it is{nl}called the city of{nl}hope and is revered{nl}as a holy city.",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:012.name",
    "jp": "ヴィンジー村",
-   "en": "",
+   "en": "Vinjee Village",
    "max": 65535
   },
   {
    "id": "System/BaseName/TownName:012.desc",
    "jp": "銀のふもとヴィンジー{nl}村。{nl}変わった住人や変わっ{nl}た依頼がなぜか集中し{nl}ている。{nl}気候は、風は冷たいが{nl}暖かいため過ごしやす{nl}い。",
-   "en": "",
+   "en": "Vinjee Village, at{nl}the foot of the{nl}silver peaks. Odd{nl}folk and odd{nl}requests somehow{nl}gather here. The{nl}wind is cold, but{nl}the days are warm,{nl}so it's a comfy{nl}place to stay.",
    "max": 65535
   }
  ]

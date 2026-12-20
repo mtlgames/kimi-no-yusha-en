@@ -5,715 +5,715 @@
   {
    "id": "System/ItemData/ItemInfo:000",
    "jp": "ＨＰを５０回復する",
-   "en": "",
+   "en": "Restores 50 HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:001",
    "jp": "ＨＰを１００回復する",
-   "en": "",
+   "en": "Restores 100 HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:002",
    "jp": "ＨＰを２００回復する",
-   "en": "",
+   "en": "Restores 200 HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:003",
    "jp": "ＨＰを全回復する",
-   "en": "",
+   "en": "Fully restores HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:004",
    "jp": "全体のＨＰを４０回復する",
-   "en": "",
+   "en": "Restores 40 HP to all allies",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:005",
    "jp": "全体のＨＰを２００回復する",
-   "en": "",
+   "en": "Restores 200 HP to all allies",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:006",
    "jp": "ＳＰを２０回復する",
-   "en": "",
+   "en": "Restores 20 SP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:007",
    "jp": "ＳＰを６０回復する",
-   "en": "",
+   "en": "Restores 60 SP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:008",
    "jp": "ＳＰを１２０回復する",
-   "en": "",
+   "en": "Restores 120 SP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:009",
    "jp": "全体のＳＰを３０回復する",
-   "en": "",
+   "en": "Restores 30 SP to all allies",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:010",
    "jp": "全体のＳＰを１２０回復する",
-   "en": "",
+   "en": "Restores 120 SP to all allies",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:011",
    "jp": "毒を解除する",
-   "en": "",
+   "en": "Cures poison",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:012",
    "jp": "暗闇を解除する",
-   "en": "",
+   "en": "Cures blindness",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:013",
    "jp": "眠りを解除する",
-   "en": "",
+   "en": "Wakes a sleeping ally",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:014",
    "jp": "封印を解除する",
-   "en": "",
+   "en": "Removes the seal",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:015",
    "jp": "麻痺を解除する",
-   "en": "",
+   "en": "Cures paralysis",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:016",
    "jp": "全てのステータス異常を解除する",
-   "en": "",
+   "en": "Cures all status ailments",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:017",
    "jp": "全体の全てのステータス異常を{nl}解除する",
-   "en": "",
+   "en": "Cures every status ailment for{nl}all allies",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:018",
    "jp": "戦闘不能になったキャラクターを{nl}ＨＰ２５％で復活させる",
-   "en": "",
+   "en": "Revives a fallen ally{nl}with 25% HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:019",
    "jp": "戦闘不能になったキャラクターの{nl}ＨＰを全回復で復活させる",
-   "en": "",
+   "en": "Revives a fallen ally{nl}with full HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:020",
    "jp": "全体の戦闘不能キャラクター{nl}を復活させる",
-   "en": "",
+   "en": "Revives all fallen allies",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:021",
    "jp": "魔物を呼び寄せる鐘。{nl}使うとエンカウント率が増加する",
-   "en": "",
+   "en": "A bell that attracts monsters.{nl}Raises the encounter rate",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:022",
    "jp": "魔物を遠ざける鐘。{nl}使うとエンカウント率が減少する",
-   "en": "",
+   "en": "A bell that repels monsters.{nl}Lowers the encounter rate",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:023",
    "jp": "最大ＨＰのパラメーターを{nl}増加させる",
-   "en": "",
+   "en": "Raises maximum HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:024",
    "jp": "最大ＳＰのパラメーターを{nl}増加させる",
-   "en": "",
+   "en": "Raises maximum SP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:025",
    "jp": "ちからのパラメーターを{nl}増加させる",
-   "en": "",
+   "en": "Raises Strength",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:026",
    "jp": "ちえのパラメーターを{nl}増加させる",
-   "en": "",
+   "en": "Raises Intellect",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:027",
    "jp": "まもりのパラメーターを{nl}増加させる",
-   "en": "",
+   "en": "Raises Defense",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:028",
    "jp": "こころのパラメーターを{nl}増加させる",
-   "en": "",
+   "en": "Raises Spirit",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:029",
    "jp": "すばやさのパラメーターを{nl}増加させる",
-   "en": "",
+   "en": "Raises Speed",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:030",
    "jp": "きようさのパラメーターを{nl}増加させる",
-   "en": "",
+   "en": "Raises Dexterity",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:031",
    "jp": "うんのパラメーターを{nl}増加させる",
-   "en": "",
+   "en": "Raises Luck",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:032",
    "jp": "試しの遺跡にしか生えていない{nl}キノコ。ＨＰを１０回復する",
-   "en": "",
+   "en": "A mushroom only found in the{nl}Trial Ruins. Restores 10 HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:033",
    "jp": "よく熟した果物。{nl}ＨＰを１０回復する",
-   "en": "",
+   "en": "A nicely ripened fruit.{nl}Restores 10 HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:034",
    "jp": "ワンダの大好物。{nl}ＨＰとＳＰを全回復する",
-   "en": "",
+   "en": "Wanda's absolute favorite.{nl}Fully restores HP and SP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:035",
    "jp": "ディンクで生息する鳥の{nl}塩漬け。ＨＰを１０回復する",
-   "en": "",
+   "en": "Salted bird native to Dink.{nl}Restores 10 HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:036",
    "jp": "砂漠の砂でのみ育つイモを使った{nl}パン。ＨＰを１５回復する",
-   "en": "",
+   "en": "Bread of potatoes that grow only{nl}in desert sand. Restores 15 HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:037",
    "jp": "ディバコのチョコレート。{nl}ＳＰを６回復する",
-   "en": "",
+   "en": "Chocolate made by Dibaco.{nl}Restores 6 SP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:038",
    "jp": "ドワーフ族の好物。{nl}ＨＰを１５回復する",
-   "en": "",
+   "en": "A dwarven favorite.{nl}Restores 15 HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:039",
    "jp": "港町バシャーンで採れる貝。{nl}ＨＰを２０回復する",
-   "en": "",
+   "en": "A shellfish caught in the port{nl}town of Bashaan. Restores 20 HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:040",
    "jp": "風の村付近に生っている木の実。{nl}ＨＰを２０回復する",
-   "en": "",
+   "en": "Berries found near the Village{nl}of Wind. Restores 20 HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:041",
    "jp": "星海付近で採れるフルーツの缶詰。{nl}ＨＰを２０回復する",
-   "en": "",
+   "en": "Canned fruit picked near the{nl}Star Sea. Restores 20 HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:042",
    "jp": "ナベは大勢で食べる方が美味しい。{nl}全体のＨＰを１５回復する",
-   "en": "",
+   "en": "Hotpot's best eaten in a crowd.{nl}Restores 15 HP to all allies",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:043",
    "jp": "全体の全ての状態異常を解除し、{nl}ＨＰとＳＰを５０％回復する",
-   "en": "",
+   "en": "Cures all allies' ailments and{nl}restores 50% of HP and SP",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:044",
    "jp": "戦闘中に使うと、{nl}敵単体に炎のダメージを与える",
-   "en": "",
+   "en": "In battle, hits one enemy for{nl}fire damage",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:045",
    "jp": "戦闘中に使うと、{nl}敵単体に炎の大ダメージを与える",
-   "en": "",
+   "en": "In battle, hits one enemy for{nl}heavy fire damage",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:046",
    "jp": "戦闘中に使うと、{nl}敵全体に炎のダメージを与える",
-   "en": "",
+   "en": "In battle, hits all enemies for{nl}fire damage",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:047",
    "jp": "戦闘中に使うと、{nl}敵単体に氷のダメージを与える",
-   "en": "",
+   "en": "In battle, hits one enemy for{nl}ice damage",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:048",
    "jp": "戦闘中に使うと、{nl}敵単体に氷の大ダメージを与える",
-   "en": "",
+   "en": "In battle, hits one enemy for{nl}heavy ice damage",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:049",
    "jp": "戦闘中に使うと、{nl}敵全体に氷のダメージを与える",
-   "en": "",
+   "en": "In battle, hits all enemies for{nl}ice damage",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:050",
    "jp": "戦闘中に使うと、{nl}敵単体に雷のダメージを与える",
-   "en": "",
+   "en": "In battle, hits one enemy for{nl}lightning damage",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:051",
    "jp": "戦闘中に使うと、{nl}敵単体に雷の大ダメージを与える",
-   "en": "",
+   "en": "In battle, hits one enemy for{nl}heavy lightning damage",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:052",
    "jp": "戦闘中に使うと、{nl}敵全体に雷のダメージを与える",
-   "en": "",
+   "en": "In battle, hits all enemies for{nl}lightning damage",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:053",
    "jp": "戦闘中に使うと、{nl}敵単体に風のダメージを与える",
-   "en": "",
+   "en": "In battle, hits one enemy for{nl}wind damage",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:054",
    "jp": "戦闘中に使うと、{nl}敵単体に風の大ダメージを与える",
-   "en": "",
+   "en": "In battle, hits one enemy for{nl}heavy wind damage",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:055",
    "jp": "戦闘中に使うと、{nl}敵全体に風のダメージを与える",
-   "en": "",
+   "en": "In battle, hits all enemies for{nl}wind damage",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:056",
    "jp": "戦闘中に使うと、{nl}取得経験値が２倍になる",
-   "en": "",
+   "en": "Used in battle, it doubles the{nl}experience earned",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:057",
    "jp": "戦闘中に使うと、{nl}取得ＴＩＭが２倍になる",
-   "en": "",
+   "en": "Used in battle, it doubles the{nl}TIM earned",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:058",
    "jp": "ぷよぷよした球体。{nl}何かの材料になるようだ",
-   "en": "",
+   "en": "A squishy sphere.{nl}Could be used to make something",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:059",
    "jp": "妖しげな儀式には必須。{nl}何かの材料になるようだ",
-   "en": "",
+   "en": "A must for shady rituals.{nl}Could be used to make something",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:060",
    "jp": "上質なスライムから抽出される。{nl}何かの材料になるようだ",
-   "en": "",
+   "en": "Extracted from high-grade slime.{nl}Could be used to make something",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:061",
    "jp": "非常に悪臭が漂う。{nl}何かの材料になるようだ",
-   "en": "",
+   "en": "It smells absolutely foul.{nl}Could be used to make something",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:062",
    "jp": "炎の覚醒星技について{nl}記されている古文書",
-   "en": "",
+   "en": "An ancient text describing the{nl}Fire Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:063",
    "jp": "氷の覚醒星技について{nl}記されている古文書",
-   "en": "",
+   "en": "An ancient text describing the{nl}Ice Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:064",
    "jp": "雷の覚醒星技について{nl}記されている古文書",
-   "en": "",
+   "en": "An ancient text describing the{nl}Lightning Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:065",
    "jp": "風の覚醒星技について{nl}記されている古文書",
-   "en": "",
+   "en": "An ancient text describing the{nl}Wind Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:066",
    "jp": "相反の覚醒星技について{nl}記されている古文書",
-   "en": "",
+   "en": "An ancient text describing the{nl}Opposition Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:067",
    "jp": "隕石の覚醒星技について{nl}記されている古文書",
-   "en": "",
+   "en": "An ancient text describing the{nl}Meteor Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:068",
    "jp": "魔方陣の覚醒星技について{nl}記されている古文書",
-   "en": "",
+   "en": "An ancient text describing the{nl}Magic Circle Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:069",
    "jp": "ワンダの覚醒星技が{nl}記されている",
-   "en": "",
+   "en": "Details Wanda's{nl}Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:070",
    "jp": "ティオの覚醒星技が{nl}記されている",
-   "en": "",
+   "en": "Details Tio's{nl}Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:071",
    "jp": "タンゴの覚醒星技が{nl}記されている",
-   "en": "",
+   "en": "Details Tango's{nl}Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:072",
    "jp": "グレイの覚醒星技が{nl}記されている",
-   "en": "",
+   "en": "Details Gray's{nl}Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:073",
    "jp": "ドランコの覚醒星技が{nl}記されている",
-   "en": "",
+   "en": "Details Dranco's{nl}Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:074",
    "jp": "アロマの覚醒星技が{nl}記されている",
-   "en": "",
+   "en": "Details Aroma's{nl}Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:075",
    "jp": "シルクの覚醒星技が{nl}記されている",
-   "en": "",
+   "en": "Details Silk's{nl}Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:076",
    "jp": "フィジェの覚醒星技が{nl}記されている",
-   "en": "",
+   "en": "Details Fije's{nl}Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:077",
    "jp": "リュネートの覚醒星技が{nl}記されている",
-   "en": "",
+   "en": "Details Lunate's{nl}Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:078",
    "jp": "ハイムの覚醒星技が{nl}記されている",
-   "en": "",
+   "en": "Details Heim's{nl}Awakened Star Skill",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:079",
    "jp": "コカトリスの足跡。{nl}マニア垂涎の珍品",
-   "en": "",
+   "en": "A cockatrice's footprint.{nl}A rarity collectors drool over",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:080",
    "jp": "潜在能力を引き出す神秘の結晶",
-   "en": "",
+   "en": "A mystic crystal that draws out{nl}hidden potential",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:081",
    "jp": "鈍く光る古い銀貨。繊細な彫刻が{nl}その価値をうかがわせる",
-   "en": "",
+   "en": "A faintly gleaming old silver{nl}coin, ornately carved. Valuable?",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:082",
    "jp": "とてもキレイな石。宝石の{nl}原石になるものかもしれない",
-   "en": "",
+   "en": "A really pretty stone. Could it{nl}be an uncut gem?",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:083",
    "jp": "勇者の伝説を語った本",
-   "en": "",
+   "en": "A book telling the Hero's legend",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:084",
    "jp": "ギルドマスターから渡された花束",
-   "en": "",
+   "en": "A bouquet from the Guild Master",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:085",
    "jp": "持っていると運がよくなる…らしい",
-   "en": "",
+   "en": "Holding it brings good luck...{nl}supposedly",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:086",
    "jp": "煌きの森でしか採れないと{nl}言われている珍しい石",
-   "en": "",
+   "en": "A rare stone said to be found{nl}only in the Glittering Forest",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:087",
    "jp": "「もしもの時に使え」{nl}と言われた謎の宝珠",
-   "en": "",
+   "en": "A mysterious Orb you were told{nl}to use \"in case of emergency\"",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:088",
    "jp": "謎の迷宮で手に入れた像",
-   "en": "",
+   "en": "A statue found in the{nl}Mystery Labyrinth",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:089",
    "jp": "謎の迷宮で手に入れた{nl}安らぎを与える不思議な石",
-   "en": "",
+   "en": "From the Mystery Labyrinth: a{nl}strange stone that grants peace",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:090",
    "jp": "謎の迷宮で手に入れた{nl}癒しを与える不思議な石",
-   "en": "",
+   "en": "From the Mystery Labyrinth: a{nl}strange stone that heals",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:091",
    "jp": "開かない扉のほとんどは{nl}この鍵で開けられるようだ",
-   "en": "",
+   "en": "It seems this key can open most{nl}locked doors",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:092",
    "jp": "時の遺跡に眠っていると{nl}言われている石版",
-   "en": "",
+   "en": "A stone tablet said to lie{nl}within the Ruins of Time",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:093",
    "jp": "明かりを点ける道具",
-   "en": "",
+   "en": "A tool for lighting lamps",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:094",
    "jp": "潮騒の洞窟で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the Tidal Cave",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:095",
    "jp": "潮騒の洞窟で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the Tidal Cave",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:096",
    "jp": "神の塔で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the Tower of God",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:097",
    "jp": "煌きの森で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the{nl}Glittering Forest",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:098",
    "jp": "煌きの森で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the{nl}Glittering Forest",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:099",
    "jp": "煌きの森で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the{nl}Glittering Forest",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:100",
    "jp": "煌きの森で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the{nl}Glittering Forest",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:101",
    "jp": "時の遺跡で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the{nl}Ruins of Time",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:102",
    "jp": "時の遺跡で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the{nl}Ruins of Time",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:103",
    "jp": "時の遺跡で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the{nl}Ruins of Time",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:104",
    "jp": "時の遺跡で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the{nl}Ruins of Time",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:105",
    "jp": "凍てついた洞窟で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the Frozen Cave",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:106",
    "jp": "凍てついた洞窟で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the Frozen Cave",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:107",
    "jp": "凍てついた洞窟で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the Frozen Cave",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:108",
    "jp": "凍てついた洞窟で手に入れた宝珠",
-   "en": "",
+   "en": "An Orb found in the Frozen Cave",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:109",
    "jp": "混沌への回廊を１０階踏破した証",
-   "en": "",
+   "en": "Proof of clearing 10 floors of{nl}the Corridor to Chaos",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:110",
    "jp": "混沌への回廊を２０階踏破した証",
-   "en": "",
+   "en": "Proof of clearing 20 floors of{nl}the Corridor to Chaos",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:111",
    "jp": "混沌への回廊を３０階踏破した証",
-   "en": "",
+   "en": "Proof of clearing 30 floors of{nl}the Corridor to Chaos",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:112",
    "jp": "混沌への回廊を４０階踏破した証",
-   "en": "",
+   "en": "Proof of clearing 40 floors of{nl}the Corridor to Chaos",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:113",
    "jp": "混沌への回廊を５０階踏破した証",
-   "en": "",
+   "en": "Proof of clearing 50 floors of{nl}the Corridor to Chaos",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:114",
    "jp": "混沌への回廊を６０階踏破した証",
-   "en": "",
+   "en": "Proof of clearing 60 floors of{nl}the Corridor to Chaos",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:115",
    "jp": "混沌への回廊を７０階踏破した証",
-   "en": "",
+   "en": "Proof of clearing 70 floors of{nl}the Corridor to Chaos",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:116",
    "jp": "混沌への回廊を８０階踏破した証",
-   "en": "",
+   "en": "Proof of clearing 80 floors of{nl}the Corridor to Chaos",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:117",
    "jp": "混沌への回廊を９０階踏破した証",
-   "en": "",
+   "en": "Proof of clearing 90 floors of{nl}the Corridor to Chaos",
    "max": 65535
   },
   {
    "id": "System/ItemData/ItemInfo:118",
    "jp": "混沌への回廊をすべて踏破した証",
-   "en": "",
+   "en": "Proof of clearing every floor of{nl}the Corridor to Chaos",
    "max": 65535
   }
  ]

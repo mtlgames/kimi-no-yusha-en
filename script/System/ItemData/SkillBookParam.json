@@ -5,871 +5,871 @@
   {
    "id": "System/ItemData/SkillBookParam:000",
    "jp": "格闘書・２連撃",
-   "en": "",
+   "en": "Melee: 2-Hit Combo",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:001",
    "jp": "格闘書・３連撃",
-   "en": "",
+   "en": "Melee: 3-Hit Combo",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:002",
    "jp": "格闘書・４連撃",
-   "en": "",
+   "en": "Melee: 4-Hit Combo",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:003",
    "jp": "格闘書・強打",
-   "en": "",
+   "en": "Melee: Power Blow",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:004",
    "jp": "格闘書・重斬",
-   "en": "",
+   "en": "Melee: Heavy Slash",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:005",
    "jp": "格闘書・気",
-   "en": "",
+   "en": "Melee: Spirit",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:006",
    "jp": "格闘書・隼",
-   "en": "",
+   "en": "Melee: Falcon",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:007",
    "jp": "格闘書・戦技",
-   "en": "",
+   "en": "Melee: Battlecraft",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:008",
    "jp": "格闘書・剛力",
-   "en": "",
+   "en": "Melee: Brute Force",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:009",
    "jp": "格闘書・戦神",
-   "en": "",
+   "en": "Melee: War God",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:010",
    "jp": "魔導書・魔方陣",
-   "en": "",
+   "en": "Mage: Magic Circle",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:011",
    "jp": "魔導書・連陣",
-   "en": "",
+   "en": "Mage: Chain Circle",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:012",
    "jp": "魔導書・滅陣",
-   "en": "",
+   "en": "Mage: Doom Circle",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:013",
    "jp": "魔導書・天の槌",
-   "en": "",
+   "en": "Mage: Sky Hammer",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:014",
    "jp": "魔導書・地の矛",
-   "en": "",
+   "en": "Mage: Earth Spear",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:015",
    "jp": "魔導書・天地の裁き",
-   "en": "",
+   "en": "Mage: Judgment",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:016",
    "jp": "魔導書・理力の球",
-   "en": "",
+   "en": "Mage: Force Ball",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:017",
    "jp": "魔導書・理力の波",
-   "en": "",
+   "en": "Mage: Force Wave",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:018",
    "jp": "魔導書・練気術",
-   "en": "",
+   "en": "Mage: Ki Refining",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:019",
    "jp": "魔導書・奥義",
-   "en": "",
+   "en": "Mage: Secret Art",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:020",
    "jp": "鍵技・炎竜",
-   "en": "",
+   "en": "Key: Flame Dragon",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:021",
    "jp": "鍵技・炎竜破",
-   "en": "",
+   "en": "Key: Dragon Burst",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:022",
    "jp": "鍵技・炎竜裂斬",
-   "en": "",
+   "en": "Key: Dragon Rend",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:023",
    "jp": "鍵技・凍刃",
-   "en": "",
+   "en": "Key: Frost Blade",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:024",
    "jp": "鍵技・凍刃斬",
-   "en": "",
+   "en": "Key: Frost Slash",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:025",
    "jp": "鍵技・焔凍刃",
-   "en": "",
+   "en": "Key: Fire & Frost",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:026",
    "jp": "鍵技・閃",
-   "en": "",
+   "en": "Key: Flash",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:027",
    "jp": "鍵技・竜裂十字",
-   "en": "",
+   "en": "Key: Dragon Cross",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:028",
    "jp": "鍵技・星獣召喚",
-   "en": "",
+   "en": "Key: Star Beast",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:029",
    "jp": "鍵技・星の光",
-   "en": "",
+   "en": "Key: Starlight",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:030",
    "jp": "鍵技・星の導き",
-   "en": "",
+   "en": "Key: Guiding Star",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:031",
    "jp": "魔法・ドライブ",
-   "en": "",
+   "en": "Magic: Drive",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:032",
    "jp": "魔法・Ｆストライク",
-   "en": "",
+   "en": "Magic: F-Strike",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:033",
    "jp": "魔法・Ｆクラッシュ",
-   "en": "",
+   "en": "Magic: F-Crash",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:034",
    "jp": "魔法・ショット",
-   "en": "",
+   "en": "Magic: Shot",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:035",
    "jp": "魔法・ロック",
-   "en": "",
+   "en": "Magic: Rock",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:036",
    "jp": "魔法・ミサイル",
-   "en": "",
+   "en": "Magic: Missile",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:037",
    "jp": "魔法・Ｄチャージ",
-   "en": "",
+   "en": "Magic: D-Charge",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:038",
    "jp": "魔法・ブロック",
-   "en": "",
+   "en": "Magic: Block",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:039",
    "jp": "魔法・オールオーバ",
-   "en": "",
+   "en": "Magic: All Over",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:040",
    "jp": "魔法・マジックボム",
-   "en": "",
+   "en": "Magic: Magic Bomb",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:041",
    "jp": "錬銀・煙幕弾",
-   "en": "",
+   "en": "Silvercraft Smoke",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:042",
    "jp": "錬銀・爆裂煙幕弾",
-   "en": "",
+   "en": "Silvercraft Blast",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:043",
    "jp": "錬銀・貫通弾",
-   "en": "",
+   "en": "Silvercraft Pierce",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:044",
    "jp": "錬銀・麻痺弾",
-   "en": "",
+   "en": "Silvercraft Stun",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:045",
    "jp": "錬銀・雷撃弾",
-   "en": "",
+   "en": "Silvercraft Volt",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:046",
    "jp": "錬銀・轟撃砲",
-   "en": "",
+   "en": "Silvercraft Cannon",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:047",
    "jp": "錬銀・防御壁",
-   "en": "",
+   "en": "Silvercraft Wall",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:048",
    "jp": "錬銀・電乱撃",
-   "en": "",
+   "en": "Silvercraft Surge",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:049",
    "jp": "錬銀・物質の理",
-   "en": "",
+   "en": "Silvercraft Lore",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:050",
    "jp": "絶技・翔",
-   "en": "",
+   "en": "Supreme: Soar",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:051",
    "jp": "絶技・葵",
-   "en": "",
+   "en": "Supreme: Hollyhock",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:052",
    "jp": "絶技・華",
-   "en": "",
+   "en": "Supreme: Blossom",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:053",
    "jp": "絶技・旋",
-   "en": "",
+   "en": "Supreme: Whirl",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:054",
    "jp": "絶技・朧",
-   "en": "",
+   "en": "Supreme: Haze",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:055",
    "jp": "戦斧術・疾風斬",
-   "en": "",
+   "en": "Axe: Gale Slash",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:056",
    "jp": "戦斧術・疾風破",
-   "en": "",
+   "en": "Axe: Gale Burst",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:057",
    "jp": "戦斧術・疾風裂斬",
-   "en": "",
+   "en": "Axe: Gale Rend",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:058",
    "jp": "戦斧術・炎風斬",
-   "en": "",
+   "en": "Axe: Flame Gale",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:059",
    "jp": "戦斧術・龍炎",
-   "en": "",
+   "en": "Axe: Dragon Flame",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:060",
    "jp": "戦斧術・強壁",
-   "en": "",
+   "en": "Axe: Iron Wall",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:061",
    "jp": "戦斧術・静寂の戦士",
-   "en": "",
+   "en": "Axe: Quiet Warrior",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:062",
    "jp": "戦斧術・炎乱舞",
-   "en": "",
+   "en": "Axe: Flame Frenzy",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:063",
    "jp": "戦斧術・炎乱舞斬",
-   "en": "",
+   "en": "Axe: Frenzy Slash",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:064",
    "jp": "獣撃・猫の力",
-   "en": "",
+   "en": "Beast: Cat Power",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:065",
    "jp": "獣撃・猫の心",
-   "en": "",
+   "en": "Beast: Cat Heart",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:066",
    "jp": "獣撃・風牙",
-   "en": "",
+   "en": "Beast: Wind Fang",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:067",
    "jp": "獣撃・戯",
-   "en": "",
+   "en": "Beast: Mischief",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:068",
    "jp": "獣撃・妹の助力",
-   "en": "",
+   "en": "Beast: Sis Assist",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:069",
    "jp": "獣撃・誘蛾灯",
-   "en": "",
+   "en": "Beast: Moth Lure",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:070",
    "jp": "獣撃・獅子の力",
-   "en": "",
+   "en": "Beast: Lion Power",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:071",
    "jp": "獣撃・狂爆烈破",
-   "en": "",
+   "en": "Beast: Crazy Blast",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:072",
    "jp": "獣撃・三位一体",
-   "en": "",
+   "en": "Beast: Trinity",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:073",
    "jp": "放撃・翼",
-   "en": "",
+   "en": "Throw: Wing",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:074",
    "jp": "放撃・氷の翼",
-   "en": "",
+   "en": "Throw: Ice Wing",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:075",
    "jp": "放撃・回転翼",
-   "en": "",
+   "en": "Throw: Spin Wing",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:076",
    "jp": "放撃・藍輪舞",
-   "en": "",
+   "en": "Throw: Blue Rondo",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:077",
    "jp": "放撃・大波",
-   "en": "",
+   "en": "Throw: Great Wave",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:078",
    "jp": "放撃・海の怒り",
-   "en": "",
+   "en": "Throw: Sea's Wrath",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:079",
    "jp": "放撃・星海輪舞",
-   "en": "",
+   "en": "Throw: Ocean Rondo",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:080",
    "jp": "放撃・生命の根源",
-   "en": "",
+   "en": "Throw: Life Source",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:081",
    "jp": "雪魔法・氷槍",
-   "en": "",
+   "en": "Snow: Ice Lance",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:082",
    "jp": "雪魔法・吹雪",
-   "en": "",
+   "en": "Snow: Blizzard",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:083",
    "jp": "雪魔法・癒しの冷気",
-   "en": "",
+   "en": "Snow: Cool Healing",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:084",
    "jp": "雪魔法・氷陣",
-   "en": "",
+   "en": "Snow: Ice Circle",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:085",
    "jp": "雪魔法・昏き氷",
-   "en": "",
+   "en": "Snow: Gloom Ice",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:086",
    "jp": "雪魔法・氷の闘士",
-   "en": "",
+   "en": "Snow: Ice Warrior",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:087",
    "jp": "雪魔法・癒しの白",
-   "en": "",
+   "en": "Snow: White Balm",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:088",
    "jp": "雪魔法・六花",
-   "en": "",
+   "en": "Snow: Snowflake",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:089",
    "jp": "弓術・眠り矢",
-   "en": "",
+   "en": "Bow: Sleep Arrow",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:090",
    "jp": "弓術・疾風矢",
-   "en": "",
+   "en": "Bow: Gale Arrow",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:091",
    "jp": "弓術・冷雨",
-   "en": "",
+   "en": "Bow: Cold Rain",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:092",
    "jp": "弓術・癒しの雨",
-   "en": "",
+   "en": "Bow: Healing Rain",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:093",
    "jp": "弓術・旋風矢",
-   "en": "",
+   "en": "Bow: Cyclone Arrow",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:094",
    "jp": "闇技・暗黒牙",
-   "en": "",
+   "en": "Shadow: Dark Fang",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:095",
    "jp": "闇技・宵闇の使者",
-   "en": "",
+   "en": "Shadow: Dusk Envoy",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:096",
    "jp": "星術・炎矢",
-   "en": "",
+   "en": "Fire Arrow",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:097",
    "jp": "星術・氷矢",
-   "en": "",
+   "en": "Ice Arrow",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:098",
    "jp": "星術・風矢",
-   "en": "",
+   "en": "Wind Arrow",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:099",
    "jp": "星術・雷矢",
-   "en": "",
+   "en": "Bolt Arrow",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:100",
    "jp": "星術・炎魔",
-   "en": "",
+   "en": "Fire Hex",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:101",
    "jp": "星術・氷魔",
-   "en": "",
+   "en": "Ice Hex",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:102",
    "jp": "星術・風魔",
-   "en": "",
+   "en": "Wind Hex",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:103",
    "jp": "星術・雷魔",
-   "en": "",
+   "en": "Bolt Hex",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:104",
    "jp": "星術・炎神",
-   "en": "",
+   "en": "Fire God",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:105",
    "jp": "星術・氷神",
-   "en": "",
+   "en": "Ice God",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:106",
    "jp": "星術・風神",
-   "en": "",
+   "en": "Wind God",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:107",
    "jp": "星術・雷神",
-   "en": "",
+   "en": "Bolt God",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:108",
    "jp": "星術・黒炎",
-   "en": "",
+   "en": "Black Fire",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:109",
    "jp": "星術・黒氷",
-   "en": "",
+   "en": "Black Ice",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:110",
    "jp": "星術・黒風",
-   "en": "",
+   "en": "Black Wind",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:111",
    "jp": "星術・黒雷",
-   "en": "",
+   "en": "Black Bolt",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:112",
    "jp": "星術・黒炎魔",
-   "en": "",
+   "en": "Black Fire Hex",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:113",
    "jp": "星術・黒氷魔",
-   "en": "",
+   "en": "Black Ice Hex",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:114",
    "jp": "星術・黒風魔",
-   "en": "",
+   "en": "Black Wind Hex",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:115",
    "jp": "星術・黒雷魔",
-   "en": "",
+   "en": "Black Bolt Hex",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:116",
    "jp": "星術・黒炎神",
-   "en": "",
+   "en": "Black Fire God",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:117",
    "jp": "星術・黒氷神",
-   "en": "",
+   "en": "Black Ice God",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:118",
    "jp": "星術・黒風神",
-   "en": "",
+   "en": "Black Wind God",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:119",
    "jp": "星術・黒雷神",
-   "en": "",
+   "en": "Black Bolt God",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:120",
    "jp": "星術・初級",
-   "en": "",
+   "en": "Basic Star Arts",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:121",
    "jp": "星術・中級",
-   "en": "",
+   "en": "Adept Star Arts",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:122",
    "jp": "星術・上級",
-   "en": "",
+   "en": "Expert Star Arts",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:123",
    "jp": "星術・異常付加",
-   "en": "",
+   "en": "Inflict Ailment",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:124",
    "jp": "星術・行動制御",
-   "en": "",
+   "en": "Action Control",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:125",
    "jp": "星術・精神低下",
-   "en": "",
+   "en": "Mind Weakening",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:126",
    "jp": "星術・能力低下",
-   "en": "",
+   "en": "Stat Weakening",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:127",
    "jp": "星術・癒合",
-   "en": "",
+   "en": "Mending",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:128",
    "jp": "星術・大癒合",
-   "en": "",
+   "en": "Greater Mending",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:129",
    "jp": "星術・極癒合",
-   "en": "",
+   "en": "Ultimate Mending",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:130",
    "jp": "星術・女神",
-   "en": "",
+   "en": "Goddess",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:131",
    "jp": "星術・聖母",
-   "en": "",
+   "en": "Holy Mother",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:132",
    "jp": "星術・復活",
-   "en": "",
+   "en": "Revival",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:133",
    "jp": "星術・大復活",
-   "en": "",
+   "en": "Greater Revival",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:134",
    "jp": "星術・奇跡",
-   "en": "",
+   "en": "Miracle",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:135",
    "jp": "星術・解毒",
-   "en": "",
+   "en": "Detox",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:136",
    "jp": "星術・目覚め",
-   "en": "",
+   "en": "Rouse",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:137",
    "jp": "星術・封印解除",
-   "en": "",
+   "en": "Unseal",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:138",
    "jp": "星術・痺れ治し",
-   "en": "",
+   "en": "Paralysis Cure",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:139",
    "jp": "星術・治療",
-   "en": "",
+   "en": "Remedy",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:140",
    "jp": "星術・大治療",
-   "en": "",
+   "en": "Greater Remedy",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:141",
    "jp": "星術・物質",
-   "en": "",
+   "en": "Matter",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:142",
    "jp": "星術・精神",
-   "en": "",
+   "en": "Mind",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:143",
    "jp": "星術・物質と精神",
-   "en": "",
+   "en": "Matter and Mind",
    "max": 65535
   },
   {
    "id": "System/ItemData/SkillBookParam:144",
    "jp": "星術・守護",
-   "en": "",
+   "en": "Protection",
    "max": 65535
   }
  ]

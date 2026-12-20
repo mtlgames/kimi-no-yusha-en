@@ -233,13 +233,13 @@
   {
    "id": "Battle/Help/BattleHelpData:038",
    "jp": "単体状態回復",
-   "en": "Cures one",
+   "en": "Status cure: one",
    "max": 17
   },
   {
    "id": "Battle/Help/BattleHelpData:039",
    "jp": "全体状態回復",
-   "en": "Cures all",
+   "en": "Status cure: all",
    "max": 17
   },
   {
@@ -455,7 +455,7 @@
   {
    "id": "Battle/Help/BattleHelpData:075",
    "jp": "全体ＨＰ・状態回復",
-   "en": "",
+   "en": "Heals & cures all",
    "max": 17
   }
  ]

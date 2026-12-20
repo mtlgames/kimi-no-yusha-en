@@ -53,7 +53,7 @@
   {
    "id": "Battle/Enemy/EnemyData:004.atk01",
    "jp": "パラライズアタック",
-   "en": "Paralyze Attack",
+   "en": "Paralyzing Attack",
    "max": 20
   },
   {
@@ -77,7 +77,7 @@
   {
    "id": "Battle/Enemy/EnemyData:007.atk01",
    "jp": "パラライズアタック",
-   "en": "Paralyze Attack",
+   "en": "Paralyzing Attack",
    "max": 20
   },
   {
@@ -107,7 +107,7 @@
   {
    "id": "Battle/Enemy/EnemyData:011.atk01",
    "jp": "パラライズファング",
-   "en": "Paralyze Fang",
+   "en": "Paralyzing Fang",
    "max": 20
   },
   {
@@ -137,7 +137,7 @@
   {
    "id": "Battle/Enemy/EnemyData:013.atk01",
    "jp": "パラライズファング",
-   "en": "Paralyze Fang",
+   "en": "Paralyzing Fang",
    "max": 20
   },
   {
@@ -155,7 +155,7 @@
   {
    "id": "Battle/Enemy/EnemyData:014.atk01",
    "jp": "パラライズファング",
-   "en": "Paralyze Fang",
+   "en": "Paralyzing Fang",
    "max": 20
   },
   {
@@ -401,7 +401,7 @@
   {
    "id": "Battle/Enemy/EnemyData:032.atk01",
    "jp": "パラライズファング",
-   "en": "Paralyze Fang",
+   "en": "Paralyzing Fang",
    "max": 20
   },
   {
@@ -419,7 +419,7 @@
   {
    "id": "Battle/Enemy/EnemyData:033.atk01",
    "jp": "パラライズファング",
-   "en": "Paralyze Fang",
+   "en": "Paralyzing Fang",
    "max": 20
   },
   {
@@ -707,7 +707,7 @@
   {
    "id": "Battle/Enemy/EnemyData:050.atk02",
    "jp": "ルーンアッパー",
-   "en": "Rune Upper",
+   "en": "Rune Uppercut",
    "max": 20
   },
   {
@@ -731,7 +731,7 @@
   {
    "id": "Battle/Enemy/EnemyData:051.atk02",
    "jp": "ルーンアッパー",
-   "en": "Rune Upper",
+   "en": "Rune Uppercut",
    "max": 20
   },
   {
@@ -857,7 +857,7 @@
   {
    "id": "Battle/Enemy/EnemyData:063.name",
    "jp": "キュプロス",
-   "en": "Cyclops",
+   "en": "Kypros",
    "max": 18
   },
   {
@@ -935,7 +935,7 @@
   {
    "id": "Battle/Enemy/EnemyData:068.atk02",
    "jp": "クラッシュエンド",
-   "en": "Crush End",
+   "en": "Crushing Finish",
    "max": 20
   },
   {
@@ -971,7 +971,7 @@
   {
    "id": "Battle/Enemy/EnemyData:071.name",
    "jp": "デストロル",
-   "en": "Destroll",
+   "en": "Death Troll",
    "max": 18
   },
   {
@@ -1157,7 +1157,7 @@
   {
    "id": "Battle/Enemy/EnemyData:084.name",
    "jp": "木霊",
-   "en": "Kodama",
+   "en": "Tree Spirit",
    "max": 18
   },
   {
@@ -1559,7 +1559,7 @@
   {
    "id": "Battle/Enemy/EnemyData:109.atk01",
    "jp": "麻痺吸盤乱れ打ち",
-   "en": "Paralyzing Barrage",
+   "en": "Stun Sucker Barrage",
    "max": 20
   },
   {
@@ -1571,7 +1571,7 @@
   {
    "id": "Battle/Enemy/EnemyData:110.atk01",
    "jp": "麻痺吸盤乱れ打ち",
-   "en": "Paralyzing Barrage",
+   "en": "Stun Sucker Barrage",
    "max": 20
   },
   {
@@ -1583,7 +1583,7 @@
   {
    "id": "Battle/Enemy/EnemyData:111.name",
    "jp": "ハルピュアイ",
-   "en": "Harpyiai",
+   "en": "Harpies",
    "max": 18
   },
   {
@@ -2111,7 +2111,7 @@
   {
    "id": "Battle/Enemy/EnemyData:149.atk01",
    "jp": "ベンドウィップ",
-   "en": "Bend Whip",
+   "en": "Bending Whip",
    "max": 20
   },
   {
@@ -2135,7 +2135,7 @@
   {
    "id": "Battle/Enemy/EnemyData:150.atk02",
    "jp": "ライズウィップ",
-   "en": "Rise Whip",
+   "en": "Rising Whip",
    "max": 20
   },
   {
@@ -2549,7 +2549,7 @@
   {
    "id": "Battle/Enemy/EnemyData:185.atk01",
    "jp": "双刃魔導斬",
-   "en": "Twin Spellblade",
+   "en": "Twin Magic Slash",
    "max": 20
   },
   {
@@ -2741,7 +2741,7 @@
   {
    "id": "Battle/Enemy/EnemyData:199.atk01",
    "jp": "パラライズレーザー",
-   "en": "Paralyze Laser",
+   "en": "Paralyzing Laser",
    "max": 20
   },
   {
@@ -2963,7 +2963,7 @@
   {
    "id": "Battle/Enemy/EnemyData:215.atk01",
    "jp": "パラライズブレス",
-   "en": "Paralyze Breath",
+   "en": "Paralyzing Breath",
    "max": 20
   },
   {
@@ -3203,7 +3203,7 @@
   {
    "id": "Battle/Enemy/EnemyData:236.name",
    "jp": "盗っ人キメラ",
-   "en": "Thief Chimera",
+   "en": "Thieving Chimera",
    "max": 18
   },
   {
@@ -3515,7 +3515,7 @@
   {
    "id": "Battle/Enemy/EnemyData:252.atk04",
    "jp": "義憤の鎌",
-   "en": "Righteous Scythe",
+   "en": "Scythe of Just Ire",
    "max": 20
   },
   {
@@ -3551,7 +3551,7 @@
   {
    "id": "Battle/Enemy/EnemyData:253.atk04",
    "jp": "義憤の鎌",
-   "en": "Righteous Scythe",
+   "en": "Scythe of Just Ire",
    "max": 20
   },
   {
@@ -3683,7 +3683,7 @@
   {
    "id": "Battle/Enemy/EnemyData:262.atk01",
    "jp": "こうもりふぉーゆー",
-   "en": "Bat for You",
+   "en": "Batty for You",
    "max": 20
   },
   {
@@ -3701,7 +3701,7 @@
   {
    "id": "Battle/Enemy/EnemyData:263.atk01",
    "jp": "こうもりふぉーゆー",
-   "en": "Bat for You",
+   "en": "Batty for You",
    "max": 20
   },
   {
@@ -3719,7 +3719,7 @@
   {
    "id": "Battle/Enemy/EnemyData:264.atk01",
    "jp": "こうもりふぉーゆー",
-   "en": "Bat for You",
+   "en": "Batty for You",
    "max": 20
   },
   {
@@ -4019,7 +4019,7 @@
   {
    "id": "Battle/Enemy/EnemyData:277.atk02",
    "jp": "シャインノイズ",
-   "en": "Shine Noise",
+   "en": "Radiant Noise",
    "max": 20
   },
   {
@@ -4043,7 +4043,7 @@
   {
    "id": "Battle/Enemy/EnemyData:278.atk02",
    "jp": "シャインノイズ",
-   "en": "Shine Noise",
+   "en": "Radiant Noise",
    "max": 20
   },
   {
@@ -4151,19 +4151,19 @@
   {
    "id": "Battle/Enemy/EnemyData:281.atk04",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:281.atk05",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:281.atk06",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
@@ -4223,19 +4223,19 @@
   {
    "id": "Battle/Enemy/EnemyData:282.atk04",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:282.atk05",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:282.atk06",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
@@ -4295,19 +4295,19 @@
   {
    "id": "Battle/Enemy/EnemyData:283.atk04",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:283.atk05",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:283.atk06",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
@@ -4367,19 +4367,19 @@
   {
    "id": "Battle/Enemy/EnemyData:284.atk04",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:284.atk05",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:284.atk06",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
@@ -4439,19 +4439,19 @@
   {
    "id": "Battle/Enemy/EnemyData:285.atk04",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:285.atk05",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:285.atk06",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
@@ -4517,19 +4517,19 @@
   {
    "id": "Battle/Enemy/EnemyData:286.atk04",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:286.atk05",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:286.atk06",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
@@ -4595,19 +4595,19 @@
   {
    "id": "Battle/Enemy/EnemyData:287.atk04",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:287.atk05",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:287.atk06",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
@@ -4667,19 +4667,19 @@
   {
    "id": "Battle/Enemy/EnemyData:288.atk04",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:288.atk05",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
    "id": "Battle/Enemy/EnemyData:288.atk06",
    "jp": "天叫地裂",
-   "en": "Sky Cry, Earth Rend",
+   "en": "Skywail Earthsplit",
    "max": 20
   },
   {
@@ -4721,7 +4721,7 @@
   {
    "id": "Battle/Enemy/EnemyData:289.atk01",
    "jp": "ターンスロー",
-   "en": "Turn Throw",
+   "en": "Return Throw",
    "max": 20
   },
   {
@@ -4841,7 +4841,7 @@
   {
    "id": "Battle/Enemy/EnemyData:293.atk03",
    "jp": "スライムスタンプ",
-   "en": "Slime Stamp",
+   "en": "Slime Stomp",
    "max": 20
   },
   {
@@ -4865,7 +4865,7 @@
   {
    "id": "Battle/Enemy/EnemyData:294.atk03",
    "jp": "スライムスタンプ",
-   "en": "Slime Stamp",
+   "en": "Slime Stomp",
    "max": 20
   }
  ]

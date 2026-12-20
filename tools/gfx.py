@@ -279,7 +279,9 @@ def load_png(path, pal):
     for i, c in enumerate(pal):
         byc.setdefault(tuple(c), []).append(i)
     cand, rgbs = [], []
-    for r, g, b, a in im.getdata():
+    raw = im.tobytes()
+    for k in range(0, len(raw), 4):
+        r, g, b, a = raw[k:k + 4]
         rgbs.append((r, g, b, a))
         cand.append(None if a < 128 else byc.get((r, g, b), ()))
     return w, h, cand, rgbs
@@ -374,32 +376,21 @@ def diff_cell(g, ed, name, cell, png):
     for k in range(W * H):
         b = base[k]
         c = cand[k]
-        if c is None:
-            new_t, ok = True, True
-        else:
-            new_t = False
-            if rgbs[k][:3] == tuple(g.pal[b]) and (b or True):
-                if tuple(rgbs[k][:3]) == tuple(g.pal[b]):
-                    continue                              # unchanged colour: keep the stored index
-        if c is not None and not c:
+        if c is None:                                     # transparent in the PNG
+            if b == 0:
+                continue
+        elif tuple(rgbs[k][:3]) == tuple(g.pal[b]):
+            continue                                      # unchanged colour: keep the stored index
+        elif not c:
             raise GfxError(f"{name}: pixel ({k % W},{k // W}) colour {explain(rgbs[k])} is not in the palette")
-        if new_t and b == 0:
-            continue
-        for o, si in covers[k]:
-            pass
+        if not covers[k]:
+            raise GfxError(f"{name}: pixel ({k % W},{k // W}) changed but no sprite piece covers it")
         n += 1
-        if new_t or all(c_ == 0 or (c_ & 15) == 0 and False for c_ in (c or ())) and False:
-            want = 0
-        else:
-            want = None
-        # resolve per object
-        top = covers[k][0]
-        zero = new_t or (0 in (c or ())) and all((x & 15) == 0 for x in c)
-        if zero:
+        if c is None:
             for o, si in covers[k]:
                 ed.put(si, 0, name)
             continue
-        o, si = top
+        o, si = covers[k][0]                              # top piece takes the pixel
         _, bpp = g.obj_start(o)
         if bpp == 4:
             i = pick_in_bank(c, o["pal"])
@@ -600,7 +591,7 @@ def apply(tree, gfx_dir=None):
 # Label classes: one font, size and index set per kind of label. Indices are palette indices of the art's
 # bank; override per row with key=value. font: file under fonts/, wght: variable-font weight name.
 CLASSES = {
-    "menu-button": dict(font="Nunito-Variable.ttf", wght="ExtraBold", size=13, ink=15, edge=1, fill="row"),
+    "menu-button": dict(font="Nunito-Variable.ttf", wght="Black", size=13, ink=15, edge=1, fill="row"),
     "menu-pixel": dict(font="Silkscreen-Bold.ttf", size=8, ink=15, edge=1, fill="row"),
 }
 
@@ -617,24 +608,25 @@ def load_font(spec):
 
 
 def render_mask(text, font, track=0):
-    """1-bit mask (list of rows of 0/1) of text, tight bbox, no antialiasing."""
+    """1-bit mask of text, no antialiasing: (rows of 0/1, top row's offset from the baseline (<= 0 above it))."""
     probe = Image.new("L", (1, 1))
     d = ImageDraw.Draw(probe)
     widths = [d.textlength(ch, font=font) for ch in text]
     total = int(round(sum(widths) + track * (len(text) - 1))) + 8
-    size = int(font.size * 2) + 8
-    im = Image.new("L", (total + 8, size), 0)
+    base = int(font.size * 2)
+    im = Image.new("L", (total + 8, base * 2), 0)
     d = ImageDraw.Draw(im)
     d.fontmode = "1"
     x = 4.0
     for ch, wd in zip(text, widths):
-        d.text((int(round(x)), 4), ch, fill=255, font=font)
+        d.text((int(round(x)), base), ch, fill=255, font=font, anchor="ls")
         x += wd + track
     bb = im.getbbox()
     if not bb:
-        return [[0]]
+        return [[0]], 0
     im = im.crop(bb)
-    return [[1 if im.getpixel((x, y)) > 127 else 0 for x in range(im.width)] for y in range(im.height)]
+    rows = [[1 if im.getpixel((x, y)) > 127 else 0 for x in range(im.width)] for y in range(im.height)]
+    return rows, bb[1] - base
 
 
 def parse_opts(s):
@@ -666,7 +658,7 @@ def draw_row(orig_png, meta, english, cls_name, opts, out_png):
     if im.mode != "P":
         raise GfxError(f"{orig_png}: export is not indexed")
     W, H = im.size
-    px = list(im.getdata())
+    px = list(im.tobytes())
     rx, ry, rw, rh = rect(spec["rect"])
     # 1. clear the Japanese: paper index or per-row / per-column inpaint from the pixels just outside the rect
     fill = spec.get("fill", "row")
@@ -687,15 +679,19 @@ def draw_row(orig_png, meta, english, cls_name, opts, out_png):
         size = spec["size"]
         while True:
             font = load_font(dict(spec, size=size))
-            mask = render_mask(english, font, spec.get("track", 0))
+            mask, top_rel = render_mask(english, font, spec.get("track", 0))
             edge = spec.get("edge")
             pad = 1 if edge is not None else 0
             if len(mask[0]) + 2 * pad <= tw and len(mask) + 2 * pad <= th or size <= 6 or "nofit" in spec:
                 break
             size -= 1
         mh, mw = len(mask), len(mask[0])
+        # one baseline for every label of a class: centre the extent of "Hgjpqy" (capital top to descender) in the box
+        ref, ref_top = render_mask("Hgjpqy", font)
+        base = ty + pad + (th - 2 * pad - len(ref)) // 2 - ref_top
+        base = max(min(base, ty + th - pad - (top_rel + mh)), ty + pad - top_rel)
         ox = tx + (tw - mw) // 2 + spec.get("dx", 0)
-        oy = ty + (th - mh) // 2 + spec.get("dy", 0)
+        oy = base + top_rel + spec.get("dy", 0)
         ink = spec["ink"]
         on = {(ox + x, oy + y) for y in range(mh) for x in range(mw) if mask[y][x]}
         if edge is not None:

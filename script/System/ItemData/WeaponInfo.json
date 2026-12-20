@@ -5,865 +5,865 @@
   {
    "id": "System/ItemData/WeaponInfo:000",
    "jp": "サクラと言う樹木を削って作った杖",
-   "en": "",
+   "en": "A staff whittled from a tree{nl}known as the sakura",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:001",
    "jp": "魔力増幅効果のある初心者用の杖",
-   "en": "",
+   "en": "A beginner's staff that{nl}amplifies magic power",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:002",
    "jp": "魔法使い用に軽量化された棍棒",
-   "en": "",
+   "en": "A club made lighter for mages",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:003",
    "jp": "古代文字が刻印されている杖",
-   "en": "",
+   "en": "A staff engraved with{nl}ancient script",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:004",
    "jp": "砂漠特有の植物を模した杖",
-   "en": "",
+   "en": "A staff modeled on a plant{nl}found only in the desert",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:005",
    "jp": "この杖を扱えれば一人前の魔法使い",
-   "en": "",
+   "en": "Master this staff and you're{nl}a full-fledged mage",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:006",
    "jp": "精神を鍛えるための杖",
-   "en": "",
+   "en": "A staff for training the spirit",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:007",
    "jp": "甘い香りが失われた魔力を回復する",
-   "en": "",
+   "en": "Its sweet scent restores{nl}lost magic power",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:008",
    "jp": "持ち主の魔力を力に変える魔法の杖",
-   "en": "",
+   "en": "A magic rod that turns its{nl}owner's magic into might",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:009",
    "jp": "魔法の膜により装備者を守る",
-   "en": "",
+   "en": "Protects its wielder with{nl}a film of magic",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:010",
    "jp": "夜になると柄に含まれる鉱石が輝く",
-   "en": "",
+   "en": "At night, the ore in its{nl}shaft begins to glow",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:011",
    "jp": "精霊の力が宿っている杖",
-   "en": "",
+   "en": "A staff imbued with the power{nl}of elemental spirits",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:012",
    "jp": "魔力増幅効果のある杖",
-   "en": "",
+   "en": "A staff that amplifies{nl}magic power",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:013",
    "jp": "刀身を内包した杖",
-   "en": "",
+   "en": "A staff with a blade{nl}hidden inside",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:014",
    "jp": "近接格闘も可能なように改良した杖",
-   "en": "",
+   "en": "A staff modified so it can{nl}also be used in close combat",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:015",
    "jp": "神聖な雰囲気を漂わせる杖",
-   "en": "",
+   "en": "A staff with a holy air about it",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:016",
    "jp": "古い魔法技術が使われた伝承ある杖",
-   "en": "",
+   "en": "A storied staff crafted with{nl}old magical techniques",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:017",
    "jp": "水晶に強い魔力が込められている",
-   "en": "",
+   "en": "Its crystal holds{nl}powerful magic",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:018",
    "jp": "眠りと仲裁を司る杖",
-   "en": "",
+   "en": "A staff that presides over{nl}sleep and peacemaking",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:019",
    "jp": "死者の国の雨に濡れそぼった傘",
-   "en": "",
+   "en": "An umbrella drenched in the{nl}rain of the land of the dead",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:020",
    "jp": "乙女に限り魔力消費が減少する",
-   "en": "",
+   "en": "Lowers SP costs, but only{nl}for maidens",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:021",
    "jp": "壮大な魔力が秘められている",
-   "en": "",
+   "en": "Vast magic power lies{nl}sealed within",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:022",
    "jp": "癒しの力で体力を回復する",
-   "en": "",
+   "en": "Its healing power restores HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:023",
    "jp": "心を持つホウキ。主人には絶対服従",
-   "en": "",
+   "en": "A broom with a heart. Utterly{nl}obedient to its master",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:024",
    "jp": "一般的な片手剣で斬ることに長ける",
-   "en": "",
+   "en": "A common one-handed sword,{nl}excellent for slashing",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:025",
    "jp": "細長いが強靭な金属で製造された剣",
-   "en": "",
+   "en": "A slender sword forged{nl}from tough metal",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:026",
    "jp": "刀身が短く船上でも扱い易い舶刀",
-   "en": "",
+   "en": "A short-bladed ship's sword,{nl}easy to wield even aboard ship",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:027",
    "jp": "幅広の分厚い剣",
-   "en": "",
+   "en": "A broad, thick-bladed sword",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:028",
    "jp": "刀身にサソリの毒が塗られている",
-   "en": "",
+   "en": "Its blade is coated with{nl}scorpion venom",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:029",
    "jp": "攻撃を受け流すことに優れた短刀",
-   "en": "",
+   "en": "A short blade that excels{nl}at parrying attacks",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:030",
    "jp": "透けるような青さが特徴",
-   "en": "",
+   "en": "Prized for its almost{nl}translucent blue",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:031",
    "jp": "赤色を強く反射する石で作った剣",
-   "en": "",
+   "en": "A sword made of a stone{nl}that strongly reflects red",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:032",
    "jp": "突きにも斬撃にも優れた小振りの剣",
-   "en": "",
+   "en": "A short sword that excels at{nl}both thrusting and slashing",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:033",
    "jp": "湾曲した刀身が海竜を想像させる",
-   "en": "",
+   "en": "Its curved blade calls{nl}to mind a sea serpent",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:034",
    "jp": "鎧を破壊できるほどの重量剣",
-   "en": "",
+   "en": "A sword heavy enough{nl}to shatter armor",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:035",
    "jp": "凄まじい切れ味を誇る薄刃の剣",
-   "en": "",
+   "en": "A thin-bladed sword of{nl}terrifying sharpness",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:036",
    "jp": "リーチは短いが殺傷能力の高い剣",
-   "en": "",
+   "en": "A sword with short reach{nl}but great killing power",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:037",
    "jp": "突き刺すことを目的とした細剣",
-   "en": "",
+   "en": "A slender sword made{nl}for thrusting",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:038",
    "jp": "歩兵部隊用。断ち切るための刀剣",
-   "en": "",
+   "en": "Infantry issue. A blade{nl}made for hacking through",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:039",
    "jp": "皇族の紋章があしらわれた剣",
-   "en": "",
+   "en": "A sword bearing the{nl}imperial family crest",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:040",
    "jp": "クリスタルの魔力が宿っている",
-   "en": "",
+   "en": "Holds the magic power{nl}of crystal",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:041",
    "jp": "エルフによって作られた剣",
-   "en": "",
+   "en": "A sword forged by elves",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:042",
    "jp": "攻撃対象の体力を吸い取る魔剣",
-   "en": "",
+   "en": "A demon blade that drains{nl}its target's HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:043",
    "jp": "ミディアリアスの力が宿った剣",
-   "en": "",
+   "en": "A sword imbued with the{nl}power of Midiarias",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:044",
    "jp": "雷を斬ったと言う伝承のある刀",
-   "en": "",
+   "en": "Legend says this katana{nl}once cut down lightning",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:045",
    "jp": "数多の星を導いてきた剣",
-   "en": "",
+   "en": "A sword that has guided{nl}countless stars",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:046",
    "jp": "手のひらサイズの銃",
-   "en": "",
+   "en": "A palm-sized gun",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:047",
    "jp": "単発式の銃",
-   "en": "",
+   "en": "A single-shot gun",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:048",
    "jp": "着弾と同時に睡眠ガスが発生する",
-   "en": "",
+   "en": "Releases sleeping gas{nl}on impact",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:049",
    "jp": "命中精度が高く扱い易い",
-   "en": "",
+   "en": "Accurate and easy to handle",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:050",
    "jp": "構造が単純で信頼性が高い",
-   "en": "",
+   "en": "Simple in design and{nl}highly reliable",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:051",
    "jp": "魔法使いに絶大な効果を発揮する銃",
-   "en": "",
+   "en": "A gun devastatingly effective{nl}against mages",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:052",
    "jp": "鯨をも沈める威力",
-   "en": "",
+   "en": "Powerful enough to{nl}sink a whale",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:053",
    "jp": "青い銃身から名づけられた美しい銃",
-   "en": "",
+   "en": "A beautiful gun named{nl}for its blue barrel",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:054",
    "jp": "素早い装填を可能にした銃",
-   "en": "",
+   "en": "A gun built for{nl}quick reloading",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:055",
    "jp": "小型で携帯性に優れる",
-   "en": "",
+   "en": "Compact and easy to carry",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:056",
    "jp": "命中精度を捨て威力を上げた銃",
-   "en": "",
+   "en": "A gun that trades accuracy{nl}for raw power",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:057",
    "jp": "発射時に咆哮のような轟音が鳴る",
-   "en": "",
+   "en": "Fires with a thunderous boom,{nl}like a beast's roar",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:058",
    "jp": "高い命中率から第三の目と呼ばれる",
-   "en": "",
+   "en": "Called the \"third eye\" for{nl}its pinpoint accuracy",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:059",
    "jp": "雷の弾丸を撃ち出す魔銃",
-   "en": "",
+   "en": "A magic gun that fires{nl}lightning bullets",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:060",
    "jp": "光子弾を撃ち出す銃",
-   "en": "",
+   "en": "A gun that fires{nl}photon rounds",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:061",
    "jp": "魔を退ける強い心を宿す銃",
-   "en": "",
+   "en": "A gun that holds a strong{nl}will to repel evil",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:062",
    "jp": "その銃口を向けられた者に死を…",
-   "en": "",
+   "en": "Death to any who stare{nl}down its barrel...",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:063",
    "jp": "錬銀術師のために作られた銃",
-   "en": "",
+   "en": "A gun made for{nl}silver alchemists",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:064",
    "jp": "最後の一撃となる弾丸を放つ",
-   "en": "",
+   "en": "Fires the bullet that{nl}lands the final blow",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:065",
    "jp": "敵の急所を的確に撃ち抜く",
-   "en": "",
+   "en": "Precisely pierces the{nl}enemy's weak spots",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:066",
    "jp": "両手でも片手でも使用できる",
-   "en": "",
+   "en": "Can be wielded with one{nl}hand or two",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:067",
    "jp": "波打つ刀身が炎の揺らぎに見える",
-   "en": "",
+   "en": "Its wavy blade looks{nl}like flickering flame",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:068",
    "jp": "栄光と破滅をもたらす剣",
-   "en": "",
+   "en": "A sword that brings{nl}both glory and ruin",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:069",
    "jp": "報復者の名を持つ剣",
-   "en": "",
+   "en": "A sword that bears the{nl}name \"Avenger\"",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:070",
    "jp": "相手の抵抗を許さぬ不敗の剣",
-   "en": "",
+   "en": "An undefeated sword that{nl}permits no resistance",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:071",
    "jp": "斬られた傷が決して癒えない魔剣",
-   "en": "",
+   "en": "A demon blade whose{nl}wounds never heal",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:072",
    "jp": "ドワーフ族の一般的な斧",
-   "en": "",
+   "en": "A common dwarven axe",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:073",
    "jp": "岩を粉砕する時に使用される",
-   "en": "",
+   "en": "Used for smashing rocks",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:074",
    "jp": "翠鉛石で作られた儀式用の斧",
-   "en": "",
+   "en": "A ceremonial axe made{nl}of jade ore",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:075",
    "jp": "巨大な紅鉛石を削りだして作った斧",
-   "en": "",
+   "en": "An axe hewn from a huge{nl}block of crimson ore",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:076",
    "jp": "小さくて扱い易い斧",
-   "en": "",
+   "en": "A small, handy axe",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:077",
    "jp": "イカリの形をした両刃の斧",
-   "en": "",
+   "en": "A double-bladed axe{nl}shaped like an anchor",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:078",
    "jp": "大振りで大きな風圧を起こす",
-   "en": "",
+   "en": "Its wide swings kick up{nl}powerful gusts",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:079",
    "jp": "分厚く大きな刃で防御も可能",
-   "en": "",
+   "en": "Its thick, wide blade{nl}doubles as a shield",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:080",
    "jp": "いつまでも熱を帯び続ける槌",
-   "en": "",
+   "en": "A hammer that never{nl}stops radiating heat",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:081",
    "jp": "神秘の力が宿った小振りの斧",
-   "en": "",
+   "en": "A small axe imbued{nl}with mystic power",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:082",
    "jp": "刃の部分に強固な煌石を使用",
-   "en": "",
+   "en": "Its blade is made of{nl}tough glitterstone",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:083",
    "jp": "鍛冶師ダリルの魂がこもった斧",
-   "en": "",
+   "en": "An axe forged with the{nl}soul of the smith Daryl",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:084",
    "jp": "醜く歪んだ呪われた斧",
-   "en": "",
+   "en": "A hideously warped,{nl}cursed axe",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:085",
    "jp": "斬るたびに輝きを増す斧",
-   "en": "",
+   "en": "An axe that shines brighter{nl}with every cut",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:086",
    "jp": "強大な力を持つ最強の斧",
-   "en": "",
+   "en": "The mightiest axe of all,{nl}filled with immense power",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:087",
    "jp": "稲妻を意味するハンマー",
-   "en": "",
+   "en": "A hammer whose name{nl}means \"lightning\"",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:088",
    "jp": "攻撃と守備を兼ね揃えた王者の斧",
-   "en": "",
+   "en": "A king's axe that excels{nl}at both offense and defense",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:089",
    "jp": "簡素な金属製の爪",
-   "en": "",
+   "en": "Simple metal claws",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:090",
    "jp": "指にはめて使う曲がった鋭い爪",
-   "en": "",
+   "en": "Sharp, curved claws{nl}worn on the fingers",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:091",
    "jp": "握りこむようにして扱う",
-   "en": "",
+   "en": "Wielded clenched in the fist",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:092",
    "jp": "カニのハサミを利用した近接武器",
-   "en": "",
+   "en": "A close-combat weapon{nl}made from a crab's pincer",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:093",
    "jp": "鋼鉄をも切り裂く",
-   "en": "",
+   "en": "Cuts even through steel",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:094",
    "jp": "風の流れを読み先制攻撃確率アップ",
-   "en": "",
+   "en": "Reads the wind's flow.{nl}Raises first-strike chance",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:095",
    "jp": "毒の塗られた暗殺用のカタール",
-   "en": "",
+   "en": "A poison-coated katar{nl}made for assassination",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:096",
    "jp": "真っ赤なリボンが尾を引く手甲",
-   "en": "",
+   "en": "Gauntlets trailing a{nl}bright red ribbon",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:097",
    "jp": "この爪の前にはどんな獣もひれ伏す",
-   "en": "",
+   "en": "Before these claws,{nl}every beast bows down",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:098",
    "jp": "勇敢な戦士の称号とされる",
-   "en": "",
+   "en": "Held to be a title{nl}for brave warriors",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:099",
    "jp": "野良猫の爪。盗む確率が上がる",
-   "en": "",
+   "en": "A stray cat's claws.{nl}Raises steal chance",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:100",
    "jp": "鳳凰の癒しの力で体力が回復する",
-   "en": "",
+   "en": "The phoenix's healing{nl}power restores HP",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:101",
    "jp": "疾風のように素早い動きになる",
-   "en": "",
+   "en": "Lets you move as swiftly{nl}as a gale",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:102",
    "jp": "噛み合うように鋭く伸びた鉤爪",
-   "en": "",
+   "en": "Sharp hooked claws that{nl}interlock like jaws",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:103",
    "jp": "地獄の番犬の名を持つ冥界の爪",
-   "en": "",
+   "en": "Underworld claws named for{nl}the hound of hell",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:104",
    "jp": "硬い木で作られたブーメラン",
-   "en": "",
+   "en": "A boomerang made of{nl}hard wood",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:105",
    "jp": "ブーメランを使い易くしたもの",
-   "en": "",
+   "en": "A boomerang tuned to{nl}be easier to use",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:106",
    "jp": "星海に生息する鮫のヒレを使用",
-   "en": "",
+   "en": "Made from the fin of a shark{nl}that lives in the Star Sea",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:107",
    "jp": "嵐を呼ぶ円盤",
-   "en": "",
+   "en": "A disc that calls{nl}up storms",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:108",
    "jp": "主に狩猟に使用される",
-   "en": "",
+   "en": "Used mainly for hunting",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:109",
    "jp": "戦闘に特化されたブーメラン",
-   "en": "",
+   "en": "A boomerang built{nl}purely for combat",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:110",
    "jp": "炎の力が宿ったブーメラン",
-   "en": "",
+   "en": "A boomerang imbued{nl}with the power of fire",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:111",
    "jp": "棘が散りばめられたブーメラン",
-   "en": "",
+   "en": "A boomerang studded{nl}with spikes",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:112",
    "jp": "そのフォルムは空に浮かぶ月のよう",
-   "en": "",
+   "en": "Its form resembles the{nl}moon in the sky",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:113",
    "jp": "クリスタルで作られた円盤",
-   "en": "",
+   "en": "A disc made of crystal",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:114",
    "jp": "素材は樹齢５００年の神木",
-   "en": "",
+   "en": "Made from a 500-year-old{nl}sacred tree",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:115",
    "jp": "暗闇で薄らと輝く円盤",
-   "en": "",
+   "en": "A disc that glows{nl}faintly in the dark",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:116",
    "jp": "姿形の存在しないブーメラン",
-   "en": "",
+   "en": "A boomerang with no{nl}shape or form",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:117",
    "jp": "無限の力を引き出すといわれる環",
-   "en": "",
+   "en": "A ring said to draw{nl}out infinite power",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:118",
    "jp": "風の力の源が記された魔導書",
-   "en": "",
+   "en": "A grimoire recording the{nl}source of wind's power",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:119",
    "jp": "雪の力の源が記された魔導書",
-   "en": "",
+   "en": "A grimoire recording the{nl}source of snow's power",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:120",
    "jp": "空の魔力が宿っている",
-   "en": "",
+   "en": "Imbued with the magic{nl}of the sky",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:121",
    "jp": "分厚い。殴られたら痛そうだ",
-   "en": "",
+   "en": "Thick. Getting hit with it{nl}would really hurt",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:122",
    "jp": "歴史の闇について書かれている",
-   "en": "",
+   "en": "Tells of history's{nl}darkest secrets",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:123",
    "jp": "エルフ族の知識が詰め込まれた本",
-   "en": "",
+   "en": "A book packed with{nl}elven knowledge",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:124",
    "jp": "原本は紛失したとされ行方不明",
-   "en": "",
+   "en": "The original is said to be{nl}lost, its whereabouts unknown",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:125",
    "jp": "陽の力である光を宿している",
-   "en": "",
+   "en": "Holds light, the{nl}power of the sun",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:126",
    "jp": "世界創生の記録書",
-   "en": "",
+   "en": "A record of the{nl}world's creation",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:127",
    "jp": "読んだ者を狂気へといざなう",
-   "en": "",
+   "en": "Lures its readers{nl}into madness",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:128",
    "jp": "時が来ると未来を映し出す予言書",
-   "en": "",
+   "en": "A book of prophecy that shows{nl}the future when the time comes",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:129",
    "jp": "難解な言語と筆致。読むと眠くなる",
-   "en": "",
+   "en": "Arcane language, dense prose.{nl}Reading it makes you sleepy",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:130",
    "jp": "異界者を召還する術が記されている",
-   "en": "",
+   "en": "Records the art of summoning{nl}beings from other worlds",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:131",
    "jp": "小さな扱い易い弓",
-   "en": "",
+   "en": "A small, handy bow",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:132",
    "jp": "狩猟などに使われる一般的な弓",
-   "en": "",
+   "en": "A common bow used for{nl}hunting and the like",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:133",
    "jp": "神聖な木で作られたエルフ族の弓",
-   "en": "",
+   "en": "An elven bow made{nl}from sacred wood",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:134",
    "jp": "光り輝く矢を放つ魔法の弓",
-   "en": "",
+   "en": "A magic bow that fires{nl}shining arrows",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:135",
    "jp": "邪気を振り払う力が宿っている",
-   "en": "",
+   "en": "Holds the power to{nl}drive away evil",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:136",
    "jp": "雷神の力で相手の動きを止める",
-   "en": "",
+   "en": "Stops foes in their tracks{nl}with the Thunder God's power",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:137",
    "jp": "天使が持つと言われている弓",
-   "en": "",
+   "en": "A bow said to be{nl}carried by angels",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:138",
    "jp": "魔除けの儀式に使われる弓",
-   "en": "",
+   "en": "A bow used in rites{nl}to ward off evil",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:139",
    "jp": "古の弓の名手が扱った弓",
-   "en": "",
+   "en": "A bow once wielded by{nl}a master archer of old",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:140",
    "jp": "魔族の証",
-   "en": "",
+   "en": "The mark of a demon",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:141",
    "jp": "混沌の闇の力が秘められた牙",
-   "en": "",
+   "en": "A fang holding the dark{nl}power of chaos",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:142",
    "jp": "相手から体力を吸収する牙",
-   "en": "",
+   "en": "A fang that drains HP{nl}from its foe",
    "max": 65535
   },
   {
    "id": "System/ItemData/WeaponInfo:143",
    "jp": "闇が近づくにつれてこの牙が疼く",
-   "en": "",
+   "en": "This fang throbs as{nl}darkness draws near",
    "max": 65535
   }
  ]

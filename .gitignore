@@ -28,3 +28,6 @@ tools/*/
 *.sstate
 *.ppst
 evidence/private/
+
+# regenerable export of the original graphics (tools/gfx.py export)
+gfx/orig/

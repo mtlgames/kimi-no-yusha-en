@@ -18,7 +18,7 @@ that carry them. Overall register: light, playful fantasy comedy in natural mode
 | Lunate | あたし; stammer (あ、あの…); はぅ | Timid, nerdy, stammering: "U-um...", "Hauu...", gushes about her stories. |
 | The Missus | わたくし; ～ですわ～; タンゴ様 | Elegant, cheerful lady: "Oh my!", "my dear", "Tango-sama" (honorific kept after names). |
 | Dranco | only nods (コクリ) | Narrated: "*nod*". |
-| Haim | ワタシ; ～わ; bossy, tsundere | Haughty vampire: "Hmph! Don't get the wrong idea!", "How dare you!" |
+| Heim | ワタシ; ～わ; bossy, tsundere | Haughty vampire: "Hmph! Don't get the wrong idea!", "How dare you!" |
 | Sebastian | ～でげす | Servile, rustic: "Yes'm!", "Right away, ma'am, yessir!" |
 | Beige Bats | ボク; ～キー | Squeaky: end lines with "Kee!" |
 | Face | オレ; ～ぜ, ～ねぇ | Laid-back, wry mercenary: "Heh.", "Relax.", easygoing slang. |
