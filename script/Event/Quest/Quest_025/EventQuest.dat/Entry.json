@@ -257,14 +257,14 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00bba",
    "jp": "あの本は外伝なのに{nl}バスターズ！　シリーズの最高傑作！！",
-   "en": "It's only a side story, but people{nl}call it the best in the Busters!{nl}series!!",
+   "en": "It's only a side story, but it's{nl}the best in the Busters! series!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00bfc",
    "jp": "と、呼ばれるくらいに名作です{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ネルの新しい側面が見れたと{nl}大評判なんです！",
-   "en": "That's how good it is{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Everyone raves that it shows{nl}a whole new side of Nel!",
+   "en": "...Or so they say{esc:09}{esc:20}!{esc:09}{esc:02} It's that good!{nl}Everyone raves about seeing{nl}a whole new side of Nel!",
    "max": 255,
    "op": "msg"
   },
