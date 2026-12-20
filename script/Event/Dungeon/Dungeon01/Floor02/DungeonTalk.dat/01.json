@@ -5,49 +5,49 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:0007b",
    "jp": "魔物{esc:09}{esc:20}…{esc:09}{esc:02}魔物…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ねぇ、ワンダさん、ここに来るまでに{nl}随分魔物を倒したでしょう？",
-   "en": "",
+   "en": "Monsters{esc:09}{esc:20}...{esc:09}{esc:02}monsters...{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hey, Wanda-san, we've beaten a ton{nl}of monsters on the way here, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:000ef",
    "jp": "もうそろそろ、いいんじゃないかしら？{nl}早く街に戻りましょうよー。",
-   "en": "",
+   "en": "Isn't that enough by now?{nl}Let's hurry back to towwwn.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:00174",
    "jp": "って…あら、ワンダさん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どこにいるのよ！？",
-   "en": "",
+   "en": "Wait...huh, Wanda-san{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Where are you!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:001b2",
    "jp": "ティオちゃん{esc:09}{esc:20}、{esc:09}{esc:02}こっち！",
-   "en": "",
+   "en": "Tio-chan{esc:09}{esc:20},{esc:09}{esc:02} over here!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:001e8",
    "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　きゃあ！",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} Eek!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:0026f",
    "jp": "ちょっと、ワンダさん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なにするのよ！？",
-   "en": "",
+   "en": "Hey, Wanda-san{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What do you think you're doing!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:002ab",
    "jp": "シーッ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あれ、見て。",
-   "en": "",
+   "en": "Shhh{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Look over there.",
    "max": 255,
    "op": "msg"
   },
@@ -61,63 +61,63 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:00333",
    "jp": "まだ、魔物が…。",
-   "en": "",
+   "en": "More monsters...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:00381",
    "jp": "うん。それと船の部品っぽいのが{nl}見えたよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あれが船長さんの探し物かも。",
-   "en": "",
+   "en": "Yeah. And you saw something that{nl}looked like ship parts, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Maybe that's what the captain lost.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:003ec",
    "jp": "確かに、なにか見えたわ…。",
-   "en": "",
+   "en": "You're right, I did see something...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:0041e",
    "jp": "よーし、それじゃ魔物の隙をついて{nl}一気に倒しましょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そして、船の部品を取り返すのよ！",
-   "en": "",
+   "en": "Okay, then let's catch the monsters{nl}off guard and wipe them out fast{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Then we'll take back the ship parts!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:004c4",
    "jp": "部品、部品……船の部品{esc:09}{esc:20}。{esc:09}{esc:02}{nl}本当に魔物が盗んだのかしら？",
-   "en": "",
+   "en": "Parts, parts...ship parts{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Did monsters really steal them?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:0050c",
    "jp": "ティオちゃん、こっち！",
-   "en": "",
+   "en": "Tio-chan, over here!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:0053a",
    "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　きゃあ！",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} Eek!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:005c1",
    "jp": "ちょっと、ワンダさん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なにするのよ！？",
-   "en": "",
+   "en": "Hey, Wanda-san{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What do you think you're doing!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:005fd",
    "jp": "シーッ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あれ、見て。",
-   "en": "",
+   "en": "Shhh{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Look over there.",
    "max": 255,
    "op": "msg"
   },
@@ -131,77 +131,77 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:00685",
    "jp": "多分、あれが船の部品だよね？",
-   "en": "",
+   "en": "I bet that's the ship part, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:006f2",
    "jp": "ええ、きっとそうだわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}魔物にバレないように{nl}なんとか取り返さないと。",
-   "en": "",
+   "en": "Yes, it must be{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We have to get it back somehow{nl}without the monsters noticing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:0075d",
    "jp": "う～ん…難しいんじゃないかな。",
-   "en": "",
+   "en": "Hmmm...I think that'll be hard.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:00793",
    "jp": "どうしてよ？",
-   "en": "",
+   "en": "Why's that?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:007b7",
    "jp": "ティオちゃん。{nl}落ち着いて、冷静に聞いてね。",
-   "en": "",
+   "en": "Tio-chan.{nl}Stay calm and listen, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:007fe",
    "jp": "…もう{esc:09}{esc:20}、{esc:09}{esc:02}バレてるみたい。",
-   "en": "",
+   "en": "...Too late{esc:09}{esc:20},{esc:09}{esc:02} they've spotted us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:00877",
    "jp": "い、いつの間に！？",
-   "en": "",
+   "en": "S-since when!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:008bf",
    "jp": "船の部品、盗んだのキミ…だよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それ、返してくれないかな？",
-   "en": "",
+   "en": "You're the one who stole the ship{nl}part...right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Could you give it back, please?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:0093b",
    "jp": "ワ、ワンダさん！？{nl}話して通じる相手じゃないでしょ！！",
-   "en": "",
+   "en": "W-Wanda-san!?{nl}You can't reason with a monster!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:009ac",
    "jp": "そっか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあ、戦うしかないね。",
-   "en": "",
+   "en": "Oh, okay{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Then I guess we have to fight.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:009ed",
    "jp": "よーし！{nl}行っくよーー！！",
-   "en": "",
+   "en": "All right!{nl}Here I gooo!!",
    "max": 255,
    "op": "msg"
   }

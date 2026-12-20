@@ -5,105 +5,105 @@
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:0003c",
    "jp": "{esc:05}従者の証{esc:01}{esc:09}{esc:20}！{esc:09}{esc:02}{nl}つ、ついに見つけたわ！",
-   "en": "",
+   "en": "The {esc:05}Servant's Emblem{esc:01}{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I-I finally found it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:00081",
    "jp": "これで試験も合格！",
-   "en": "",
+   "en": "Now I've passed the exam!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:000ab",
    "jp": "ついに念願の{esc:05}ソルシィエ{esc:01}{nl}になれるのね～！！",
-   "en": "",
+   "en": "At long last, I get to be the{nl}{esc:05}Sorciere{esc:01} of my dreeeams!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:000f0",
    "jp": "世界を救う勇者さまのソルシィエなんて{nl}魔法学校のみんなも{nl}きっと、うらやましがるはずだわ！",
-   "en": "",
+   "en": "Sorciere to the Hero who'll save the{nl}world! Everyone at magic school is{nl}going to be so jealous!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:00186",
    "jp": "ピキキキキ…！",
-   "en": "",
+   "en": "Squeekeekeekee...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:001ac",
    "jp": "…はっ！？",
-   "en": "",
+   "en": "...Huh!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:001ce",
    "jp": "…………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（{esc:09}{esc:09}じーーーーーー{esc:09}{esc:02}っ）",
-   "en": "",
+   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}{nl}({esc:09}{esc:09}*staaaaare{esc:09}{esc:02}*)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:0021f",
    "jp": "なーんだ、またスライム。",
-   "en": "",
+   "en": "Pfft, just another slime.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:0024f",
    "jp": "ふふ～ん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それで{esc:05}従者の証{esc:01}を守ってるつもり？",
-   "en": "",
+   "en": "Hmm-hmmm{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And you think you're guarding{nl}the {esc:05}Servant's Emblem{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:0029e",
    "jp": "さっきは油断したけれど{nl}今度は容赦しないわよ！",
-   "en": "",
+   "en": "I let my guard down earlier, but{nl}this time I won't go easy on you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:002da",
    "jp": "グルルルルルル{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ビキィイイイ！",
-   "en": "",
+   "en": "Grrrrrrr{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Skreeeeee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:00319",
    "jp": "ちょ{esc:09}{esc:20}…{esc:09}{esc:02}ちょっと、なにこれ？{nl}さっきのスライムと{nl}全然違うじゃないっ！！",
-   "en": "",
+   "en": "Wh{esc:09}{esc:20}...{esc:09}{esc:02}wait, what is this?{nl}It's totally different from{nl}those slimes before!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:00370",
    "jp": "それに{esc:09}{esc:20}…{esc:09}{esc:02}凶暴！！",
-   "en": "",
+   "en": "And{esc:09}{esc:20}...{esc:09}{esc:02}it's vicious!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:003a0",
    "jp": "で、でもっ！！",
-   "en": "",
+   "en": "B-but still!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:003c6",
    "jp": "えぇえええい！！",
-   "en": "",
+   "en": "Haaaaaah!!",
    "max": 255,
    "op": "msg"
   }

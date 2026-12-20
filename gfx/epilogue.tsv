@@ -1,0 +1,13 @@
+# Drawn by tools/gfx_ui.py (python -X utf8 tools/gfx_ui.py epilogue), NOT by `gfx.py draw`.
+# name	English	options (box = x,y,w,h text area in the 128x24 cell; size = Nunito ExtraBold px; text squeezed horizontally only when wider than the plate)
+# Plate: 114x19 opaque area, 8bpp bank 10 of EpilogueObj.NCLR; ink idx 1 (+50 at edges), outline idx 204; background rebuilt from the other 9 plates.
+CharaName.NCGR.c0	Tango	size=15 align=left box=0,0,112,19
+CharaName.NCGR.c1	Dranco & Missus	size=15 align=left box=0,0,112,19
+CharaName.NCGR.c2	Aroma	size=15 align=left box=0,0,112,19
+CharaName.NCGR.c3	Sera	size=15 align=left box=0,0,112,19
+CharaName.NCGR.c4	Tom	size=15 align=left box=0,0,112,19
+CharaName.NCGR.c5	Silk	size=15 align=left box=0,0,112,19
+CharaName.NCGR.c6	Fije	size=15 align=left box=0,0,112,19
+CharaName.NCGR.c7	Lunate	size=15 align=left box=0,0,112,19
+CharaName.NCGR.c8	Heim	size=15 align=left box=0,0,112,19
+CharaName.NCGR.c9	Blackbird Squad	size=15 align=left box=0,0,112,19

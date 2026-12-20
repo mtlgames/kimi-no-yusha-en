@@ -5,112 +5,112 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00040",
    "jp": "今まで倒したはずの四天王が現れ、{nl}ワンダたちは不審に思いながらも、{nl}倒していった。",
-   "en": "",
+   "en": "The Four Heavenly Kings, long since{nl}beaten, appeared again. Puzzled,{nl}Wanda and the others defeated them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:0009b",
    "jp": "最後の四天王と戦うも、{nl}完全に倒すことはできず、{nl}逆に追い詰められてしまった一行。",
-   "en": "",
+   "en": "The last of the Four Heavenly Kings{nl}could not be finished off, and the{nl}party was driven into a corner.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:000f6",
    "jp": "だが、グレイが現れ、{nl}一行の窮地を救うのだった。",
-   "en": "",
+   "en": "But then Gray appeared{nl}and saved the party from the brink.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:001c8",
    "jp": "グレイ！？",
-   "en": "",
+   "en": "Gray!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:001ea",
    "jp": "ありがとう{esc:09}{esc:20}。{esc:09}{esc:02}魔族たちは、{nl}グレイがやっつけてくれたんだね。",
-   "en": "",
+   "en": "Thank you{esc:09}{esc:20}.{esc:09}{esc:02} So you were the one{nl}who beat those demons, Gray.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00267",
    "jp": "それにしても、すさまじい威力だな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一体、何をした！？",
-   "en": "",
+   "en": "Still, what tremendous power..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What on earth did you do!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:002be",
    "jp": "ふん…。",
-   "en": "",
+   "en": "Hmph...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00302",
    "jp": "ふん、じゃないわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}何回倒しても生き返ってくるような{nl}相手だったのよ！？",
-   "en": "",
+   "en": "Don't \"hmph\" me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}They kept coming back no matter{nl}how many times we beat them!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:0036a",
    "jp": "それをどうやって{nl}倒したのかって聞いてるの！",
-   "en": "",
+   "en": "I'm asking how you{nl}managed to beat them!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:003ad",
    "jp": "経験上、完全な不死など存在しない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}死に損ないが相手ならば、{nl}蘇れないまで壊してやればいい。",
-   "en": "",
+   "en": "In my experience, nothing is truly{nl}immortal{esc:09}{esc:20}.{esc:09}{esc:02} If a thing refuses to die,{nl}break it until it cannot come back.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00427",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}それだけのことだ。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}That is all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:0045b",
    "jp": "それだけのことって…もう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんの説明にもなってないじゃない。",
-   "en": "",
+   "en": "\"That is all\"? Seriously{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That doesn't explain a thing!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:004b8",
    "jp": "キサマらに渡しておく{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…これが、やつらの不死の答えだ。",
-   "en": "",
+   "en": "Take this, you lot{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Here is the answer to{nl}their immortality.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:0050e",
    "jp": "{esc:03}魔法剣士の記憶{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Spellblade Memory{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00557",
    "jp": "これって{esc:09}{esc:20}、{esc:09}{esc:02}星の記憶！？",
-   "en": "",
+   "en": "Isn't this{esc:09}{esc:20}...{esc:09}{esc:02} a Star Memory!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00580",
    "jp": "それじゃ、{nl}さっきの魔族たちが生き返ったのは{nl}星の記憶のせいだったっていうの？",
-   "en": "",
+   "en": "Then you're saying those demons{nl}came back to life because of{nl}the Star Memory?",
    "max": 255,
    "op": "msg"
   },
@@ -124,77 +124,77 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:0060e",
    "jp": "ちょっと待って！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もしそうなら、その力を使えば{nl}わたしたちも{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Wait a minute!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}If so, then by using that power,{nl}we could also{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:0069c",
    "jp": "ダメだよ。",
-   "en": "",
+   "en": "No, we can't.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:006be",
    "jp": "あれは、よくない力なんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}星の記憶たちが教えてくれた…。",
-   "en": "",
+   "en": "That's a bad kind of power{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The Star Memories told me...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00717",
    "jp": "星の記憶に悪い魔法をかけて{nl}死んだ人を、{nl}ムリやり生き返らせたんだ。",
-   "en": "",
+   "en": "Someone put an evil spell on the{nl}Star Memories to force dead people{nl}back to life.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00795",
    "jp": "おそらく…{esc:05}魔界の門{esc:01}を守る{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ただ、それだけのために{nl}したことでしょう。",
-   "en": "",
+   "en": "Most likely... to protect the{nl}{esc:05}Demon Gate{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02} That alone, I expect,{nl}was the reason for it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:007fd",
    "jp": "ひどい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そんな仕掛けだったなんて…。",
-   "en": "",
+   "en": "That's awful{esc:09}{esc:20}!{esc:09}{esc:02}{nl}So that's how it worked...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00842",
    "jp": "でも、グレイさん。{nl}よくそんなことがわかったわね？",
-   "en": "",
+   "en": "But Gray-san,{nl}how did you ever figure that out?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:008af",
    "jp": "その程度のこと…気づけ。",
-   "en": "",
+   "en": "Something so simple...{nl}Notice it yourself.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:008df",
    "jp": "え、えらそうなこと言わないで！",
-   "en": "",
+   "en": "D-don't act so high and mighty!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00908",
    "jp": "あなたなんて、魔族が{nl}わたしたちに気を取られている間に{nl}倒しただけでしょ！",
-   "en": "",
+   "en": "All you did was take out the demons{nl}while they were distracted by us!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00968",
    "jp": "そんなの、ただの不意打ちじゃない！！",
-   "en": "",
+   "en": "That was just a sneak attack!!",
    "max": 255,
    "op": "msg"
   },
@@ -208,119 +208,119 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:009c6",
    "jp": "なによ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}文句でもあるって言うの！？",
-   "en": "",
+   "en": "What is it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Got something to say!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00a09",
    "jp": "フッ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確かにその通りだな。",
-   "en": "",
+   "en": "Heh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That is true enough.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00a46",
    "jp": "（なんなのよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　そんなに素直に認められちゃうと、{nl}　なんだか調子がおかしくなるわ…）",
-   "en": "",
+   "en": "(What's with him..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}When he just admits it like that,{nl}it kind of throws me off...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00ae0",
    "jp": "なんだっていいよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}グレイが助けてくれたことに{nl}変わりはないんだもん。",
-   "en": "",
+   "en": "It doesn't matter{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Gray saved us either way,{nl}and that doesn't change.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00b44",
    "jp": "でも、どうしてグレイが{nl}こんなところにいるの？",
-   "en": "",
+   "en": "But Gray, what are you{nl}doing in a place like this?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00b7c",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}キサマらの仕事ぶり、{nl}見せてもらいにきた。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}I came to watch{nl}you lot at work.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00beb",
    "jp": "なーに、カッコつけてるのよ？",
-   "en": "",
+   "en": "What's with the cool-guy act, huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00c1f",
    "jp": "素直に、助けに来たって{nl}言えばいいじゃない。",
-   "en": "",
+   "en": "Just be honest and say{nl}you came to help us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00c62",
    "jp": "そ、そんなつもりは{esc:09}{esc:20}…{esc:09}{esc:02}ない。",
-   "en": "",
+   "en": "Th-that was not{esc:09}{esc:20}...{esc:09}{esc:02} my intent.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00c9c",
    "jp": "いいから、いいから{esc:09}{esc:20}！{esc:09}{esc:02}{nl}どうせここから先、わたしたちに{nl}協力してくれるんでしょ！",
-   "en": "",
+   "en": "Yeah, yeah{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You're going to help us from{nl}here on anyway, aren't you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00cfb",
    "jp": "手強い魔族は全部倒してくれたんだし、{nl}そういうことなら、なにを言ったって{nl}許してあげるわよ。",
-   "en": "",
+   "en": "You took out all the tough demons,{nl}so if that's how it is, I'll forgive{nl}you for whatever you say.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00d6d",
    "jp": "いや{esc:09}{esc:20}…{esc:09}{esc:02}{nl}１匹、大物に逃げられている。{nl}やつを追わなくては…。",
-   "en": "",
+   "en": "No{esc:09}{esc:20}...{esc:09}{esc:02}{nl}One big one got away from me.{nl}I must go after it...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00deb",
    "jp": "待ってくれ！",
-   "en": "",
+   "en": "Wait!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00e0f",
    "jp": "今までの戦いで、ケガをした者もいる。{nl}少しだけでいい。{nl}時間をもらいたい。",
-   "en": "",
+   "en": "Some of us were wounded in battle.{nl}It needn't be long.{nl}Just give us a little time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00e6f",
    "jp": "なにをしようとキサマらの勝手だ。{nl}好きにしろ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…オレは先に行かせてもらう。",
-   "en": "",
+   "en": "What you do is your own business.{nl}Do as you like{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...I am going on ahead.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00efd",
    "jp": "ダメだよ。{nl}グレイだって、大きな力を{nl}使ったばかりでしょ？",
-   "en": "",
+   "en": "No, you can't.{nl}Gray, you just used a lot{nl}of power too, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00f4d",
    "jp": "少しは休まないと、体がもたないよ。",
-   "en": "",
+   "en": "If you don't rest, you'll collapse.",
    "max": 255,
    "op": "msg"
   },
@@ -334,21 +334,21 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00fd4",
    "jp": "はいはい。{nl}そうと決まれば、ここで休憩ね。",
-   "en": "",
+   "en": "Okay, okay.{nl}Then it's settled. We rest here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:01015",
    "jp": "近くの魔族は、みーんなグレイさんが{nl}ふっとばしちゃったから、しばらくの{nl}間なら、ここも安全でしょ？",
-   "en": "",
+   "en": "Gray-san blasted aaall the demons{nl}nearby, so it should be safe here{nl}for a little while, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:010a1",
    "jp": "グレイが{nl}仲間になった！",
-   "en": "",
+   "en": "Gray joined{nl}the party!",
    "max": 255,
    "op": "caption"
   }

@@ -5,91 +5,91 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:0008c",
    "jp": "あら、意外と人いるじゃない。",
-   "en": "",
+   "en": "Oh, more people than I expected.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00126",
    "jp": "そうだね{esc:09}{esc:20}。{esc:09}{esc:02}でも、この人数じゃ{nl}ちょっと厳しいかな。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} But with only this many,{nl}it might be a little tough.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00179",
    "jp": "そうねぇ{esc:09}{esc:20}。{esc:09}{esc:02}って、あら…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あの後ろ姿…どこかで見たような…{esc:09}{esc:20}。{nl}{esc:09}{esc:02}…気のせいよね。",
-   "en": "",
+   "en": "I guess{esc:09}{esc:20}.{esc:09}{esc:02} Wait, huh...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That back looks so familiar{esc:09}{esc:20}...{nl}{esc:09}{esc:02}...must be my imagination.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:001f7",
    "jp": "ティオちゃん？　どうしたの？",
-   "en": "",
+   "en": "Tio-chan? What's wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:0022b",
    "jp": "ううん、なんでもないわ。",
-   "en": "",
+   "en": "Oh, it's nothing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00254",
    "jp": "これより出発する！{nl}全員、気を引き締めろ！",
-   "en": "",
+   "en": "We move out now!{nl}Everyone, stay sharp!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:0029a",
    "jp": "あら、出発みたいね。{nl}ついて行きましょう。",
-   "en": "",
+   "en": "Oh, looks like they're heading out.{nl}Let's follow them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:002f9",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00364",
    "jp": "うえー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}洞窟って本当、嫌だわぁー…。",
-   "en": "",
+   "en": "Ughhh{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I really hate caves...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:003ab",
    "jp": "でも、この依頼を受けることにしたのは{nl}ティオちゃんだよね？",
-   "en": "",
+   "en": "But you're the one who decided{nl}to take this job, Tio-chan, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:003fc",
    "jp": "うるっさいわねー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかってるわ。ちゃんとやるわよ！",
-   "en": "",
+   "en": "Ugh, shut uuup{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I know, I know. I'll do it right!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00475",
    "jp": "マー！！",
-   "en": "",
+   "en": "Maa!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00495",
    "jp": "あら、マー、どうし{esc:0F}{esc:0E}{esc:10}！？",
-   "en": "",
+   "en": "Huh, Maa, what's the mat{esc:0F}{esc:0E}{esc:10}!?",
    "max": 255,
    "op": "msg"
   }

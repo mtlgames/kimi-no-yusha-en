@@ -5,287 +5,287 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:0004f",
    "jp": "一通り片付いたわね。{nl}さ、隊長のところに行きましょう。",
-   "en": "",
+   "en": "That about takes care of them.{nl}Come on, let's go see the commander.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:0008f",
    "jp": "そうだね。",
-   "en": "",
+   "en": "Yeah.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:000f7",
    "jp": "あいつら{esc:09}{esc:20}…{esc:09}{esc:02}すごいな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんな短時間であの数の魔物を…。",
-   "en": "",
+   "en": "Those two{esc:09}{esc:20}...{esc:09}{esc:02}they're something{esc:09}{esc:20}...{esc:09}{esc:02}{nl}So many monsters, so quickly...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:0017a",
    "jp": "そうか、わかった。{nl}おまえたちはこの辺で待機していろ。",
-   "en": "",
+   "en": "I see, understood.{nl}You two, wait around here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:001ed",
    "jp": "さっさとここから出たいわぁー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}服にカビが生えないかしらー…？",
-   "en": "",
+   "en": "I just wanna get out of heeere{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Will my clothes get moldy...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00262",
    "jp": "大丈夫だと思うよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんな短時間じゃ{nl}カビなんて生えないよ。",
-   "en": "",
+   "en": "I think you'll be fine{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Mold can't grow in{nl}such a short time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:002bc",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}わたしが言いたいのは{nl}こぉんなジメジメしたところに{nl}いたくないって意味よ！",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}What I mean is{nl}I don't want to be in such a{nl}daaamp, musty place!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00323",
    "jp": "すごい腕の立つものがいると{nl}聞いてきたが{esc:09}{esc:20}…{esc:09}{esc:02}キミたちか…。",
-   "en": "",
+   "en": "I came after hearing of some highly{nl}skilled fighters{esc:09}{esc:20}...{esc:09}{esc:02}so it's you...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:0037d",
    "jp": "誰っ！？",
-   "en": "",
+   "en": "Who's there!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:003c2",
    "jp": "あー！{esc:09}{esc:20}！{esc:09}{esc:02}　タンゴさんっ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんであなたが{nl}こんなところにいるのよ！？",
-   "en": "",
+   "en": "Aaah!{esc:09}{esc:20}!{esc:09}{esc:02} Tango-san!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What are you doing{nl}in a place like this!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00421",
    "jp": "この討伐に参加している。{nl}ただそれだけだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}見ればわかるだろう？",
-   "en": "",
+   "en": "I'm taking part in this hunt.{nl}That's all{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Isn't it obvious?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:0047f",
    "jp": "なっ！？",
-   "en": "",
+   "en": "Wha!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:0049f",
    "jp": "あなたねぇ{esc:09}{esc:20}！{esc:09}{esc:02}　なんでそんな{nl}言い方しかできないのよ！！",
-   "en": "",
+   "en": "You{esc:09}{esc:20}!{esc:09}{esc:02} Why do you always have to{nl}talk like that!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:004f4",
    "jp": "その台詞、{nl}そっくりそのままキミへ返す。",
-   "en": "",
+   "en": "Allow me to return that remark{nl}to you, word for word.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00533",
    "jp": "頭にきたわっ！！{nl}こうなったら{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "That does it!!{nl}Fine, then{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:0056e",
    "jp": "ワンダさんっ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今、ここで、{nl}勇者さまであることを証明{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Wanda-san!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Right here, right now,{nl}prove that you're the Hero{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:005fe",
    "jp": "…って{esc:09}{esc:20}、{esc:09}{esc:02}またいないしっ！！",
-   "en": "",
+   "en": "...Wait{esc:09}{esc:20},{esc:09}{esc:02} he's gone again!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00638",
    "jp": "あの少年なら、{nl}さっき、向こうで話をしていたぞ。",
-   "en": "",
+   "en": "If you mean that boy,{nl}he was off talking over there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:006ae",
    "jp": "うーん、ごめんね。それはできないよ。",
-   "en": "",
+   "en": "Hmm, sorry. I can't do that.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:006ea",
    "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}腕の立つあんたたちが{nl}この討伐隊に正式に入ってくれれば、{nl}とても心強いんだが{esc:09}{esc:20}…{esc:09}{esc:02}残念だ。",
-   "en": "",
+   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02} If skilled folks like you{nl}joined this hunting party for real,{nl}it'd be a big help{esc:09}{esc:20}...{esc:09}{esc:02}what a shame.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00770",
    "jp": "本当は手伝いたいんだけど、{nl}ボクたちにもやることがあるからね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ごめんね…。",
-   "en": "",
+   "en": "I really want to help, but{nl}we've got things we need to do{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Sorry...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00809",
    "jp": "もう！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}肝心なときにいないなんてっ！{nl}これじゃ、勇者であることが{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Ugh!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Never around when it matters!{nl}Now how do I prove he's the Hero{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:0086d",
    "jp": "またその話か…{esc:09}{esc:20}。{esc:09}{esc:02}いい加減にしろ。{nl}勇者だの従者だの{esc:09}{esc:20}…{esc:09}{esc:02}{nl}これ以上、その名を汚すな。",
-   "en": "",
+   "en": "This again{esc:09}{esc:20}...{esc:09}{esc:02} Give it a rest.{nl}Hero this, Servant that{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Don't sully those names any further.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:008e3",
    "jp": "汚してなんかないわよ！{nl}本物なんだからっ！",
-   "en": "",
+   "en": "I'm not sullying anything!{nl}He's the real deal!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00924",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}その台詞は聞き飽きた。{nl}俺は失礼させてもらう。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}I'm tired of hearing that line.{nl}I'll be taking my leave.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00973",
    "jp": "キミたちみたいにヒマではないからな。",
-   "en": "",
+   "en": "Unlike you two, I'm not idle.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:009dd",
    "jp": "な…！！",
-   "en": "",
+   "en": "Wh...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00a13",
    "jp": "ティオちゃん！",
-   "en": "",
+   "en": "Tio-chan!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00a39",
    "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　なんなのよ！",
-   "en": "",
+   "en": "Ugh{esc:09}{esc:20}!{esc:09}{esc:02} What is his problem!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00a6d",
    "jp": "ティ、ティオちゃん！？",
-   "en": "",
+   "en": "T-Tio-chan!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00a9b",
    "jp": "まぁた、あのカタブツ錬銀術師に{nl}{esc:05}ギャフン{esc:01}{nl}と言わせられなかったじゃない！",
-   "en": "",
+   "en": "Once agaaain, I couldn't make that{nl}stuffy Silver Alchemist say{nl}{esc:05}uncle{esc:01}!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00b01",
    "jp": "ギャフン。",
-   "en": "",
+   "en": "Uncle.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00b23",
    "jp": "ワンダさんが言ってどうするのよ！！",
-   "en": "",
+   "en": "Why are you saying it, Wanda-san!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00b50",
    "jp": "えへへ…。",
-   "en": "",
+   "en": "Ehehe...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00b72",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}はぁ。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}*sigh*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00b93",
    "jp": "全員集合！",
-   "en": "",
+   "en": "Everyone, assemble!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00bb8",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　行ってみましょう。",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} Let's go see.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00c12",
    "jp": "さて、今回の討伐はこれで終了だ！{nl}今回は想像以上の成果を挙げられた。",
-   "en": "",
+   "en": "That concludes this hunt!{nl}This time, our results exceeded{nl}all expectations.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00c6d",
    "jp": "これも、皆の協力が{nl}あったからこその結果だ。",
-   "en": "",
+   "en": "This result is thanks{nl}to everyone's cooperation.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00d06",
    "jp": "（あら{esc:09}{esc:20}？{esc:09}{esc:02}　タンゴさん{nl}　見当たらないわね…）",
-   "en": "",
+   "en": "(Huh{esc:09}{esc:20}?{esc:09}{esc:02} I don't see{nl} Tango-san anywhere...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00d77",
    "jp": "誰一人かけることなく{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "And without a single loss{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -299,7 +299,7 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/01:00dca",
    "jp": "あぶない！！",
-   "en": "",
+   "en": "Look out!!",
    "max": 255,
    "op": "msg"
   }

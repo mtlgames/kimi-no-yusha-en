@@ -5,63 +5,63 @@
   {
    "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/03:00047",
    "jp": "あれ{esc:09}{esc:20}？{esc:09}{esc:02}　やっつけちゃったみたいね。{nl}ふ、ふふふ{esc:09}{esc:20}…{esc:09}{esc:02}ふふふふふ。",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} Looks like I beat them.{nl}H-hehehe{esc:09}{esc:20}...{esc:09}{esc:02}hehehehe.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/03:000aa",
    "jp": "待っててくださいね！{nl}{esc:05}勇者{esc:01}さまっ！",
-   "en": "",
+   "en": "Please wait for me,{nl}dear {esc:05}Hero{esc:01}!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/03:00101",
    "jp": "わたしの名前は{nl}{esc:05}ティオ＝リッヂモンド{esc:01}。",
-   "en": "",
+   "en": "My name is{nl}{esc:05}Tio Ridgemond{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/03:00135",
    "jp": "由緒あるリッヂモンド家の一人娘。",
-   "en": "",
+   "en": "The only daughter of the noble{nl}Ridgemond family.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/03:00160",
    "jp": "今は勇者さまとともに{nl}魔王と戦う選ばれし者{esc:0F}{esc:10}",
-   "en": "",
+   "en": "I'm out to become the one chosen{nl}to fight the Demon King at the{nl}Hero's side{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/03:00198",
    "jp": "{esc:05}ソルシィエ{esc:01}を選ぶ試験の真っ最中。",
-   "en": "",
+   "en": "the {esc:05}Sorciere{esc:01}! And right now, I'm in{nl}the middle of the exam.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/03:001c7",
    "jp": "この遺跡の奥に眠る{nl}{esc:05}従者の証{esc:01}を取ってくれば、{nl}晴れてソルシィエになれるの。",
-   "en": "",
+   "en": "If I bring back the {esc:05}Servant's Emblem{esc:01}{nl}that rests deep in these ruins,{nl}I'll officially be a Sorciere.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/03:0021e",
    "jp": "だから、リバーヒル魔法学園首席{esc:09}{esc:20}、{esc:09}{esc:02}{nl}{esc:05}マジックドライバー{esc:01}の名誉にかけて{esc:0F}{esc:10}",
-   "en": "",
+   "en": "So, by my honor as top student at{nl}Riverhill Magic Academy{esc:09}{esc:20},{esc:09}{esc:02} and as a{nl}{esc:05}Magic Driver{esc:01}{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/03:0027a",
    "jp": "どんな試練が待ちうけようとも{nl}必ず試験に合格してみせるわっ！",
-   "en": "",
+   "en": "No matter what trials await,{nl}I'll pass this exam for sure!",
    "max": 255,
    "op": "msg"
   }

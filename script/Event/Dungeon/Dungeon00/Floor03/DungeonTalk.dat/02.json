@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:0002d",
    "jp": "{esc:03}従者の証{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained the{nl}{esc:03}Servant's Emblem{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:0007a",
    "jp": "はぁはぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大変な目にあったわ。",
-   "en": "",
+   "en": "Huff, huff{esc:09}{esc:20}...{esc:09}{esc:02}{nl}What an ordeal.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:000bb",
    "jp": "ふう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あれ？　どっちが出口だったかしら。",
-   "en": "",
+   "en": "Phew{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Huh? Which way was the exit again?",
    "max": 255,
    "op": "msg"
   },
@@ -33,21 +33,21 @@
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00180",
    "jp": "ふっ{esc:09}{esc:20}！{esc:09}{esc:02}　ボスを配置したり{nl}出口を隠したり{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なかなか手の込んだ{esc:05}トラップ{esc:01}ね。",
-   "en": "",
+   "en": "Hmph{esc:09}{esc:20}!{esc:09}{esc:02} Placing a boss,{nl}hiding the exit{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Quite an elaborate {esc:05}trap{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00210",
    "jp": "あ、あれはっ！？",
-   "en": "",
+   "en": "Wh-what's that!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00265",
    "jp": "たああぁぁぁぁっ！！",
-   "en": "",
+   "en": "Hyaaaaah!!",
    "max": 255,
    "op": "msg"
   },
@@ -61,91 +61,91 @@
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00304",
    "jp": "あんな強そうな魔物を{esc:09}{esc:20}…{esc:09}{esc:02}{nl}剣の一振りで！？",
-   "en": "",
+   "en": "A monster that strong{esc:09}{esc:20}...{esc:09}{esc:02}{nl}with one swing of a sword!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00346",
    "jp": "あ、あの…{esc:09}{esc:0C}！{esc:09}{esc:02}　ちょっと！！",
-   "en": "",
+   "en": "E-excuse me...{esc:09}{esc:0C}!{esc:09}{esc:02} Hey!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:0039c",
    "jp": "…{esc:09}{esc:20}…{esc:09}{esc:02}ここにもいないな。",
-   "en": "",
+   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}Not here either.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00412",
    "jp": "い{esc:09}{esc:20}…{esc:09}{esc:02}行っちゃった。",
-   "en": "",
+   "en": "H{esc:09}{esc:20}...{esc:09}{esc:02}he's gone.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00437",
    "jp": "街で見かけたことのない人だけど…{nl}何者なのかしら？",
-   "en": "",
+   "en": "I've never seen him around town...{nl}Who could he be?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00488",
    "jp": "あの強さ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大きな剣に、あの凛としたお顔…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まるで絵本に出てくる{esc:09}{esc:20}、{esc:09}{esc:02}勇{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "That strength{esc:09}{esc:20}...{esc:09}{esc:02}{nl}That big sword, that noble face{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Like in a storybook{esc:09}{esc:20},{esc:09}{esc:02} the He{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00506",
    "jp": "きゃあっ！！",
-   "en": "",
+   "en": "Eeek!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:0055f",
    "jp": "いたたたた…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}んもう、なんなのよー！",
-   "en": "",
+   "en": "Ow ow ow ow{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Ugh, what was thaaat!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00597",
    "jp": "どうしてこんなところに{nl}石が置いてあるのよ！",
-   "en": "",
+   "en": "Why is there a rock{nl}sitting in a place like this!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:005da",
    "jp": "ううん…{esc:09}{esc:20}…{esc:09}{esc:02}石じゃないわ。{nl}こ、これは{esc:09}{esc:20}…{esc:09}{esc:02}卵？",
-   "en": "",
+   "en": "No{esc:09}{esc:20}...{esc:09}{esc:02}it's not a rock.{nl}Th-this is{esc:09}{esc:20}...{esc:09}{esc:02}an egg?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:0065f",
    "jp": "青白く光ってる…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}きれい…。",
-   "en": "",
+   "en": "It's glowing pale blue{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So pretty...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:0069c",
    "jp": "でも、なんでこんなところに卵が…？",
-   "en": "",
+   "en": "But why is there an egg here...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00739",
    "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　ちょ、ちょっと{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} H-hey, wait{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -159,91 +159,91 @@
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:007e5",
    "jp": "ムニュムニュ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ムイ…？",
-   "en": "",
+   "en": "Mumble mumble{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Mui...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:0081e",
    "jp": "マ{esc:09}{esc:20}…{esc:09}{esc:02}マー！！",
-   "en": "",
+   "en": "M{esc:09}{esc:20}...{esc:09}{esc:02}Maa!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:0084a",
    "jp": "ド、ドラゴンの子供！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}でも、耳が生えてる{esc:09}{esc:20}…{esc:09}{esc:02}家畜竜かしら。",
-   "en": "",
+   "en": "A b-baby dragon!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}But it has ears{esc:09}{esc:20}...{esc:09}{esc:02}a farm dragon?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:008a6",
    "jp": "マー{esc:09}{esc:20}！{esc:09}{esc:02}　マー！",
-   "en": "",
+   "en": "Maa{esc:09}{esc:20}!{esc:09}{esc:02} Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:008d6",
    "jp": "ちょ、ちょっと、{nl}わたしはママじゃないわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}近寄らないでよ！",
-   "en": "",
+   "en": "H-hey, wait,{nl}I'm not your mama{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Don't come any closer!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00925",
    "jp": "マー！！",
-   "en": "",
+   "en": "Maa!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:0093a",
    "jp": "もう！{nl}今はそれどころじゃないのに…。",
-   "en": "",
+   "en": "Ugh!{nl}I don't have time for this now...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:0096c",
    "jp": "マー{esc:09}{esc:20}！{esc:09}{esc:02}　マー！！",
-   "en": "",
+   "en": "Maa{esc:09}{esc:20}!{esc:09}{esc:02} Maa!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:009dd",
    "jp": "なぁに{esc:09}{esc:20}？{esc:09}{esc:02}{nl}服が伸びちゃうじゃない。{nl}引っ張らないでよねー。",
-   "en": "",
+   "en": "What is it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You'll stretch out my clothes.{nl}Quit tugging on them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00a2a",
    "jp": "マー{esc:09}{esc:20}！{esc:09}{esc:02}　マー！！",
-   "en": "",
+   "en": "Maa{esc:09}{esc:20}!{esc:09}{esc:02} Maa!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00a8e",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}もしかして、{nl}出口を教えてくれてるの？",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Wait, are you{nl}showing me the way out?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00ada",
    "jp": "マー！！",
-   "en": "",
+   "en": "Maa!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/02:00b20",
    "jp": "仕方ないわね。{nl}ここは、ついてってみましょう。",
-   "en": "",
+   "en": "Oh, all right.{nl}Let's try following it, then.",
    "max": 255,
    "op": "msg"
   }

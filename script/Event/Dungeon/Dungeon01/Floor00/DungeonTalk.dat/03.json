@@ -5,56 +5,56 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:0004f",
    "jp": "はぁー{esc:09}{esc:20}…{esc:09}{esc:02}ビックリしたわぁ…。",
-   "en": "",
+   "en": "Phew{esc:09}{esc:20}...{esc:09}{esc:02}that gave me a fright...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:0007e",
    "jp": "油断しちゃダメだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}気を引き締めろって、{nl}さっき、隊長さんが言ってたよね？",
-   "en": "",
+   "en": "Don't let your guard down{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The commander told us to stay sharp{nl}earlier, remember?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:000e8",
    "jp": "わ、わかってるわよ！",
-   "en": "",
+   "en": "I-I know that!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:00133",
    "jp": "皆{esc:09}{esc:20}！{esc:09}{esc:02}　ある程度、魔物も片付いた！{nl}これより、チームでの行動に移す！",
-   "en": "",
+   "en": "Everyone{esc:09}{esc:20}!{esc:09}{esc:02} We've cleared out a fair{nl}number of monsters! We now move on{nl}to team operations!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:00187",
    "jp": "各自、{esc:05}ゴブリン{esc:01}、{esc:05}コウモリ{esc:01}、{nl}{esc:05}キメラ{esc:01}を３体ずつ倒せ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}見つけ次第、殲滅せよ！",
-   "en": "",
+   "en": "Each of you, slay three {esc:05}Goblins{esc:01},{nl}three {esc:05}Bats{esc:01}, and three {esc:05}Chimeras{esc:01}!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Exterminate them on sight!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:001f0",
    "jp": "私は奥で待機しているので、{nl}全て倒したら、私のところに{nl}報告しにきてくれ{esc:09}{esc:20}！{esc:09}{esc:02}　以上だ！",
-   "en": "",
+   "en": "I will be standing by deeper inside.{nl}When you've defeated them all, come{nl}report to me{esc:09}{esc:20}!{esc:09}{esc:02} That is all!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:0028b",
    "jp": "あ、ティオちゃん、{nl}好きに行動していいって。",
-   "en": "",
+   "en": "Oh, Tio-chan, he says{nl}we can go wherever we want.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:002ce",
    "jp": "あら、そう。{nl}それじゃ、行きましょう。",
-   "en": "",
+   "en": "Oh, really.{nl}Then let's go.",
    "max": 255,
    "op": "msg"
   }

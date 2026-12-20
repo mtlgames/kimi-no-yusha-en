@@ -1,0 +1,33 @@
+# name	English (| = line break)	kind key=value
+# Drawn by tools/gfx_chapter_cards.py (NOT tools/gfx.py draw). Plates: Nunito Black 14, ink (98,57,24), cream edge, tilted -0.18 like the plate.
+# Sign post (ChapterMainObj): the game places 第 at x=126/112, the digit sprites at x=140 (ones) / 126 (tens), 話 is baked in c7.
+# English "Chapter N": "Chapter" baked into c7 where 話 was (x 108..145), 第 (c18) blank, digits shifted right by the arm9 patch in the report.
+# 最終 (c19) becomes "Final / Chapter" on its own patch and covers the baked word.
+ChapterMainObj.NCGR.c7	Chapter	main-word
+ChapterMainObj.NCGR.c18		main-blank
+ChapterMainObj.NCGR.c19	Final|Chapter	main-final
+ChapterTitleObj_00.NCBR.c0	Star Hero	plate
+ChapterTitleObj_01.NCBR.c0	Setting Out!|Windport Dink|and the Airship	plate
+ChapterTitleObj_02.NCBR.c0	Silver Alchemist|of Arsis	plate
+ChapterTitleObj_03.NCBR.c0	The White|Swordsman	plate
+ChapterTitleObj_04.NCBR.c0	The Cat and Dwarf|of the Mining City	plate
+ChapterTitleObj_05.NCBR.c0	Interloper of the|Star Sea	plate
+ChapterTitleObj_06.NCBR.c0	Treasure Chaser	plate
+ChapterTitleObj_07.NCBR.c0	Hold the Line!|Knights' Fort of|the Black Forest	plate
+ChapterTitleObj_08.NCBR.c0	Mermaid Princess|of the Star Sea	plate
+ChapterTitleObj_09.NCBR.c0	Storm the|Sea Temple!	plate
+ChapterTitleObj_10.NCBR.c0	Snow Mage of the|Wind Village	plate
+ChapterTitleObj_11.NCBR.c0	In Search of|the Blue Sky	plate
+ChapterTitleObj_12.NCBR.c0	The Great Battle|of Raingray	plate
+ChapterTitleObj_13.NCBR.c0	Heated Battle!|Bostic Volcano	plate
+ChapterTitleObj_14.NCBR.c0	Shattered Justice	plate
+ChapterTitleObj_15.NCBR.c0	Wandering Wanda	plate roi=6,34,186,60
+ChapterTitleObj_16.NCBR.c0	Those Who Live|for Eternity	plate
+ChapterTitleObj_17.NCBR.c0	Revive,|My Star Key!	plate
+ChapterTitleObj_18.NCBR.c0	Land of Death|~The Dead's Trap~	plate
+ChapterTitleObj_19.NCBR.c0	Climax! The Great|Battle of Destiny	plate
+ChapterTitleObj_20.NCBR.c0	Happy Ending?|~Say Goodbye|to the Stars~	plate
+ChapterTitleObj_21.NCBR.c0	Hero vs. Hero!?	plate
+ChapterTitleObj_22.NCBR.c0	Wanda's Battle	plate
+ChapterTitleObj_23.NCBR.c0	Your Hero	plate
+ChapterTitleObj_24.NCBR.c0	Afterward	plate

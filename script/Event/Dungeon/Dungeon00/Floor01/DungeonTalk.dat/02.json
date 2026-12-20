@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/02:0005a",
    "jp": "ピキー{esc:09}{esc:20}！{esc:09}{esc:02}　ピキー！",
-   "en": "",
+   "en": "Squeee{esc:09}{esc:20}!{esc:09}{esc:02} Squeee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/02:0008e",
    "jp": "ふっ{esc:09}{esc:20}…{esc:09}{esc:02}ふふっ…{esc:09}{esc:20}…{esc:09}{esc:02}ふふふふふふ…。",
-   "en": "",
+   "en": "Heh{esc:09}{esc:20}...{esc:09}{esc:02}hehe...{esc:09}{esc:20}...{esc:09}{esc:02}hehehehehe...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/02:000d6",
    "jp": "いいわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}スライムの１匹や２匹や３匹っ！{nl}やってやろうじゃないのっ！！",
-   "en": "",
+   "en": "Fine{esc:09}{esc:20}!{esc:09}{esc:02}{nl}One slime, two slimes, three slimes!{nl}Bring it on!!",
    "max": 255,
    "op": "msg"
   }

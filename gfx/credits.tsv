@@ -1,0 +1,13 @@
+# Drawn by tools/gfx_ui.py (python -X utf8 tools/gfx_ui.py credits), NOT by `gfx.py draw`.
+# name@role	English	options (rect = Japanese role label to blank to black idx 1; base = baseline y; x = left edge; ink = palette idx (JP labels peaked at 11, cast names at 14))
+# Role labels are the small grey column at x=24..92; the cast names to the right (x>=106) are English already and untouched.
+# style=aa: the whole roll is antialiased grey (ramp idx 1..14), so the labels are too (a pixel font looked out of place here): Nunito Medium 12 px, ink 12.
+StaffRoll_16.NCGR@wanda	Wanda	rect=22,76,82,16 base=88 x=25 size=11ink=12 style=aa wght=Medium
+StaffRoll_16.NCGR@tio	Tio	rect=22,105,82,15 base=116 x=25 size=11ink=12 style=aa wght=Medium
+StaffRoll_16.NCGR@tango	Tango	rect=22,133,82,15 base=144 x=25 size=11ink=12 style=aa wght=Medium
+StaffRoll_17.NCGR@gray	Gray	rect=22,76,82,16 base=88 x=25 size=11ink=12 style=aa wght=Medium
+StaffRoll_17.NCGR@aroma	Aroma & Sera	rect=22,105,82,15 base=116 x=25 size=11ink=12 style=aa wght=Medium
+StaffRoll_17.NCGR@silk	Silk	rect=22,133,82,15 base=144 x=25 size=11ink=12 style=aa wght=Medium
+StaffRoll_18.NCGR@fije	Fije	rect=22,76,82,16 base=88 x=25 size=11ink=12 style=aa wght=Medium
+StaffRoll_18.NCGR@lunate	Lunate	rect=22,104,82,16 base=116 x=25 size=11ink=12 style=aa wght=Medium
+StaffRoll_18.NCGR@heim	Heim	rect=22,133,82,15 base=144 x=25 size=11ink=12 style=aa wght=Medium

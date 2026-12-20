@@ -5,77 +5,77 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/01:00049",
    "jp": "ここが例の洞窟ね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}また、暗くて汚くて狭いところだわ。{nl}やだやだ…。",
-   "en": "",
+   "en": "So this is the cave{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Another dark, dirty, cramped place.{nl}Ew, ew, ew...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/01:000be",
    "jp": "なにがあるかわからないから{nl}気をつけて進もう。",
-   "en": "",
+   "en": "We don't know what's in here,{nl}so let's be careful.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/01:00106",
    "jp": "ええ。魔物もいるし{esc:09}{esc:20}…{esc:09}{esc:02}ワンダさん。{nl}先頭、お願いね。",
-   "en": "",
+   "en": "Right. With monsters around{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Wanda-san, you go first, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/01:001c1",
    "jp": "きゃあ！",
-   "en": "",
+   "en": "Eek!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/01:00210",
    "jp": "あ、足元になにか…いるっ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やっぱり、後ろも嫌ー。",
-   "en": "",
+   "en": "S-something's at my feet!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Nope, the back's no good either!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/01:00266",
    "jp": "そうだわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}一刻も早くこんなところから出て{nl}なにか別の方法を考えましょう！",
-   "en": "",
+   "en": "I know{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Let's get out of here right away{nl}and think of some other way!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/01:002d3",
    "jp": "ティオちゃん。{nl}がんばるんでしょ？",
-   "en": "",
+   "en": "Tio-chan.{nl}You said you'd do your best, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/01:0030f",
    "jp": "…うう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それを言わないでよ。{nl}もう、進めばいいんでしょう！",
-   "en": "",
+   "en": "...Ugh{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Don't say that.{nl}Fine, I'll keep going, okay!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/01:0038d",
    "jp": "マ{esc:09}{esc:20}！{esc:09}{esc:02}　マ！！",
-   "en": "",
+   "en": "Ma{esc:09}{esc:20}!{esc:09}{esc:02} Ma!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/01:003b9",
    "jp": "わ、わかってるわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さ…行きましょう。{nl}マーのほうこそ気をつけなさいよね。",
-   "en": "",
+   "en": "I-I know{esc:09}{esc:20}!{esc:09}{esc:02}{nl}C...come on, let's go.{nl}You watch yourself too, Maa.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/01:00423",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   }
