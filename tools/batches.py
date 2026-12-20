@@ -228,15 +228,15 @@ def story(synopsis):
     """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
     under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
     out = []
+    by_path = {path: entries for path, _, entries in docs()}  # annotated entries: speaker and box
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             out.append((line[3:].strip(), []))
         elif out and line.lower().startswith("scripts:"):
             for g in line.split(":", 1)[1].split():
                 for path in sorted(SCRIPT.glob(g)):
-                    doc = json.loads(path.read_text(encoding="utf-8"))
-                    out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
-    return out
+                    out[-1][1].extend(by_path[path])
+    return [(name, entries) for name, entries in out if entries]  # headings without scripts: prose sections
 
 
 TABLES = ["tbl/en.tbl"]  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable
@@ -543,7 +543,8 @@ def pairs(names, out, lang2=None):
             if j and n != show[j - 1] + 1:
                 text.append("   ...")
             e, k = entries[n], keys[n]
-            text.append(f"{'>>' if k in want else '  '} {k} | {e['jp']}")
+            who = f" [{e['speaker']}]" if e.get("speaker") else ""
+            text.append(f"{'>>' if k in want else '  '} {k}{who} | {e['jp']}")
             text.append(f"   {new.get(k, e.get('en', ''))}")
             if lang2:
                 text.append(f"   [{lang2}] {e.get(lang2, '')}")

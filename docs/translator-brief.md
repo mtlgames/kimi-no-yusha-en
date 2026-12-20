@@ -88,5 +88,14 @@ Never edit `glossary.md`. For a recurring name or term not in it, pick a form, u
 ## Mistakes reviewers caught in earlier batches
 - (none yet)
 
+## Review fixes (when the controller sends you a review report)
+Your batches are already merged into `script/`. Read the report `work/review/<name>.md`. For every Critical and
+Important line, and every Minor you agree with: write the corrected full English of that id to
+`work/tl/fix_<name>.tsv` (`id<TAB>English`, one row per id, every control code kept, limits respected; a review's
+suggested English may be too long - fit it). Reject a finding only when it is wrong, with one line why in your
+report. Check with `python -X utf8 tools/batches.py fix work/tl/fix_<name>.tsv --dry` until it prints no problems;
+don't run it without --dry (the controller applies it). If a fix changes a name or term that other ids in your
+batches use, fix those ids too.
+
 ## Report (reply with only this, under 15 lines)
 Files written and entry count; then any lines: `NEW TERM: jp -> en`, `UNSURE: id - note`, `LONG: id - note`.
