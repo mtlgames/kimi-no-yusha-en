@@ -738,13 +738,43 @@ def draw(group):
     print(f"drew {n} images -> gfx/out/{group}")
 
 
+def coverage():
+    """Every survey row (group, source) has an English PNG in gfx/out/<group>/ named after the source file
+    (`File.NCGR`, `File.NCGR.cN`), or a gfx/kept_jp.tsv row (`group-or-source<TAB>reason`). Returns the misses."""
+    kept = {}
+    kp = GFX / "kept_jp.tsv"
+    if kp.exists():
+        for line in kp.read_text(encoding="utf-8").splitlines():
+            if line.strip() and not line.startswith("#"):
+                k, _, why = line.partition("\t")
+                kept[k.strip()] = why.strip()
+    miss = []
+    for r in survey_rows():
+        base = Path(r["source"]).name
+        if r["group"] in kept or r["source"] in kept or base in kept:
+            continue
+        out = GFX / "out" / r["group"]
+        if not any(p.name == f"{base}.png" or p.name.startswith(f"{base}.c") for p in out.glob("*.png")):
+            miss.append((r["group"], r["source"]))
+    return miss
+
+
 def main(argv):
-    if len(argv) < 2 or argv[1] not in ("export", "draw", "apply", "groups"):
+    if len(argv) < 2 or argv[1] not in ("export", "draw", "apply", "groups", "coverage"):
         print(__doc__)
         return 2
     cmd = argv[1]
     arg = lambda f: argv[argv.index(f) + 1] if f in argv else None  # noqa: E731
     try:
+        if cmd == "coverage":
+            miss = coverage()
+            total = len(survey_rows())
+            by = {}
+            for g, _ in miss:
+                by[g] = by.get(g, 0) + 1
+            print(f"graphics coverage: {total - len(miss)} of {total} survey rows redrawn or kept Japanese"
+                  + (f"; missing by group: {by}" if by else ""))
+            return 1 if miss else 0
         if cmd == "groups":
             seen = {}
             for r in survey_rows():

@@ -11,7 +11,7 @@
   {
    "id": "EpilogueList/EpilogueList:00.desc",
    "jp": "従者であり、{nl}錬銀術師でもある。{nl}真面目な性格で、従{nl}者であることを誇り{nl}に思っている。{nl}それゆえに、怠け者{nl}のティオとはケンカ{nl}になることが多々あ{nl}る。",
-   "en": "A servant, and a{nl}Silver Alchemist.{nl}Serious by nature,{nl}he takes pride in{nl}being a servant.{nl}That's why he and{nl}lazy Tio often{nl}end up fighting.",
+   "en": "A servant and a{nl}Silver Alchemist.{nl}Serious by nature,{nl}he takes pride in{nl}being a servant.{nl}That's why he and{nl}lazy Tio often{nl}end up fighting.",
    "max": 65535
   },
   {
@@ -23,7 +23,7 @@
   {
    "id": "EpilogueList/EpilogueList:01.desc",
    "jp": "ドワーフ族の族長と{nl}その妻。{nl}常に無口なドランコ{nl}に変わり、奥さんが{nl}会話を担当する。{nl}また、奥さんと名乗{nl}ってはいるものの、{nl}その姿は誰が見ても{nl}ネコその物である。",
-   "en": "The dwarves' chief{nl}and his wife.{nl}The Missus talks{nl}for Dranco, who{nl}never says a word.{nl}Though she calls{nl}herself \"Missus,\"{nl}one look tells you{nl}she's just a cat.",
+   "en": "The Dwarves' chief{nl}and his wife.{nl}The Missus speaks{nl}for Dranco, who{nl}never says a word.{nl}She calls herself{nl}\"the Missus,\" but{nl}she looks exactly{nl}like a cat.",
    "max": 65535
   },
   {
@@ -47,7 +47,7 @@
   {
    "id": "EpilogueList/EpilogueList:03.desc",
    "jp": "アロマの妹。{nl}見た目からは、大人{nl}しそうな印象を受け{nl}るが、実は毒舌家。{nl}自分が余り話さない{nl}反動か、人形のトム{nl}を使った腹話術での{nl}会話は驚くほど多弁{nl}になる。",
-   "en": "Aroma's little{nl}sister. She looks{nl}meek, but has a{nl}venomous tongue.{nl}Maybe since she{nl}says so little,{nl}her ventriloquism{nl}with her doll Tom{nl}is wildly chatty.",
+   "en": "Aroma's little{nl}sister looks meek{nl}but has a wicked{nl}tongue. Maybe to{nl}make up for being{nl}so quiet, she{nl}talks up a storm{nl}through Tom,{nl}her doll.",
    "max": 65535
   },
   {
@@ -59,7 +59,7 @@
   {
    "id": "EpilogueList/EpilogueList:04.desc",
    "jp": "セラが持ち歩いてい{nl}る人形。{nl}あまりに饒舌で感情{nl}豊かなため、つい個{nl}人として扱ってしま{nl}うことがある。{nl}特にティオは、人形{nl}であることを忘れて{nl}いる時がある。",
-   "en": "The doll Sera{nl}carries around.{nl}So chatty and{nl}emotional, people{nl}tend to treat him{nl}like a person.{nl}Tio especially{nl}sometimes forgets{nl}he's a doll.",
+   "en": "The doll Sera{nl}carries around.{nl}He's so chatty and{nl}expressive that{nl}people treat him{nl}like a person.{nl}Tio in particular{nl}sometimes forgets{nl}he's a doll.",
    "max": 65535
   },
   {
@@ -83,7 +83,7 @@
   {
    "id": "EpilogueList/EpilogueList:06.desc",
    "jp": "風使いの村の少女。{nl}一族の中でも珍しい{nl}風と水を操る雪使い{nl}の力を持つが、温厚{nl}でやさし過ぎる性格{nl}が災いし、実力を発{nl}揮出来ずにいる。{nl}タンゴからは男の子{nl}だと思われていた。",
-   "en": "A wind-user girl{nl}with the rare snow{nl}power: wind and{nl}water at once. But{nl}being so gentle{nl}and kind keeps her{nl}from showing her{nl}true skill. Tango{nl}thought her a boy.",
+   "en": "In her Windcaller{nl}village, few share{nl}her gift for using{nl}wind and water to{nl}control snow.{nl}She's too gentle{nl}to go all out.{nl}Tango mistook her{nl}for a boy.",
    "max": 65535
   },
   {
@@ -95,7 +95,7 @@
   {
    "id": "EpilogueList/EpilogueList:07.desc",
    "jp": "エルフ族で長老の孫{nl}娘。{nl}少しオドオドしたと{nl}ころがあるが、自分{nl}の興味のあることに{nl}対しては饒舌になる{nl}オタク気質。{nl}自作の空想冒険小説{nl}なども書いている。",
-   "en": "The elf elder's{nl}granddaughter.{nl}A bit timid, but a{nl}real nerd who gets{nl}chatty about the{nl}things she loves.{nl}She even writes{nl}her own fantasy{nl}adventure novels.",
+   "en": "The Elf elder's{nl}granddaughter.{nl}A bit timid, but a{nl}real nerd who gets{nl}chatty about the{nl}things she loves.{nl}She even writes{nl}her own fantasy{nl}adventure novels.",
    "max": 65535
   },
   {
