@@ -68,7 +68,7 @@
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:002d8",
    "jp": "ダ{esc:09}{esc:0C}・メ・{esc:09}{esc:02}よ{esc:09}{esc:20}。{esc:09}{esc:02}カレーまんじゅうなら{nl}タンゴさんが作ってくれるから。",
-   "en": "N{esc:09}{esc:0C}-o-{esc:09}{esc:02}pe{esc:09}{esc:20}.{esc:09}{esc:02} If it's curry buns you{nl}want, Tango-san will make some.",
+   "en": "Ab{esc:09}{esc:0C}-so-{esc:09}{esc:02}lutely not{esc:09}{esc:20}.{esc:09}{esc:02} For curry buns,{nl}Tango-san will make some.",
    "max": 255,
    "op": "msg"
   },

@@ -5,112 +5,112 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00043",
    "jp": "大通りに来てみたはいいけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}どの人がロヴィッサさんかしら？",
-   "en": "",
+   "en": "Okay, I came to the main street{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but which one is Lovisa-san?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:000b4",
    "jp": "おやまぁ{esc:09}{esc:20}…{esc:09}{esc:02}もしかして、{nl}おまえさんがババの依頼を{nl}受けてくれたのかい？",
-   "en": "",
+   "en": "Oh my{esc:09}{esc:20}...{esc:09}{esc:02}could it be you're{nl}the one who took this old{nl}granny's request, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00118",
    "jp": "ええ。あなたがロヴィッサさん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}マスターから詳しく説明を聞け、って{nl}言われて来たんだけど…。",
-   "en": "",
+   "en": "Yes. Are you Lovisa-san{esc:09}{esc:20}?{esc:09}{esc:02}{nl}The Master told me to come get{nl}the details from you...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00192",
    "jp": "実はのぅ、{nl}見ての通り、このババは{nl}もう年老いておるじゃろう。",
-   "en": "",
+   "en": "Well, ya see,{nl}as you can tell, this old granny{nl}has gotten on in years, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:001e6",
    "jp": "え、ええ…。",
-   "en": "",
+   "en": "Y-yes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:001fd",
    "jp": "この年で恋なんぞ{nl}してみたいと思ってのぅ…。",
-   "en": "",
+   "en": "And at my age, I got to thinkin'{nl}I'd like to fall in love...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00240",
    "jp": "そこで、若返りのクスリを{nl}作っておったのじゃがな。{nl}材料が足りないのじゃ。",
-   "en": "",
+   "en": "So I was makin' a potion to{nl}turn me young again, ya see.{nl}But I'm short on ingredients.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:002a0",
    "jp": "しかし、この老体では{nl}採りに行くこともできず…。",
-   "en": "",
+   "en": "But with these old bones,{nl}I can't go out and gather them...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:002e7",
    "jp": "じゃから、おまえさんに{nl}頼みたいのじゃ。",
-   "en": "",
+   "en": "And so I'd like to ask{nl}you to do it, dearie.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00326",
    "jp": "なにを採って来ればいいの？",
-   "en": "",
+   "en": "What do I need to bring back?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:0034b",
    "jp": "{esc:03}スライム玉{esc:01}を二つじゃ。",
-   "en": "",
+   "en": "Two {esc:03}Slime Balls{esc:01}, dearie.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:0037d",
    "jp": "{esc:03}スライム玉{esc:01}…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確か{esc:05}スライム{esc:01}が落とすんだったわね…。",
-   "en": "",
+   "en": "{esc:03}Slime Balls{esc:01}..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:05}Slimes{esc:01} drop those, if I remember...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:003d8",
    "jp": "うむ。あやつらは{esc:05}恵みの森{esc:01}の{nl}{esc:05}跳ね橋のある付近{esc:01}に生息しとる。",
-   "en": "",
+   "en": "Mm-hm. They live in the{nl}{esc:05}Bountiful Forest{esc:01},{nl}{esc:05}near the drawbridge{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00431",
    "jp": "こんなところかの。{nl}では、ババはギルドで待っておる。{nl}気をつけて行くのじゃぞ。",
-   "en": "",
+   "en": "That about covers it, eh.{nl}This old granny'll be at the Guild.{nl}Mind how you go, now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00495",
    "jp": "スライムくらい楽勝よ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}マー、行くわよ！",
-   "en": "",
+   "en": "Slimes are a piece of cake{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Come on, Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:004fd",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   }

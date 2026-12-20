@@ -5,77 +5,77 @@
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:0004f",
    "jp": "{esc:05}静穏の平原{esc:01}に出没する魔物を{nl}退治してきて欲しいんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}シンプルだろ？",
-   "en": "",
+   "en": "I want ya to take out the monsters{nl}showin' up on the {esc:05}Serene Plains{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Simple, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:000b5",
    "jp": "魔物退治ねぇー…。",
-   "en": "",
+   "en": "Monster hunting, huh...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:000d2",
    "jp": "最近、やたらと{nl}出没するようになったからな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こういう依頼は絶えないぜ。",
-   "en": "",
+   "en": "They've been poppin' up like crazy{nl}lately{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Jobs like this never run dry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:00138",
    "jp": "わたしたちに任せておいて{esc:09}{esc:20}！{esc:09}{esc:02}{nl}仲間がこれだけいるんだし、{nl}わたしの魔力だって上がってるのよ！",
-   "en": "",
+   "en": "Leave it to us{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We've got all these companions,{nl}and my magic's gotten stronger too!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:001d4",
    "jp": "自信過剰…。",
-   "en": "",
+   "en": "Overconfident...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:001f8",
    "jp": "そういうやつに限って{nl}コテンパンにやられるんだよ！{nl}浮き足立ってるんじゃねえ！",
-   "en": "",
+   "en": "It's always types like that who{nl}get their butts handed to 'em!{nl}Get your feet back on the ground!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:0025c",
    "jp": "浮き足って人形のアンタに{nl}言われたくないわよ！",
-   "en": "",
+   "en": "\"Feet on the ground\"? Not from{nl}a doll like you, I won't!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:002d0",
    "jp": "で、依頼内容だが{esc:09}{esc:20}、{esc:09}{esc:02}{esc:05}ゴブリンウルフ{esc:01}、{nl}{esc:05}プテラノドン{esc:01}、{esc:05}ダークコンドル{esc:01}を{nl}３匹ずつ倒してきてくれるか？",
-   "en": "",
+   "en": "Now, about the job{esc:09}{esc:20},{esc:09}{esc:02} can you beat{nl}three each of {esc:05}Goblin Wolves{esc:01},{nl}{esc:05}Pteranodons{esc:01} and {esc:05}Dark Condors{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:0034d",
    "jp": "全てを倒したら、{nl}{esc:05}エルフの集落{esc:01}のギルドに{nl}戻ってくるんだぞ？",
-   "en": "",
+   "en": "Once you've beaten 'em all,{nl}come back to the Guild in the{nl}{esc:05}Elf Village{esc:01}, got it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:003c7",
    "jp": "わかったわ。{nl}みんな、行きましょう！",
-   "en": "",
+   "en": "Got it.{nl}Come on, everyone, let's go!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:0042a",
    "jp": "くれぐれも、無茶はするなよー。{nl}って、聞いてねぇか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}しょうがねえやつらだ。",
-   "en": "",
+   "en": "Whatever you do, don't push it!{nl}...Not that they're listenin'..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What a hopeless bunch.",
    "max": 255,
    "op": "msg"
   }

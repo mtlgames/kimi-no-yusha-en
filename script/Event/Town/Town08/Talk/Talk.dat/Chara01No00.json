@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara01No00:00038",
    "jp": "オレたちがいくらがんばっても、{nl}魔王が復活しちまうんじゃ、{nl}オレたちがやってきたこと…",
-   "en": "",
+   "en": "No matter how hard we fight,{nl}if the Demon King comes back,{nl}everything we've done...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara01No00:00097",
    "jp": "意味ねぇよなぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんなバケモノに{nl}勝てるわけねぇっての…。",
-   "en": "",
+   "en": "...don't mean a thing..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}No way we can beat{nl}a monster like that...",
    "max": 255,
    "op": "msg"
   }

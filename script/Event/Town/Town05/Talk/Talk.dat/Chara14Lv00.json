@@ -5,42 +5,42 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:0004d",
    "jp": "すいませーーん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お弁当届けに来たんだけど{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Excuse meeee{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm here to deliver your lunch{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:000b2",
    "jp": "ちょっとー、遅いわよ。{nl}いつまで待たせるのよ！",
-   "en": "",
+   "en": "Hey, you're late.{nl}How long are you gonna make me wait!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:000f7",
    "jp": "ごめんね。{nl}はい、どうぞ。",
-   "en": "",
+   "en": "Sorry.{nl}Here you go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:00128",
    "jp": "これこれ…。{nl}このコロッケがたまらないのよねー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっそくいただくわぁ。",
-   "en": "",
+   "en": "This is it, this is it...{nl}These croquettes are the best{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Time to dig iiin.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:0018e",
    "jp": "モグモグ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}最{esc:09}{esc:20}っ{esc:09}{esc:02}高ーーー…。",
-   "en": "",
+   "en": "*munch munch*..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ahh{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Di{esc:09}{esc:20}-{esc:09}{esc:02}viiine...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:001e2",
    "jp": "ねえ、そんなに急いで食べると{nl}のどに詰まっちゃうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}飲み物も一緒に飲みなよ。",
-   "en": "",
+   "en": "Hey, eating that fast, you'll{nl}choke on it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Have something to drink with it.",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:003b3",
    "jp": "って、あら{esc:09}{esc:20}？{esc:09}{esc:02}　いないわね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}せっかく追加で頼もうと思ったのに…。",
-   "en": "Wait, huh{esc:09}{esc:20}?{esc:09}{esc:02} He's gone..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just when I wanted to order extra...",
+   "en": "Wait, huh{esc:09}{esc:20}?{esc:09}{esc:02} They're gone..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And I was about to order another...",
    "max": 255,
    "op": "msg"
   },

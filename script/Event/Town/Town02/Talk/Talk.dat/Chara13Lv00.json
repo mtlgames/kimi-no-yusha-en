@@ -5,56 +5,56 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:00054",
    "jp": "すまないが、今いいか？",
-   "en": "",
+   "en": "Excuse me, do you have a moment?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:00082",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　かわいいわねぇ。{nl}おねえさんになにか用かしら？",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} Aren't you cute.{nl}What do you want with big sis?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:000d7",
    "jp": "あら…{esc:09}{esc:20}？{esc:09}{esc:02}　その服…。{nl}あなたもしかして…。{nl}今、話題の悪徳錬銀術師じゃ{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Oh..{esc:09}{esc:20}?{esc:09}{esc:02} Those clothes...{nl}Could you be...{nl}that wicked Silver Alchemist{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:0013f",
    "jp": "違う！{nl}俺はそんなことはしない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…人違いだ。",
-   "en": "",
+   "en": "No!{nl}I would never do such a thing{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...You have the wrong man.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:0017e",
    "jp": "それに、今、{nl}俺たちはそいつを捜している{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにか知っていることはあるか？",
-   "en": "",
+   "en": "Besides, we are looking for{nl}that person right now{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do you know anything?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:001e6",
    "jp": "あらあら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしが知ってることはないわよ？",
-   "en": "",
+   "en": "Oh my, my..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I don't know a thing, sweetie.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:00233",
    "jp": "そうか{esc:09}{esc:20}…{esc:09}{esc:02}わかった。{nl}すまない、時間を取らせて。",
-   "en": "",
+   "en": "I see{esc:09}{esc:20}...{esc:09}{esc:02}understood.{nl}Sorry to take up your time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:00280",
    "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}いいのよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今度、お店に遊びに来てくれれば。",
-   "en": "",
+   "en": "Hee hee..{esc:09}{esc:20}.{esc:09}{esc:02} It's fine..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just come visit my shop sometime.",
    "max": 255,
    "op": "msg"
   }

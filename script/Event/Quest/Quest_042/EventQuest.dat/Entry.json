@@ -5,133 +5,133 @@
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00053",
    "jp": "おう、今回はな、{nl}美容のためのクスリの材料を{nl}取ってきてくれっていう依頼だ。",
-   "en": "",
+   "en": "Yeah, this time{nl}the job's to fetch ingredients{nl}for a beauty potion.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:000b5",
    "jp": "美容のためのクスリ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんだか、いつもと違うわね。{nl}女の人の依頼かしら。",
-   "en": "",
+   "en": "A beauty potion...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That's different from usual.{nl}Is it from a woman, I wonder?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:0013e",
    "jp": "オンナとしては、いつまでも{nl}キレイでいたいですからね～。",
-   "en": "",
+   "en": "As a woman, one does wish to{nl}stay lovely forever, you know!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:001ab",
    "jp": "姉さま。",
-   "en": "",
+   "en": "Sister.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:001e9",
    "jp": "わかってるわ。{nl}もし、値打ちものなら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふふっ、面白そうだわ。",
-   "en": "",
+   "en": "I know.{nl}If it's worth something..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hee hee, this could be fun.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00265",
    "jp": "変な気を起こすでないぞ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これは依頼なんじゃからな。{nl}まったく…。",
-   "en": "",
+   "en": "Do not get any strange ideas{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is a job, I say.{nl}Honestly...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:002f1",
    "jp": "それで材料って{nl}どんなものがあるの？",
-   "en": "",
+   "en": "So, what kind of{nl}ingredients are they?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:0032c",
    "jp": "おう、ちょっと待ってろ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確かこの辺にメモが…。",
-   "en": "",
+   "en": "Right, hang on a sec..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I think the memo's around here...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:0037d",
    "jp": "あったあった…{esc:09}{esc:20}。{esc:09}{esc:02}えーと…。",
-   "en": "",
+   "en": "Here it is..{esc:09}{esc:20}.{esc:09}{esc:02} Let's see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:003b7",
    "jp": "スライムが落とす、{nl}{esc:03}スライム玉{esc:01}を８個だそうだ。",
-   "en": "",
+   "en": "Says here: the kind Slimes drop,{nl}{esc:03}Slime Balls{esc:01}, eight of 'em.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00400",
    "jp": "{esc:03}スライム玉{esc:01}？？{nl}そんなものがクスリになるの？",
-   "en": "",
+   "en": "{esc:03}Slime Balls{esc:01}??{nl}That stuff makes a potion?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:0046b",
    "jp": "そういう怪しいものほど、{nl}効くんじゃないのかな？",
-   "en": "",
+   "en": "Don't the shadiest things{nl}work the best?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:004b2",
    "jp": "ふぅん…。まぁ、いいわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:03}スライム玉{esc:01}を８個ね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}確かに引き受けたわよ！",
-   "en": "",
+   "en": "Hmm... Well, fine{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Eight {esc:03}Slime Balls{esc:01}{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Consider it done!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00543",
    "jp": "おう、気をつけろよ～。",
-   "en": "",
+   "en": "Right, take care now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00592",
    "jp": "ウフ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやら、受けてくれる子{esc:09}{esc:20}…{esc:09}{esc:02}{nl}見つかったみたいね。",
-   "en": "",
+   "en": "Hm-hm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Looks like you found a kid{esc:09}{esc:20}...{esc:09}{esc:02}{nl}willing to take it on.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:005f2",
    "jp": "あ、ああ…。",
-   "en": "",
+   "en": "Y-Yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00609",
    "jp": "ねぇ、今度アタシとデートにでも{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Say, how about a date with me{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00643",
    "jp": "さぁ、仕事だ仕事！{nl}かなりたまってるから{nl}片付けなきゃなぁ！！",
-   "en": "",
+   "en": "Right, work, work!{nl}It's piled up pretty high,{nl}gotta get it done!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:006b0",
    "jp": "アン{esc:09}{esc:20}…{esc:09}{esc:02}もう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}冷たいんだから…。",
-   "en": "",
+   "en": "Ohh{esc:09}{esc:20}...{esc:09}{esc:02}honestly..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You're so cold...",
    "max": 255,
    "op": "msg"
   }

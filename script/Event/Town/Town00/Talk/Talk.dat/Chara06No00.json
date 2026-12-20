@@ -5,35 +5,35 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara06No00:00064",
    "jp": "{esc:05}街外れの洞窟{esc:01}に盗賊団が{nl}潜伏していたそうだけど、{nl}どうやらいなくなったそうよ。",
-   "en": "",
+   "en": "I heard a band of thieves was{nl}hiding in the {esc:05}Outskirts Cave{esc:01},{nl}but it seems they've gone.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara06No00:000db",
    "jp": "盗賊団が潜伏していたところに、{nl}お宝があるかもしれませんわね。",
-   "en": "",
+   "en": "There may be treasure where those{nl}thieves were hiding, I daresay.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara06No00:00123",
    "jp": "興味があったら、探してみるのも{nl}良いかと思いますわ。",
-   "en": "",
+   "en": "If it interests you, it might be{nl}worth having a look, my dear.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara06No00:0016e",
    "jp": "とにかく、治安を悪くさせる盗賊団が{nl}いなくなって、わたくしも安心ですわ。",
-   "en": "",
+   "en": "In any case, with those lawless{nl}thieves gone, I feel much safer.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara06No00:001c4",
    "jp": "治安を悪くさせる盗賊団が{nl}いなくなって、わたくしも安心ですわ。",
-   "en": "",
+   "en": "With those lawless thieves gone,{nl}I feel much safer, I daresay.",
    "max": 255,
    "op": "msg"
   }

@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No05:00048",
    "jp": "すごいですね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さすがティオお嬢様ですっ！！{nl}本当、尊敬してますぜ。",
-   "en": "",
+   "en": "Amazin'{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That's our Miss Tio!!{nl}I really look up to ya.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No05:0009d",
    "jp": "これからもがんばってくだせぇ。{nl}応援しています！",
-   "en": "",
+   "en": "Keep up the good work.{nl}I'm rootin' for ya!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No05:000d7",
    "jp": "なにか手が必要になったときは{nl}言ってくだせぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}力になれるようにがんばりますぜ？",
-   "en": "",
+   "en": "If ya ever need a hand,{nl}just say the word{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll do my best to help out, eh?",
    "max": 255,
    "op": "msg"
   }

@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No01:00048",
    "jp": "魔王が倒されるなんて{nl}夢じゃないわよね？",
-   "en": "",
+   "en": "The Demon King, defeated...{nl}This isn't a dream, is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No01:0007a",
    "jp": "復活するって聞いたときは{nl}もうダメだと思ったけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}倒されてよかったよ…。",
-   "en": "",
+   "en": "When I heard he'd come back, I{nl}thought we were done for{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'm so glad he's been beaten...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No01:000d5",
    "jp": "あたしたちに明日をくれたんだし、{nl}勇者様に感謝しないとね。",
-   "en": "",
+   "en": "The Hero gave us a tomorrow.{nl}We oughta be grateful.",
    "max": 255,
    "op": "msg"
   }

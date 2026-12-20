@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara02No00:00036",
    "jp": "そういえば、久しく{esc:05}風の遺跡{esc:01}に{nl}行ってないわね…。",
-   "en": "",
+   "en": "Come to think of it, I haven't been{nl}to the {esc:05}Wind Ruins{esc:01} in ages...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara02No00:00074",
    "jp": "あそこってさ、風が強いところが{nl}あるんだけど、ゆっくり進まないと{nl}飛ばされちゃうのよねぇ。",
-   "en": "",
+   "en": "There are spots there where the wind{nl}is really strong, and if you don't{nl}go slowly, you get blown away.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara02No00:000e4",
    "jp": "昔はよく飛ばされたっけ…。{nl}ああ、懐かしいなぁ…。",
-   "en": "",
+   "en": "I used to get blown away all the{nl}time... Ahh, those were the days...",
    "max": 255,
    "op": "msg"
   }

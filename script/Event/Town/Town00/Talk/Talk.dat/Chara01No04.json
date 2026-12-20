@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No04:00048",
    "jp": "ティオちゃん、勇者さん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}黒い雲がどうとかって聞いたよ。{nl}あれってなんなんだろうねぇ？",
-   "en": "",
+   "en": "Tio-chan, Hero{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I heard talk of some black cloud.{nl}What do you suppose it is?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No04:000af",
    "jp": "ただの雷雲なのかい？{nl}それとも魔物…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ってそんなわけないわよねぇ。",
-   "en": "",
+   "en": "Is it just a thundercloud?{nl}Or is it monsters...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}No, that couldn't be, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No04:00111",
    "jp": "ティオちゃんと勇者さんたちが{nl}どうにかしてくれるって{nl}思ってるからね{esc:09}{esc:20}。{esc:09}{esc:02}がんばるんだよ。",
-   "en": "",
+   "en": "I'm counting on Tio-chan{nl}and the Hero and friends to do{nl}something about it{esc:09}{esc:20}.{esc:09}{esc:02} Hang in there.",
    "max": 255,
    "op": "msg"
   }

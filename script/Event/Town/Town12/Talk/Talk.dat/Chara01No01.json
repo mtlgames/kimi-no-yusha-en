@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No01:00038",
    "jp": "うふふふふ。{nl}さーて、今日はなにをしようかしら？",
-   "en": "",
+   "en": "Hee hee hee hee.{nl}Now then, what shall I do today?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No01:00072",
    "jp": "かわいい子探し{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それとも美容の本でも読もうかしら？{nl}あー、迷うわぁ！",
-   "en": "",
+   "en": "Go hunting for cuties{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Or maybe read a beauty book?{nl}Ooh, I just can't decide!",
    "max": 255,
    "op": "msg"
   }

@@ -5,105 +5,105 @@
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:0004d",
    "jp": "お、よう、どうだった？{nl}大丈夫だったか？",
-   "en": "",
+   "en": "Oh, hey, how'd it go?{nl}You all okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:0007f",
    "jp": "上手くいったよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あちこち迷って大変だったけど、{nl}でも、結構面白かった。",
-   "en": "",
+   "en": "It went great{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We got lost a lot and it was tough,{nl}but it was pretty fun.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:00109",
    "jp": "わたしはもう、ヘトヘトよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}はい、これ。",
-   "en": "",
+   "en": "I'm completely worn out..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Here, this.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:00151",
    "jp": "{esc:03}時の石版{esc:01}を{nl}手渡した！",
-   "en": "",
+   "en": "Handed over the{nl}{esc:03}Tablet of Time{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:00192",
    "jp": "この、時の石版は、{nl}時を司る神{esc:05}カイロス{esc:01}が残した{nl}言葉が記載されてると言われている。",
-   "en": "",
+   "en": "This Tablet of Time is said to{nl}hold words left by {esc:05}Kairos{esc:01},{nl}the god who rules over time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:001fe",
    "jp": "非常に学術的な価値が高い石版なんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}見ろよ。{nl}ありがたい言葉が書いてあるだろう。",
-   "en": "",
+   "en": "It's of great scholarly value{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Look.{nl}See the wise words written there?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:00292",
    "jp": "どれ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…うーん{esc:09}{esc:20}…{esc:09}{esc:02}古代ミディアリアス語か。{nl}もう少し勉強しておけばよかったな。",
-   "en": "",
+   "en": "Let's see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Hmm{esc:09}{esc:20}...{esc:09}{esc:02}ancient Midiarias script.{nl}I should have studied it more.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:00330",
    "jp": "僕は{esc:09}{esc:20}…{esc:09}{esc:02}少しわかります。{nl}えーと…",
-   "en": "",
+   "en": "I{esc:09}{esc:20}...{esc:09}{esc:02}can read a little.{nl}Um...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:00362",
    "jp": "早起きは３ＴＩＭの得{esc:09}{esc:20}。{esc:09}{esc:02}{nl}明日こそ遅刻せず、{nl}もっと早く起きよう。",
-   "en": "",
+   "en": "The early bird gets 3 TIM{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tomorrow for sure, no being late--{nl}I'll get up earlier.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:003e4",
    "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…これが時の神様の言葉？？",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...These are the time god's words??",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:00437",
    "jp": "単純な言葉の中に、深い意味が{nl}隠されているだろ{esc:09}{esc:20}？{esc:09}{esc:02}　ははは。{nl}ほら、報酬だ。",
-   "en": "",
+   "en": "Deep meaning hidden in{nl}simple words, right{esc:09}{esc:20}?{esc:09}{esc:02} Hahaha.{nl}Here, your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:0049f",
    "jp": "ば、ばかばかしいっ！！",
-   "en": "",
+   "en": "Th-That's ridiculous!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:004d1",
    "jp": "{esc:03}６０００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}6000 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:00501",
    "jp": "{esc:03}不思議な鍵{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Wonder Key{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Clear:00546",
    "jp": "またこの次も頼んだぜ？",
-   "en": "",
+   "en": "Countin' on ya next time too, 'kay?",
    "max": 255,
    "op": "msg"
   }

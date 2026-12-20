@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No03:00048",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔王が復活するという、噂は{nl}果たして本当なのじゃろうか…。",
-   "en": "",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}These rumors of the Demon King's{nl}revival... are they true, eh...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No03:0009d",
    "jp": "勇者が現れたり、{nl}従者が選ばれてるところを見ると{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いやいや{esc:09}{esc:20}…{esc:09}{esc:02}まさか…。",
-   "en": "",
+   "en": "A hero appearing, servants{nl}being chosen{esc:09}{esc:20}...{esc:09}{esc:02}{nl}No, no{esc:09}{esc:20}...{esc:09}{esc:02}it couldn't be...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No03:0010b",
    "jp": "しかし{esc:09}{esc:20}…{esc:09}{esc:02}邪悪な存在{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なにゆえ、生まれるのじゃ…。",
-   "en": "",
+   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}beings of evil{esc:09}{esc:20}...{esc:09}{esc:02}{nl}why are they born at all, eh...",
    "max": 255,
    "op": "msg"
   }

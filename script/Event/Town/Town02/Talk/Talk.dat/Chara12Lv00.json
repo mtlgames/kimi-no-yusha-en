@@ -5,63 +5,63 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:00054",
    "jp": "この辺で{nl}錬銀術を悪用している者を捜している{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにか、知ってるか？",
-   "en": "",
+   "en": "I'm looking for someone misusing{nl}silver alchemy around here{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do you know anything?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:000b6",
    "jp": "知ってるもなにも、錬銀術師なんて、{nl}いなくなっちまえばいいんだよ。",
-   "en": "",
+   "en": "Know anything? Silver Alchemists{nl}oughta just disappear, I say.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:0010f",
    "jp": "ということは、なにか被害に…？",
-   "en": "",
+   "en": "So you suffered some harm...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:00138",
    "jp": "その通りさ。{nl}あんなやつのことなんて{nl}思い出したくもないよ。",
-   "en": "",
+   "en": "That's right.{nl}I don't even wanna think{nl}about that guy.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:0018a",
    "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}だが、特徴だけでも{nl}教えてくれないだろうか？",
-   "en": "",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02} But could you at{nl}least describe him?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:001df",
    "jp": "そうだねぇ、それくらいなら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そいつ{esc:09}{esc:20}…{esc:09}{esc:02}とにかく変な男だったよ。",
-   "en": "",
+   "en": "Well, I guess that much..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That guy{esc:09}{esc:20}...{esc:09}{esc:02}he was just plain weird.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:00246",
    "jp": "変な男…{esc:09}{esc:20}。{esc:09}{esc:02}そうか。感謝する。",
-   "en": "",
+   "en": "A weird man..{esc:09}{esc:20}.{esc:09}{esc:02} I see. Thank you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:00275",
    "jp": "もういいね？{nl}悪いけど失礼するよ。",
-   "en": "",
+   "en": "That's enough, right?{nl}Sorry, but I'm off.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:002d7",
    "jp": "これだけでは、わからないな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もう少し、聞き込む必要があるな…。",
-   "en": "",
+   "en": "That alone tells me nothing..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll need to ask around more...",
    "max": 255,
    "op": "msg"
   }

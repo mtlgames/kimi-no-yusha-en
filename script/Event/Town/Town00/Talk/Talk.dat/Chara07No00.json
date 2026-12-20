@@ -5,28 +5,28 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara07No00:00092",
    "jp": "ここから東にある{esc:05}恵みの森{esc:01}なんだけど、{nl}魔物の凶暴化で封鎖されていた{nl}ところがあったのね。",
-   "en": "",
+   "en": "You know the {esc:05}Bountiful Forest{esc:01}{nl}east of here? Part of it was closed{nl}off because the monsters went wild.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara07No00:00104",
    "jp": "でも、最近、その辺りの魔物も{nl}大人しくなったから、封鎖されていた{nl}ところも、通れるようになったよ。",
-   "en": "",
+   "en": "But lately the monsters there have{nl}calmed down, so you can get through{nl}the part that was closed off now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara07No00:00173",
    "jp": "東にある{esc:05}恵みの森{esc:01}の魔物も{nl}最近は、大人しくなったわね。",
-   "en": "",
+   "en": "The monsters in the {esc:05}Bountiful{nl}Forest{esc:01} to the east have calmed{nl}down lately.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara07No00:001c4",
    "jp": "これでまた、果実の収穫ができるわ。",
-   "en": "",
+   "en": "Now we can harvest fruit again.",
    "max": 255,
    "op": "msg"
   }

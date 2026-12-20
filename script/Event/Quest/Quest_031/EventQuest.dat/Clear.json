@@ -5,168 +5,168 @@
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:0004f",
    "jp": "よう、おかえり{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Hey, welcome back{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:0007b",
    "jp": "おおっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それは、ハニィ像じゃねぇか{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ということは、おまえら…！",
-   "en": "",
+   "en": "Whoa{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Ain't that the Honey Statue{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Which means you lot...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:000e3",
    "jp": "もちろん優勝よ！{nl}わたしたちにかかればこんなもんよ！{nl}はい、これ！",
-   "en": "",
+   "en": "We won, of course!{nl}Piece of cake for the likes of us!{nl}Here you go!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:0013b",
    "jp": "そうかそうか。まぁ、なんにせよ、{nl}ブツを手に入れてきてくれたんだ。",
-   "en": "",
+   "en": "Well, well. Whatever the case,{nl}you brought back the goods.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00187",
    "jp": "ほら、報酬だぜ。",
-   "en": "",
+   "en": "Here, your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:001b3",
    "jp": "{esc:03}４０００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}4000 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:001e3",
    "jp": "{esc:03}ラックストーン{esc:01}を{nl}３個手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Luck Stone{esc:01} x3!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00223",
    "jp": "よし、じゃあ、またこの次も頼んだぜ？",
-   "en": "",
+   "en": "Alright, I'm countin' on ya{nl}next time too, got it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:0025f",
    "jp": "お料理大会だろうと{nl}あやとり大会だろうと、{nl}わたしたちに任せなさいっ！",
-   "en": "",
+   "en": "Cooking contest, cat's cradle{nl}contest, whatever it is--{nl}leave it all to us!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:002bb",
    "jp": "いや…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふ、普通の依頼も頼むな。",
-   "en": "",
+   "en": "Uh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}T-Take some normal jobs too, 'kay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00334",
    "jp": "カランカラン{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "*jingle jingle*{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00376",
    "jp": "よう、いらっしゃい。{nl}って、あんたは…。",
-   "en": "",
+   "en": "Hey, welcome.{nl}Oh, it's you...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:003a8",
    "jp": "マスター…。",
-   "en": "",
+   "en": "Master...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:003bf",
    "jp": "最後の最後に子供に負けちゃって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクのハニィ像、取られちゃった…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクは、運が悪いなあ…。",
-   "en": "",
+   "en": "I lost to a kid at the very end..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They took my Honey Statue..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Boy, I sure have rotten luck...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00438",
    "jp": "ふふふ。{nl}ほらよ。この像だろ。",
-   "en": "",
+   "en": "Heh heh.{nl}Here ya go. This the statue?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:0046d",
    "jp": "マ、ママママママスター！！{nl}こ{esc:09}{esc:20}…{esc:09}{esc:02}ここここここ、これをどこでっ！？",
-   "en": "",
+   "en": "M-M-M-M-M-Master!!{nl}Wh{esc:09}{esc:20}...{esc:09}{esc:02}wh-wh-wh-where'd you get this!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:004cc",
    "jp": "どこっていわれてもなぁ…。",
-   "en": "",
+   "en": "Where, you ask? Well...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:004fe",
    "jp": "あんたと最後まで{nl}張り合ってた子供が多分、{nl}あんたの依頼を受けたやつらだぜ。",
-   "en": "",
+   "en": "That kid who was up against you{nl}till the end? Pretty sure they're{nl}the ones who took your job.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00553",
    "jp": "な、なにいいいぃぃぃっ！",
-   "en": "",
+   "en": "Wh-Whaaaaaaaat!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00576",
    "jp": "まぁ、あんまり怒らないでやってくれ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}向こうさんは、あんたの顔、{nl}知らなかったからな。",
-   "en": "",
+   "en": "Now, don't be too mad at 'em{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They had no idea{nl}what you looked like.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:005ea",
    "jp": "それに、結局は勝とうが負けようが{nl}その像があんたの物になったんだから{nl}問題ないじゃねえか。",
-   "en": "",
+   "en": "Besides, win or lose, that statue{nl}ended up yours in the end, so{nl}where's the problem?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:0065a",
    "jp": "うーん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確かにそうだ{esc:09}{esc:20}！{esc:09}{esc:02}　その通りだ。{nl}運が良かったとも言える。",
-   "en": "",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You're right{esc:09}{esc:20}!{esc:09}{esc:02} That's exactly it.{nl}You could even call it good luck.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:006b5",
    "jp": "帰ってこのかわいいハニィ像を{nl}堪能しようっと{esc:09}{esc:20}！{esc:09}{esc:02}{nl}じゃあね、マスター！",
-   "en": "",
+   "en": "I'm gonna go home and enjoy my cute{nl}little Honey Statue{esc:09}{esc:20}!{esc:09}{esc:02}{nl}See ya, Master!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00740",
    "jp": "し、しかし…。{nl}あの変な像のどこにそんな{nl}魅力があるんだ？",
-   "en": "",
+   "en": "B-But still...{nl}What's so great about{nl}that weird statue?",
    "max": 255,
    "op": "msg"
   }

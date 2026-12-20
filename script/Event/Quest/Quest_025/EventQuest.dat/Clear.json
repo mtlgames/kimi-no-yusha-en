@@ -145,7 +145,7 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:004b1",
    "jp": "見ました～{esc:09}{esc:20}！{esc:09}{esc:02}　その次の新シリーズ{nl}～新しい戦い・満員乗合馬車編～{nl}は見ましたか！？",
-   "en": "Seen it{esc:09}{esc:20}!{esc:09}{esc:02} What about the new series{nl}after it, The New Fight: Packed{nl}Stagecoach Arc? Have you seen it!?",
+   "en": "Seen it{esc:09}{esc:20}!{esc:09}{esc:02} Have you seen the next{nl}series, The New Fight: Packed{nl}Stagecoach Arc!?",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:005db",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}すごい会話。{nl}入っていけないわ。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}What a conversation.{nl}There's no way I can butt in.",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}What a conversation.{nl}I can't get a word in edgewise.",
    "max": 255,
    "op": "msg"
   },
@@ -201,14 +201,14 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00729",
    "jp": "ええ{esc:09}{esc:20}！{esc:09}{esc:02}　あのシーンがとっても{nl}熱いんですよねっ！",
-   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} That scene is just{nl}soooo passionate, isn't it!",
+   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} That scene is just{nl}soooo intense, isn't it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:0076b",
    "jp": "そうそう{esc:09}{esc:20}！{esc:09}{esc:02}　でも、熱いと言えば、{nl}あの８５ページのシーン{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ネルとナルドの友情が最高よね？",
-   "en": "Right{esc:09}{esc:20}!{esc:09}{esc:02} But speaking of passionate,{nl}that scene on page 85{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Nel and Nald's friendship is divine!",
+   "en": "Right{esc:09}{esc:20}!{esc:09}{esc:02} But speaking of intense,{nl}that scene on page 85{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Nel and Nald's friendship is divine!",
    "max": 255,
    "op": "msg"
   },

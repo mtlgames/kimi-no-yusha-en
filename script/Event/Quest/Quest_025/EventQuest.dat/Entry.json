@@ -82,7 +82,7 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00432",
    "jp": "あ、あれは、{nl}本編では書かれなかった部分が{nl}書かれている貴重な本ですっ！",
-   "en": "Th-that's a rare book that tells{nl}the parts the main series{nl}never wrote about!",
+   "en": "I-it's a rare book that covers{nl}what the main story left out!",
    "max": 255,
    "op": "msg"
   },
@@ -257,14 +257,14 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00bba",
    "jp": "あの本は外伝なのに{nl}バスターズ！　シリーズの最高傑作！！",
-   "en": "That book's just a side story, but{nl}\"The best of the Busters! series!!\"",
+   "en": "It's only a side story, but people{nl}call it the best in the Busters!{nl}series!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00bfc",
    "jp": "と、呼ばれるくらいに名作です{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ネルの新しい側面が見れたと{nl}大評判なんです！",
-   "en": "...is what they call it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Everyone raves that it shows{nl}a whole new side of Nel!",
+   "en": "That's how good it is{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Everyone raves that it shows{nl}a whole new side of Nel!",
    "max": 255,
    "op": "msg"
   },
@@ -348,7 +348,7 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00fcf",
    "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}よかったらこれ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}お礼に、どうぞ。",
-   "en": "Um{esc:09}{esc:20}...{esc:09}{esc:02}if you'd like, this{esc:09}{esc:20}...{esc:09}{esc:02}{nl}please take it, as thanks.",
+   "en": "Um{esc:09}{esc:20}...{esc:09}{esc:02}if you'd like{esc:09}{esc:20}...{esc:09}{esc:02}{nl}please take this as a thank-you.",
    "max": 255,
    "op": "msg"
   },
@@ -453,7 +453,7 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:013de",
    "jp": "{esc:09}{esc:01}もぐもぐもぐもぐもぐもぐもぐもぐもぐ{nl}もぐもぐもぐもぐもぐもぐもぐもぐもぐ{nl}もぐもぐもぐもぐもぐもぐもぐっ！！",
-   "en": "{esc:09}{esc:01}Munch munch munch munch munch munch{nl}munch munch munch munch munch munch{nl}munch munch munch munch munch!!",
+   "en": "{esc:09}{esc:01}*munch munch munch munch munch*{nl}*munch munch munch munch munch*{nl}*munch munch munch munch munch*!!",
    "max": 255,
    "op": "msg"
   },
@@ -747,7 +747,7 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01fa6",
    "jp": "いいえっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}保存用に鑑賞用、布教用です{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だから６冊なんですよっ！",
-   "en": "No way{esc:09}{esc:20}!{esc:09}{esc:02}{nl}One each to keep, read, and spread{nl}the faith{esc:09}{esc:20}!{esc:09}{esc:02} That's why it's six!",
+   "en": "No way{esc:09}{esc:20}!{esc:09}{esc:02} One to keep, one to read,{nl}and one to spread the faith{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That's why there are six!",
    "max": 255,
    "op": "msg"
   },
@@ -838,7 +838,7 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0248b",
    "jp": "{esc:09}{esc:01}まるでその本の中の世界に入ったような{nl}錯覚を起こすほど、リアルかつ緻密に{nl}作られた世界観が、読み手を虜にし、",
-   "en": "{esc:09}{esc:01}Its world is so vivid and detailed,{nl}it's like you're living in the book.{nl}It totally captivates readers,",
+   "en": "{esc:09}{esc:01}so vivid and richly detailed, it's{nl}like you've stepped into the book!{nl}It draws you right in,",
    "max": 255,
    "op": "msg"
   },
@@ -852,7 +852,7 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02548",
    "jp": "{esc:09}{esc:01}そして、これは旅立ち編の外伝ですが{nl}本編は涙なくしては語れないほどの{nl}感動作で{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "{esc:09}{esc:01}And this is a side story to the{nl}Departure arc, but the main story{nl}is such a tearjerker that{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "{esc:09}{esc:01}And this is a side story to the{nl}Departure arc. The main story, well,{nl}I can't discuss it dry-eyed{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -880,7 +880,7 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:026ea",
    "jp": "す、すごい、しゃべるわね{esc:09}{esc:20}…{esc:09}{esc:02}{nl}リュネートさん…。",
-   "en": "W-wow, she sure can talk{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Lunate-san...",
+   "en": "W-wow, you sure can talk{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Lunate-san...",
    "max": 255,
    "op": "msg"
   },
@@ -943,7 +943,7 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02998",
    "jp": "うぅ…！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ああ{esc:09}{esc:20}…{esc:09}{esc:02}うう……あんな結末に…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ナルド…テリア…なぜ裏切ったの？",
-   "en": "Uuu...!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Ah{esc:09}{esc:20}...{esc:09}{esc:02}uuu......to end like that..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Nald, Terria... why the betrayal?",
+   "en": "*sob*...!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Oh{esc:09}{esc:20}...{esc:09}{esc:02}*sob*... What an ending..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Nald... Terria... How could you?!",
    "max": 255,
    "op": "msg"
   },

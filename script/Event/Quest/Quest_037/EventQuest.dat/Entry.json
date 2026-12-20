@@ -12,7 +12,7 @@
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:000bf",
    "jp": "知っての通り、依頼主はあの人。{nl}武器屋のオヤジだ。",
-   "en": "As you know, the client's that guy.{nl}The old man at the weapon shop.",
+   "en": "You know who's askin', right?{nl}The old man at the weapon shop.",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:007d0",
    "jp": "武器{esc:09}{esc:20}…{esc:09}{esc:02}どのようなものなのか興味深い{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人も申しておりますわ～。",
-   "en": "A weapon{esc:09}{esc:20}...{esc:09}{esc:02}I wonder what kind{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Or so my husband says, too~",
+   "en": "'A weapon{esc:09}{esc:20}...{esc:09}{esc:02}I wonder what kind{esc:09}{esc:20}.{esc:09}{esc:02}'{nl}So says my dear husband as well.",
    "max": 255,
    "op": "msg"
   },

@@ -26,7 +26,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:0014e",
    "jp": "ティオちゃんにしては、{nl}いいこと言うね？",
-   "en": "That's a pretty nice thing{nl}to say, for you, Tio-chan.",
+   "en": "Wow, Tio-chan! I didn't expect{nl}you to say something so nice!",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:002c1",
    "jp": "それはいいんだけど、困ったわね。",
-   "en": "That's all well and good, but ugh.",
+   "en": "That's all well and good, but{nl}we've got a problem.",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:00348",
    "jp": "仕方ないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それより、ティオちゃん。{nl}ケガ人の手当てをしてあげて。",
-   "en": "It can't be helped{esc:09}{esc:20}.{esc:09}{esc:02}{nl}More importantly, Tio-chan,{nl}please tend to the wounded.",
+   "en": "It can't be helped{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tio-chan, can you help{nl}the people who got hurt?",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:00908",
    "jp": "常々思うが、キミは勇者様への{nl}信頼が足りなさすぎる。",
-   "en": "I've always thought so: you have{nl}far too little faith in the Hero.",
+   "en": "I've long felt you have far{nl}too little faith in the Hero.",
    "max": 255,
    "op": "msg"
   },
@@ -229,7 +229,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:00ba3",
    "jp": "むしろ楽勝と言ってもいいわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こう…片手でチョチョイって感じ？",
-   "en": "It was a cakewalk, if anything{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Like... one hand, easy-peasy?",
+   "en": "It was a total cakewalk{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I could've done it one-handed!",
    "max": 255,
    "op": "msg"
   },
@@ -313,7 +313,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:00fc8",
    "jp": "マ？",
-   "en": "Ma?",
+   "en": "Maa?",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:01010",
    "jp": "マ{esc:09}{esc:09}！{esc:09}{esc:02}　マママー{esc:09}{esc:20}！{esc:09}{esc:02}　ママーー！",
-   "en": "Ma{esc:09}{esc:09}!{esc:09}{esc:02} Mamamaa{esc:09}{esc:20}!{esc:09}{esc:02} Mamaaa!",
+   "en": "Maa{esc:09}{esc:09}!{esc:09}{esc:02} Maa-maa-maa{esc:09}{esc:20}!{esc:09}{esc:02} Maa-maaa!",
    "max": 255,
    "op": "msg"
   },
@@ -341,7 +341,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:010cd",
    "jp": "マママ{esc:09}{esc:09}！{esc:09}{esc:02}　マー{esc:09}{esc:20}！{esc:09}{esc:02}　マー？{nl}ママママー{esc:09}{esc:09}！{esc:09}{esc:02}　マーマー！",
-   "en": "Mamama{esc:09}{esc:09}!{esc:09}{esc:02} Maa{esc:09}{esc:20}!{esc:09}{esc:02} Maa?{nl}Mamamamaa{esc:09}{esc:09}!{esc:09}{esc:02} Maamaa!",
+   "en": "Maa-maa-maa{esc:09}{esc:09}!{esc:09}{esc:02} Maa{esc:09}{esc:20}!{esc:09}{esc:02} Maa?{nl}Maa-maa-maa-maa{esc:09}{esc:09}!{esc:09}{esc:02} Maa, maa!",
    "max": 255,
    "op": "msg"
   },
@@ -600,7 +600,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:01dc0",
    "jp": "奥さんたちと協力をしない",
-   "en": "Don't team up with the Missus",
+   "en": "Turn down the Missus and Dranco",
    "max": 255,
    "op": "choice"
   },
@@ -614,7 +614,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:01e65",
    "jp": "ティオ、勝手に決めるな！",
-   "en": "Tio, don't decide on your own!",
+   "en": "Tio, don't decide for all of us!",
    "max": 255,
    "op": "msg"
   },

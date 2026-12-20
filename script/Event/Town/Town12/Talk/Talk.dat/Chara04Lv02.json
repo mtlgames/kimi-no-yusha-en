@@ -5,112 +5,112 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0004b",
    "jp": "おおっ{esc:09}{esc:20}！{esc:09}{esc:02}　お主、待っておったぞ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:03}コカトリスタンプ{esc:01}は持ってきたかの？",
-   "en": "",
+   "en": "Oho{esc:09}{esc:20}!{esc:09}{esc:02} I've been waiting for you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Did you bring {esc:03}Cockatrice Stamps{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:000c9",
    "jp": "ええ、持ってきたわ。",
-   "en": "",
+   "en": "Yes, I brought them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:000fb",
    "jp": "では、お主には、{nl}これを授けよう。",
-   "en": "",
+   "en": "Then I bestow{nl}this upon you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:00133",
    "jp": "{esc:03}コカトリスタンプ{esc:01}を{nl}８個手渡した！",
-   "en": "",
+   "en": "Handed over 8{nl}{esc:03}Cockatrice Stamps{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0016b",
    "jp": "{esc:03}コカトリスのとさか{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained a{nl}{esc:03}Cockatrice Comb{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:001ab",
    "jp": "次は、１２個持ってくることじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすれば、{esc:03}コカトリスの魂{esc:01}を{nl}授けよう。",
-   "en": "",
+   "en": "Next, bring me twelve{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do that, and I shall bestow{nl}the {esc:03}Cockatrice Soul{esc:01} upon you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:00208",
    "jp": "ワシは、いつもここにおるので{nl}{esc:03}コカトリスタンプ{esc:01}が集まったら、{nl}持ってくるがよい。",
-   "en": "",
+   "en": "I'm always right here, so once{nl}you've got {esc:03}Cockatrice Stamps{esc:01},{nl}bring them on over.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:00273",
    "jp": "うむ、少し足りぬようじゃな。",
-   "en": "",
+   "en": "Mm, it seems you're a bit short.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0029a",
    "jp": "{esc:03}コカトリスタンプ{esc:01}を８個{nl}持ってくることじゃ。",
-   "en": "",
+   "en": "You must bring me eight{nl}{esc:03}Cockatrice Stamps{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:002d4",
    "jp": "さすれば、{esc:03}コカトリスのとさか{esc:01}を{nl}授けよう。",
-   "en": "",
+   "en": "Do that, and I shall bestow{nl}the {esc:03}Cockatrice Comb{esc:01} upon you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0030c",
    "jp": "ワシは、いつもここにおるので{nl}{esc:03}コカトリスタンプ{esc:01}が集まったら、{nl}持ってくるがよい。",
-   "en": "",
+   "en": "I'm always right here, so once{nl}you've got {esc:03}Cockatrice Stamps{esc:01},{nl}bring them on over.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0037a",
    "jp": "持っていないわ。",
-   "en": "",
+   "en": "I don't have any.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:00395",
    "jp": "そうか{esc:09}{esc:20}…{esc:09}{esc:02}それは残念じゃ。",
-   "en": "",
+   "en": "I see{esc:09}{esc:20}...{esc:09}{esc:02}what a pity.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:003c0",
    "jp": "お主、もし、{esc:03}コカトリスタンプ{esc:01}を{nl}見つけたら、ワシのところに{nl}持ってくるがよい。",
-   "en": "",
+   "en": "If ever you find a {esc:03}Cockatrice Stamp{esc:01},{nl}you bring it on over to me, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0041b",
    "jp": "枚数に応じてアイテムと{nl}交換してやるぞよ。",
-   "en": "",
+   "en": "I'll trade you items, depending{nl}on how many you bring.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0044f",
    "jp": "ワシは、いつもここにおるので{nl}{esc:03}コカトリスタンプ{esc:01}が集まったら、{nl}持ってくるがよい。",
-   "en": "",
+   "en": "I'm always right here, so once{nl}you've got {esc:03}Cockatrice Stamps{esc:01},{nl}bring them on over.",
    "max": 255,
    "op": "msg"
   }

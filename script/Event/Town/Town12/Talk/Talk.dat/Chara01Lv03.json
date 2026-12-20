@@ -5,28 +5,28 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv03:0004b",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}今日もタンゴちゃん、いないの？",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}No Tango-chan with you today either?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv03:00090",
    "jp": "え、ええ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんか用があるとかで…。",
-   "en": "",
+   "en": "Uh, n-no..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}He said he had something to do...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv03:000c8",
    "jp": "あら、残念…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一体、いつになったら{nl}アタシに会いに来てくれるのかしら？",
-   "en": "",
+   "en": "Oh, what a shame..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}When on earth will he{nl}come to see little old me?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv03:0012e",
    "jp": "（うーん…。{nl}　きっとムリだと思うわねぇ…）",
-   "en": "",
+   "en": "(Hmm...{nl}I doubt that'll ever happen...)",
    "max": 255,
    "op": "msg"
   }

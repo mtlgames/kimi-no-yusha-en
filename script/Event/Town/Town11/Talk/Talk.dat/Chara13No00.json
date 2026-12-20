@@ -5,56 +5,56 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:0004b",
    "jp": "お兄ちゃんたち、{nl}{esc:05}慟哭の塔{esc:01}に行くの？",
-   "en": "",
+   "en": "Hey mister, are you guys going{nl}to the {esc:05}Tower of Lament{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:0007d",
    "jp": "そうだよ。どうかした？",
-   "en": "",
+   "en": "That's right. What is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:000ab",
    "jp": "うん。あそこね、面白いんだよ！",
-   "en": "",
+   "en": "Yeah. That place is so much fun!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:000e1",
    "jp": "面白い？",
-   "en": "",
+   "en": "Fun?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:000f4",
    "jp": "前に、遊んでたときに見つけたんだけど{nl}柱を見て歩かないと、{nl}迷っちゃうんだ！",
-   "en": "",
+   "en": "I found out while playing there:{nl}if you don't watch the pillars{nl}as you walk, you get lost!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:00149",
    "jp": "だから、お兄ちゃんたちも{nl}行くんだったら、試してみて{esc:09}{esc:20}！{esc:09}{esc:02}{nl}とっても面白いから！",
-   "en": "",
+   "en": "So if you're going, mister,{nl}give it a try{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's super fun!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:001b3",
    "jp": "わかった{esc:09}{esc:20}。{esc:09}{esc:02}でも、魔物とか出るかも{nl}しれないから、危険なことは{nl}しちゃダメだよ？",
-   "en": "",
+   "en": "Okay{esc:09}{esc:20}.{esc:09}{esc:02} But monsters might show up,{nl}so you mustn't do{nl}anything dangerous, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:00212",
    "jp": "はーい！{nl}じゃあね、お兄ちゃん！",
-   "en": "",
+   "en": "Okaaay!{nl}Bye, mister!",
    "max": 255,
    "op": "msg"
   }

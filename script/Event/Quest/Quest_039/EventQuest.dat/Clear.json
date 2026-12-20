@@ -166,7 +166,7 @@
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:006c2",
    "jp": "まぁ{esc:09}{esc:20}…{esc:09}{esc:02}毎回、こうだと困るがな。",
-   "en": "Mind you{esc:09}{esc:20}...{esc:09}{esc:02}not every time, eh?",
+   "en": "Mind you{esc:09}{esc:20}...{esc:09}{esc:02}don't make a habit of it.",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:0072e",
    "jp": "ほらよ、報酬だ。{nl}じゃ、この次も頼んだぜ？",
-   "en": "Here ya go, your reward.{nl}Count on ya next time too, eh?",
+   "en": "Here ya go, your reward.{nl}Can I count on ya next time too?",
    "max": 255,
    "op": "msg"
   },

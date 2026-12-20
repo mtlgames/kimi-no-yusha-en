@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara00No00:00038",
    "jp": "はぁー{esc:09}{esc:20}…{esc:09}{esc:02}俺の人生、{nl}これからってときなのに{nl}なんで魔王なんて出てくるかな…。",
-   "en": "",
+   "en": "*sigh*{esc:09}{esc:20}...{esc:09}{esc:02} My life was just{nl}getting started. Why'd a Demon{nl}King have to show up now...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara00No00:00095",
    "jp": "本で見たことあるけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}あんなのが復活したら{nl}人類は全部終わりだよ…。",
-   "en": "",
+   "en": "I've read about it in books{esc:09}{esc:20}...{esc:09}{esc:02}{nl}If somethin' like that comes back,{nl}it's curtains for all humankind...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara00No00:000ec",
    "jp": "あー{esc:09}{esc:20}…{esc:09}{esc:02}もう働く気もおきねぇよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こうなったら、終わるときまで{nl}遊んで暮らすかなぁ…。",
-   "en": "",
+   "en": "Ugh{esc:09}{esc:20}...{esc:09}{esc:02} No point workin' anymore..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}At this rate, maybe I'll just party{nl}till the world ends...",
    "max": 255,
    "op": "msg"
   }

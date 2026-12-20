@@ -12,7 +12,7 @@
   {
    "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:0008e",
    "jp": "うん{esc:09}{esc:20}！{esc:09}{esc:02}　おねえちゃんたちが、{nl}教えてくれたからね！",
-   "en": "Yeah{esc:09}{esc:20}!{esc:09}{esc:02} 'Cause the big sisters{nl}showed me how!",
+   "en": "Yeah{esc:09}{esc:20}!{esc:09}{esc:02} Those girls{nl}taught me how!",
    "max": 255,
    "op": "msg"
   },
@@ -33,14 +33,14 @@
   {
    "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:00154",
    "jp": "おう{esc:09}{esc:20}！{esc:09}{esc:02}　気をつけて帰れよ～。{nl}寄り道はいかんぞ。",
-   "en": "Alright{esc:09}{esc:20}!{esc:09}{esc:02} Get home safe, nowww.{nl}No dawdlin' on the way.",
+   "en": "Alright{esc:09}{esc:20}!{esc:09}{esc:02} Get home safe, now.{nl}Straight home, ya hear?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:00196",
    "jp": "わかってるよ！{esc:09}{esc:20}！{esc:09}{esc:02}　じゃあね！{nl}おねえちゃんたちもありがとう！！",
-   "en": "I know!{esc:09}{esc:20}!{esc:09}{esc:02} Bye-bye!{nl}Thank you too, big sisters!!",
+   "en": "I know!{esc:09}{esc:20}!{esc:09}{esc:02} Bye-bye!{nl}And thanks to all of you, too!!",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:002bf",
    "jp": "ほら、報酬だ。また次も頼むぜ。",
-   "en": "Here's your reward.{nl}Count on ya next time too.",
+   "en": "Here's your reward.{nl}I'm countin' on ya next time too.",
    "max": 255,
    "op": "msg"
   },

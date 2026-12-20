@@ -5,56 +5,56 @@
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:0005a",
    "jp": "勇者様に従者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よろしければ、{nl}これをお持ちください。",
-   "en": "",
+   "en": "Hero, Servants{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If you like, please{nl}take this.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:000a3",
    "jp": "いいの？",
-   "en": "",
+   "en": "Are you sure?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:000b6",
    "jp": "はい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者様たちに、お会いしたら{nl}渡そうと思っていた物ですから。",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'd meant to give it to you{nl}if I ever met you, Hero.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:00116",
    "jp": "わかったわ。{nl}それじゃ、いただくわ。",
-   "en": "",
+   "en": "All right.{nl}Then I'll take it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:00150",
    "jp": "{esc:03}まじかる草{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained a{nl}{esc:03}Magic Herb{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:00192",
    "jp": "ときには退くことも{nl}大事ですからあまりごムリを{nl}なさらないでくださいね。",
-   "en": "",
+   "en": "Sometimes retreating matters too,{nl}so please don't push yourselves{nl}too hard.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:00234",
    "jp": "勇者様に従者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}強力な魔物が出てきたら{nl}ムリしないでください。",
-   "en": "",
+   "en": "Hero, Servants{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If strong monsters show up,{nl}don't push yourselves.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:00285",
    "jp": "ときには退くことも{nl}大事ですから。",
-   "en": "",
+   "en": "Sometimes retreating{nl}matters too.",
    "max": 255,
    "op": "msg"
   }

@@ -5,91 +5,91 @@
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00053",
    "jp": "よう、おかえり。{nl}見つかったかい？",
-   "en": "",
+   "en": "Hey, welcome back.{nl}Find 'em?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:0008c",
    "jp": "はい！{nl}これでいいのよね？",
-   "en": "",
+   "en": "Here!{nl}This is what you wanted, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:000bc",
    "jp": "{esc:03}スライム玉{esc:01}を{nl}８個手渡した！",
-   "en": "",
+   "en": "Handed over{nl}{esc:03}Slime Ball{esc:01} x8!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00100",
    "jp": "ひーふーみーよー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お、キッチリ集めたみてぇだな。{nl}ほらよ、報酬だ。",
-   "en": "",
+   "en": "One, two, three, four..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Oh, looks like you got 'em all.{nl}Here ya go, your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00165",
    "jp": "{esc:03}４２００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}4200 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00195",
    "jp": "{esc:03}月影の鎧{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Moonshadow Armor{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:001d8",
    "jp": "ええ。{nl}た、確か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それで…美容のクスリ作るのよね？",
-   "en": "",
+   "en": "Yes.{nl}S-So, if I remember right..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}they make a beauty potion with it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:0022c",
    "jp": "ああ。{nl}やつはそう言ってたな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだ？　どうした？",
-   "en": "",
+   "en": "Yeah.{nl}That's what they told me{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What? What's up?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:0027e",
    "jp": "そのクスリ{esc:09}{esc:20}…{esc:09}{esc:02}ちょっとわけて{nl}もらいたいなぁ{esc:09}{esc:20}…{esc:09}{esc:02}なんて…。",
-   "en": "",
+   "en": "That potion{esc:09}{esc:20}...{esc:09}{esc:02}I'd kinda like{nl}a little share of it{esc:09}{esc:20}...{esc:09}{esc:02}maybe...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:002ce",
    "jp": "ああ、なるほどな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、会ったときにでも{nl}伝えておくぜ。",
-   "en": "",
+   "en": "Ah, I get it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Well then, I'll pass it on{nl}next time I see 'em.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:0032a",
    "jp": "効くかどうかは別だがな。{nl}わっはっはっは。",
-   "en": "",
+   "en": "Whether it works is another story.{nl}Wahahaha!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:0038c",
    "jp": "どんなものができるか{nl}楽しみだね、ティオちゃん。",
-   "en": "",
+   "en": "I can't wait to see what{nl}they make, Tio-chan.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:003e1",
    "jp": "ウフ…。",
-   "en": "",
+   "en": "Hm-hm...",
    "max": 255,
    "op": "msg"
   },
@@ -103,238 +103,238 @@
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00449",
    "jp": "ティオちゃん{esc:09}{esc:20}？{esc:09}{esc:02}　どうかした…？",
-   "en": "",
+   "en": "Tio-chan{esc:09}{esc:20}?{esc:09}{esc:02} What's wrong...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00487",
    "jp": "なんか変な感じが…。",
-   "en": "",
+   "en": "I've got a weird feeling...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:004b3",
    "jp": "そう…？",
-   "en": "",
+   "en": "You do...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:004ca",
    "jp": "ええ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんか、嫌な予感がするのよねぇー…。",
-   "en": "",
+   "en": "Yeah..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I've got a bad feeling about this...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00538",
    "jp": "あら、奇遇ね。{nl}アタシたちもそう思ってたところよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}シッポがピーンとしちゃってるわ。",
-   "en": "",
+   "en": "Ooh, what a coincidence.{nl}We were just thinking the same{esc:09}{esc:20}.{esc:09}{esc:02}{nl}My tail's standing straight up!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:005c8",
    "jp": "何か、変…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}寒気{esc:09}{esc:20}…{esc:09}{esc:02}悪寒…。",
-   "en": "",
+   "en": "Something's off..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Chills{esc:09}{esc:20}...{esc:09}{esc:02}shivers...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:0060b",
    "jp": "オレも足の震えが止まらねえぜ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんだぁ？　この悪寒はっ！",
-   "en": "",
+   "en": "My legs won't stop shakin' either{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What the heck is this chill!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00682",
    "jp": "ふむ…。{nl}俺も妙にメガネが曇るな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これは何か嫌な兆候だ。",
-   "en": "",
+   "en": "Hmm...{nl}My glasses are oddly fogging up{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is an ill omen.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:006f8",
    "jp": "わたくしたちもですわ～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ヒゲが妙にしなっちゃって、{nl}お天気なのに変ですわ～。",
-   "en": "",
+   "en": "Us as well, my dear{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Our whiskers are all droopy,{nl}and on such a fine day, too!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00782",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:007c2",
    "jp": "僕の胸もドキドキしてます{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何か、変な物を感じるといいますか。{nl}おかしいです。",
-   "en": "",
+   "en": "My heart's pounding too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I sense something strange, I mean.{nl}It's odd.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:0085a",
    "jp": "ねぇ、マスター{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっきの話{esc:09}{esc:20}…{esc:09}{esc:02}クスリをもらうって話、{nl}やっぱりなかったことに…。",
-   "en": "",
+   "en": "Hey, Master{esc:09}{esc:20}.{esc:09}{esc:02}{nl}About earlier{esc:09}{esc:20}...{esc:09}{esc:02}getting the potion,{nl}let's just forget about it...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:008d0",
    "jp": "あ、ああ…{esc:09}{esc:20}。{esc:09}{esc:02}わかった。",
-   "en": "",
+   "en": "Uh, r-right..{esc:09}{esc:20}.{esc:09}{esc:02} Got it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00926",
    "jp": "さ、さすが冒険者。{nl}妙にカンが優れてやがるぜ…。",
-   "en": "",
+   "en": "Th-That's adventurers for ya.{nl}Their instincts are freaky sharp...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00974",
    "jp": "ウフ…{esc:09}{esc:20}。{esc:09}{esc:02}あら…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}よく見ると…あのメガネの子{esc:09}{esc:20}…{esc:09}{esc:02}{nl}とっても、かわいいじゃない…。",
-   "en": "",
+   "en": "Hm-hm..{esc:09}{esc:20}.{esc:09}{esc:02} Oh my...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Wait... that boy in the glasses{esc:09}{esc:20}...{esc:09}{esc:02}{nl}isn't he just adorable...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:009e3",
    "jp": "ウフフフ…。",
-   "en": "",
+   "en": "Hm-hm-hm-hm...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00a26",
    "jp": "おう、いらっしゃ{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Hey, welcom{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00a49",
    "jp": "ウフ…。",
-   "en": "",
+   "en": "Hm-hm...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00a69",
    "jp": "…よ、よう{esc:09}{esc:20}。{esc:09}{esc:02}ほら、これ。{nl}ついさっき、届いたんだが…。",
-   "en": "",
+   "en": "...H-Hey{esc:09}{esc:20}.{esc:09}{esc:02} Here, this.{nl}It just came in a minute ago...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00ab1",
    "jp": "あらあら、これで{esc:09}{esc:20}…{esc:09}{esc:02}ウフフフフ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうだ。{nl}ねぇ、アタシとこのあと{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Oh my, with this{esc:09}{esc:20}...{esc:09}{esc:02}hm-hm-hm-hm{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Oh, I know.{nl}Say, later, you and I could{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00b1f",
    "jp": "オ、オレは仕事が忙しいから{nl}さぁ、帰った帰った！！",
-   "en": "",
+   "en": "I-I'm real busy with work, so{nl}go on, off ya go! Shoo!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00b5b",
    "jp": "アン{esc:09}{esc:20}…{esc:09}{esc:02}ひどいわねぇ…。",
-   "en": "",
+   "en": "Ohh{esc:09}{esc:20}...{esc:09}{esc:02}how mean...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00b84",
    "jp": "そうだ、ところでマスター{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっきここに来ていたメガネの子、{nl}知ってるかしら？",
-   "en": "",
+   "en": "Oh, by the way, Master{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That boy in glasses who was here{nl}earlier, do you know him?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00bf0",
    "jp": "（ま、まさか…）",
-   "en": "",
+   "en": "(N-No way...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00c0b",
    "jp": "ちょっと、気になってね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、教えてくれるかしら？",
-   "en": "",
+   "en": "He's caught my interest, you see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So, won't you tell me?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00c55",
    "jp": "さ、さぁ…？",
-   "en": "",
+   "en": "N-No idea...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00c6c",
    "jp": "教えて{esc:09}{esc:20}…{esc:09}{esc:02}くれるわよねぇ？",
-   "en": "",
+   "en": "You will{esc:09}{esc:20}...{esc:09}{esc:02}tell me, won't you?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00ca4",
    "jp": "は、はい…。{nl}とほほほほほ…。",
-   "en": "",
+   "en": "Y-Yes ma'am...{nl}*sob sob*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00ccc",
    "jp": "（{esc:09}{esc:20}…{esc:09}{esc:02}メガネの小僧{esc:09}{esc:20}…{esc:09}{esc:02}すまない）",
-   "en": "",
+   "en": "({esc:09}{esc:20}...{esc:09}{esc:02}Glasses kid{esc:09}{esc:20}...{esc:09}{esc:02}sorry)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00d5a",
    "jp": "…っ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}はー、はー、はー…。",
-   "en": "",
+   "en": "...!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}*huff, huff, huff*...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00d97",
    "jp": "えっ？{nl}ど、どうしたの？",
-   "en": "",
+   "en": "Huh?{nl}Wh-What's wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00dc6",
    "jp": "いや…ちょっと寒気が…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}メ、メガネもますます曇って…。",
-   "en": "",
+   "en": "Nothing... just a chill..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And m-my glasses keep fogging up...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00e41",
    "jp": "タンゴ、大丈夫？{nl}すごく真っ青だよ？",
-   "en": "",
+   "en": "Tango, are you okay?{nl}You're super pale!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00e6f",
    "jp": "と、特に気にするほどのことでは{nl}ありません。さ、先を急ぎましょう。",
-   "en": "",
+   "en": "I-It is nothing to worry about.{nl}L-Let us hurry on.",
    "max": 255,
    "op": "msg"
   }

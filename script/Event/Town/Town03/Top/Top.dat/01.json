@@ -110,7 +110,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:006b7",
    "jp": "なるほど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、あんたが{esc:05}リバーヒル{esc:01}の{nl}従者様だったってわけか。",
-   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So that makes you the Servant{nl}from {esc:05}Riverhill{esc:01}, huh?",
+   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So that makes you the servant{nl}from {esc:05}Riverhill{esc:01}, huh?",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00922",
    "jp": "ま、これは仕方ないわね。",
-   "en": "Well, I guess that's only fair.",
+   "en": "Well, I guess I have to share.",
    "max": 255,
    "op": "msg"
   },
@@ -348,7 +348,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:012be",
    "jp": "可能性はあるでしょう。街で情報が{nl}得られなかった以上、それに頼る{nl}必要があるかもしれません。",
-   "en": "It is possible. As the town gave{nl}us no information, we may well{nl}need to rely on them.",
+   "en": "It is possible. Since we learned{nl}nothing in town, we may well{nl}need to rely on them.",
    "max": 255,
    "op": "msg"
   },

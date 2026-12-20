@@ -47,7 +47,7 @@
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:0027f",
    "jp": "考えるよりも、{nl}その村があるのか確認してみよう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}実際に行くのが一番だよ。",
-   "en": "",
+   "en": "Instead of thinking about it,{nl}let's check if that village exists{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Going there is the best way!",
    "max": 255,
    "op": "msg"
   }

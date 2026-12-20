@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No02:00048",
    "jp": "今日はね、勇者様が魔王を{nl}倒したからって、お夕飯がね{nl}豪華なんだよ！",
-   "en": "",
+   "en": "The Hero beat the Demon King,{nl}so dinner tonight{nl}is super fancy!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No02:00095",
    "jp": "チーズのパンに、{nl}カツレツなんだよ！",
-   "en": "",
+   "en": "Cheese bread{nl}and cutlets!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No02:000c3",
    "jp": "えへへ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者様に感謝しなくちゃ。",
-   "en": "",
+   "en": "Hee hee..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I have to thank the Hero.",
    "max": 255,
    "op": "msg"
   }

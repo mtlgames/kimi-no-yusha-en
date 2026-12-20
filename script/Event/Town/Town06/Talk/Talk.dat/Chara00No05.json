@@ -12,7 +12,7 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:000a5",
    "jp": "こうして無事、戻って来れたのも{nl}勇者様たちのおかげ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}感謝してもしたりません。",
-   "en": "She made it back safely{nl}all thanks to you, Hero..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I can't thank you enough.",
+   "en": "She made it home safe and sound{nl}thanks to all of you, Hero..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I can't thank you enough.",
    "max": 255,
    "op": "msg"
   },
@@ -33,119 +33,119 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:001c1",
    "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　あ{esc:09}{esc:20}…{esc:09}{esc:02}はい。",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} Oh{esc:09}{esc:20}...{esc:09}{esc:02}yes.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:001fb",
    "jp": "でも、ワンダさんたちが{nl}力強く僕たちを導いてくれたから{nl}今があるんですよ。",
-   "en": "",
+   "en": "But we're here now because you{nl}and the others led us so strongly,{nl}Wanda-san.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:0027c",
    "jp": "そうだぜ、勇者様。",
-   "en": "",
+   "en": "That's right, Hero.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:002d1",
    "jp": "だから、ワンダさん、{nl}謙遜しないでください。",
-   "en": "",
+   "en": "So please, Wanda-san,{nl}don't be so modest.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00332",
    "jp": "そうよ。ワンダさんがいたから{nl}魔王を倒すことができたのよ？",
-   "en": "",
+   "en": "That's right. We beat the Demon King{nl}because you were there, Wanda-san!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00376",
    "jp": "ワンダさんがいなかったら{nl}きっと、勝てなかった。",
-   "en": "",
+   "en": "If you hadn't been there, Wanda-san,{nl}we surely couldn't have won.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:003de",
    "jp": "そうですよ。ワンダさん、{nl}感謝しています。",
-   "en": "",
+   "en": "That's right. Wanda-san,{nl}we're grateful to you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:0041f",
    "jp": "二人とも…。",
-   "en": "",
+   "en": "You two...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00467",
    "jp": "おいおい、フィジェ。{nl}オレの言葉を取るなよ。",
-   "en": "",
+   "en": "Hey, hey, Fije.{nl}Don't steal my lines.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:0049d",
    "jp": "それにオレ、勇者様だけじゃなく、{nl}フィジェにも言いたかった{nl}言葉なんだ…。",
-   "en": "",
+   "en": "Besides, it wasn't just the Hero{nl}I wanted to say that to.{nl}I meant it for you too, Fije...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:004fd",
    "jp": "勇者様、従者様、それにフィジェ。{nl}感謝している。",
-   "en": "",
+   "en": "Hero, Servants, and Fije too.{nl}I'm grateful to you all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00537",
    "jp": "これからも、がんばってくれよな！",
-   "en": "",
+   "en": "Keep up the good work from here on!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:0056f",
    "jp": "はい！",
-   "en": "",
+   "en": "Yes!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:005b1",
    "jp": "そろそろ行こう。{nl}ほかにも用があるしな。",
-   "en": "",
+   "en": "We should get going.{nl}We have other business, after all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:005f0",
    "jp": "はい。",
-   "en": "",
+   "en": "Okay.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00655",
    "jp": "これで平和になるはずなんだが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}妙に変な空気を感じるな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}気のせいか…？",
-   "en": "",
+   "en": "Things oughta be peaceful now{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but the air feels kinda off..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Is it just me...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:006b8",
    "jp": "フィジェ、魔王を倒したってのは{nl}わかるが{esc:09}{esc:20}…{esc:09}{esc:02}変な感じがするから{nl}気をつけろよ。",
-   "en": "",
+   "en": "Fije, I know you beat the{nl}Demon King{esc:09}{esc:20}...{esc:09}{esc:02} but somethin' feels{nl}weird, so watch yourself.",
    "max": 255,
    "op": "msg"
   }

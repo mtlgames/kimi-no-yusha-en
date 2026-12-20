@@ -75,7 +75,7 @@
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0034d",
    "jp": "それにしても、{nl}この店{esc:09}{esc:20}…{esc:09}{esc:02}なんの店なのかしら？",
-   "en": "Still,{nl}this shop{esc:09}{esc:20}...{esc:09}{esc:02}what kind of shop is it?",
+   "en": "Still,{nl}this shop{esc:09}{esc:20}...{esc:09}{esc:02}what does it even sell?",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00864",
    "jp": "カレーまんじゅうだよ！！",
-   "en": "It's curry buns!!",
+   "en": "They sell curry buns!!",
    "max": 255,
    "op": "msg"
   },
@@ -593,7 +593,7 @@
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01b10",
    "jp": "お嬢ちゃんたちは、このまま{nl}チラシを配っていてくれ。",
-   "en": "You little ladies keep on{nl}handin' out flyers.",
+   "en": "You young'uns keep on{nl}handin' out flyers.",
    "max": 255,
    "op": "msg"
   },
@@ -656,7 +656,7 @@
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01de6",
    "jp": "そうだよ。まだ売れないと{nl}決まったわけじゃないよ。",
-   "en": "Yeah. Nobody said for sure{nl}that they won't sell.",
+   "en": "Yeah. We don't know yet{nl}that they won't sell.",
    "max": 255,
    "op": "msg"
   },
@@ -726,7 +726,7 @@
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:020a7",
    "jp": "頼んだぞ！",
-   "en": "Leave it to ya!",
+   "en": "I'm countin' on ya!",
    "max": 255,
    "op": "msg"
   },
@@ -761,7 +761,7 @@
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02225",
    "jp": "んだと！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そうか…なら{esc:09}{esc:20}、{esc:09}{esc:02}こうしてやるっ！！",
-   "en": "Whaddaya say!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Fine...then{esc:09}{esc:20},{esc:09}{esc:02} take this!!",
+   "en": "What'd ya say!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Fine...then{esc:09}{esc:20},{esc:09}{esc:02} take this!!",
    "max": 255,
    "op": "msg"
   },
@@ -824,7 +824,7 @@
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0262d",
    "jp": "せっかく{esc:09}{esc:20}…{esc:09}{esc:02}せっかく、{nl}おじさんが作ったのに…！",
-   "en": "After all{esc:09}{esc:20}...{esc:09}{esc:02}after all the work{nl}Mister put into them...!",
+   "en": "After all{esc:09}{esc:20}...{esc:09}{esc:02}after all the work{nl}he put into making them...!",
    "max": 255,
    "op": "msg"
   },
@@ -1286,7 +1286,7 @@
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03891",
    "jp": "もちっとした皮とスパイスの効いた具が{nl}なんともいえないハーモニーを{nl}生み出している…。",
-   "en": "The chewy skin and spicy filling{nl}create an indescribable{nl}harmony...",
+   "en": "The springy dough and the richly{nl}spiced filling come together in{nl}an indescribable harmony...",
    "max": 255,
    "op": "msg"
   },
@@ -1643,7 +1643,7 @@
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0463c",
    "jp": "勇者様のためならば。",
-   "en": "If it is for the Hero's sake.",
+   "en": "Anything for the Hero.",
    "max": 255,
    "op": "msg"
   },

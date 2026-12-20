@@ -5,42 +5,42 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:00057",
    "jp": "そういえば、はるか昔に、{nl}魔法で空を飛んで大陸に{nl}渡ろうという者がおったのぅ…。",
-   "en": "",
+   "en": "That reminds me. Long ago, someone{nl}tried to fly across the sky to{nl}the mainland with magic, eh...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:000b0",
    "jp": "お主らも、そういった考えなら、{nl}やめておくがいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確実に力尽きて、下へと落ちる。",
-   "en": "",
+   "en": "If that's your idea too, my boy,{nl}best give it up{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You'll run out of strength and fall.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:00113",
    "jp": "生きたいのならば、なおさらじゃ…。",
-   "en": "",
+   "en": "All the more if you want to live...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:00140",
    "jp": "しかし{esc:09}{esc:20}…{esc:09}{esc:02}魔王が現れるだなんて…{nl}本当なのじゃろうか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うーむ{esc:09}{esc:20}…{esc:09}{esc:02}どうなんじゃろう…。",
-   "en": "",
+   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}the Demon King appearing...{nl}Could it really be true, eh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hmm{esc:09}{esc:20}...{esc:09}{esc:02}what to make of it...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:001f2",
    "jp": "しかし{esc:09}{esc:20}…{esc:09}{esc:02}魔王が現れるだなんて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}本当なのじゃろうか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うーむ{esc:09}{esc:20}…{esc:09}{esc:02}どうなんじゃろう…。",
-   "en": "",
+   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}the Demon King appearing{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Could it really be true, eh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hmm{esc:09}{esc:20}...{esc:09}{esc:02}what to make of it...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:0026f",
    "jp": "どちらにせよ{esc:09}{esc:20}…{esc:09}{esc:02}魔王が現れるのは{nl}もっと先だといいのじゃが…。",
-   "en": "",
+   "en": "Either way{esc:09}{esc:20}...{esc:09}{esc:02}I'd hope the Demon{nl}King shows up a good while later...",
    "max": 255,
    "op": "msg"
   }

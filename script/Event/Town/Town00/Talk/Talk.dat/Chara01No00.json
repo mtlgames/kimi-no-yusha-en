@@ -5,98 +5,98 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:0005a",
    "jp": "あら、ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}従者になったんだってね？{nl}おめでとう。",
-   "en": "",
+   "en": "Oh, Tio-chan{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I hear you've become a Servant?{nl}Congratulations.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:000a7",
    "jp": "魔王を倒して、{nl}おばちゃんたちに{nl}平和をプレゼントしてね。",
-   "en": "",
+   "en": "Beat the Demon King and give{nl}us aunties the gift{nl}of peace, dear.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:000f7",
    "jp": "え、ええ…。",
-   "en": "",
+   "en": "Y-Yes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:0011b",
    "jp": "ああ、そうだ！",
-   "en": "",
+   "en": "Oh, that's right!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:00141",
    "jp": "ほら、これ、お祝い。{nl}貰ってちょうだい！",
-   "en": "",
+   "en": "Here, this is a gift to celebrate.{nl}Take it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:0017f",
    "jp": "{esc:03}やくそう{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Herb{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:001b2",
    "jp": "じゃあ、おばちゃんは{nl}忙しいから行くわね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}じゃあね！",
-   "en": "",
+   "en": "Well, your auntie's busy,{nl}so I'll be off{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Bye now!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:00236",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　ティオちゃん。{nl}今日はどうしたんだい？",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} Tio-chan.{nl}What brings you by today?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:00274",
    "jp": "噂話をしに来た",
-   "en": "",
+   "en": "I came for some gossip",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:00284",
    "jp": "顔を見に来た",
-   "en": "",
+   "en": "I came to see you",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:002ab",
    "jp": "ごめんねぇ。{nl}今はとくに噂話なんてないのよ。",
-   "en": "",
+   "en": "Sorry, dear.{nl}No juicy gossip right now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:002ee",
    "jp": "それじゃあね。おばちゃん、{nl}忙しいからもう行くわね。",
-   "en": "",
+   "en": "Well, bye now. Your auntie's busy,{nl}so I've got to run.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:00333",
    "jp": "あらあら、うれしいこと{nl}言ってくれるわねぇ。",
-   "en": "",
+   "en": "Oh my, what a sweet thing{nl}to say.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:00369",
    "jp": "でも、おばちゃん、{nl}ちょっと忙しいからもう行くわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあね。",
-   "en": "",
+   "en": "But your auntie's a little busy,{nl}so I've got to run{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Bye now.",
    "max": 255,
    "op": "msg"
   }

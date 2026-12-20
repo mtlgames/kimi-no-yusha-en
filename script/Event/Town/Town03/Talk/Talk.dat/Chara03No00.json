@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00048",
    "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　お主{esc:09}{esc:20}…{esc:09}{esc:02}見ない顔じゃな。{nl}よし、ワシが直々に、この街について{nl}教えてやろう。",
-   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} You{esc:09}{esc:20}...{esc:09}{esc:02}a new face, eh?{nl}Right, then! I'll tell you all{nl}about this town myself, my boy.",
+   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} You{esc:09}{esc:20}...{esc:09}{esc:02}a new face, eh?{nl}Right, then! I'll tell you all{nl}about this town myself, missy.",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00201",
    "jp": "この街ならば、ある程度の物は{nl}田舎に比べると楽に手に入る。",
-   "en": "In this town, you can get most{nl}things easier than in the sticks.",
+   "en": "In this town, most things are{nl}easier to find than in the sticks.",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00427",
    "jp": "ケガで済めばよいが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}万が一、ということもある。",
-   "en": "It's fine if you only get hurt{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but there's always the chance{nl}of something worse.",
+   "en": "With luck, you'd only get hurt{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but there's always the chance{nl}of something worse.",
    "max": 255,
    "op": "msg"
   },

@@ -5,84 +5,84 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:0005a",
    "jp": "お嬢様。{nl}今はお勉強のお時間ですぞ！",
-   "en": "",
+   "en": "Milady.{nl}It is time for your studies!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00095",
    "jp": "え！？",
-   "en": "",
+   "en": "Huh!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:000b3",
    "jp": "ああ、これは、失礼しました。",
-   "en": "",
+   "en": "Ah, my apologies.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:000da",
    "jp": "今は旅をしているんでしたね。{nl}少々、カン違いをしてしまいました。",
-   "en": "",
+   "en": "You are traveling now, of course.{nl}I was a bit confused.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00131",
    "jp": "そ、そう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（じい、大丈夫かしら…？）",
-   "en": "",
+   "en": "R-Right..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}(Is Gramps okay...?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00197",
    "jp": "（あら{esc:09}{esc:20}？{esc:09}{esc:02}　あれはじい？）",
-   "en": "",
+   "en": "(Oh{esc:09}{esc:20}?{esc:09}{esc:02} Is that Gramps?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:001f8",
    "jp": "あいよ。じゃあ、明日までに{nl}１００個届けりゃいいんだね？",
-   "en": "",
+   "en": "You got it. So I just need to{nl}deliver 100 by tomorrow, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:0023a",
    "jp": "ええ。そのようにお願いします。",
-   "en": "",
+   "en": "Yes. If you would, please.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00270",
    "jp": "わかった。いつもありがとね。",
-   "en": "",
+   "en": "Got it. Thanks as always.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00297",
    "jp": "いえ。{nl}あなたのところの物でないと{nl}ダメなだけです。",
-   "en": "",
+   "en": "Not at all.{nl}It simply must be your goods;{nl}nothing else will do.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:002d4",
    "jp": "いいこと言ってくれるねぇ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}よっし、それじゃ、１０個！{nl}サービスしておくよ！！",
-   "en": "",
+   "en": "Aren't you a charmer{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Alright then, 10 more!{nl}On the house!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00333",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "max": 255,
    "op": "msg"
   },
@@ -96,77 +96,77 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:003ab",
    "jp": "（じい、意外と買い物上手なのね）",
-   "en": "",
+   "en": "(Gramps is surprisingly good{nl}at shopping.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:003f9",
    "jp": "ティオちゃん？",
-   "en": "",
+   "en": "Tio-chan?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:0041f",
    "jp": "きゃあ！？",
-   "en": "",
+   "en": "Eek!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00441",
    "jp": "あ、ごめん。",
-   "en": "",
+   "en": "Oh, sorry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00465",
    "jp": "ビックリするじゃないの！",
-   "en": "",
+   "en": "You scared me!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00495",
    "jp": "ごめんね。",
-   "en": "",
+   "en": "Sorry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:004db",
    "jp": "そろそろ行きませんか？{nl}あまり時間を無駄にしたくありません。",
-   "en": "",
+   "en": "Shall we get going?{nl}I'd rather not waste too much time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:0052e",
    "jp": "わかった。{nl}それじゃ、行こう。",
-   "en": "",
+   "en": "Okay.{nl}Let's go, then.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00586",
    "jp": "そうですね。{nl}それじゃあ、追加で{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Let me see.{nl}In that case, I'll also take{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:005b4",
    "jp": "はいよ！",
-   "en": "",
+   "en": "Coming right up!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:005f3",
    "jp": "（お仕事の邪魔しちゃ悪いわよね）",
-   "en": "",
+   "en": "(I shouldn't get in the way{nl}of his work.)",
    "max": 255,
    "op": "msg"
   }

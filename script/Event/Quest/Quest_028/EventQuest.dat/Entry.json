@@ -5,77 +5,77 @@
   {
    "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:0005e",
    "jp": "ああ、この依頼を受けてくれるんだな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まぁ、早い話が泥棒退治だ。",
-   "en": "",
+   "en": "Ah, so you're takin' this job{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Long story short: thief huntin'.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:000b0",
    "jp": "{esc:05}ヴィンジー村{esc:01}を中心に荒らしまわる{nl}やつらがいてな{esc:09}{esc:20}。{esc:09}{esc:02}困った住人たちが{nl}依頼を出したって寸法だ。",
-   "en": "",
+   "en": "There's a bunch runnin' amok around{nl}{esc:05}Vinjee Village{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02} So the fed-up{nl}locals sent in a request, see.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:00121",
    "jp": "たかが泥棒でしょ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物退治に比べたら全然楽勝だわ。{nl}それで、犯人の特徴は？",
-   "en": "",
+   "en": "It's just some thieves{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A breeze next to monster hunting.{nl}So, what do the culprits look like?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:0018b",
    "jp": "ここに、被害者たちの目撃情報を{nl}元に作った似顔絵がある{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんな連中だ。獣人族だな。",
-   "en": "",
+   "en": "I've got sketches here, drawn from{nl}what the victims saw{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This bunch. Beastkin, looks like.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:001fd",
    "jp": "{esc:09}{esc:09}………………{esc:09}{esc:02}。{esc:09}{esc:02}{nl}なにか、どこかで見たことがある{nl}顔ねぇ…。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:02}.{esc:09}{esc:02}{nl}Haven't I seen these faces{nl}somewhere before...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:00259",
    "jp": "あっ！",
-   "en": "",
+   "en": "Ah!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:00298",
    "jp": "あら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}アタシたちにそっくり。{nl}どういうことかしら？",
-   "en": "",
+   "en": "My..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They look just like us.{nl}Now what could this mean?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:0030d",
    "jp": "{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}トムはどう思う？",
-   "en": "",
+   "en": "{esc:09}{esc:09}..{esc:09}{esc:20}.{esc:09}{esc:02}What do you think, Tom?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:00345",
    "jp": "おおっ！　こいつはたまんねーな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さしずめ絶世の美女姉妹ってところか？",
-   "en": "",
+   "en": "Whoa! Now ain't this somethin'{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Real knockout beauty sisters, huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:0039d",
    "jp": "まぁ、強いて言うなら小さいほうなんか{nl}オレの好みでビビッとくるぜ！",
-   "en": "",
+   "en": "Well, if I hadda pick, the little{nl}one's my type! Gives me the tingles!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:003f6",
    "jp": "さぁさ、早く行こうぜ！{nl}かけ足だっ！",
-   "en": "",
+   "en": "C'mon, c'mon, let's get movin'!{nl}On the double!",
    "max": 255,
    "op": "msg"
   }

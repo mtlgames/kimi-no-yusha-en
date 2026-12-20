@@ -5,49 +5,49 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:00048",
    "jp": "{esc:05}コーンパル{esc:01}の様子がおかしいって{nl}聞いたけど{esc:09}{esc:20}…{esc:09}{esc:02}ドワーフ…大丈夫かな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}心配だなぁ…。",
-   "en": "",
+   "en": "I heard something's wrong in{nl}{esc:05}Cornpal{esc:01}{esc:09}{esc:20}...{esc:09}{esc:02}are the Dwarves okay..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm worried...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:000b7",
    "jp": "無事を祈ってみたら？",
-   "en": "",
+   "en": "Why not pray they're safe?",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:000cd",
    "jp": "手紙を書いてみたら？",
-   "en": "",
+   "en": "Why not write them a letter?",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:000fc",
    "jp": "うん{esc:09}{esc:20}…{esc:09}{esc:02}そうだね。{nl}そうする！！",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}...{esc:09}{esc:02}you're right.{nl}I'll do that!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:00139",
    "jp": "ドワーフたち{esc:09}{esc:20}…{esc:09}{esc:02}無事でいてね…！",
-   "en": "",
+   "en": "Dwarves{esc:09}{esc:20}...{esc:09}{esc:02}please be safe...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:0017e",
    "jp": "うん…そうだね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}手紙{esc:09}{esc:20}…{esc:09}{esc:02}書いてみるよ！",
-   "en": "",
+   "en": "Yeah... you're right{esc:09}{esc:20}!{esc:09}{esc:02}{nl}A letter{esc:09}{esc:20}...{esc:09}{esc:02}I'll write one!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:001cb",
    "jp": "あ{esc:09}{esc:20}…{esc:09}{esc:02}でも…住所わかんないや…。",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}...{esc:09}{esc:02}but...{nl}I don't know the address...",
    "max": 255,
    "op": "msg"
   }

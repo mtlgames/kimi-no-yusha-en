@@ -5,147 +5,147 @@
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:0005e",
    "jp": "なぁおまえら、今度{esc:05}ヴィンジー村{esc:01}で{nl}じゃんけん大会が{nl}あるそうなんだが知ってるか？",
-   "en": "",
+   "en": "Hey, you lot, you heard there's a{nl}rock-paper-scissors tournament{nl}comin' up in {esc:05}Vinjee Village{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:000c8",
    "jp": "じゃんけん大会{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ぜんぜん知らないわ。{nl}何それ？",
-   "en": "",
+   "en": "A rock-paper-scissors tournament{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Never heard of it.{nl}What's that?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00116",
    "jp": "今回の依頼はそこの大会で{nl}優勝してくるってことだ。",
-   "en": "",
+   "en": "This job's to go win{nl}that tournament.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:0015f",
    "jp": "え！{esc:09}{esc:20}？{esc:09}{esc:02}　優勝！？",
-   "en": "",
+   "en": "What!{esc:09}{esc:20}?{esc:09}{esc:02} Win it!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00182",
    "jp": "ああ{esc:09}{esc:20}…{esc:09}{esc:02}なんでも今回の依頼人が、{nl}優勝したらもらえるハニィ像が{nl}欲しいとのことなんだ。",
-   "en": "",
+   "en": "Yep{esc:09}{esc:20}...{esc:09}{esc:02}apparently the client wants{nl}the Honey Statue that goes to{nl}the winner.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:001f4",
    "jp": "だから、がんばれ！！",
-   "en": "",
+   "en": "So, give it your all!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00220",
    "jp": "が、がんばれって言われてもねぇ…？",
-   "en": "",
+   "en": "G-Give it our all? Just like that?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00289",
    "jp": "じゃんけん大会かあ。{nl}平和そうでいいね。{nl}早く行こうよ！！",
-   "en": "",
+   "en": "A rock-paper-scissors tournament!{nl}Sounds nice and peaceful.{nl}Let's hurry!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:002cc",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}確率の問題だが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}優勝となると、{nl}どうやって心理戦に持ち込むかが…。",
-   "en": "",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02} It is a matter of odds{esc:09}{esc:20}...{esc:09}{esc:02}{nl}To win it all, the question is how{nl}to steer it into a battle of wits...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:0036d",
    "jp": "ふふ{esc:09}{esc:20}…{esc:09}{esc:02}確率だなんて、{nl}こんなのは運よ？",
-   "en": "",
+   "en": "Hee hee{esc:09}{esc:20}...{esc:09}{esc:02}Odds? Please,{nl}this is all about luck!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:003a5",
    "jp": "…ハニィ像…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}価値あるのかな…。",
-   "en": "",
+   "en": "...Honey Statue..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Is it worth anything...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00415",
    "jp": "優勝商品よりも、{nl}人間のお祭りが楽しみですわー。",
-   "en": "",
+   "en": "Prize or no, I simply can't wait{nl}for the human festival, my dear!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:0044f",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:004a0",
    "jp": "は、はぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あ、あたしなんかが{nl}勝てるのでしょうか…。",
-   "en": "",
+   "en": "H-Hauu..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}C-Could someone like me{nl}actually win...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:004e9",
    "jp": "どんな勝負であろうと{nl}わらわは全力を尽くすのじゃ！",
-   "en": "",
+   "en": "Whatever the contest may be,{nl}I shall give my all, I say!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00553",
    "jp": "皆さん、頑張りましょうね。{nl}僕も勝てるように、風の神様に{nl}お祈りをしておきます。",
-   "en": "",
+   "en": "Let's all do our best, everyone.{nl}I'll pray to the god of wind{nl}that I can win, too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:005e8",
    "jp": "なんだか、頼りになるんだか{nl}ならないんだか、わからないわねー…。",
-   "en": "",
+   "en": "Honestly, I can't tell whether{nl}they're reliable or not...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:0063f",
    "jp": "ま、まぁ{esc:09}{esc:20}…{esc:09}{esc:02}がんばれ！",
-   "en": "",
+   "en": "W-Well{esc:09}{esc:20}...{esc:09}{esc:02}give it your all!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00673",
    "jp": "さっきっからそればっかりじゃないの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ちょっとは、勝てるように祈ってるとか{nl}言ってくれればいいのに！",
-   "en": "",
+   "en": "That's all you keep saying{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You could at least say you're{nl}praying we win or something!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:006f5",
    "jp": "それなら、勝てるように{nl}この幸運の像を売ってやろう。{nl}１００ＴＩＭでどうだい？",
-   "en": "",
+   "en": "Then, to help ya win, I'll sell{nl}you this lucky statue.{nl}How 'bout 100 TIM?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00759",
    "jp": "なに商売してるのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もう！！　ワンダさん、{nl}タンゴさん、行きましょう！！",
-   "en": "",
+   "en": "Don't try to sell us stuff{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Ugh!! Wanda-san,{nl}Tango-san, let's go!!",
    "max": 255,
    "op": "msg"
   }

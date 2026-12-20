@@ -5,98 +5,98 @@
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:0004f",
    "jp": "お、おかえり。どうだった？",
-   "en": "",
+   "en": "Oh, welcome back. How'd it go?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:00074",
    "jp": "ふふっ…倒してきたわよ。{nl}はい、キロク。",
-   "en": "",
+   "en": "Hehe... We beat them.{nl}Here's the record.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:000b3",
    "jp": "ふむふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よし…バッチリＯＫだ。{nl}じゃあ、これ、報酬だ。",
-   "en": "",
+   "en": "Hmm, hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Yep... all A-OK.{nl}Here, this is your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:00111",
    "jp": "{esc:03}２８００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}2800 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:00141",
    "jp": "{esc:03}星の十字架{esc:01}を{nl}２個手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Star Cross{esc:01} x2!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:001a3",
    "jp": "今日は、いろいろ疲れたけど、{nl}何とか上手くいったわね。",
-   "en": "",
+   "en": "Today was exhausting in all sorts{nl}of ways, but it worked out somehow.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:001f0",
    "jp": "また、あの子たち。{nl}挑戦してくるかなあ？{nl}楽しみだよ。",
-   "en": "",
+   "en": "I wonder if those kids{nl}will challenge us again?{nl}I can't wait!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:0023c",
    "jp": "な、何が楽しみよっ！{nl}ワンダさんったら！",
-   "en": "",
+   "en": "Wh-What's to look forward to?!{nl}Honestly, Wanda-san!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:002db",
    "jp": "アンタたち{esc:09}{esc:20}！{esc:09}{esc:02}　どこに行ってたの！",
-   "en": "",
+   "en": "You lot{esc:09}{esc:20}!{esc:09}{esc:02} Where have you been?!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:0032a",
    "jp": "ハ、ハイム様！？",
-   "en": "",
+   "en": "H-Heim-sama!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:00352",
    "jp": "ど{esc:09}{esc:0C}・こ・に・行・っ・て・た・{esc:09}{esc:02}の？",
-   "en": "",
+   "en": "Where{esc:09}{esc:0C}. Have. You. Been{esc:09}{esc:02}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:00392",
    "jp": "セバス。",
-   "en": "",
+   "en": "Sebas.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:003d6",
    "jp": "さ、散歩でげす～…。",
-   "en": "",
+   "en": "J-Just out for a stroll, ma'am,{nl}yessir...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:00402",
    "jp": "そ～う{esc:09}{esc:20}。{esc:09}{esc:02}散歩、ねぇ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}アンタたちが、勝手に勇者退治に{nl}出かけたって報告があったけど？",
-   "en": "",
+   "en": "Oh, reallyyy{esc:09}{esc:20}.{esc:09}{esc:02} A stroll, hm{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Then why'd I hear you two ran off{nl}to beat the Hero on your own?",
    "max": 255,
    "op": "msg"
   },
@@ -110,56 +110,56 @@
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:00509",
    "jp": "あ、あいつは！？",
-   "en": "",
+   "en": "Th-That guy...!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:00547",
    "jp": "ワタシはあざむけないわっ！{nl}どういうことか、説明しなさぁい！",
-   "en": "",
+   "en": "You can't pull one over on me!{nl}Explain yourselves this instaaant!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:005c9",
    "jp": "セ、セバスのせいだキー。{nl}こいつにそそのかされたキー。",
-   "en": "",
+   "en": "I-It's Sebas's fault, kee.{nl}He put us up to it, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:00616",
    "jp": "ベ、ベージュコウモリ、{nl}ひどいでげす～！",
-   "en": "",
+   "en": "B-Beige Bat, that's{nl}just cruel, yessir!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:00648",
    "jp": "ボクのせいじゃないキー。",
-   "en": "",
+   "en": "It's not my fault, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:00693",
    "jp": "逃げるなでげすよ～～！{nl}ベージュコウモリ～！",
-   "en": "",
+   "en": "Don't you run off, yessirrr!{nl}Beige Bat, come baaack!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:006f4",
    "jp": "ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}　アンタたち！{nl}なにやってんのよぉ！",
-   "en": "",
+   "en": "Hey{esc:09}{esc:20}!{esc:09}{esc:02} You two!{nl}What do you think you're doinggg!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:00741",
    "jp": "二人とも同罪よ！{nl}しっかり反省しなさい！",
-   "en": "",
+   "en": "You're both equally guilty!{nl}Go think about what you did!",
    "max": 255,
    "op": "msg"
   }

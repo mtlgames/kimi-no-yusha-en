@@ -5,63 +5,63 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:00057",
    "jp": "お、ティオお嬢様。{nl}こんな話は聞いたことありやすか？",
-   "en": "",
+   "en": "Oh, Miss Tio.{nl}You heard about this?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:000a2",
    "jp": "なんでも今、{esc:05}ディンク{esc:01}の飛空船が{nl}出てないらしいんですよ。",
-   "en": "",
+   "en": "Word is, right now the airship{nl}in {esc:05}Dink{esc:01} ain't flyin'.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:000f5",
    "jp": "こっちは幸い、大陸に行くって{nl}やつぁ、少ないからいいですけど…。",
-   "en": "",
+   "en": "Luckily, not many folks here{nl}wanna go to the mainland, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:0013f",
    "jp": "ティオお嬢様は{nl}大陸に行かれるんですよねぇ？",
-   "en": "",
+   "en": "You're headin' for the mainland,{nl}ain't ya, Miss Tio?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:00182",
    "jp": "早く飛行再開するように{nl}祈ってますぜ。",
-   "en": "",
+   "en": "I'll pray it's back in{nl}the air soon.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:001e2",
    "jp": "勇者様よ、ティオお嬢様を{nl}護ってあげてくだせぇ。",
-   "en": "",
+   "en": "Hey, Hero, you protect{nl}Miss Tio for me, y'hear?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:00229",
    "jp": "うん。もちろんだよ。",
-   "en": "",
+   "en": "Yeah. Of course.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:00284",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:002a2",
    "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　ああ、ティオちゃんが{nl}捜してるんだね。わかった。{nl}じゃあ、行こう。",
-   "en": "",
+   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} Oh, Tio-chan's{nl}looking for us, huh. Okay.{nl}Let's go, then.",
    "max": 255,
    "op": "msg"
   }

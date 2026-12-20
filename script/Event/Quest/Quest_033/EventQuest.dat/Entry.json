@@ -75,7 +75,7 @@
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00357",
    "jp": "実際に食べてみないと{nl}わかりませんわ～。",
-   "en": "You can't tell until you've{nl}tried them, my dear~",
+   "en": "You can't tell until you've{nl}tried them, my dear.",
    "max": 255,
    "op": "msg"
   },
@@ -208,7 +208,7 @@
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00982",
    "jp": "さっきの小便臭いガキか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんだ？　まさか、こいつらが{nl}今回の珍味探索隊だって？",
-   "en": "The snot-nosed brat from before{esc:09}{esc:20}?{esc:09}{esc:02}{nl}What? Don't tell me these are{nl}your delicacy search party?",
+   "en": "The snot-nosed brat from before{esc:09}{esc:20}?{esc:09}{esc:02}{nl}What? Don't tell me these kids{nl}are the ones hunting my delicacies?",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00c7c",
    "jp": "ふん。いいだろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうせ、おまえみたいなガキは{nl}泣いて帰ってくるのが関の山さ。",
-   "en": "Hmph. Very well{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The most a brat like you will do{nl}is come home crying.",
+   "en": "Hmph. Very well{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A brat like you will just come{nl}running back in tears.",
    "max": 255,
    "op": "msg"
   },

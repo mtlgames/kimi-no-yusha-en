@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No02:0004b",
    "jp": "最近、タンゴちゃん、見てないわねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一体、どこに行ったのかしら…？",
-   "en": "",
+   "en": "I haven't seen Tango-chan lately{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Wherever could he have gone...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No02:000ae",
    "jp": "ちょっと、寂しいわねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}早く顔が見たいわぁ…。",
-   "en": "",
+   "en": "I'm a teensy bit lonely..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I can't wait to see his face...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No02:000ff",
    "jp": "は、ははは…。",
-   "en": "",
+   "en": "Ha, ha ha...",
    "max": 255,
    "op": "msg"
   }

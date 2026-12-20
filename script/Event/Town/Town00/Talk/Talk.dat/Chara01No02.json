@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No02:00048",
    "jp": "そういえば、{nl}{esc:05}アルシス{esc:01}の近くにある砂漠に{nl}魔物が出るって話だよ。",
-   "en": "",
+   "en": "Speaking of which, I hear{nl}monsters show up in the desert{nl}near {esc:05}Arsis{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No02:00095",
    "jp": "結構強いらしいから、行くなら、{nl}ちゃんと準備してから行くんだよ？",
-   "en": "",
+   "en": "They're supposed to be strong, so{nl}if you go, get ready properly, okay?",
    "max": 255,
    "op": "msg"
   }

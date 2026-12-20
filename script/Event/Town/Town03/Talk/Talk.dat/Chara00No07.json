@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:0005a",
    "jp": "ねぇ{esc:09}{esc:20}！{esc:09}{esc:02}　おにいちゃんと{nl}おねえちゃんが勇者様と{nl}従者様だったんだねっ！！",
-   "en": "Hey{esc:09}{esc:20}!{esc:09}{esc:02} Big Bro and Big Sis,{nl}you were the Hero and his{nl}Servants all along!!",
+   "en": "Hey{esc:09}{esc:20}!{esc:09}{esc:02} Big Bro and Big Sis,{nl}you were the Hero and his{nl}servant all along!!",
    "max": 255,
    "op": "msg"
   },
@@ -19,7 +19,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:000e9",
    "jp": "それでね、勇者様に従者様…。",
-   "en": "So, um... Mr. Hero, Servants...",
+   "en": "So, um... Hero and servant...",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:00177",
    "jp": "うん！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だって、憧れの勇者様と{nl}従者様にあげるんだもん！",
-   "en": "Yeah!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}'Cause I'm giving it to the Hero{nl}and Servants I look up to!",
+   "en": "Yeah!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I get to give it to my idols,{nl}the Hero and his servant!",
    "max": 255,
    "op": "msg"
   },
@@ -82,14 +82,14 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:002d9",
    "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　勇者様に従者様！{nl}魔王を倒したなんてすごいや！！",
-   "en": "Oh{esc:09}{esc:20}!{esc:09}{esc:02} It's the Hero and Servants!{nl}You beat the Demon King! So cool!!",
+   "en": "Oh{esc:09}{esc:20}!{esc:09}{esc:02} It's the Hero and his servant!{nl}You beat the Demon King! So cool!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:00321",
    "jp": "ぼくも勇者様や従者様みたいに{nl}なりたいなぁー…！！",
-   "en": "I wanna be like the Hero{nl}and the Servants someday...!!",
+   "en": "I wanna be just like the Hero{nl}and his servant someday...!!",
    "max": 255,
    "op": "msg"
   }

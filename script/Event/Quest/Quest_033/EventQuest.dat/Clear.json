@@ -82,7 +82,7 @@
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:0035f",
    "jp": "ふん{esc:09}{esc:20}！{esc:09}{esc:02}　認めない！　認めないぞっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こ…こんなのはどうせ、そこら辺で{nl}買ってきたんだろっ！！",
-   "en": "Hmph{esc:09}{esc:20}!{esc:09}{esc:02} I refuse! I refuse, I say{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Y-you probably just bought these{nl}somewhere around here!!",
+   "en": "Hmph{esc:09}{esc:20}!{esc:09}{esc:02} I won't have it! I won't{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Y-you probably just bought these{nl}somewhere around here!!",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00542",
    "jp": "こいつらは、ちゃんとあんたの{nl}依頼に従って、取ってきたんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}誰が見ても、本物だしな。",
-   "en": "These kids did just what your job{nl}asked and brought 'em back{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Plain as day they're the real deal.",
+   "en": "These kids got you just what{nl}you asked for{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Anyone can see it's the real deal.",
    "max": 255,
    "op": "msg"
   },
@@ -313,7 +313,7 @@
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00e2b",
    "jp": "はははっ。{nl}今後ともごひいきにな。",
-   "en": "Hahaha.{nl}Pleasure doin' business!",
+   "en": "Hahaha.{nl}Come back anytime, ya hear?",
    "max": 255,
    "op": "msg"
   },
@@ -376,14 +376,14 @@
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:01132",
    "jp": "その{esc:09}{esc:20}…{esc:09}{esc:02}今回は{nl}かなり嫌な思いをさせちまって{nl}すまなかったな。",
-   "en": "Uh{esc:09}{esc:20}...{esc:09}{esc:02}sorry for puttin'{nl}you through such a nasty time{nl}on this one.",
+   "en": "Uh{esc:09}{esc:20}...{esc:09}{esc:02}I'm sorry you kids{nl}had to put up with all that{nl}on this job.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:0118c",
    "jp": "もう、全然気にしてないわ。{nl}すっきりしたしね。",
-   "en": "Oh, I don't mind at all.{nl}It felt good, actually.",
+   "en": "Oh, I'm over it now.{nl}It felt good to let off steam.",
    "max": 255,
    "op": "msg"
   },

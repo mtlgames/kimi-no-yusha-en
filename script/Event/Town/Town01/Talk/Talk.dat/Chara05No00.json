@@ -5,28 +5,28 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara05No00:00073",
    "jp": "塞がれていた{esc:05}街外れの洞窟{esc:01}の{nl}一部が、討伐隊のおかげで、{nl}通れるようになったそうだ。",
-   "en": "",
+   "en": "Thanks to the hunting party, part{nl}of the blocked {esc:05}Outskirts Cave{esc:01}{nl}can be passed through now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara05No00:000df",
    "jp": "もし、{esc:05}街外れの洞窟{esc:01}の奥に{nl}行くのなら気をつけろよ。",
-   "en": "",
+   "en": "If you're headed deep into the{nl}{esc:05}Outskirts Cave{esc:01}, be careful.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara05No00:00160",
    "jp": "{esc:05}街外れの洞窟{esc:01}の奥に{nl}行くのなら気をつけろよ。",
-   "en": "",
+   "en": "If you're headed deep into the{nl}{esc:05}Outskirts Cave{esc:01}, be careful.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara05No00:0019e",
    "jp": "奥は真っ暗で、たいまつなしでは{nl}歩くのも、ままならないそうだ。",
-   "en": "",
+   "en": "It's pitch-black in there. They say{nl}you can barely walk without a torch.",
    "max": 255,
    "op": "msg"
   }

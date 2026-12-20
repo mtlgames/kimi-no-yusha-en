@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/01:00044",
    "jp": "ああ、疲れたー…{esc:09}{esc:20}。{esc:09}{esc:02}だるいわー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんとか{nl}ギリギリ帰ってこれたって感じね。",
-   "en": "Ugh, I'm so tired..{esc:09}{esc:20}.{esc:09}{esc:02} So sluggish..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Feels like we only just{nl}barely made it back.",
+   "en": "Ugh, I'm beat..{esc:09}{esc:20}.{esc:09}{esc:02} I can barely move{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Feels like we only just{nl}barely made it back.",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/01:0017e",
    "jp": "でも、なんとか魔物は退治したし、{nl}事件は解決{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これで奥さんたちも、ひと安心ね。",
-   "en": "Anyway, we beat that monster,{nl}so case closed{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Now the Missus can relax too.",
+   "en": "Anyway, we beat that monster,{nl}so case closed{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Now the Missus and Dranco can relax.",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/01:00a7e",
    "jp": "ドワーフ族の名誉と平和のため{nl}皆さまにぜひ、協力したい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}のだそうです。",
-   "en": "For the honor of the Dwarves and{nl}for peace, I must lend you my aid{esc:09}{esc:20}!{esc:09}{esc:02}{nl}...is what he wishes to say.",
+   "en": "For the honor and peace of the{nl}Dwarves, I wish to lend you my aid{esc:09}{esc:20}!{esc:09}{esc:02}{nl}...is what he would like to say.",
    "max": 255,
    "op": "msg"
   },
@@ -243,7 +243,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/01:00e23",
    "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}短い休憩になりそうだわ。",
-   "en": "Haah{esc:09}{esc:20}...{esc:09}{esc:02} So much for our break.",
+   "en": "*sigh*{esc:09}{esc:20}...{esc:09}{esc:02} This'll be a short break.",
    "max": 255,
    "op": "msg"
   },
@@ -264,7 +264,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/01:00f02",
    "jp": "いいわ、こうなりゃヤケよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}目標は{esc:05}ティアンディリー{esc:01}{esc:09}{esc:20}！{esc:09}{esc:02}{nl}山を下りて、帰るわよーー！！",
-   "en": "Fine, I'm past caring{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Our goal is {esc:05}Tiandilly{esc:01}{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Down the mountain and home we gooo!!",
+   "en": "Fine, let's go for broke{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Next stop, {esc:05}Tiandilly{esc:01}{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Back down the mountain we gooo!!",
    "max": 255,
    "op": "msg"
   }

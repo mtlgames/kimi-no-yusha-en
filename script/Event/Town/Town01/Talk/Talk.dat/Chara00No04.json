@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No04:0004b",
    "jp": "ここから南に行くと{nl}{esc:05}恵みの森{esc:01}があるよ。",
-   "en": "",
+   "en": "If you head south from here,{nl}there's the {esc:05}Bountiful Forest{esc:01}.",
    "max": 255,
    "op": "msg"
   }

@@ -33,7 +33,7 @@
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:00176",
    "jp": "唐突な話じゃが…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}戦乙女か{esc:09}{esc:20}…{esc:09}{esc:02}興味深いものじゃな。",
-   "en": "A rather sudden tale...{esc:09}{esc:20}...{esc:09}{esc:02}{nl}A Valkyrie{esc:09}{esc:20}...{esc:09}{esc:02}how intriguing.",
+   "en": "This is rather abrupt...{esc:09}{esc:20}...{esc:09}{esc:02}{nl}A Valkyrie{esc:09}{esc:20}...{esc:09}{esc:02}how intriguing.",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:001fe",
    "jp": "ここからが本題だ。",
-   "en": "Here's where it gets to the point.",
+   "en": "Now we're gettin' to the point.",
    "max": 255,
    "op": "msg"
   },

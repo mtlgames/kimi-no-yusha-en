@@ -5,112 +5,112 @@
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:0004f",
    "jp": "お、闘技大会に参加するんだな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}おまえら、がんばって来いよ！",
-   "en": "",
+   "en": "Oh, enterin' the tournament{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Go give it your best, you lot!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:000aa",
    "jp": "ちょっと待って{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一応ギルドからの依頼なんだから{nl}ちゃんと内容を説明しなさいよ！",
-   "en": "",
+   "en": "Hold on{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is a Guild request, so{nl}explain the job properly!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:00118",
    "jp": "内容もなにも{esc:09}{esc:20}…{esc:09}{esc:02}闘技大会って言やぁ、{nl}敵をブチのめして優勝を目指すっていう{nl}シンプルな{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Explain what{esc:09}{esc:20}...{esc:09}{esc:02}a tournament means{nl}you pound your foes and aim to win.{nl}It's simple{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:001b2",
    "jp": "それはわかっている{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こちらが知りたいのは、こんな依頼を{nl}ギルドが扱うことになった理由だ。",
-   "en": "",
+   "en": "I understand that{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What we want to know is why the{nl}Guild is handling a job like this.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:0022a",
    "jp": "それと出来れば、対戦相手の情報も{nl}教えてもらいたい。",
-   "en": "",
+   "en": "And if possible, I would like{nl}information on our opponents.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:00268",
    "jp": "なんて言ったらいいか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}市民の武術活性化のためだとかで{nl}{esc:05}ファミル{esc:01}国から要請が来てるんだわ。",
-   "en": "",
+   "en": "How do I put it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}The nation of {esc:05}Famil{esc:01} asked us, sayin'{nl}it's to boost folks' martial arts.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:002e4",
    "jp": "ほう、あの騎士大国の{esc:05}ファミル{esc:01}が…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}全国のギルドを通じて、大々的に{nl}知らしめようということか。",
-   "en": "",
+   "en": "Hoh, the knight nation {esc:05}Famil{esc:01}...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}So they mean to spread the word{nl}far and wide through every Guild.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:00364",
    "jp": "ああ。それだけに報酬はすごいぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}莫大な賞金に加えてなんと{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Yep. And the reward's huge for it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A fat cash prize, and get this{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:003c3",
    "jp": "ファミル騎士の称号も授与されるって{nl}特典つきだっ！！",
-   "en": "",
+   "en": "You also get named a Famil Knight{nl}as a bonus perk!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:0040e",
    "jp": "欲にかられた連中も{nl}集まってるらしいからな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}くれぐれも気をつけるこった。",
-   "en": "",
+   "en": "Sounds like a greedy crowd's{nl}gatherin' too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So be real careful out there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:0049a",
    "jp": "ねぇねぇ、{nl}莫大な賞金っていくら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どれくらいなの？",
-   "en": "",
+   "en": "Hey, hey,{nl}how much is this massive prize{esc:09}{esc:20}?{esc:09}{esc:02}{nl}How big is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:004ec",
    "jp": "お、こっちのお嬢ちゃんは{nl}さっそく優勝狙いか？",
-   "en": "",
+   "en": "Oh, missy here's already{nl}aimin' for the win?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:00531",
    "jp": "もちろんよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}出るからには、ソルシィエの名にかけて{nl}優勝を狙うべきだものっ！",
-   "en": "",
+   "en": "Of course{esc:09}{esc:20}!{esc:09}{esc:02}{nl}If I'm entering, then on my honor{nl}as a Sorciere, I'm aiming to win!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:0058e",
    "jp": "はっはっは、そいつはいいや{esc:09}{esc:20}！{esc:09}{esc:02}{nl}せいぜい活躍して{nl}大会を盛り上げてくれよな！",
-   "en": "",
+   "en": "Hahaha, that's the spirit{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Go out there, make a splash{nl}and liven up the tournament!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:005e9",
    "jp": "ええ、必ず優勝してみせるわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ワンダさん、タンゴさん。{nl}さっそく準備しに行きましょう！",
-   "en": "",
+   "en": "Yes, I'll win for sure{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Wanda-san, Tango-san.{nl}Let's go get ready right away!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:0065d",
    "jp": "おっと、くれぐれも登録を忘れるなよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大通り付近に受付がいるから{nl}そいつに話しかければいい。",
-   "en": "",
+   "en": "Oh, and don't forget to register{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The receptionist's near the main{nl}street; just talk to 'em.",
    "max": 255,
    "op": "msg"
   }

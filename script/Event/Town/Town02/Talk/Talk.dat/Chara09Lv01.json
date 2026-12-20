@@ -159,7 +159,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00753",
    "jp": "幼い頃から、従者になる…{nl}ただそのためだけに{nl}厳しい修行に耐えてきた。",
-   "en": "Since childhood, to become a{nl}servant...for that alone, I have{nl}endured rigorous training.",
+   "en": "Since childhood, I have endured{nl}rigorous training for one purpose{nl}alone...to become a servant.",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:008c7",
    "jp": "ふっ、ならば聞かせてもらおうか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}キミが一体、{nl}どのような試験を受けたのかを。",
-   "en": "Heh. Then shall I hear it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Tell me, just what kind of{nl}exam did you take?",
+   "en": "Heh. Then do tell{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Just what sort of exam{nl}did you take?",
    "max": 255,
    "op": "msg"
   },
@@ -243,7 +243,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00b72",
    "jp": "その勇者に対するキミの態度はなんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}とても従者と呼べるものではない。{nl}最低最悪なものじゃないか。",
-   "en": "Then why do you treat the Hero so{esc:09}{esc:20}?{esc:09}{esc:02}{nl}It is hardly that of a servant.{nl}It is the worst of the worst.",
+   "en": "Is that how you treat the Hero{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Such conduct ill befits a servant.{nl}It is the lowest of the low.",
    "max": 255,
    "op": "msg"
   },
@@ -299,14 +299,14 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00e4e",
    "jp": "ちょっとね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それより、ティオちゃんのほうは{nl}怒ってるみたいだけど、どうしたの？",
-   "en": "Just around{esc:09}{esc:20}.{esc:09}{esc:02}{nl}More importantly, you look mad,{nl}Tio-chan. What happened?",
+   "en": "Oh, here and there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But you look mad, Tio-chan.{nl}What happened?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00ebc",
    "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}まったく！{nl}誰のせいだと思ってるのよ？",
-   "en": "Haah{esc:09}{esc:20}...{esc:09}{esc:02}honestly!{nl}Whose fault do you think it is?",
+   "en": "*sigh*{esc:09}{esc:20}...{esc:09}{esc:02}Honestly!{nl}Whose fault do you think it is?",
    "max": 255,
    "op": "msg"
   },
@@ -348,14 +348,14 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0106a",
    "jp": "その割には偉そうだね？",
-   "en": "You're acting pretty important{nl}for that, though?",
+   "en": "Then how come you're acting{nl}like such a know-it-all?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01098",
    "jp": "うっるさいわねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いい{esc:09}{esc:20}？{esc:09}{esc:02}　錬銀術っていうのは、銀から{nl}いろんな物を生み出す魔術のことよ。",
-   "en": "Oh, hush{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Listen{esc:09}{esc:20}?{esc:09}{esc:02} Silver alchemy is the{nl}magic of making things from silver.",
+   "en": "Oh, hush{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ready{esc:09}{esc:20}?{esc:09}{esc:02} Silver alchemy is the{nl}magic of making things from silver.",
    "max": 255,
    "op": "msg"
   },
@@ -390,7 +390,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:012bd",
    "jp": "なにかを信じること、信じないこと{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクはね、そういう気持ちは{nl}一人一人の自由な物だって思うんだ。",
-   "en": "Believing in something, or not{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I think those feelings are up{nl}to each person to choose freely.",
+   "en": "Believing in something, or not{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I think everyone should be free{nl}to decide that for themselves.",
    "max": 255,
    "op": "msg"
   },
@@ -425,7 +425,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:014c7",
    "jp": "そう思って、勇者さまをお助けする{nl}ソルシィエになるって{nl}決めたんだっけ…。",
-   "en": "With that in mind, I decided to{nl}become a Sorciere who would{nl}help the Hero, didn't I...",
+   "en": "That's why I decided to become{nl}a Sorciere and help the Hero...{nl}I remember now.",
    "max": 255,
    "op": "msg"
   },
@@ -446,7 +446,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:015eb",
    "jp": "{esc:0F}{esc:0E}{esc:10}もし、そうじゃないなら、{nl}人の目ばかり気にしちゃダメだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}人の心を縛ったりしちゃいけないよ。",
-   "en": "{esc:0F}{esc:0E}{esc:10}If it wasn't for that,{nl}don't worry so much about others{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You can't force how others feel.",
+   "en": "{esc:0F}{esc:0E}{esc:10}If not, don't worry so much{nl}about what others think of you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You shouldn't tell them how to feel.",
    "max": 255,
    "op": "msg"
   },
@@ -474,7 +474,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0172b",
    "jp": "ところでティオちゃん。{nl}{esc:05}おかしなこと{esc:01}の話とか、{nl}情報集めは終わったの？",
-   "en": "By the way, Tio-chan.{nl}Did you finish gathering info{nl}about {esc:05}strange happenings{esc:01}?",
+   "en": "By the way, Tio-chan.{nl}Did you finish asking around{nl}about {esc:05}strange happenings{esc:01}?",
    "max": 255,
    "op": "msg"
   },

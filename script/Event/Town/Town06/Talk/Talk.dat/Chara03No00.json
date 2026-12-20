@@ -5,224 +5,224 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00048",
    "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　あんたたち、{nl}どっから来たんだい？{nl}ここの村の子じゃないわよね？",
-   "en": "",
+   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} Where'd you lot{nl}come from? You're not kids{nl}from this village, are you?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:000af",
    "jp": "え、ええ…。",
-   "en": "",
+   "en": "Y-yes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:000d3",
    "jp": "よし、わかった。{nl}それじゃ、このあたしが{nl}なんでも教えてあげるよ。",
-   "en": "",
+   "en": "Right, got it.{nl}Then I'll tell you{nl}anything you wanna know.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:0012b",
    "jp": "それで、なにを知りたいんだい{esc:09}{esc:20}？{esc:09}{esc:02}{nl}答えられるものなら、{nl}なんでも答えてあげるよ。",
-   "en": "",
+   "en": "So, what do you wanna know{esc:09}{esc:20}?{esc:09}{esc:02}{nl}If I can answer it,{nl}I'll answer anything.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:0018d",
    "jp": "この村について",
-   "en": "",
+   "en": "About this village",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:0019d",
    "jp": "この辺について",
-   "en": "",
+   "en": "About this area",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:001ad",
    "jp": "あなたのこと",
-   "en": "",
+   "en": "About you",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:001c7",
    "jp": "この村はね、もう知ってると思うけど、{nl}風使いの一族が住む村さ。",
-   "en": "",
+   "en": "This village, as you probably know,{nl}is home to the Windcaller clan.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:0020f",
    "jp": "長老とか、ほかの連中は{nl}精一杯、村を守ってるよ。",
-   "en": "",
+   "en": "The Elder and the rest of 'em are{nl}doing their best to protect it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00256",
    "jp": "でも、それが、閉鎖的な空間を{nl}生み出してるんだよねぇ。",
-   "en": "",
+   "en": "But that's what makes this place{nl}so closed off, you know?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00296",
    "jp": "不干渉するならするで{nl}いいんだけど、{nl}もっと、こうさぁ{esc:09}{esc:20}…{esc:09}{esc:02}って、",
-   "en": "",
+   "en": "If they wanna stay out of things,{nl}fine by me, but they could be{nl}a bit more{esc:09}{esc:20}...{esc:09}{esc:02}y'know,",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:002f2",
    "jp": "やだね、これじゃ、{nl}グチになっちゃうよ。",
-   "en": "",
+   "en": "Ugh, listen to me.{nl}Now I'm just griping.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00324",
    "jp": "えーと、まぁ、ここの連中も、よそ者に{nl}冷たいやつらばっかりじゃないから{nl}あんまり悪く思わないでおくれ。",
-   "en": "",
+   "en": "Um, well, not everyone here is cold{nl}to outsiders, so try not to think{nl}too badly of us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:0039a",
    "jp": "この辺かい…{esc:09}{esc:20}？{esc:09}{esc:02}　そうだねぇ…。",
-   "en": "",
+   "en": "This area{esc:09}{esc:20}?{esc:09}{esc:02} Let's see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:003cb",
    "jp": "森に囲まれていて、{nl}特になにか面白いものとかは{nl}ないけど…。",
-   "en": "",
+   "en": "We're surrounded by forest,{nl}and there's nothing all that{nl}interesting around, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:0041d",
    "jp": "あるとしたら、{nl}キノコや木の実が{nl}たくさん採れることかねぇ。",
-   "en": "",
+   "en": "If anything, I'd say it's{nl}that you can gather lots{nl}of mushrooms and nuts.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00462",
    "jp": "あと、食用の花とかも咲いているから{nl}この辺の森は、かなりいい森だよ。",
-   "en": "",
+   "en": "Edible flowers bloom here too, so{nl}the forest around here's a fine one.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:004b0",
    "jp": "あたしたちにとっては、{nl}食料庫だよ。",
-   "en": "",
+   "en": "For us, it's a pantry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:004e5",
    "jp": "そうだねぇ。{nl}あまりよそ者には関わるなって{nl}言われているけど、",
-   "en": "",
+   "en": "Let's see.{nl}We're told not to get too involved{nl}with outsiders, but",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00539",
    "jp": "あたしは、よそ者が来たら{nl}拒んだりはしないよ。",
-   "en": "",
+   "en": "when outsiders come by,{nl}I don't turn 'em away.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:0057e",
    "jp": "だって、みんな冷たかったら、{nl}風使いの一族、みんな{nl}嫌な目で見られそうじゃないか。",
-   "en": "",
+   "en": "I mean, if we were all cold, folks{nl}would look down on the whole{nl}Windcaller clan, wouldn't they?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:005d9",
    "jp": "ここの連中は、みんな{nl}家族みたいなもんだからね。",
-   "en": "",
+   "en": "Everyone here is like{nl}family, after all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00620",
    "jp": "あたしはそういうのは嫌なんだよ。",
-   "en": "",
+   "en": "And I just can't stand that.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:0064e",
    "jp": "なるほどね。{nl}それで、親切にしてくれるのね。",
-   "en": "",
+   "en": "I see.{nl}So that's why you're being so kind.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00684",
    "jp": "それもあるけど、{nl}世話焼きなのは元々だよ。",
-   "en": "",
+   "en": "That's part of it, but I've always{nl}been a busybody anyway.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:006c9",
    "jp": "大体、こんな感じかねぇ。",
-   "en": "",
+   "en": "That's about the gist of it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:006ef",
    "jp": "ええ。わかったわ。",
-   "en": "",
+   "en": "Yes. I understand.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00719",
    "jp": "そうかい、そうかい。{nl}それはよかったよ。",
-   "en": "",
+   "en": "Is that so, is that so.{nl}Glad to hear it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00758",
    "jp": "ほかに聞きたいことはあるかい？",
-   "en": "",
+   "en": "Anything else you wanna know?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00782",
    "jp": "ある",
-   "en": "",
+   "en": "Yes",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00788",
    "jp": "特にない",
-   "en": "",
+   "en": "Not really",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:0079e",
    "jp": "また、なにか聞きたいことがあったら、{nl}遠慮なく、聞きに来るんだよ。{nl}それじゃあね。",
-   "en": "",
+   "en": "If there's anything else you wanna{nl}know, don't be shy, come and ask.{nl}See you around.",
    "max": 255,
    "op": "msg"
   }

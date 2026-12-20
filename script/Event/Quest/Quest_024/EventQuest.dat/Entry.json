@@ -579,7 +579,7 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01bbf",
    "jp": "ボクたちは大丈夫だよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ以上、被害を出さないためにも、{nl}みんな、{esc:05}妖精の森{esc:01}に行こう。",
-   "en": "We'll be okay{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So nobody else gets hurt, everyone,{nl}let's go to the {esc:05}Fairy Forest{esc:01}.",
+   "en": "We'll be okay{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We can't let anyone else get hurt.{nl}Let's all go to the {esc:05}Fairy Forest{esc:01}.",
    "max": 255,
    "op": "msg"
   },

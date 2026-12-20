@@ -5,28 +5,28 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:00054",
    "jp": "すいませーん。{nl}アカツキ屋ですけど{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Excuse meee.{nl}I'm from Akatsuki Pharmacy{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:00095",
    "jp": "ね、ねぇ、キミ…。",
-   "en": "",
+   "en": "H-hey, you...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:000bf",
    "jp": "（な、なぁに…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　なんだか気持ち悪い人ねー…）",
-   "en": "",
+   "en": "(Wh-what is it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}This guy's kinda creepy...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:00101",
    "jp": "こ、こんな実験があるんだけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}た{esc:09}{esc:20}…{esc:09}{esc:02}試して{esc:09}{esc:20}…{esc:09}{esc:02}みないかい…？",
-   "en": "",
+   "en": "Th-there's this experiment..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}W{esc:09}{esc:20}...{esc:09}{esc:02}want to{esc:09}{esc:20}...{esc:09}{esc:02}try it...?",
    "max": 255,
    "op": "msg"
   },
@@ -40,49 +40,49 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:0018f",
    "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}はぁ{esc:09}{esc:20}…{esc:09}{esc:02}どうかな…？",
-   "en": "",
+   "en": "*huff*{esc:09}{esc:20}...{esc:09}{esc:02}*huff*{esc:09}{esc:20}...{esc:09}{esc:02}how about it...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:001cf",
    "jp": "や、やめておくわ。{nl}し{esc:09}{esc:20}…{esc:09}{esc:02}仕事中ですもの。",
-   "en": "",
+   "en": "I-I'll pass.{nl}I'm{esc:09}{esc:20}...{esc:09}{esc:02}I'm working, after all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:0021a",
    "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それは仕方ないな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあ、解毒薬１０個頼むよ。",
-   "en": "",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Can't be helped, then..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ten Antidotes, please.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:0027e",
    "jp": "わかったわ。{nl}解毒薬１０個{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Got it.{nl}Ten Antidotes{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:002b5",
    "jp": "ね、ねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっぱり{esc:09}{esc:20}…{esc:09}{esc:02}実験に協力{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "H-hey..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Won't you{esc:09}{esc:20}...{esc:09}{esc:02}help with my{nl}experiment{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:00304",
    "jp": "マー{esc:09}{esc:20}！{esc:09}{esc:02}　行くわよ！！",
-   "en": "",
+   "en": "Maa{esc:09}{esc:20}!{esc:09}{esc:02} We're leaving!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:00361",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}残念だなぁ。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}What a shame.",
    "max": 255,
    "op": "msg"
   }

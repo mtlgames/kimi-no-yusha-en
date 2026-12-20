@@ -5,35 +5,35 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara09Lv01:00050",
    "jp": "なんだ、もういいのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}出発の準備は出来たんだな？",
-   "en": "",
+   "en": "What, done already{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You're all set to head out, then?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara09Lv01:00092",
    "jp": "ええ、バッチリよ！",
-   "en": "",
+   "en": "Yep, all set!",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara09Lv01:000a6",
    "jp": "もうちょっと待って！",
-   "en": "",
+   "en": "Wait just a bit more!",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara09Lv01:000ef",
    "jp": "あん{esc:09}{esc:20}？{esc:09}{esc:02}　なんだなんだ。{nl}まだ、準備が終わってねぇのに{nl}ウロウロしてるのか？",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} What's this, now?{nl}You ain't done gettin' ready,{nl}and you're wanderin' around?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara09Lv01:00157",
    "jp": "仕方ねぇな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほれ、待っててやるから{nl}さっさと準備して来いよ。",
-   "en": "",
+   "en": "Can't be helped..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Go on, I'll wait for ya, so{nl}hurry up and get ready.",
    "max": 255,
    "op": "msg"
   }

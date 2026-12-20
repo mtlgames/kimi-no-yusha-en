@@ -5,140 +5,140 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:0004c",
    "jp": "あら{esc:09}{esc:09}？{esc:09}{esc:02}　あらあら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}きゃあ{esc:09}{esc:09}！{esc:09}{esc:02}　タンゴちゃんじゃない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こんなところで会えるなんてぇ！",
-   "en": "",
+   "en": "Oh{esc:09}{esc:09}?{esc:09}{esc:02} Oh my{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Eek{esc:09}{esc:09}!{esc:09}{esc:02} If it isn't Tango-chan{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Fancy meeting you heeere!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:000ef",
    "jp": "な、なんだ？　誰だ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんで俺の名を知っている？",
-   "en": "",
+   "en": "Wh-what? Who are you{esc:09}{esc:20}?{esc:09}{esc:02}{nl}How do you know my name?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:00131",
    "jp": "それは、マスターから聞いたのよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ウフ！",
-   "en": "",
+   "en": "Why, the Master told me{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tee hee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:00178",
    "jp": "……マスターが{esc:09}{esc:20}？{esc:09}{esc:02}　なぜ……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いや、それよりも{esc:09}{esc:20}…{esc:09}{esc:02}{nl}あまり近づかないでもらえるか…？",
-   "en": "",
+   "en": "...The Master{esc:09}{esc:20}?{esc:09}{esc:02} But why..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}No, more importantly{esc:09}{esc:20}...{esc:09}{esc:02}{nl}could you not stand so close...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:001f8",
    "jp": "ウフ{esc:09}{esc:09}！{esc:09}{esc:02}　かわいいわねぇ{esc:09}{esc:20}！{esc:09}{esc:02}　顔よし{esc:09}{esc:20}！{esc:09}{esc:02}{nl}スタイルよし{esc:09}{esc:20}！{esc:09}{esc:02}　そっけない態度よし{esc:09}{esc:20}！{esc:09}{esc:02}{nl}すばらしいわ！！",
-   "en": "",
+   "en": "Tee hee{esc:09}{esc:09}!{esc:09}{esc:02} So cute{esc:09}{esc:20}!{esc:09}{esc:02} Nice face{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Nice figure{esc:09}{esc:20}!{esc:09}{esc:02} Nice cold attitude{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Simply marvelous!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:00283",
    "jp": "やっぱり実物はいいわねぇ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}アタシ、タンゴちゃんのファンに{nl}なっちゃうわ！　きゃ！！",
-   "en": "",
+   "en": "The real thing is so much better{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'm gonna be Tango-chan's{nl}number one fan! Kyaa!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:00310",
    "jp": "よ、よせ{esc:09}{esc:20}！{esc:09}{esc:02}　放せ{esc:09}{esc:09}！{esc:09}{esc:02}　近づくなっ{esc:09}{esc:09}！{esc:09}{esc:02}{nl}触るなっ{esc:09}{esc:09}！{esc:09}{esc:02}　気色悪い！",
-   "en": "",
+   "en": "S-stop{esc:09}{esc:20}!{esc:09}{esc:02} Let go{esc:09}{esc:09}!{esc:09}{esc:02} Back off{esc:09}{esc:09}!{esc:09}{esc:02}{nl}Don't touch me{esc:09}{esc:09}!{esc:09}{esc:02} This is revolting!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:0037f",
    "jp": "ティオ{esc:09}{esc:20}！{esc:09}{esc:02}　キミも見ているなら{nl}どうにかしろっ！{nl}これでは先に進めん！",
-   "en": "",
+   "en": "Tio{esc:09}{esc:20}!{esc:09}{esc:02} If you're watching,{nl}do something about this!{nl}I can't go anywhere like this!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:00410",
    "jp": "どうにかって言われても…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}タンゴさん、{nl}自分でどうにかしなさいよ！",
-   "en": "",
+   "en": "\"Do something,\" he says..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tango-san, handle it yourself!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:00465",
    "jp": "そうよね？{nl}ああいうのには、関わっちゃダメ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}放っておくのがベスト。",
-   "en": "",
+   "en": "Right?{nl}Never get involved with that type{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Best to just leave it be.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:004c7",
    "jp": "だから、手を出しちゃ、ダメよ？",
-   "en": "",
+   "en": "So don't you lift a finger, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:004fd",
    "jp": "え、ええ…。",
-   "en": "",
+   "en": "R-right...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:00552",
    "jp": "おい！{esc:09}{esc:20}！{esc:09}{esc:02}　ティオ！！{nl}ほかの者も{esc:09}{esc:20}！{esc:09}{esc:02}　黙って見ているな！",
-   "en": "",
+   "en": "Hey!{esc:09}{esc:20}!{esc:09}{esc:02} Tio!!{nl}You others too{esc:09}{esc:20}!{esc:09}{esc:02} Don't just watch!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:005a4",
    "jp": "ウフフフ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ほ{esc:09}{esc:20}・{esc:09}{esc:02}ら{esc:09}{esc:20}、{esc:09}{esc:02}コッチ向いて！",
-   "en": "",
+   "en": "Hee hee hee!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Come{esc:09}{esc:20} {esc:09}{esc:02}on{esc:09}{esc:20},{esc:09}{esc:02} look this way!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:005ec",
    "jp": "く…！{esc:09}{esc:20}！{esc:09}{esc:02}　こうなったらっ！！",
-   "en": "",
+   "en": "Ngh...!{esc:09}{esc:20}!{esc:09}{esc:02} If it's come to this!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:00638",
    "jp": "め、目が…！！",
-   "en": "",
+   "en": "M-my eyes...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:00651",
    "jp": "うふ{esc:09}{esc:20}！{esc:09}{esc:02}　逃がさないわよ！！",
-   "en": "",
+   "en": "Tee hee{esc:09}{esc:20}!{esc:09}{esc:02} You won't get away!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:006a9",
    "jp": "あらあら、厄介なのに{nl}捕まっちゃったわね？",
-   "en": "",
+   "en": "Oh my, he's been caught{nl}by a real handful, huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:0070b",
    "jp": "ねぇ、ボクたちは{nl}タンゴが戻ってくるまで{nl}どこかで待ってよう。",
-   "en": "",
+   "en": "Hey, let's wait somewhere{nl}until Tango comes back.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv01:0075f",
    "jp": "そうね。{nl}それじゃ、行きましょう。",
-   "en": "",
+   "en": "Yeah.{nl}Let's go, then.",
    "max": 255,
    "op": "msg"
   }

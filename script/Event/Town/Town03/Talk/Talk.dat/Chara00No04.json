@@ -5,63 +5,63 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:00048",
    "jp": "お外で遊びたいなぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、ママの言ってたこと、{nl}守んないと怒られちゃうし…。",
-   "en": "",
+   "en": "I wanna play outside..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But if I don't do what Mommy{nl}said, I'll get in trouble...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:000a7",
    "jp": "言いつけは守りましょう",
-   "en": "",
+   "en": "You should do as you're told",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:000bf",
    "jp": "心配して言ってるんだよ",
-   "en": "",
+   "en": "She says it because she worries",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:000e3",
    "jp": "うん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、我慢するよ…。",
-   "en": "",
+   "en": "Yeah..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So I'll be good and wait...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:0012c",
    "jp": "心配…？",
-   "en": "",
+   "en": "Worries...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:0014c",
    "jp": "ええ、そうよ。{nl}心配してるんだから{nl}そういうふうに言うのよ？",
-   "en": "",
+   "en": "Yes, that's right.{nl}She says that because{nl}she worries about you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:00191",
    "jp": "そっか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかったよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}言いつけ守るね。",
-   "en": "",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Okay..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll do what she says.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:001d6",
    "jp": "偉いわね。{nl}それじゃ、わたしたちは行くわね。",
-   "en": "",
+   "en": "Good boy.{nl}Well then, we'll be going.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:00219",
    "jp": "うん。バイバイ！",
-   "en": "",
+   "en": "Okay. Bye-bye!",
    "max": 255,
    "op": "msg"
   }

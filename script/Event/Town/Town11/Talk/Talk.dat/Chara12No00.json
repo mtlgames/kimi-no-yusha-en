@@ -5,56 +5,56 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:0004b",
    "jp": "ちょっと、あんたたち、{nl}あたしの話を聞いていかないかい？",
-   "en": "",
+   "en": "Say, you folks,{nl}won'tcha stop and hear my story?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:0009a",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　なにかしら？",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} What is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:000ce",
    "jp": "今日見た夢なんだけどね、{nl}あたし、神様の塔にいる{nl}夢を見たんだよ。",
-   "en": "",
+   "en": "It's about a dream I had today.{nl}I dreamed I was in{nl}God's tower, see.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:00126",
    "jp": "そ、そう…。",
-   "en": "",
+   "en": "O-oh, really...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:0014a",
    "jp": "でね、そこには奇妙な仕掛けがあって、{nl}床が動いて、止まっている{nl}と流されちまうんだよ。",
-   "en": "",
+   "en": "And there was this strange trick:{nl}the floor moved, and if you stood{nl}still, it'd sweep you right off.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:001a9",
    "jp": "さすが神様の塔だよね。{nl}あんな風になっているとは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}って、まぁ、これは夢なんだけどね。",
-   "en": "",
+   "en": "That's God's tower for ya.{nl}Who knew it'd be like that{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Well, it was only a dream, mind.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:00210",
    "jp": "もしかしたら、これは、{nl}お告げなんじゃないかって{nl}思ったら人に話したくなってね。",
-   "en": "",
+   "en": "I got to thinking it might be{nl}a divine message, so I just had{nl}to tell somebody.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:00276",
    "jp": "お嬢ちゃん、聞いてくれて{nl}ありがとうよ。",
-   "en": "",
+   "en": "Thanks for listening,{nl}little missy.",
    "max": 255,
    "op": "msg"
   }

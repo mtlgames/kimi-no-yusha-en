@@ -243,7 +243,7 @@
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00b20",
    "jp": "金庫の全財産をネズミに食われて{nl}しまったり、水虫が手にできたり{nl}家を買うと偽装欠陥住宅で…",
-   "en": "had rats eat his life savings in{nl}the safe, got athlete's foot on his{nl}hands, his new house was a lemon...",
+   "en": "had rats eat his money in the safe,{nl}got athlete's foot on his hands,{nl}got sold a house that was a sham...",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00ce6",
    "jp": "不幸の連続ですわね～。",
-   "en": "What a string of misfortunes~",
+   "en": "My, what a string of misfortunes!",
    "max": 255,
    "op": "msg"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00e7c",
    "jp": "さて{esc:09}{esc:20}…{esc:09}{esc:02}依頼人さんよ、{nl}こいつらが今回の請負人だ。",
-   "en": "Alright{esc:09}{esc:20}...{esc:09}{esc:02}here ya go, client.{nl}These folks are takin' your job.",
+   "en": "Well{esc:09}{esc:20}...{esc:09}{esc:02}here ya go, mister.{nl}These folks are takin' your job.",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00f82",
    "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}僕、どうしても{esc:03}幸運の女神像{esc:01}が{nl}欲しくて依頼したんです{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だから、絶対見つけましょうね！",
-   "en": "Um{esc:09}{esc:20}...{esc:09}{esc:02}I want the {esc:03}Lady Luck Statue{esc:01}{nl}so badly, that's why I asked{esc:09}{esc:20}!{esc:09}{esc:02}{nl}So let's be sure to find it!",
+   "en": "Um{esc:09}{esc:20}...{esc:09}{esc:02}I want the {esc:03}Lady Luck Statue{esc:01}{nl}so badly I put in a request{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Let's make sure we find it!",
    "max": 255,
    "op": "msg"
   },

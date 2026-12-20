@@ -5,56 +5,56 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:00049",
    "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　お主ら、もしかして{nl}{esc:05}街外れの洞窟{esc:01}に行くのか…？",
-   "en": "",
+   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} Could it be you're{nl}going to the {esc:05}Outskirts Cave{esc:01}...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:00093",
    "jp": "ええ。",
-   "en": "",
+   "en": "Yes.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:000a4",
    "jp": "ならば途中に真っ暗な場所があるから{nl}心して行くのじゃぞ。",
-   "en": "",
+   "en": "Then mind yourselves, there's a{nl}pitch-dark spot along the way, eh.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:000e6",
    "jp": "あそこは四つのかがり火に明かりを{nl}灯さねば先に進めぬ構造に{nl}なっておるからの。",
-   "en": "",
+   "en": "It's built so you can't go on{nl}unless you light all four{nl}braziers, you see.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:0014a",
    "jp": "おじいさん、詳しいのね。",
-   "en": "",
+   "en": "You know a lot, Grandpa.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:0016d",
    "jp": "ワシも昔、あそこで{nl}魔物退治をしておってな。",
-   "en": "",
+   "en": "Back in my day, I hunted{nl}monsters there myself, eh.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:001a3",
    "jp": "なるほど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかったわ。{nl}それじゃ、失礼するわね。",
-   "en": "",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Got it.{nl}Well, we'll be going, then.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:001e8",
    "jp": "うむ。気をつけるのじゃぞ。",
-   "en": "",
+   "en": "Mm. Take care now, my girl.",
    "max": 255,
    "op": "msg"
   }

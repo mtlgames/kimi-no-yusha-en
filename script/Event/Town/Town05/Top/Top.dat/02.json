@@ -82,7 +82,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:00327",
    "jp": "あの母親…いないわねぇー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どこに行ったのかしらー…？",
-   "en": "No sign of his mother anywhereee..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Where could she have gone, hmmm...?",
+   "en": "His mother's nowhere to be seen..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Where could she have gone, hmmm...?",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:00802",
    "jp": "赤くなってる…。",
-   "en": "She's blushing...",
+   "en": "Someone's blushing...",
    "max": 255,
    "op": "msg"
   },
@@ -285,7 +285,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:00b1c",
    "jp": "ねぇ、単刀直入に聞いちゃうけど、{nl}このお姉ちゃんのこと{esc:09}{esc:20}…{esc:09}{esc:02}{nl}…好きなの？",
-   "en": "Say, I'll just ask you straight out.{nl}This big sister here{esc:09}{esc:20}...{esc:09}{esc:02}{nl}...do you like her?",
+   "en": "Say, I'll just ask you straight out.{nl}This young lady here{esc:09}{esc:20}...{esc:09}{esc:02}{nl}...do you like her?",
    "max": 255,
    "op": "msg"
   },
@@ -299,7 +299,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:00ba4",
    "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやらアタリみたいねぇ。{nl}うふふっ…。",
-   "en": "Hehe..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Looks like I hit the bullseye.{nl}Ufufu...",
+   "en": "Hehe..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Looks like I hit the bullseye.{nl}Tee-hee...",
    "max": 255,
    "op": "msg"
   },
@@ -320,7 +320,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:00cb8",
    "jp": "な、なんじゃ、そなたたち…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんでそんなうれしそうな顔を{nl}している！",
-   "en": "Wh-what is it with all of you{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Why do you wear such{nl}delighted faces!",
+   "en": "Wh-what is it with all of you{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Pray tell, what are you all{nl}grinning at!?",
    "max": 255,
    "op": "msg"
   },
@@ -411,7 +411,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:0110c",
    "jp": "…ダメじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}星の坑道{esc:01}ごときで、あんなに困っている{nl}ようでは、この旅はムリじゃ。",
-   "en": "...No{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Struggling so in a mere {esc:05}Star Mine{esc:01}?{nl}This journey is beyond thee.",
+   "en": "...No{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If the {esc:05}Star Mine{esc:01} alone troubled thee{nl}so, this journey is beyond thee.",
    "max": 255,
    "op": "msg"
   },
@@ -481,7 +481,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:01411",
    "jp": "シルクお姉ちゃん！",
-   "en": "Big Sis Silk!",
+   "en": "Miss Silk!",
    "max": 255,
    "op": "msg"
   },
@@ -502,14 +502,14 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:014be",
    "jp": "うん！　約束だよ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}その時は、結婚してね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}シルクお姉ちゃん！",
-   "en": "Yeah! It's a promise!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And when that day comes, marry me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Big Sis Silk!",
+   "en": "Yeah! It's a promise!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And when that day comes, marry me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Miss Silk!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:01524",
    "jp": "け…結婚{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ま…ませたことを言うのでは{nl}ないのじゃ！！",
-   "en": "M-marry{esc:09}{esc:20}?{esc:09}{esc:02}{nl}D-do not say such{nl}precocious things!!",
+   "en": "M-marry{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Th-thou art far too young{nl}for such talk!!",
    "max": 255,
    "op": "msg"
   },

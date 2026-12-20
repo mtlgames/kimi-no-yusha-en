@@ -5,56 +5,56 @@
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:0004f",
    "jp": "よう、おかえり。{nl}依頼人が無事ってことは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ちゃんと護衛できたんだな。",
-   "en": "",
+   "en": "Hey, welcome back. The client's{nl}safe, so{esc:09}{esc:20}...{esc:09}{esc:02}{nl}guess you guarded 'em just fine.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:000b3",
    "jp": "もちろんよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしたちが依頼人を{nl}死なせちゃうようなマネはしないわ！",
-   "en": "",
+   "en": "Of course{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We'd never do anything like{nl}letting a client die!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:00117",
    "jp": "はいはい。ほらよ、報酬だ。{nl}この次も頼むぞ？",
-   "en": "",
+   "en": "Yeah, yeah. Here's your reward.{nl}Countin' on ya next time too, 'kay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:0015d",
    "jp": "{esc:03}弓術・癒しの雨{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Bow: Healing Rain{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:0018d",
    "jp": "{esc:03}アミュレット{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Amulet{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:001e4",
    "jp": "じゃあ、俺はこれで…。",
-   "en": "",
+   "en": "Well, I'll be off then...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:00205",
    "jp": "おう、これからもごひいきに。",
-   "en": "",
+   "en": "Sure thing. Come again anytime.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:00283",
    "jp": "エルフのお嬢ちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}色々ありがとう。{nl}キミの言ったこと、忘れないよ。",
-   "en": "",
+   "en": "Little Elf miss{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thanks for everything.{nl}I won't forget what you said.",
    "max": 255,
    "op": "msg"
   },
@@ -68,84 +68,84 @@
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:0033a",
    "jp": "あのときのリュネートさん{nl}とってもかっこよかったわ。",
-   "en": "",
+   "en": "Lunate-san, you were so cool{nl}back there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:00385",
    "jp": "は、はぅ{esc:09}{esc:20}！{esc:09}{esc:02}　え、偉そうなこと言って、{nl}すいません{esc:09}{esc:20}！{esc:09}{esc:02}　すいません！！",
-   "en": "",
+   "en": "H-Hauu{esc:09}{esc:20}!{esc:09}{esc:02} I-I'm sorry for being{nl}so full of myself{esc:09}{esc:20}!{esc:09}{esc:02} So sorry!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:00412",
    "jp": "普段、何気なく接している自然に{nl}俺たちは感謝をしなくてはならない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミが言ったことは間違っていない。",
-   "en": "",
+   "en": "We must be grateful for the nature{nl}we take for granted every day{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What you said was not wrong.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:00496",
    "jp": "えへへ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}はわ…照れちゃいます…。",
-   "en": "",
+   "en": "Hee hee..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Eep... you're making me blush...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:004fd",
    "jp": "おい、おまえら。{nl}いいもん持ってきたぞ！",
-   "en": "",
+   "en": "Hey, you lot.{nl}I brought somethin' good!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:00560",
    "jp": "なによ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あら？　すごくいい匂い！",
-   "en": "",
+   "en": "What is it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Oh? Something smells amazing!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:005a1",
    "jp": "おまえら、できたてのパン食うか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}さっき、近所のおばちゃんがな、{nl}差し入れてくれたんだが…。",
-   "en": "",
+   "en": "Want some fresh-baked bread{esc:09}{esc:20}?{esc:09}{esc:02}{nl}A lady from the neighborhood{nl}just dropped it off...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:0060e",
    "jp": "それが大量でよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}食いきれねぇから、{nl}よかったら食ってってくれねぇか？",
-   "en": "",
+   "en": "Thing is, there's loads of it..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Can't eat it all myself, so{nl}why don't ya help yourselves?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:00674",
    "jp": "わあ！{nl}うれしいわ！",
-   "en": "",
+   "en": "Wow!{nl}How lovely!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:006c3",
    "jp": "ティオちゃん、{nl}食費が浮いてよかったね。",
-   "en": "",
+   "en": "Isn't that great, Tio-chan?{nl}We'll save on food money.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:00702",
    "jp": "なによ、ワンダさん。{nl}ビンボーくさいわねえ…。",
-   "en": "",
+   "en": "Really, Wanda-san?{nl}You sound so cheap...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:00747",
    "jp": "{esc:0F}{esc:10}いただきます。",
-   "en": "",
+   "en": "{esc:0F}{esc:10}Well, let's dig in.",
    "max": 255,
    "op": "msg"
   }

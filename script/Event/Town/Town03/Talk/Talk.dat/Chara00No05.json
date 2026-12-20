@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:00057",
    "jp": "あの黒い雲…雷鳴るのかな…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}やだなぁ{esc:09}{esc:20}…{esc:09}{esc:02}早くお家に帰ろう…。",
-   "en": "",
+   "en": "That black cloud... will there be{nl}thunder...{esc:09}{esc:20}?{esc:09}{esc:02} I don't like it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'd better hurry home...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:000ad",
    "jp": "あ、でも、今日はママが{nl}お仕事でいないんだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうしよう…。",
-   "en": "",
+   "en": "Oh, but Mommy's at work{nl}today, so she's not home..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What do I do...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:00109",
    "jp": "あ、ねぇ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おにいちゃんとおねえちゃんたち、{nl}今日、ぼくの家に泊まりに来てよ！",
-   "en": "",
+   "en": "Oh, hey{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Mister, misses, why don't you{nl}come stay over at my house tonight!",
    "max": 255,
    "op": "msg"
   },

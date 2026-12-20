@@ -5,140 +5,140 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:0004b",
    "jp": "ワシはコレクション好きでな、{nl}世界中にある{esc:03}コカトリスタンプ{esc:01}を{nl}探しておるのじゃ。",
-   "en": "",
+   "en": "I'm a collector, y'see, and I'm{nl}searching for {esc:03}Cockatrice Stamps{esc:01}{nl}from all over the world.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:000a8",
    "jp": "お主、見たところ旅の者のようじゃが{nl}{esc:03}コカトリスタンプ{esc:01}は持っておるかの？",
-   "en": "",
+   "en": "You look to be a traveler, eh?{nl}Have you any {esc:03}Cockatrice Stamps{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:00118",
    "jp": "ええ、コレのことね。",
-   "en": "",
+   "en": "Oh, you mean these?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:00137",
    "jp": "おおっ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}まさにそれじゃっ！",
-   "en": "",
+   "en": "Ooh!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That's the very thing!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:00167",
    "jp": "お主、それをワシに{nl}譲ってくれんかのぉ？",
-   "en": "",
+   "en": "Would you be willing to{nl}part with them, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:00199",
    "jp": "もちろんタダとは言わぬ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}個数に応じてアイテムと{nl}交換というのはどうじゃ？",
-   "en": "",
+   "en": "Not for free, of course{esc:09}{esc:20}.{esc:09}{esc:02}{nl}How about I trade you items{nl}depending on how many you have?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:00201",
    "jp": "わたしたちには価値のないものね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いいわ、交換しましょう。",
-   "en": "",
+   "en": "They're worthless to us anyway..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Fine, let's trade.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:00262",
    "jp": "うむ、お主は現在５個以上{nl}持っているようじゃな。",
-   "en": "",
+   "en": "Mm, I see you've got{nl}five or more right now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:0029c",
    "jp": "では、これを授けよう。",
-   "en": "",
+   "en": "Then I bestow this upon you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:002c9",
    "jp": "{esc:03}コカトリスタンプ{esc:01}を{nl}５個手渡した！",
-   "en": "",
+   "en": "Handed over 5{nl}{esc:03}Cockatrice Stamps{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:00301",
    "jp": "{esc:03}コカトリスの羽{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained a{nl}{esc:03}Cockatrice Feather{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:0033d",
    "jp": "次は、８個持ってくることじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすれば、{esc:03}コカトリスのとさか{esc:01}を{nl}授けよう。",
-   "en": "",
+   "en": "Next, bring me eight{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do that, and I shall bestow{nl}the {esc:03}Cockatrice Comb{esc:01} upon you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:003ae",
    "jp": "うむ、しかし、{nl}少し足りぬようじゃな。",
-   "en": "",
+   "en": "Mm, but it seems{nl}you're a bit short.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:003de",
    "jp": "{esc:03}コカトリスタンプ{esc:01}を５個{nl}持ってくることじゃ。",
-   "en": "",
+   "en": "You must bring me five{nl}{esc:03}Cockatrice Stamps{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:00418",
    "jp": "さすれば、{esc:03}コカトリスの羽{esc:01}を{nl}授けよう。",
-   "en": "",
+   "en": "Do that, and I shall bestow{nl}the {esc:03}Cockatrice Feather{esc:01} upon you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:00461",
    "jp": "持っていないわ。",
-   "en": "",
+   "en": "I don't have any.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:0047c",
    "jp": "そうか{esc:09}{esc:20}…{esc:09}{esc:02}それは残念じゃ。",
-   "en": "",
+   "en": "I see{esc:09}{esc:20}...{esc:09}{esc:02}what a pity.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:004a7",
    "jp": "お主、もし、{esc:03}コカトリスタンプ{esc:01}を{nl}見つけたら、ワシのところに{nl}持ってくるがよい。",
-   "en": "",
+   "en": "If ever you find a {esc:03}Cockatrice Stamp{esc:01},{nl}you bring it on over to me, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:00502",
    "jp": "個数に応じてアイテムと{nl}交換してやるぞよ。",
-   "en": "",
+   "en": "I'll trade you items, depending{nl}on how many you bring.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv00:00536",
    "jp": "ワシは、いつもここにおるので{nl}{esc:03}コカトリスタンプ{esc:01}が集まったら、{nl}持ってくるがよい。",
-   "en": "",
+   "en": "I'm always right here, so once{nl}you've got {esc:03}Cockatrice Stamps{esc:01},{nl}bring them on over.",
    "max": 255,
    "op": "msg"
   }

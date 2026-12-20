@@ -5,133 +5,133 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00048",
    "jp": "ああ、ちょっと、あんた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}聞きたいことがあるんだけど、{nl}今、いいかい？",
-   "en": "",
+   "en": "Ah, hey, you there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I've got something to ask ya.{nl}Got a minute?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:0009d",
    "jp": "ええ",
-   "en": "",
+   "en": "Sure",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:000a3",
    "jp": "忙しいからダメよ",
-   "en": "",
+   "en": "No, I'm busy",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:000d1",
    "jp": "そうかい。それじゃ{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Is that so. Well then{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:000ff",
    "jp": "もし、世界が明日、滅びるとしたら、{nl}あんたはなにをするかい？",
-   "en": "",
+   "en": "If the world were gonna end{nl}tomorrow, what would you do?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00152",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00163",
    "jp": "さ、答えを。",
-   "en": "",
+   "en": "Go on, answer.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00187",
    "jp": "そ、そうねぇ…。",
-   "en": "",
+   "en": "W-well, let's see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:001af",
    "jp": "おとうさまやじいと話や食事をしたり、{nl}友達と遊んだり、いたずらしたり、{nl}買い物したり、あとは{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Talk and eat with Father and Gramps,{nl}hang out with friends, play pranks,{nl}go shopping, and then{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:0021c",
    "jp": "もう、いいよ。",
-   "en": "",
+   "en": "That's enough.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00242",
    "jp": "そ、そう…。",
-   "en": "",
+   "en": "O-oh...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00266",
    "jp": "今、言ったように、{nl}あんたにはまだやりたいことが{nl}たくさんあるんだね。",
-   "en": "",
+   "en": "Like you just said,{nl}there's still lots of things{nl}you wanna do.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:002c2",
    "jp": "え、ええ…。",
-   "en": "",
+   "en": "Y-yes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:002e6",
    "jp": "今、魔王が復活するとか{nl}言われてるけど、そのときまでに、{nl}後悔しないように生きなよ。",
-   "en": "",
+   "en": "They say the Demon King's coming{nl}back. Till then, live so you{nl}won't have any regrets.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00350",
    "jp": "死んでからじゃ、{nl}なにもできないからね。",
-   "en": "",
+   "en": "Once you're dead,{nl}you can't do a thing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:0038f",
    "jp": "わ、わかったわ。{nl}そうさせてもらうわ。",
-   "en": "",
+   "en": "I-I understand.{nl}I'll do just that.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:003bf",
    "jp": "そ、それじゃ、{nl}わたしたちは失礼させてもらうわ。",
-   "en": "",
+   "en": "W-well then,{nl}we'll be taking our leave.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00406",
    "jp": "ああ。がんばんなよ。",
-   "en": "",
+   "en": "Sure. You hang in there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00439",
    "jp": "そうかい。{nl}冷たいねぇ。",
-   "en": "",
+   "en": "Is that so.{nl}How cold.",
    "max": 255,
    "op": "msg"
   }

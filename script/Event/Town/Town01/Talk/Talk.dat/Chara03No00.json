@@ -5,238 +5,238 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:0004b",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　あなたたち、{nl}この辺じゃ見ない顔ね。",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} I don't think I've{nl}seen you around here before.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00096",
    "jp": "私はアンナ。{nl}この街で観光ガイドをしている者よ。",
-   "en": "",
+   "en": "I'm Anna.{nl}I work as a tour guide in this town.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:000d0",
    "jp": "なにか、わからないことがあれば、{nl}遠慮なく聞いてね。",
-   "en": "",
+   "en": "If there's anything you'd like{nl}to know, don't hesitate to ask.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:0010e",
    "jp": "そうねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Let's see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}In that case{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:0013f",
    "jp": "飛空船について",
-   "en": "",
+   "en": "About the airship",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:0014f",
    "jp": "この街について",
-   "en": "",
+   "en": "About this town",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:0015f",
    "jp": "あなたについて",
-   "en": "",
+   "en": "About you",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:0018b",
    "jp": "飛空船ね。",
-   "en": "",
+   "en": "The airship, then.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:001a0",
    "jp": "あれはこの街の名物で、大陸と、{nl}ここをつなぐ、唯一の飛空船よ。",
-   "en": "",
+   "en": "It's this town's pride and joy--the{nl}only airship linking us to the{nl}mainland.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:001e8",
    "jp": "毎日、あれに乗って、{nl}大陸に夢を持って行く者。",
-   "en": "",
+   "en": "Every day, people ride it to{nl}take their dreams to the mainland.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00220",
    "jp": "故郷に想いを馳せながら{nl}帰ってくる者、様々よ。",
-   "en": "",
+   "en": "Others come back longing for{nl}home. All sorts of people.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00265",
    "jp": "なるほどねー。",
-   "en": "",
+   "en": "I seeee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:002ac",
    "jp": "いろんな人たちが{nl}乗ってるんだね。",
-   "en": "",
+   "en": "All kinds of people{nl}ride it, huh.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00313",
    "jp": "そうねぇ。{nl}やっぱりこの街だったら{nl}飛空船かしら？",
-   "en": "",
+   "en": "Let me think.{nl}For this town, it'd have to be{nl}the airship, wouldn't it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:0034e",
    "jp": "でも、この街のことだから{esc:09}{esc:20}…{esc:09}{esc:02}{nl}うん、そうね。",
-   "en": "",
+   "en": "But as for the town itself{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Mm, right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00397",
    "jp": "飛空船が出入りしていることもあり、{nl}この街自体は、とても景気がいいわ。",
-   "en": "",
+   "en": "What with the airship coming and{nl}going, business here is booming.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:003f4",
    "jp": "大陸からの輸入品も、{nl}この街では、ある程度そろうわね。",
-   "en": "",
+   "en": "You can find a fair share of goods{nl}imported from the mainland here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00434",
    "jp": "{esc:05}ディンク{esc:01}は港なだけあって、{nl}いろんな街と交流があるの。",
-   "en": "",
+   "en": "Being a port, {esc:05}Dink{esc:01} has ties{nl}with all kinds of towns.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00485",
    "jp": "もちろん、{nl}{esc:05}リバーヒル{esc:01}との交流もあるわよ。",
-   "en": "",
+   "en": "Including {esc:05}Riverhill{esc:01},{nl}of course.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:004ca",
    "jp": "なるほどねー。",
-   "en": "",
+   "en": "I seeee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00514",
    "jp": "わりとタメになったかな？",
-   "en": "",
+   "en": "That was pretty useful, huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00537",
    "jp": "そうね。",
-   "en": "",
+   "en": "I guess so.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00588",
    "jp": "私{esc:09}{esc:20}？{esc:09}{esc:02}　そうねぇ。",
-   "en": "",
+   "en": "Me{esc:09}{esc:20}?{esc:09}{esc:02} Well, let's see.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:005ab",
    "jp": "私は生まれも育ちも、この{esc:05}ディンク{esc:01}よ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この街のよさを知ってもらいたくて、{nl}観光ガイドをやっているわ。",
-   "en": "",
+   "en": "I was born and raised right here{nl}in {esc:05}Dink{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02} I'm a tour guide{nl}so people can see how great it is.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00631",
    "jp": "ここは色々な人が来るから、{nl}毎日大忙しだけど、{nl}とても充実してるわ。",
-   "en": "",
+   "en": "All sorts of people come here,{nl}so I'm busy every day,{nl}but it's very fulfilling.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:0068b",
    "jp": "本当、楽しそうね。",
-   "en": "",
+   "en": "It really sounds fun.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:006d9",
    "jp": "そういう人って、ボク好きだな。",
-   "en": "",
+   "en": "I like people like that.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:0070f",
    "jp": "ふふ。ありがとう。",
-   "en": "",
+   "en": "Hee hee. Thank you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:0075f",
    "jp": "どう{esc:09}{esc:20}？{esc:09}{esc:02}　わかったかしら？",
-   "en": "",
+   "en": "Well{esc:09}{esc:20}?{esc:09}{esc:02} Does that help?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00797",
    "jp": "ええ。感謝するわ。",
-   "en": "",
+   "en": "Yes. Thank you kindly.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:007b4",
    "jp": "ほかに聞きたいこと、あるかしら？",
-   "en": "",
+   "en": "Anything else you'd like to know?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:007e0",
    "jp": "ある",
-   "en": "",
+   "en": "Yes",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:007e6",
    "jp": "特にない",
-   "en": "",
+   "en": "Not really",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00809",
    "jp": "ふふ。{nl}それじゃ、気をつけてね。",
-   "en": "",
+   "en": "Hee hee.{nl}Take care, then.",
    "max": 255,
    "op": "msg"
   }

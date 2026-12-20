@@ -5,196 +5,196 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00054",
    "jp": "すいませーん。{nl}アカツキ屋ですけど{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Excuse meee.{nl}I'm from Akatsuki Pharmacy{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00084",
    "jp": "おぉ、待ってたよ。{nl}早速なんだけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あ、あれ？　思い出せないなぁ…。",
-   "en": "",
+   "en": "Ah, I've been waiting.{nl}So, what I need is..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Huh? Hold on, I can't remember...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:000ea",
    "jp": "（だ、大丈夫かしら、この人…）",
-   "en": "",
+   "en": "(I-is this guy okay...?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00120",
    "jp": "おぉ{esc:09}{esc:20}！{esc:09}{esc:02}　そうだ！",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}!{esc:09}{esc:02} That's right!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00150",
    "jp": "思い出したの！？",
-   "en": "",
+   "en": "You remembered!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00178",
    "jp": "いやー…{esc:09}{esc:20}。{esc:09}{esc:02}ここまで{nl}出かかっているんだけど…。",
-   "en": "",
+   "en": "Nope..{esc:09}{esc:20}.{esc:09}{esc:02} It's right on the{nl}tip of my tongue, though...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:001c5",
    "jp": "目薬{esc:09}{esc:20}？{esc:09}{esc:02}　解毒薬{esc:09}{esc:20}？{esc:09}{esc:02}　やくそう？",
-   "en": "",
+   "en": "Eye Drops{esc:09}{esc:20}?{esc:09}{esc:02} Antidote{esc:09}{esc:20}?{esc:09}{esc:02} Herb?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:001fc",
    "jp": "うーん{esc:09}{esc:20}…{esc:09}{esc:02}それっぽいんだけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだったかなぁ…。",
-   "en": "",
+   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02}something like that..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What was it again...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00257",
    "jp": "えーと{esc:09}{esc:20}…{esc:09}{esc:02}じゃあ、上やくそう？",
-   "en": "",
+   "en": "Um{esc:09}{esc:20}...{esc:09}{esc:02}then, a Fine Herb?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00286",
    "jp": "それも違うなぁ…。",
-   "en": "",
+   "en": "That's not it either...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:002b0",
    "jp": "どうしたら、{nl}思い出してくれるのかな…。",
-   "en": "",
+   "en": "What'll it take to get you{nl}to remember...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:002ef",
    "jp": "肩を揉んでくれたら{nl}思い出せそうな気がするなぁー…。",
-   "en": "",
+   "en": "If you rubbed my shoulders, I bet{nl}it'd come back to meee...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:0033a",
    "jp": "か、肩揉みっ！？",
-   "en": "",
+   "en": "A sh-shoulder rub!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00362",
    "jp": "頼むよー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}思い出せそうで思い出せないんだ…。",
-   "en": "",
+   "en": "Pleeease..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's right there, but I just{nl}can't quite get it...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:003be",
    "jp": "…仕方ないわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大サービスで揉んであげるわ。{nl}まったく、感謝して欲しいわね。",
-   "en": "",
+   "en": "...Fine, then{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll rub them, as a special favor.{nl}Honestly, you'd better be grateful.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00457",
    "jp": "どう{esc:09}{esc:20}？{esc:09}{esc:02}　思い出せた？",
-   "en": "",
+   "en": "Well{esc:09}{esc:20}?{esc:09}{esc:02} Remember now?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:0048b",
    "jp": "うーん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここまで出かかってるんだが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうだなぁ…。",
-   "en": "",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's on the tip of my tongue..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:004de",
    "jp": "今度は腰を揉んでくれないか？{nl}そしたら思い出せそうなんだけど…。",
-   "en": "",
+   "en": "Could you rub my lower back next?{nl}Then I think I'd remember...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00535",
    "jp": "{esc:09}{esc:20}……{esc:09}{esc:02}わかったわ。",
-   "en": "",
+   "en": "{esc:09}{esc:20}......{esc:09}{esc:02}Fine.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00594",
    "jp": "マー…。",
-   "en": "",
+   "en": "Maa...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:005e1",
    "jp": "どう{esc:09}{esc:20}？{esc:09}{esc:02}　今度こそ、思い出した？",
-   "en": "",
+   "en": "Well{esc:09}{esc:20}?{esc:09}{esc:02} NOW do you remember?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:0061f",
    "jp": "う、うーん…{esc:09}{esc:20}。{esc:09}{esc:02}ちょっとなぁ…。",
-   "en": "",
+   "en": "W-well..{esc:09}{esc:20}.{esc:09}{esc:02} Not quite...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00661",
    "jp": "そうだ！{nl}今度は足の裏を{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "I know!{nl}Next, the soles of my feet{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:0069c",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}いい加減に{esc:0F}{esc:10}",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Knock it{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:0078d",
    "jp": "しなさいよっ！！",
-   "en": "",
+   "en": "OFF ALREADY!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:007b5",
    "jp": "もう！　人をこき使って！！{nl}わたしはマッサージ屋さんじゃなくて{nl}薬屋さんなのっ！",
-   "en": "",
+   "en": "Ugh! Ordering people around!!{nl}I'm not a massage parlor,{nl}I'm a pharmacy!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00849",
    "jp": "ご、ごめん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちょっと調子に乗りすぎたよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}目薬を四つ頼むよ…。",
-   "en": "",
+   "en": "S-sorry..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I got a little carried away..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Four Eye Drops, please...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:008b7",
    "jp": "はい！　毎度ありがとう！{nl}はじめっからそう言ってくれれば{nl}いいのよ。",
-   "en": "",
+   "en": "Sure! Thanks for your business!{nl}You should've just said that{nl}from the start.",
    "max": 255,
    "op": "msg"
   }

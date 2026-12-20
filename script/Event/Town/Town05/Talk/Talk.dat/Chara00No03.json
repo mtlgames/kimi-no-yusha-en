@@ -54,14 +54,14 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:001c1",
    "jp": "ええ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お互い、誤解したままじゃ、{nl}気分が悪いでしょう？",
-   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Staying stuck on misunderstandings{nl}feels bad for both sides, right?",
+   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Leaving things misunderstood{nl}feels bad for both sides, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:0023b",
    "jp": "お互いがお互いを知り合わないと{nl}なにも見えてこないと思うよ？",
-   "en": "Unless you get to know each other,{nl}I don't think you'll see anything.",
+   "en": "I think things'll make more sense{nl}once you get to know each other.",
    "max": 255,
    "op": "msg"
   },
@@ -131,7 +131,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:004b0",
    "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}助言{esc:09}{esc:20}…{esc:09}{esc:02}ありがとな。",
-   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The advice{esc:09}{esc:20}...{esc:09}{esc:02}thanks.",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thanks{esc:09}{esc:20}...{esc:09}{esc:02} for the advice.",
    "max": 255,
    "op": "msg"
   },

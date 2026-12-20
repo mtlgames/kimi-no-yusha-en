@@ -5,126 +5,126 @@
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00055",
    "jp": "おう、今回はな、{nl}偉大なる魔法使い{nl}バルア様からの依頼だ。",
-   "en": "",
+   "en": "Yeah, this time{nl}the job's from the great wizard{nl}Barua-sama.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:000a5",
    "jp": "バルア様ですって！？",
-   "en": "",
+   "en": "From Barua-sama!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:000f5",
    "jp": "ねぇ、ティオちゃん。{nl}バルア様って？",
-   "en": "",
+   "en": "Hey, Tio-chan.{nl}Who's Barua-sama?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00130",
    "jp": "バルア様も知らないのっ！？",
-   "en": "",
+   "en": "You don't even know Barua-sama!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00162",
    "jp": "いい{esc:09}{esc:20}？{esc:09}{esc:02}　バルア様ってのはね、{nl}魔法使いの間では有名な{nl}偉大なる魔法使いなのよ。",
-   "en": "",
+   "en": "Listen{esc:09}{esc:20}?{esc:09}{esc:02} Barua-sama is{nl}a great wizard who's famous{nl}among magic users.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:001ce",
    "jp": "あの方の伝説は数知れず…。",
-   "en": "",
+   "en": "The legends are beyond counting...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00224",
    "jp": "それなら俺も聞いたことあるな。{nl}確か{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "I've heard of that wizard too.{nl}If I recall{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00265",
    "jp": "各地で数え切れないほどの、{nl}凶悪な魔物たちを倒し、{nl}転々としている。",
-   "en": "",
+   "en": "Barua roams from place to place,{nl}defeating countless vicious{nl}monsters everywhere.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:002b2",
    "jp": "また、戦地で傷ついた兵士たちを{nl}見つければ、癒し、元気づけ、{nl}再度戦地へと送り出した{esc:09}{esc:20}…{esc:09}{esc:02}だな。",
-   "en": "",
+   "en": "And on finding soldiers wounded{nl}in battle, heals them, cheers them,{nl}and sends them back to war{esc:09}{esc:20}...{esc:09}{esc:02}yes.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:0032c",
    "jp": "もちろん、魔法だけじゃなくて、{nl}占い師としての腕もすごいんだから{esc:09}{esc:20}！{esc:09}{esc:02}{nl}全マジックドライバーの憧れよ！",
-   "en": "",
+   "en": "Of course, not just magic--Barua's{nl}an amazing fortune-teller too{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The idol of every Magic Driver!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:003d0",
    "jp": "そうなんだ。{nl}ちょっと会ってみたいね。",
-   "en": "",
+   "en": "Really?{nl}I'd kinda like to meet them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:0040d",
    "jp": "そうねぇ。{nl}わたしも会ってみたいわー。",
-   "en": "",
+   "en": "Same here.{nl}I'd love to meet Barua-sama, too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:0044a",
    "jp": "それで、{nl}バルア様からの依頼って、なに？",
-   "en": "",
+   "en": "So,{nl}what's Barua-sama's request?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:004ad",
    "jp": "なんでもな、{nl}{esc:05}コナ{esc:01}地方にある{esc:05}謎の迷宮{esc:01}のどこかに{nl}{esc:03}聖者の像{esc:01}ってもんがあるらしいんだ。",
-   "en": "",
+   "en": "Seems there's somethin' called the{nl}{esc:03}Saint Statue{esc:01} somewhere in the{nl}{esc:05}Mystery Labyrinth{esc:01} out in {esc:05}Kona{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00521",
    "jp": "で、それを見つけて{nl}持ち帰って欲しいんだとよ。",
-   "en": "",
+   "en": "And they want you to find it{nl}and bring it back.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00566",
    "jp": "わかったわ！！",
-   "en": "",
+   "en": "Got it!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:0058c",
    "jp": "運がよければ、{nl}本人自身が取りに来るかもな。",
-   "en": "",
+   "en": "With luck, maybe the wizard'll{nl}come collect it in person.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:005cf",
    "jp": "本当！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そんなことになったら、うれしいわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さぁ、行きましょう！！",
-   "en": "",
+   "en": "Really!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That'd be wonderful{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come on, let's go!!",
    "max": 255,
    "op": "msg"
   }

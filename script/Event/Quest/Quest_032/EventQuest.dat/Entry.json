@@ -5,21 +5,21 @@
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Entry:00058",
    "jp": "今回は依頼人の護衛だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}魔境{esc:01}の奥地まで、無事に{nl}連れて行って欲しいとのことだ。",
-   "en": "",
+   "en": "This time it's guardin' a client{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They want to be taken safely{nl}deep into the {esc:05}Magic Wilds{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Entry:000c8",
    "jp": "は、はいっ！　わかりましたっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ま、まままま{esc:05}魔境{esc:01}ですねっ！！",
-   "en": "",
+   "en": "Y-Yes! Understood{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Th-Th-Th-The {esc:05}Magic Wilds{esc:01}, right!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Entry:0011a",
    "jp": "そうだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうも観光旅行で、そこに{nl}行きたいらしい。",
-   "en": "",
+   "en": "Right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Seems they want to go there{nl}for some sightseein'.",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Entry:0024e",
    "jp": "ねぇ、{esc:05}魔境{esc:01}って…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あそこって、普通は入れないでしょ？",
-   "en": "Hey, the {esc:05}Magic Wilds{esc:01}..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Nobody's allowed in there, right?",
+   "en": "Hey, the {esc:05}Magic Wilds{esc:01}..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You can't usually get in, right?",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Entry:00404",
    "jp": "運がよかったんだろ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それに、ここに依頼に来てるのを見ると{nl}エルフに案内させる算段だろうな。",
-   "en": "Got lucky, didn't he{esc:09}{esc:20}?{esc:09}{esc:02}{nl}And since he's postin' a job here,{nl}he must want an elf to guide him.",
+   "en": "Got lucky, didn't he{esc:09}{esc:20}?{esc:09}{esc:02}{nl}And since he's postin' a job here,{nl}he must want an Elf to guide him.",
    "max": 255,
    "op": "msg"
   },
@@ -96,7 +96,7 @@
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Entry:004bb",
    "jp": "ほかのエルフにも、{esc:05}魔境{esc:01}に詳しいやつが{nl}いるだろうから、聞いてみるのも{nl}いいかもしれんな。",
-   "en": "There's gotta be other elves who{nl}know the {esc:05}Magic Wilds{esc:01} well. Might{nl}be worth askin' 'em.",
+   "en": "There's gotta be other Elves who{nl}know the {esc:05}Magic Wilds{esc:01} well. Might{nl}be worth askin' 'em.",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Entry:008b8",
    "jp": "ど、どうしたんだ？{nl}あのエルフは…。",
-   "en": "Wh-what's the matter{nl}with that elf...?",
+   "en": "Wh-what's the matter{nl}with that Elf...?",
    "max": 255,
    "op": "msg"
   },

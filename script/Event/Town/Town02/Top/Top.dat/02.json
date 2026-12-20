@@ -12,56 +12,56 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:0007b",
    "jp": "色々な人に聞いてみたけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}男ってこと以外、{nl}わかんなかったわねぇ…。",
-   "en": "",
+   "en": "We asked all sorts of people{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but all we learned is that{nl}it's a man...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:000d2",
    "jp": "そうだな。{nl}仕方ない、もう一度{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Indeed.{nl}No choice. Once more{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:0012f",
    "jp": "そ、そんな大金払えるわけ{nl}ないじゃろう！",
-   "en": "",
+   "en": "Th-there's no way I can pay{nl}that kind of money!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:00174",
    "jp": "…行ってみよう。",
-   "en": "",
+   "en": "...Let's go see.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:001cf",
    "jp": "おいおい、そりゃないだろう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}正当な対価だ。{nl}払ってもらおうか？",
-   "en": "",
+   "en": "Hey now, that ain't right, is it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}It's a fair price.{nl}Time to pay up, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:00220",
    "jp": "そんな大金、あるわけないじゃろう！",
-   "en": "",
+   "en": "I haven't got that kind of money!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:00284",
    "jp": "ね、ねぇ、もしかして、あれ…。",
-   "en": "",
+   "en": "H-hey, could that be...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:002cd",
    "jp": "そうだね。{nl}たぶん、あれが悪徳錬銀術師だよ。",
-   "en": "",
+   "en": "Yeah.{nl}That's probably the evil alchemist.",
    "max": 255,
    "op": "msg"
   },
@@ -75,112 +75,112 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:00382",
    "jp": "あ、タンゴ！",
-   "en": "",
+   "en": "Ah, Tango!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:003f7",
    "jp": "あん{esc:09}{esc:20}？{esc:09}{esc:02}　なんだぁ{esc:09}{esc:20}？{esc:09}{esc:02}　てめぇ？",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} Whaddaya want{esc:09}{esc:20}?{esc:09}{esc:02} Who're you?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:0042e",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}錬銀術師か？",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Are you a Silver Alchemist?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:0044f",
    "jp": "ああん？",
-   "en": "",
+   "en": "Huuuh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:0046f",
    "jp": "錬銀術師かと聞いている！",
-   "en": "",
+   "en": "I asked, are you a Silver Alchemist!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:0049f",
    "jp": "ひ！{esc:09}{esc:20}！{esc:09}{esc:02}　ひぃ～～～！！",
-   "en": "",
+   "en": "Eek!{esc:09}{esc:20}!{esc:09}{esc:02} Eeeeeek!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:004fb",
    "jp": "待てっ！！",
-   "en": "",
+   "en": "Wait!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:00549",
    "jp": "タンゴ！！",
-   "en": "",
+   "en": "Tango!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:0057e",
    "jp": "わたしたちも、追いかけましょう！",
-   "en": "",
+   "en": "Let's go after them too!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:005d6",
    "jp": "…くそっ！{esc:09}{esc:20}！{esc:09}{esc:02}　見失ったか…。",
-   "en": "",
+   "en": "...Damn!{esc:09}{esc:20}!{esc:09}{esc:02} I lost him...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:00628",
    "jp": "タンゴ、一人で先走っちゃダメだよ。{nl}それに、タンゴらしくないよ？",
-   "en": "",
+   "en": "Tango, don't run off on your own.{nl}Besides, that's not like you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:0067f",
    "jp": "勇者様{esc:09}{esc:20}…{esc:09}{esc:02}すいません。{nl}錬銀術師として{esc:09}{esc:20}…{esc:09}{esc:02}誤った道に{nl}行く者を許せなくて…。",
-   "en": "",
+   "en": "Hero, sir{esc:09}{esc:20}...{esc:09}{esc:02}I'm sorry. As a Silver{nl}Alchemist{esc:09}{esc:20}...{esc:09}{esc:02}I can't forgive one{nl}who strays down the wrong path...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:006ed",
    "jp": "わかってるよ。でも、{nl}これからは気をつけようね。",
-   "en": "",
+   "en": "I know. But let's be{nl}more careful from now on.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:00758",
    "jp": "ねぇ{esc:09}{esc:20}！{esc:09}{esc:02}　{esc:05}街道{esc:01}に向かって{nl}走って行くのを見たって人がいたわ！",
-   "en": "",
+   "en": "Hey{esc:09}{esc:20}!{esc:09}{esc:02} Someone saw him running{nl}toward the {esc:05}Highway{esc:01}!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:007b5",
    "jp": "本当か！？　ティオ！",
-   "en": "",
+   "en": "Is that true!? Tio!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:007e1",
    "jp": "ええ{esc:09}{esc:20}！{esc:09}{esc:02}　さ、行きましょう！",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} Come on, let's go!",
    "max": 255,
    "op": "msg"
   }

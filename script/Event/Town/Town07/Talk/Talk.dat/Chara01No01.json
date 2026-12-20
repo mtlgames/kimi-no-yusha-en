@@ -5,42 +5,42 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara01No01:00048",
    "jp": "あら、アロマにセラ、それとトム。{nl}今日はどうしたの？",
-   "en": "",
+   "en": "Oh, Aroma, Sera, and Tom too.{nl}What brings you here today?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara01No01:00084",
    "jp": "情報収集よ",
-   "en": "",
+   "en": "Gathering info",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara01No01:00090",
    "jp": "休憩よ",
-   "en": "",
+   "en": "Taking a break",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara01No01:000b1",
    "jp": "あら、なにかいい情報があったら{nl}私にも教えてね{esc:09}{esc:20}？{esc:09}{esc:02}　協力はするわ。",
-   "en": "",
+   "en": "Oh, if you find any good info,{nl}tell me too{esc:09}{esc:20}?{esc:09}{esc:02} I'll help you out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara01No01:00117",
    "jp": "あら、そう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここの宿はわりといいから、{nl}しっかり休めると思うわ。",
-   "en": "",
+   "en": "Oh, I see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The inn here is pretty nice,{nl}so you should get a good rest.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara01No01:00179",
    "jp": "それじゃ、私は用があるから{nl}じゃあね。",
-   "en": "",
+   "en": "Well, I've got things to do,{nl}so see you.",
    "max": 255,
    "op": "msg"
   }

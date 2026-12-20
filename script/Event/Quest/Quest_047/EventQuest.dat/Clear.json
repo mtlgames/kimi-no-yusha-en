@@ -5,42 +5,42 @@
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0004f",
    "jp": "よう、どうだった？{nl}像は手に入れられたか？",
-   "en": "",
+   "en": "Hey, how'd it go?{nl}Get your hands on the statue?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:00090",
    "jp": "ええ…{esc:09}{esc:20}。{esc:09}{esc:02}でも{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Yes..{esc:09}{esc:20}.{esc:09}{esc:02} But{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:000e8",
    "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}か。そりゃあ、仕方ねぇな。{nl}力におぼれちまったやつが悪い{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえたちは、いいことをしたんだ。",
-   "en": "",
+   "en": "I{esc:09}{esc:20}...{esc:09}{esc:02}see. Well, can't be helped.{nl}It's on whoever got drunk on power{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You lot did a good thing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:00172",
    "jp": "ほら、報酬。{nl}これで元気出せって、な？",
-   "en": "",
+   "en": "Here, your reward.{nl}Cheer up with this, huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:001b2",
    "jp": "{esc:03}魔法・ブロック{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Magic: Block{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:001e2",
    "jp": "{esc:03}ユニコーンの角{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Unicorn Horn{esc:01}!",
    "max": 255,
    "op": "caption"
   },
@@ -54,28 +54,28 @@
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0024a",
    "jp": "なぁに、シケたツラしてんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お嬢ちゃんは、もっと、こう{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ワガママで元気で、ちょっとドジでー",
-   "en": "",
+   "en": "What's with the long face{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You're supposed to be more, like{esc:09}{esc:20}...{esc:09}{esc:02}{nl}bratty and peppy and a bit klutzy--",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:002ce",
    "jp": "失礼ね！！",
-   "en": "",
+   "en": "How rude!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:002e3",
    "jp": "そうそう、そんな感じ。",
-   "en": "",
+   "en": "Yeah, yeah, just like that.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:00315",
    "jp": "もう！！",
-   "en": "",
+   "en": "Ugh!!",
    "max": 255,
    "op": "msg"
   },
@@ -89,42 +89,42 @@
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0035f",
    "jp": "でも、ありが{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "But, thank{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0038d",
    "jp": "おっと{esc:09}{esc:20}！{esc:09}{esc:02}　お嬢ちゃん、そこまでだぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お嬢ちゃんの口から礼の言葉が出るとは{nl}驚きだが…。",
-   "en": "",
+   "en": "Whoa{esc:09}{esc:20}!{esc:09}{esc:02} That's far enough, missy{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hearin' thanks come outta your mouth{nl}is a shock, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0040b",
    "jp": "わざわざ言わなくても{nl}わかってるぜ？",
-   "en": "",
+   "en": "You don't gotta say it.{nl}I know, alright?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:00446",
    "jp": "マスター…。",
-   "en": "",
+   "en": "Master...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0045d",
    "jp": "また、頼んだぜ？",
-   "en": "",
+   "en": "Countin' on ya again, 'kay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:00485",
    "jp": "ええ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}マスター、ありがとう！",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Thank you, Master!",
    "max": 255,
    "op": "msg"
   }

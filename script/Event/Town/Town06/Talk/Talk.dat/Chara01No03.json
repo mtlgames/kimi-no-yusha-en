@@ -5,35 +5,35 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No03:00057",
    "jp": "フィジェちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ、持っておいき。{nl}なんだか嫌な感じがするからね。",
-   "en": "",
+   "en": "Fije-chan{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Here, take this with you.{nl}I've got a bad feeling, you see.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No03:000b7",
    "jp": "{esc:03}上やくそう{esc:01}を{nl}３個手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Fine Herb{esc:01} x3!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No03:000fd",
    "jp": "気をつけなさいよ。",
-   "en": "",
+   "en": "Do be careful.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No03:0016b",
    "jp": "フィジェちゃん。{nl}大変だろうけど、がんばりなさいね。",
-   "en": "",
+   "en": "Fije-chan.{nl}I know it's hard, but do your best.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No03:001a9",
    "jp": "まだ、魔物もいるんだし、{nl}油断しちゃダメだよ。",
-   "en": "",
+   "en": "There are still monsters about,{nl}so don't let your guard down.",
    "max": 255,
    "op": "msg"
   }

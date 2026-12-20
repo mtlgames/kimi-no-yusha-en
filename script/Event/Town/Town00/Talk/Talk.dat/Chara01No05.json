@@ -5,91 +5,91 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:00057",
    "jp": "あら、ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}おかえり。{nl}疲れたら、ゆっくりしていきなね。{nl}ここはあんたの故郷なんだから。",
-   "en": "",
+   "en": "Oh, Tio-chan{esc:09}{esc:20}.{esc:09}{esc:02} Welcome home.{nl}If you're tired, rest up a while.{nl}This is your hometown, after all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:000c6",
    "jp": "ゆっくりしていく",
-   "en": "",
+   "en": "Stay and rest",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:000d8",
    "jp": "先を急ぐ",
-   "en": "",
+   "en": "Hurry on",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:000f1",
    "jp": "そう。なら、{nl}今日はおばちゃんの家に来るといいよ。",
-   "en": "",
+   "en": "I see. Then come{nl}stay at your auntie's place tonight.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:0013a",
    "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　でも…。",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} But...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:0015b",
    "jp": "ほらほら、遠慮しない。{nl}さぁさぁ！",
-   "en": "",
+   "en": "Now, now, don't be shy.{nl}Come on, come on!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:001e5",
    "jp": "どうだい{esc:09}{esc:20}？{esc:09}{esc:02}　ゆっくりできたかい？{nl}それじゃあ、気をつけて行くんだよ。",
-   "en": "",
+   "en": "Well{esc:09}{esc:20}?{esc:09}{esc:02} Did you get some rest?{nl}Now, take care on your way.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:00252",
    "jp": "そうかい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そりゃあ、残念だねぇ。",
-   "en": "",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Well, that's a shame.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:00295",
    "jp": "そうだ。{nl}よかったら、これ持っていきなさい。",
-   "en": "",
+   "en": "Oh, I know.{nl}Take this with you, if you like.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:002cb",
    "jp": "遠慮はいらないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}疲れたら使いなさいね。{nl}じゃあね。",
-   "en": "",
+   "en": "No need to be shy{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Use these when you're tired.{nl}Bye now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:0031b",
    "jp": "{esc:03}上やくそう{esc:01}を{nl}５個手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Fine Herb{esc:01} x5!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:0037a",
    "jp": "疲れたらいつでも戻って来るんだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}誰も、あんたたちを{nl}責めたりはしないからね。",
-   "en": "",
+   "en": "Come back anytime you're tired{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Nobody's going to blame{nl}you kids for it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:003db",
    "jp": "無茶するのは{nl}体にも心にもよくないしね。",
-   "en": "",
+   "en": "Pushing too hard isn't good{nl}for body or soul.",
    "max": 255,
    "op": "msg"
   }

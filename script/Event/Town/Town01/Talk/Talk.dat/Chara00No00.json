@@ -5,84 +5,84 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:00057",
    "jp": "ん？{nl}キミたち{esc:09}{esc:20}…{esc:09}{esc:02}見たことないけど…旅の人？",
-   "en": "",
+   "en": "Hm?{nl}I haven't seen you{esc:09}{esc:20}...{esc:09}{esc:02}before...{nl}Are you travelers?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:00091",
    "jp": "ええ",
-   "en": "",
+   "en": "Yes",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:00097",
    "jp": "違うわ",
-   "en": "",
+   "en": "No",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:000b8",
    "jp": "なら、今、大陸に渡るのは{nl}あきらめたほうがいいよ。",
-   "en": "",
+   "en": "Then you'd better give up on{nl}crossing to the mainland for now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:000f4",
    "jp": "今、飛空船が出てないことは{nl}知ってるよね？",
-   "en": "",
+   "en": "You know the airship isn't{nl}running right now, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:00128",
    "jp": "魔物たちの仕業で船、{nl}出てないらしいんだ。",
-   "en": "",
+   "en": "They say monsters are the reason{nl}the ship isn't flying.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:0015c",
    "jp": "魔物たちが相手じゃ{nl}僕たちは待つしかない。",
-   "en": "",
+   "en": "With monsters involved,{nl}all we can do is wait.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:0019d",
    "jp": "再開される見込みもないし、{nl}しばらくはどこかで観光でも{nl}してるといいよ{esc:09}{esc:20}。{esc:09}{esc:02}じゃあね。",
-   "en": "",
+   "en": "There's no telling when it'll start{nl}again, so why not go sightseeing{nl}for a while{esc:09}{esc:20}.{esc:09}{esc:02} See you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:00207",
    "jp": "ふぅん。遊びに来ただけ、かな？",
-   "en": "",
+   "en": "Hmm. So you just came to have fun?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:0023d",
    "jp": "でも、今、ここでは飛空船が{nl}飛んでないし、退屈なだけだよ？",
-   "en": "",
+   "en": "But the airship isn't flying{nl}right now, so it's just boring here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:0028e",
    "jp": "家に帰って遊ぶことを{nl}オススメするよ。じゃあね。",
-   "en": "",
+   "en": "I'd recommend going home{nl}to play. See you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:002d3",
    "jp": "ああ、やっぱりこの街には{nl}あの飛空船がなくちゃダメだよな。",
-   "en": "",
+   "en": "Yeah, this town really isn't{nl}the same without that airship.",
    "max": 255,
    "op": "msg"
   }

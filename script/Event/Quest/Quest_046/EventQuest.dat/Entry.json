@@ -5,98 +5,98 @@
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:0004f",
    "jp": "…その依頼受けてくれるのか？",
-   "en": "",
+   "en": "...You'll take this job?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:00083",
    "jp": "ありがてぇ…{esc:09}{esc:20}…{esc:09}{esc:02}緊急事態だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それで倒す相手なんだがな……。",
-   "en": "",
+   "en": "Bless ya...{esc:09}{esc:20}...{esc:09}{esc:02}It's an emergency{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Now, about the one you gotta beat...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:000e4",
    "jp": "なんなのよ？{nl}早く言ったらどう？",
-   "en": "",
+   "en": "What is it?{nl}Just spit it out already!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:0011b",
    "jp": "おまえたち{nl}{esc:05}砂漠の王{esc:01}の噂は{nl}聞いているか？",
-   "en": "",
+   "en": "Have you lot{nl}heard the rumors about{nl}the {esc:05}Desert King{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:00183",
    "jp": "{esc:05}砂漠の王{esc:01}？",
-   "en": "",
+   "en": "The {esc:05}Desert King{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:001a9",
    "jp": "ああ、{esc:05}紅鏡の砂漠の支配者{esc:01}って{nl}呼ばれる魔物だ。",
-   "en": "",
+   "en": "Yeah, a monster they call the{nl}{esc:05}Ruler of the Red Mirror Desert{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:001f2",
    "jp": "いや、魔物と呼んでいいものか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何せ、誰も{esc:05}砂漠の王{esc:01}の姿を{nl}見たやつなんていないんだからな。",
-   "en": "",
+   "en": "If it's even a monster, that is..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thing is, nobody's ever seen what{nl}the {esc:05}Desert King{esc:01} looks like.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:00263",
    "jp": "とにかく、オアシスだったあの辺を{nl}砂漠に変えた野郎だ。",
-   "en": "",
+   "en": "Anyway, it's the varmint that{nl}turned that old oasis into desert.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:002b0",
    "jp": "以前は大人しかったんだが、{nl}急に砂漠化が進み始めてな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やつが原因と判断したわけだ。",
-   "en": "",
+   "en": "It used to keep quiet, but then{nl}the desert started spreadin' fast{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So they figured it's the cause.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:00346",
    "jp": "冒険者たちが何度も倒そうと思って、{nl}捜してはみたが見つからなかったと{nl}聞いている。",
-   "en": "",
+   "en": "I heard adventurers have searched{nl}for it many times, hoping to slay{nl}it, but never found it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:003a1",
    "jp": "それだけ用心深い魔物ってわけだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あの砂漠そのものが魔物だなんて{nl}噂もあるくらいだからな。",
-   "en": "",
+   "en": "Shows how cautious the thing is{esc:09}{esc:20}.{esc:09}{esc:02}{nl}There's even rumors the desert{nl}itself is the monster.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:0043d",
    "jp": "ちょっと、そんなやつ探すの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}嫌よ、暑い中、ウロウロするなんて。{nl}汗だくになんてなりたくないわ。",
-   "en": "",
+   "en": "Wait, we have to look for that{esc:09}{esc:20}?{esc:09}{esc:02}{nl}No way! Roaming around in the heat?{nl}I don't want to get all sweaty.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:004bb",
    "jp": "わがままを言うな、ティオ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ以上、砂漠化が進むのを黙って{nl}見ているわけにはいかないだろう。",
-   "en": "",
+   "en": "Don't be selfish, Tio{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We can't just stand by and watch{nl}the desert spread any further.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:00537",
    "jp": "しょ、しょうがないわねえ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}代えのお洋服、ロクなの持ってきて{nl}ないのに…ブツブツ…。",
-   "en": "",
+   "en": "F-Fine, I guess{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I didn't even bring any decent{nl}spare clothes... *grumble grumble*",
    "max": 255,
    "op": "msg"
   }

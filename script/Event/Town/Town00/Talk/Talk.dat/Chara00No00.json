@@ -5,42 +5,42 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:0005a",
    "jp": "お、ティオお嬢様。{nl}今日はどうしたんですかい？",
-   "en": "",
+   "en": "Oh, Miss Tio.{nl}What brings ya here today, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:00092",
    "jp": "せっかく従者試験に合格したのに{nl}まだ勇者様には{nl}会えてないのですかい？",
-   "en": "",
+   "en": "You passed the Servant exam and all,{nl}but you still ain't met{nl}the Hero yet, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:000ee",
    "jp": "ええ…。",
-   "en": "",
+   "en": "No...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:0010e",
    "jp": "そうですか…。",
-   "en": "",
+   "en": "I see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:00134",
    "jp": "ああ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ま、{esc:05}街外れの遺跡{esc:01}のほうに{nl}勇者様がいる気がするっ！！",
-   "en": "",
+   "en": "Ah!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I-I got a feelin' the Hero's over{nl}by the {esc:05}Outskirts Ruins{esc:01}!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:00187",
    "jp": "オレのカンが{esc:09}{esc:20}…{esc:09}{esc:02}オレのカンが{nl}そう言ってますっ！！",
-   "en": "",
+   "en": "My gut{esc:09}{esc:20}...{esc:09}{esc:02}my gut's{nl}tellin' me so!!",
    "max": 255,
    "op": "msg"
   },
@@ -54,126 +54,126 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:0020e",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}すいません。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Sorry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:0023c",
    "jp": "ま、まぁ、そのうち、会えると思うから{nl}そう気を落とさないでいきましょうぜ。",
-   "en": "",
+   "en": "W-Well, I'm sure you'll meet 'em{nl}one day, so don't be down, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:0029d",
    "jp": "そうね{esc:09}{esc:20}。{esc:09}{esc:02}ソルシィエは勇者さまに{nl}付き従う者ですもの。{nl}会えるに決まってるわよね。",
-   "en": "",
+   "en": "You're right{esc:09}{esc:20}.{esc:09}{esc:02} A Sorciere is one{nl}who serves the Hero.{nl}Of course we're bound to meet.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:0030b",
    "jp": "そうですよ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あ、ティオお嬢様、よかったら{nl}これどうぞ。",
-   "en": "",
+   "en": "That's right!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Oh, Miss Tio, if you'd like,{nl}take this.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:00363",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　いいの？",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} Are you sure?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:00386",
    "jp": "もちろんですよ。{nl}ティオお嬢様の役に立てるなら。",
-   "en": "",
+   "en": "Of course!{nl}If it helps you out, Miss Tio.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:003c0",
    "jp": "じゃあ、ありがたく使わせてもらうわ。",
-   "en": "",
+   "en": "Then I'll gladly put it to use.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:003ef",
    "jp": "はい！",
-   "en": "",
+   "en": "Sure thing!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:0040c",
    "jp": "{esc:03}解毒薬{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Antidote{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:0044a",
    "jp": "それじゃ、失礼するわね。",
-   "en": "",
+   "en": "Well then, I'll be going.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:0049d",
    "jp": "今日はどうしたんですかい？{nl}ティオお嬢様。",
-   "en": "",
+   "en": "What brings ya by today,{nl}Miss Tio?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:004de",
    "jp": "勇者様にはきっと会えますって。{nl}そう肩を落とさねぇでくだせぇ。",
-   "en": "",
+   "en": "You'll meet the Hero for sure.{nl}Don't you go mopin' like that, now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:00526",
    "jp": "いつものワガママなティオお嬢様は{nl}どこに行ったんですか{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Where'd the usual bratty Miss Tio{nl}go, eh{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:00579",
    "jp": "失礼ね！！",
-   "en": "",
+   "en": "How rude!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:0058e",
    "jp": "そうそう、その調子ですよ、{nl}ティオお嬢様。",
-   "en": "",
+   "en": "That's it, that's the spirit,{nl}Miss Tio.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:005cf",
    "jp": "もう…。",
-   "en": "",
+   "en": "Honestly...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:005ef",
    "jp": "さて、オレはちょいと{nl}用事があるので失礼しますぜ。",
-   "en": "",
+   "en": "Well, I got a little errand to run,{nl}so I'll be off now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No00:00638",
    "jp": "ええ。",
-   "en": "",
+   "en": "Sure.",
    "max": 255,
    "op": "msg"
   }

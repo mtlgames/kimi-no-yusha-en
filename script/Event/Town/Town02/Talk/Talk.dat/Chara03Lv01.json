@@ -19,7 +19,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:000ab",
    "jp": "ハイ{esc:09}{esc:20}！{esc:09}{esc:02}　その節はお世話になりまシタ。",
-   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} Thank you very much for{nl}the help of that time.",
+   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} Many thanks for{nl}your kind help at that time.",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:0020e",
    "jp": "いいえ。あなたがたに{nl}助けていただイタ、そのお礼デス。",
-   "en": "Not at all. It is my thanks{nl}for the helping you gave me.",
+   "en": "Not at all. It is a small token{nl}of thanks for coming to my aid.",
    "max": 255,
    "op": "msg"
   },

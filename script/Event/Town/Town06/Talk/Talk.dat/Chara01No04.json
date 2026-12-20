@@ -5,35 +5,35 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No04:00048",
    "jp": "フィジェ。{nl}調子はどうだい？",
-   "en": "",
+   "en": "Fije.{nl}How are you feeling?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No04:0006c",
    "jp": "いい",
-   "en": "",
+   "en": "Good",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No04:00072",
    "jp": "悪い",
-   "en": "",
+   "en": "Bad",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No04:00091",
    "jp": "そうかいそうかい。{nl}そりゃあ、いいことだねぇ。",
-   "en": "",
+   "en": "Is that so, is that so.{nl}Well, that's just lovely.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No04:000ea",
    "jp": "そりゃあ、いけないねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちゃんと、体を労わらないと。{nl}ムリは禁物だよ？",
-   "en": "",
+   "en": "Oh, that won't do{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You must take care of yourself.{nl}Don't overdo it, you hear?",
    "max": 255,
    "op": "msg"
   }

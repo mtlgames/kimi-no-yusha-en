@@ -40,7 +40,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:001a1",
    "jp": "ハイ。早くしないと、{nl}値が下がるものもありますカラ。",
-   "en": "Yes. If I am not quick, there{nl}are goods that drop in price.",
+   "en": "Yes. If I am not quick, some{nl}of my goods will lose value.",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:00270",
    "jp": "あ、これ、あまり物なので{nl}よかったら、ドウゾ。",
-   "en": "Ah, these are leftover goods, so{nl}if you like, please, take.",
+   "en": "Ah, this is a leftover, so{nl}if you like, please take it.",
    "max": 255,
    "op": "msg"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:002ed",
    "jp": "ハイ{esc:09}{esc:20}！{esc:09}{esc:02}　荷物になるだけですし、{nl}あなたがたに使っていただけるなら{nl}うれしいデス！",
-   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} For me it is only baggage,{nl}and if you can make use of it,{nl}I am very happy!",
+   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} It would only weigh me down,{nl}and if you can make use of it,{nl}I will be very happy!",
    "max": 255,
    "op": "msg"
   },

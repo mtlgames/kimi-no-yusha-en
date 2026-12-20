@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town00/Top/Top.dat/01:00056",
    "jp": "一通り、目につく人には{nl}声をかけたし…ギルドに行きましょう。",
-   "en": "",
+   "en": "I've talked to everyone who caught{nl}my eye... Let's head to the Guild.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Top/Top.dat/01:000a9",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   }

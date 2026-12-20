@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No01:00048",
    "jp": "魔王は強大…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物の大軍を引き連れて{nl}再び、総攻撃をするのじゃろうか…。",
-   "en": "",
+   "en": "The Demon King is mighty..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Will he lead a great monster army{nl}in an all-out attack again, eh...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No01:000a3",
    "jp": "今や魔物だけではなく、{nl}魔王にも怯えることになるとは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}嫌な世の中になったものよのぅ…。",
-   "en": "",
+   "en": "Not just monsters now--we must{nl}fear the Demon King too..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What a nasty world it's become...",
    "max": 255,
    "op": "msg"
   }

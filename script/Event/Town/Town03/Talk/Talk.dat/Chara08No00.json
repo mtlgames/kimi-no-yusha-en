@@ -12,14 +12,14 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara08No00:000d8",
    "jp": "私も聞いた話だから、よく知らないけど{nl}とてもユニークな魔物みたいよ？",
-   "en": "I only heard it secondhand, so I{nl}don't know much, but they sound{nl}like quite the unique monsters.",
+   "en": "I only heard it secondhand, so I{nl}don't know much, but they sound{nl}like a real one-of-a-kind bunch!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara08No00:00142",
    "jp": "その魔物たちがいなくなったおかげで、{nl}{esc:05}暗紫の森{esc:01}で、通れなかったところが{nl}通れるようになったそうよ。",
-   "en": "Since those monsters left, spots{nl}in the {esc:05}Dark Violet Forest{esc:01} that were{nl}blocked can be passed now, I hear.",
+   "en": "I hear the paths that were blocked{nl}in the {esc:05}Dark Violet Forest{esc:01} are{nl}open now that the monsters are gone.",
    "max": 255,
    "op": "msg"
   },

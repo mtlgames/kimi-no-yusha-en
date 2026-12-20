@@ -5,49 +5,49 @@
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:0004f",
    "jp": "ふぁぁぁぁ…。",
-   "en": "",
+   "en": "Yaaawn...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00075",
    "jp": "んん…{esc:09}{esc:20}？{esc:09}{esc:02}　その顔を見ると、{nl}上手くいったみてぇだな。{nl}ふあ…。",
-   "en": "",
+   "en": "Hmm...{esc:09}{esc:20}?{esc:09}{esc:02} From the look on your{nl}faces, seems it went well.{nl}*yawn*...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:000d1",
    "jp": "ああ、上手くいった。",
-   "en": "",
+   "en": "Yes. It went well.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:000fd",
    "jp": "おおっ{esc:09}{esc:20}！{esc:09}{esc:02}　感謝するぜ。{nl}これで安心して眠れるぜ。{nl}ほらよ、報酬だ。",
-   "en": "",
+   "en": "Whoa{esc:09}{esc:20}!{esc:09}{esc:02} Thanks a bunch.{nl}Now I can sleep easy.{nl}Here ya go, your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:0015c",
    "jp": "{esc:03}錬銀・電乱撃{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Silvercraft Surge{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00196",
    "jp": "ところでよ、どうやって{nl}あのじーさんを黙らせたんだ？",
-   "en": "",
+   "en": "By the way, how'd you get{nl}that old geezer to shut up?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:001e1",
    "jp": "それは{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Well{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -61,119 +61,119 @@
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:002d3",
    "jp": "ギルドのおじさんも喜んでたし、{nl}無事解決してよかったね。",
-   "en": "",
+   "en": "The Guild guy was happy too.{nl}I'm glad it all worked out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00322",
    "jp": "ええ。ですが、あれだけのことで{nl}報酬をもらうのは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なんだか、申し訳ないです。",
-   "en": "",
+   "en": "Indeed. But accepting a reward for{nl}so little effort{esc:09}{esc:20}...{esc:09}{esc:02}{nl}feels somewhat wrong, I must say.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:0038e",
    "jp": "うーん、でも、{nl}タンゴも頑張ったじゃないか。",
-   "en": "",
+   "en": "Hmm, but{nl}you worked hard too, Tango.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:003f5",
    "jp": "そうよ{esc:09}{esc:20}！{esc:09}{esc:02}　これは正当な報酬よ！{nl}依頼されてやったんだから{nl}いいのよ！",
-   "en": "",
+   "en": "Exactly{esc:09}{esc:20}!{esc:09}{esc:02} This is a fair reward!{nl}We did the job we were asked to,{nl}so it's fine!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00457",
    "jp": "そうだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これであの老人も{nl}大人しくなるといいな。",
-   "en": "",
+   "en": "Indeed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I hope that old man{nl}behaves himself now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:004a9",
    "jp": "いや{esc:09}{esc:20}…{esc:09}{esc:02}大人しくなるといいではなく、{nl}正しくは、{esc:05}大人しくな{esc:09}{esc:20}る{esc:01}{esc:09}{esc:02}だな。",
-   "en": "",
+   "en": "No{esc:09}{esc:20}...{esc:09}{esc:02}not \"I hope he behaves.\"{nl}Properly put: {esc:05}he wil{esc:09}{esc:20}l{esc:01}{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00538",
    "jp": "でも、タンゴがまさか{nl}あそこまでやるとは思わなかったよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じーさんも、タジタジだったね。",
-   "en": "",
+   "en": "But I never thought you'd go{nl}that far, Tango{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The old man was totally flustered.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:005d2",
    "jp": "ねぇ、結局あのなぞなぞの答えって{nl}なんだったの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}わたし、全然わからなかったわ。",
-   "en": "",
+   "en": "Hey, so what was the answer{nl}to that riddle{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I didn't get it at all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00640",
    "jp": "なんだ？　キミはまさか{nl}あの程度の問題もわからなかったのか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…しょうがないな。",
-   "en": "",
+   "en": "What? Don't tell me you couldn't{nl}solve a problem that simple{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Fine, then.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:006ae",
    "jp": "わ、悪かったわね！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こ、答えは何よ？{nl}みんなも知りたがってるわよ！",
-   "en": "",
+   "en": "W-Well, excuse me!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}S-So what's the answer?{nl}Everyone wants to know!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00710",
    "jp": "{esc:09}{esc:09}………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}答えは{esc:09}{esc:20}…{esc:09}{esc:02}春だ。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The answer{esc:09}{esc:20}...{esc:09}{esc:02}is spring.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00759",
    "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}は…春{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あーっ、そうかっ！　春っ！",
-   "en": "",
+   "en": "Huh...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}S...Spring{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Ohh, I get it! Spring!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:007ab",
    "jp": "タンゴさんって、{nl}結構ロマンチストなのね！{nl}ふふっ。",
-   "en": "",
+   "en": "Tango-san, you're{nl}quite the romantic!{nl}Hee hee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:007f5",
    "jp": "……な{esc:09}{esc:20}…{esc:09}{esc:02}何を言ってるんだキミは{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もう行くぞ！{nl}グズグズしているヒマはない。",
-   "en": "",
+   "en": "......Wh{esc:09}{esc:20}...{esc:09}{esc:02}what are you saying{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We're leaving!{nl}There is no time to dawdle.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00890",
    "jp": "……………春{esc:09}{esc:20}…{esc:09}{esc:02}春…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}雪がとけたら春…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…ステキ！",
-   "en": "",
+   "en": "...............Spring{esc:09}{esc:20}...{esc:09}{esc:02}spring..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}When the snow melts, it's spring...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}...How lovely!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:0090e",
    "jp": "春か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオちゃん。{nl}ボクたちの旅も、そうなるといいね！",
-   "en": "",
+   "en": "Spring, huh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tio-chan.{nl}Let's hope our journey's like that!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00968",
    "jp": "ええ！！",
-   "en": "",
+   "en": "Yeah!!",
    "max": 255,
    "op": "msg"
   }

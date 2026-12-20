@@ -40,7 +40,7 @@
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00243",
    "jp": "お、帰ったか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやら無事に鉱石、{nl}見つけたみてぇだな。",
-   "en": "Oh, you're back{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Looks like you found that ore{nl}safe and sound.",
+   "en": "Oh, you're back{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Looks like ya got that ore{nl}without a hitch.",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:002e1",
    "jp": "ほらよ、報酬だ。{nl}また次も頼んだぜ。",
-   "en": "Here ya go, your reward.{nl}Count on ya next time too.",
+   "en": "Here ya go, your reward.{nl}I'm countin' on ya next time too.",
    "max": 255,
    "op": "msg"
   },

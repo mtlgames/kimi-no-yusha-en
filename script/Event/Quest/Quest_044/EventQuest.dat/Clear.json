@@ -5,98 +5,98 @@
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0004f",
    "jp": "よう、おかえり。その様子じゃ、{nl}うまくいったみたいだな。",
-   "en": "",
+   "en": "Hey, welcome back. Looks like{nl}it went well.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0009e",
    "jp": "ええ。はい、キロク{esc:0F}{esc:10}{nl}って、キロク取り忘れたーーー！！",
-   "en": "",
+   "en": "Yeah. Here's the record{esc:0F}{esc:10}{nl}Wait, I forgot to take the record!!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:00111",
    "jp": "マスター、これを。",
-   "en": "",
+   "en": "Master, here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0012e",
    "jp": "ふむふむ。{nl}ん…{esc:09}{esc:20}？{esc:09}{esc:02}　ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふむふむ…！",
-   "en": "",
+   "en": "Hmm, hmm.{nl}Hm...{esc:09}{esc:20}?{esc:09}{esc:02} Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hmm, hmm...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0017e",
    "jp": "よし、わかった。ほらよ、報酬だ。",
-   "en": "",
+   "en": "Alright, got it. Here's your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:001b5",
    "jp": "{esc:03}ラベンダーのしおり{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Lavender Bookmark{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:001ff",
    "jp": "ああ。",
-   "en": "",
+   "en": "Yes.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0023e",
    "jp": "ちょ、ちょっと、タンゴさん！{nl}いつキロクなんて取ったのよ！？",
-   "en": "",
+   "en": "H-Hey, Tango-san!{nl}When did you take a record!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:00291",
    "jp": "やれやれ{esc:09}{esc:20}…{esc:09}{esc:02}そんなことにも{nl}気がつかないとはな…。",
-   "en": "",
+   "en": "Honestly{esc:09}{esc:20}...{esc:09}{esc:02}you didn't even{nl}notice that...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:002e0",
    "jp": "な、なによ…？",
-   "en": "",
+   "en": "Wh-What...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:00306",
    "jp": "さ、勇者様。{nl}半人前はおいて行きましょう。",
-   "en": "",
+   "en": "Come, Hero.{nl}Let us leave the novice behind.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0036d",
    "jp": "ちょっと、{esc:09}{esc:09}ターンーゴーさー{esc:09}{esc:02}ん！！",
-   "en": "",
+   "en": "Hey, {esc:09}{esc:09}Taaan-gooo-saaa{esc:09}{esc:02}n!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:003c8",
    "jp": "やれやれ…{esc:09}{esc:20}。{esc:09}{esc:02}依頼主からの話じゃ、{nl}助けた少女がすごい魔法使いだった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}って言ってたそうだけど…。",
-   "en": "",
+   "en": "Jeez..{esc:09}{esc:20}.{esc:09}{esc:02} The client says the girl{nl}who saved 'em was some great mage{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That's what I heard, anyway...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:00441",
    "jp": "どう見たら、{nl}そう見えるんだろうなぁ…。",
-   "en": "",
+   "en": "How'd anyone look at her{nl}and see that, I wonder...",
    "max": 255,
    "op": "msg"
   }

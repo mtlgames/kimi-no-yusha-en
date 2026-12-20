@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara02No01:00048",
    "jp": "ちょっと、あんたたち聞いたかい？{nl}魔王が倒されたらしいんだよ！",
-   "en": "",
+   "en": "Say, have you folks heard?{nl}They say the Demon King was slain!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara02No01:0009d",
    "jp": "これで、あたしらの生活は{nl}どんどんよくなっていくんだろうねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}楽しみだねぇ。",
-   "en": "",
+   "en": "Now our lives'll just keep{nl}getting better and better{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I can hardly wait.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara02No01:00109",
    "jp": "こりゃあ、長生きしなきゃいけないね。{nl}さ、今から、健康に気をつけなきゃ。",
-   "en": "",
+   "en": "Well, I'd better live a long life.{nl}Time to start minding my health.",
    "max": 255,
    "op": "msg"
   }

@@ -68,7 +68,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:002f0",
    "jp": "何言ってるのよ、ワンダさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者さまに、これだけの精鋭たちで{nl}負ける要素なんてないじゃないの。",
-   "en": "What are you saying, Wanda-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}With the Hero and an elite team like{nl}this, there's no way we can lose.",
+   "en": "Oh, please, Wanda-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}With the Hero and a team this good,{nl}how could we possibly lose?",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:005be",
    "jp": "軽々しく、勇者だ、{nl}優勝だというからだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うかれるのもいい加減にするんだな。",
-   "en": "That comes of so casually tossing{nl}around talk of Heroes and winning{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Stop getting carried away.",
+   "en": "That is what you get for crowing{nl}about the Hero and winning{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Stop getting carried away.",
    "max": 255,
    "op": "msg"
   },
@@ -236,7 +236,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:009b1",
    "jp": "その名も{nl}バトル・オブ・グランバード！",
-   "en": "Its name:{nl}the Battle of Granbird!",
+   "en": "We call it...{nl}the Battle of Granbird!",
    "max": 255,
    "op": "msg"
   },
@@ -264,7 +264,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:00b19",
    "jp": "チームワークなら任せろ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}盗賊のみで構成されたチーム{nl}「ならず者部隊ブラッド」！",
-   "en": "Teamwork is their middle name{esc:09}{esc:20}!{esc:09}{esc:02}{nl}A team made up entirely of thieves,{nl}the Rogue Squad \"Blood\"!",
+   "en": "Versus the masters of teamwork{esc:09}{esc:20}!{esc:09}{esc:02}{nl}A team made up entirely of thieves,{nl}the Rogue Squad \"Blood\"!",
    "max": 255,
    "op": "msg"
   },
@@ -285,7 +285,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:00c62",
    "jp": "あ、頭が痛い{esc:09}{esc:20}。{esc:09}{esc:02}{nl}緊張感のカケラもないな…。",
-   "en": "What a headache{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Not a shred of seriousness...",
+   "en": "M-my head hurts{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Not a shred of seriousness...",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:00ea7",
    "jp": "わぁぁぁぁぁ{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "Waaaaaah{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "Wooooooo{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -362,7 +362,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:010bf",
    "jp": "ふふふ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お姉ちゃんたち、よろしくね。",
-   "en": "Hehehe{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Nice to meet you, big sis!",
+   "en": "Hehehe{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Good luck, big sis! You guys too!",
    "max": 255,
    "op": "msg"
   },
@@ -411,7 +411,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:013ed",
    "jp": "次の相手は、若干８歳にして{nl}ビーストマスターの称号を得た天才{esc:09}{esc:20}！{esc:09}{esc:02}{nl}獣使い界のサラブレッド！！",
-   "en": "Next, the genius who became a{nl}Beastmaster at only 8 years old{esc:09}{esc:20}!{esc:09}{esc:02}{nl}A thoroughbred of beast tamers!!",
+   "en": "Next up, a prodigy who earned{nl}the Beastmaster title at age eight{esc:09}{esc:20}!{esc:09}{esc:02}{nl}A beast tamer born and bred!!",
    "max": 255,
    "op": "msg"
   },
@@ -425,14 +425,14 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:014d7",
    "jp": "子供だと思って、{nl}油断してもらっちゃ困るな！",
-   "en": "Don't you dare go easy on me{nl}just 'cause I'm a kid!",
+   "en": "Don't let your guard down{nl}just 'cause I'm a kid!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:0151a",
    "jp": "お姉ちゃんたち{esc:09}{esc:20}！{esc:09}{esc:02}{nl}賞金はいただきだからね！",
-   "en": "Big sis{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That prize money's all mine!",
+   "en": "Hey, big sis and friends{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That prize money's all mine!",
    "max": 255,
    "op": "msg"
   },
@@ -474,7 +474,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:017e7",
    "jp": "いかな子供とはいえ、{nl}戦いの場に立つ以上、容赦はせん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ゆくぞっ！！",
-   "en": "Child though you are, standing on{nl}the battlefield earns no mercy{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Have at you!!",
+   "en": "Child or no, you stand in battle,{nl}so I shall show no mercy{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Have at you!!",
    "max": 255,
    "op": "msg"
   },
@@ -502,378 +502,378 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:019c3",
    "jp": "さぁ、次の相手は誰！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}さっさとかかってらっしゃい！",
-   "en": "",
+   "en": "Now, who's next!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Hurry up and bring it on!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01a3a",
    "jp": "え～…Ｂブロックの試合が{nl}少々長引いているようです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}入場口でしばらくお待ちください。",
-   "en": "",
+   "en": "Uhhh... The Block B match seems{nl}to be running a little long{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Please wait at the entrance.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01adb",
    "jp": "なによそれ{esc:09}{esc:20}！{esc:09}{esc:02}　気が抜けるわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あ～あ…{nl}せっかくやる気になってたのに。",
-   "en": "",
+   "en": "What's that{esc:09}{esc:20}!{esc:09}{esc:02} Talk about a letdown{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ugh...{nl}And I was all fired up, too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01b3c",
    "jp": "ティオ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}試合前に変わりはないのだぞ？{nl}気持ちはわかるが、気を抜きすぎだ。",
-   "en": "",
+   "en": "Tio{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The match has not started yet.{nl}I understand, but you're too slack.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01ba4",
    "jp": "わ、わかってるわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それにボーっとして気を抜いてるのは{nl}ワンダさんだって{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "I-I know that{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Besides, the one spacing out and{nl}slacking off is Wanda-san{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01c0f",
    "jp": "おいおい…その話、ホントかよ！？",
-   "en": "",
+   "en": "Hey, hey... Is that for real!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01c3e",
    "jp": "間違いないって{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あいつの優勝に賭けようとしてた連中が{nl}大さわぎしてたからな。",
-   "en": "",
+   "en": "No doubt about it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The guys who were gonna bet on him{nl}to win were raisin' a huge fuss.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01c9d",
    "jp": "しっかし、前回の優勝者が消えるなんて{nl}どうなってるんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}間違いなく優勝候補だったんだろ？",
-   "en": "",
+   "en": "Still, last year's champ vanishin'?{nl}What's goin' on{esc:09}{esc:20}?{esc:09}{esc:02}{nl}He was a sure favorite, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01d08",
    "jp": "まったく、近頃の大会は{nl}変な事件ばかり起こるよな。",
-   "en": "",
+   "en": "Seriously, nothin' but weird stuff{nl}happens at tournaments these days.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01d54",
    "jp": "優勝候補の失踪！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}勇者様、今の話は…？",
-   "en": "",
+   "en": "A favorite has gone missing!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Hero, sir, what they just said...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01db9",
    "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}強い人ばかりが{nl}何人もいなくなってるんだって。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} They said lots of strong{nl}people have been disappearing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01dff",
    "jp": "やっぱり、{nl}調べたほうが良さそうだね？",
-   "en": "",
+   "en": "I think we'd better{nl}look into it, huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01e5d",
    "jp": "ちょっと待ちなさいよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今は大会の真っ最中でしょう？{nl}賞金を目の前にして…{esc:09}{esc:20}…{esc:09}{esc:02}ううん！",
-   "en": "",
+   "en": "Hold it right there{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We're in the middle of a tournament!{nl}With the prize money right..{esc:09}{esc:20}.{esc:09}{esc:02}No!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01ed7",
    "jp": "強い人が狙われてるって言うなら{nl}それこそ、わたしたちが優勝して{nl}囮になればいいじゃない！",
-   "en": "",
+   "en": "If strong people are the targets,{nl}then we just win the tournament{nl}and act as bait! Simple!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01f45",
    "jp": "う～ん{esc:09}{esc:20}。{esc:09}{esc:02}ティオちゃんにしては、{nl}一理あるような気がするね。",
-   "en": "",
+   "en": "Hmmm{esc:09}{esc:20}.{esc:09}{esc:02} For Tio-chan, that{nl}actually kind of makes sense.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01f9b",
    "jp": "チーム「星のエトワール」{nl}間もなく試合が始まります{esc:09}{esc:20}。{esc:09}{esc:02}{nl}至急入場してください！！",
-   "en": "",
+   "en": "Team \"Star Etoile,\"{nl}your match is about to begin{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Please enter at once!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01ffd",
    "jp": "ほらほらっ、{nl}試合にだって呼ばれてるじゃない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あんまり待たせちゃ悪いわよ。",
-   "en": "",
+   "en": "See, see? They're{nl}calling us for our match{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's rude to keep them waiting.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:0209f",
    "jp": "よく戻って来たものだ。{nl}怖気づいて逃げ出したかと思ったぞ。",
-   "en": "",
+   "en": "So you came back after all.{nl}I thought you had fled in fear.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:020f0",
    "jp": "（ムカッ！！）",
-   "en": "",
+   "en": "(Grrr!!)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02135",
    "jp": "おおっと、両者、激しいにらみ合い{esc:09}{esc:20}！{esc:09}{esc:02}{nl}チーム「星のエトワール」に{nl}対しますは…。",
-   "en": "",
+   "en": "Ooh, look at them glare at each{nl}other{esc:09}{esc:20}!{esc:09}{esc:02} Facing team{nl}\"Star Etoile\" is...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02194",
    "jp": "ある時は人、ある時は魔物に姿を変える{nl}十の顔を持つ幻術師集団{esc:09}{esc:20}！{esc:09}{esc:02}{nl}チーム「幻術伯爵ドゥーン」っ！",
-   "en": "",
+   "en": "Now man, now monster, the troupe of{nl}illusionists with ten faces{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Team \"Count Doon the Illusionist\"!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02236",
    "jp": "クククク。おまえたちに{nl}本当の恐怖を見せてやるとしよう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}変{esc:09}{esc:20}…{esc:09}{esc:02}身っ！！！",
-   "en": "",
+   "en": "Heh heh heh heh. Let us show{nl}you true terror{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Trans{esc:09}{esc:20}...{esc:09}{esc:02}form!!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02329",
    "jp": "勝者、チーム「星のエトワール」！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}数々の強敵を退けて、{nl}いよいよ決勝進出決定ですっ！",
-   "en": "",
+   "en": "The winner: team \"Star Etoile\"!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}They've beaten foe after foe and{nl}are headed for the finals at last!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02390",
    "jp": "さて、皆さんお待ちかねの{nl}決勝戦を前に！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}３位決定戦を行いたいと思いますっ！",
-   "en": "",
+   "en": "And now, before the final match{nl}you've all been waiting for!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We'll hold the third-place match!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:023fc",
    "jp": "それでは、選手の皆さんには{nl}最後の戦いの準備のため、{nl}一度ご退場いただきましょう！",
-   "en": "",
+   "en": "We'll now ask all our fighters{nl}to step out for a while to prepare{nl}for the final battle!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:0247d",
    "jp": "なるほど、そういうことか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやら一息つけそうだな。",
-   "en": "",
+   "en": "I see, so that's how it is{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Looks like we can catch our breath.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:024e5",
    "jp": "離れの控え室には、{nl}私が案内させていただきます{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さぁ、こちらへどうぞ。",
-   "en": "",
+   "en": "I'll show you to the waiting{nl}room in the annex{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This way, please.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02569",
    "jp": "うん、ありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よろしくね。",
-   "en": "",
+   "en": "Okay, thank you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Lead the way.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02611",
    "jp": "この先を曲がったところが{nl}控え室になります{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにか必要な物があれば、私が{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "The waiting room is just around{nl}the corner{esc:09}{esc:20}.{esc:09}{esc:02} If you need{nl}anything at all, I'll{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02683",
    "jp": "あぶないっ！！",
-   "en": "",
+   "en": "Look out!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:026fb",
    "jp": "くぅ…！！",
-   "en": "",
+   "en": "Nngh...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02710",
    "jp": "えっ！？{nl}あ、あの、私…。",
-   "en": "",
+   "en": "Huh!?{nl}Um, I-I...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:0275d",
    "jp": "ボクなら大丈夫{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それより、走れるよね？{nl}キミはこのまま逃げて。",
-   "en": "",
+   "en": "I'm okay{esc:09}{esc:20}!{esc:09}{esc:02}{nl}More importantly, can you run?{nl}Get away from here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:027bb",
    "jp": "は、はいっ！",
-   "en": "",
+   "en": "Y-yes!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02837",
    "jp": "なんという殺気だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者様、この魔物は一体！？",
-   "en": "",
+   "en": "Such bloodlust{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hero, sir, what is this monster!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:028a5",
    "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いろんな人が姿を消したのは、{nl}きっと、この魔物のしわざだと思う。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I bet this monster is the reason{nl}all those people disappeared.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02929",
    "jp": "わたしたちのことも倒そうって、{nl}待ち伏せていたってわけね。",
-   "en": "",
+   "en": "So it was lying in wait{nl}to take us out too, huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:0297a",
    "jp": "まぁいいわ。さっさと倒して、{nl}決勝戦に勢いをつけるわよ！",
-   "en": "",
+   "en": "Fine by me. Let's beat it fast and{nl}carry the momentum into the finals!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:029f6",
    "jp": "フッ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}少しはマシな相手が出てきたようだ。",
-   "en": "",
+   "en": "Hmph..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A slightly worthier foe at last.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02a41",
    "jp": "いいだろう。{nl}オレも手を貸してやる！",
-   "en": "",
+   "en": "Very well.{nl}I will lend you a hand!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02ace",
    "jp": "ふぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これで全部かな。",
-   "en": "",
+   "en": "Phew..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I think that's all of them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02afa",
    "jp": "はぁ…はぁ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}随分と手こずらせてくれたものね。{nl}急いで試合会場に戻らないと…。",
-   "en": "",
+   "en": "*huff*... *huff*{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They sure gave us a hard time.{nl}We have to hurry back to the ring...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02b91",
    "jp": "{esc:0F}{esc:0E}{esc:10}ここでターイムアップ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}時間切れによる不戦勝で、優勝はチーム{nl}「デビルクラッシャーズ」！！",
-   "en": "",
+   "en": "{esc:0F}{esc:0E}{esc:10}and that's tiiime{esc:09}{esc:20}!{esc:09}{esc:02}{nl}With a win by forfeit, the champion{nl}is team \"Devil Crushers\"!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02c05",
    "jp": "わぁぁぁぁぁ{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Waaaaaah{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02c4b",
    "jp": "そ、そんな{esc:09}{esc:20}、{esc:09}{esc:02}時間切れだなんて…。",
-   "en": "",
+   "en": "N-no way{esc:09}{esc:20},{esc:09}{esc:02} we ran out of time...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02ca3",
    "jp": "ごめんね、ティオちゃん。",
-   "en": "",
+   "en": "I'm sorry, Tio-chan.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02cd3",
    "jp": "な、なによ、いきなり{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうしてワンダさんがあやまるのよ？",
-   "en": "",
+   "en": "Wh-what's that all of a sudden{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Why are you apologizing, Wanda-san?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02d1f",
    "jp": "だってティオちゃんは、{nl}優勝したかったんでしょ？",
-   "en": "",
+   "en": "Well, you wanted to win,{nl}didn't you, Tio-chan?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02d66",
    "jp": "ワンダさん…。",
-   "en": "",
+   "en": "Wanda-san...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02d90",
    "jp": "べ、べつにいいわよ{esc:09}{esc:20}。{esc:09}{esc:02}ワンダさんが{nl}あやまるようなことじゃないし、{nl}魔物の被害だってなくなるんでしょ？",
-   "en": "",
+   "en": "I-it's fine, really{esc:09}{esc:20}.{esc:09}{esc:02} It's not{nl}your fault, Wanda-san. And now the{nl}monster attacks will stop, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02e12",
    "jp": "その話は、もうおしまい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さ、行きましょう。",
-   "en": "",
+   "en": "That's the end of it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Come on, let's go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02e50",
    "jp": "でも…。",
-   "en": "",
+   "en": "But...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02e70",
    "jp": "こんな所にいたって、{nl}１ＴＩＭの得にもならないの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっさとマスターに報告よ！",
-   "en": "",
+   "en": "Hanging around here won't earn{nl}us a single TIM{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Let's go report to the Master!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02edc",
    "jp": "うん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うん、そうだね！",
-   "en": "",
+   "en": "Okay..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Yeah, you're right!",
    "max": 255,
    "op": "msg"
   }

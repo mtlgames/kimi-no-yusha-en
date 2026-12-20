@@ -5,42 +5,42 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara11Lv00:00061",
    "jp": "この辺で錬銀術師が悪事を{nl}働いていることについてなんだが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにか知ってることはあるか？",
-   "en": "",
+   "en": "It's about a Silver Alchemist doing{nl}evil deeds around here{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do you know anything?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara11Lv00:000d9",
    "jp": "悪事{esc:09}{esc:20}？{esc:09}{esc:02}　聞いたことねぇな。{nl}助けてもらったことは{nl}たくさんあるが…。",
-   "en": "",
+   "en": "Evil deeds{esc:09}{esc:20}?{esc:09}{esc:02} Never heard of it.{nl}They've helped me out{nl}plenty, though...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara11Lv00:0012e",
    "jp": "そうか{esc:09}{esc:20}。{esc:09}{esc:02}わかった。{nl}時間を取らせてすまなかった。",
-   "en": "",
+   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02} Understood.{nl}Sorry to have taken your time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara11Lv00:0017d",
    "jp": "おう、じゃあな。",
-   "en": "",
+   "en": "Sure, see ya.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara11Lv00:001dc",
    "jp": "あの人は被害にあってないみたいだね。",
-   "en": "",
+   "en": "Looks like that guy wasn't a victim.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara11Lv00:00218",
    "jp": "そうですね{esc:09}{esc:20}。{esc:09}{esc:02}全員が全員、{nl}被害にあっているワケでは{nl}ないようですね。",
-   "en": "",
+   "en": "Indeed{esc:09}{esc:20}.{esc:09}{esc:02} It seems not{nl}everyone has been{nl}a victim.",
    "max": 255,
    "op": "msg"
   }

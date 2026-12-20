@@ -5,189 +5,189 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:0002f",
    "jp": "風使いの村{nl}フローディア",
-   "en": "",
+   "en": "Windcaller Village{nl}Flordia",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00070",
    "jp": "ここが{esc:05}フローディア{esc:01}だね。{nl}フシギな建物が、いーっぱいあるよ！",
-   "en": "",
+   "en": "So this is {esc:05}Flordia{esc:01}.{nl}There are sooo many weird buildings!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:000da",
    "jp": "不思議って言ったって、{nl}家しかないじゃない。{nl}ほんと、ヘンピな村ねー。",
-   "en": "",
+   "en": "Weird? There's nothing{nl}here but houses.{nl}What a backwater village.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00157",
    "jp": "ティオ。先に言っておく。{nl}くれぐれも失礼な態度はとるなよ。",
-   "en": "",
+   "en": "Tio. I'm warning you in advance.{nl}Do not be rude, whatever you do.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:001a8",
    "jp": "機嫌をそこねられて、{nl}協力してもらえなくなる{nl}可能性もある。",
-   "en": "",
+   "en": "If we offend them, they may{nl}refuse to help us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:001fa",
    "jp": "わかってるわよ！",
-   "en": "",
+   "en": "I know that!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00243",
    "jp": "それじゃ、さっそく村の人に{nl}話を聞きに行こうよ。",
-   "en": "",
+   "en": "Okay, let's go talk to the{nl}villagers right away.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:002a9",
    "jp": "待たれよ、旅の方{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…この村に一体、何用ですかな？",
-   "en": "",
+   "en": "Hold, travelers{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...What business might you have{nl}in this village?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00310",
    "jp": "あ、あの、ここは山奥{esc:09}{esc:20}…{esc:09}{esc:02}じゃなくて、{nl}ええと、イナカな村だから、{nl}知らないと思うけど{esc:09}{esc:20}…{esc:09}{esc:02}雲が大変なの！",
-   "en": "",
+   "en": "Oh, um, since this is the boonies{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I mean, a rural village, you might{nl}not know, but{esc:09}{esc:20}...{esc:09}{esc:02} the cloud is bad!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:003c1",
    "jp": "…バカ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もういい。キミは黙っていろ！",
-   "en": "",
+   "en": "...Idiot{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Enough. You keep quiet!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00432",
    "jp": "単刀直入に言わせてもらいます。",
-   "en": "",
+   "en": "Allow me to be blunt.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:0045b",
    "jp": "ふもとの混乱を治めるために、{nl}風使いの力を借りに来ました。",
-   "en": "",
+   "en": "We have come to borrow the{nl}Windcallers' power to quell{nl}the chaos down below.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:0049f",
    "jp": "ふむ{esc:09}{esc:20}…{esc:09}{esc:02}なにかよからぬことが{nl}起きているようですな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それはわかりました。",
-   "en": "",
+   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02} Something ill seems to{nl}be afoot{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That much I understand.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00500",
    "jp": "ですが、協力はできませぬ。{nl}お引取りくだされ。",
-   "en": "",
+   "en": "But we cannot help you.{nl}Kindly take your leave.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00566",
    "jp": "ちょっと、事情もロクに聞かないで{nl}断るなんて、どういうつもりよ！",
-   "en": "",
+   "en": "Hey, what's the idea, turning us{nl}down without even hearing us out!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:005de",
    "jp": "まぁ、いいでしょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}村人は、あなただけではありません。{nl}ほかに協力してくれる人を捜します。",
-   "en": "",
+   "en": "Very well{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You are not the only villager.{nl}We will find someone else to help.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:0064b",
    "jp": "無駄なことです。",
-   "en": "",
+   "en": "That would be futile.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00673",
    "jp": "どういう意味でしょうか？",
-   "en": "",
+   "en": "What do you mean by that?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00696",
    "jp": "これは、村の掟{esc:09}{esc:20}…{esc:09}{esc:02}決まりごと。{nl}だからこそ、村長であるワシが{nl}伝えに来たのです。",
-   "en": "",
+   "en": "It is the village law{esc:09}{esc:20}...{esc:09}{esc:02} our rule.{nl}That is precisely why I, the chief,{nl}came to tell you myself.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:006f5",
    "jp": "世俗の争いには関わってはならぬ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それを守ることで、ワシらは{nl}今まで村を守ってきました。",
-   "en": "",
+   "en": "We must stay out of worldly strife{esc:09}{esc:20}.{esc:09}{esc:02}{nl}By keeping that rule, we have{nl}protected our village all this time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:0076b",
    "jp": "ですが！",
-   "en": "",
+   "en": "But!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:0077e",
    "jp": "どのみち風を、力を封じたワシらに、{nl}大した力は使えませぬ……。",
-   "en": "",
+   "en": "Either way, we sealed away the wind,{nl}our power. We can do little now...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00813",
    "jp": "うー{esc:09}{esc:20}。{esc:09}{esc:02}なぁーーーーんで、{nl}この村の人たちは、{nl}こんなに協力的じゃないのよー！！",
-   "en": "",
+   "en": "Ugh{esc:09}{esc:20}.{esc:09}{esc:02} Whyyyyyyy are the{nl}people in this village{nl}so uncooperative!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00892",
    "jp": "仕方ありませんわ。{nl}村ごとに、風習や考え方が違うのは{nl}あたりまえですもの～。",
-   "en": "",
+   "en": "It can't be helped, dear.{nl}Every village has its own customs{nl}and ways of thinking, naturally.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:008f4",
    "jp": "それが地方なら、なおさらですわね。",
-   "en": "",
+   "en": "All the more so out in the country.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:0094c",
    "jp": "うむ。{nl}今回ばかりは、さすがに無理か。",
-   "en": "",
+   "en": "Indeed.{nl}This time, it seems hopeless.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:009a7",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}う～ん。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Hmmm.",
    "max": 255,
    "op": "msg"
   },
@@ -201,119 +201,119 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00a41",
    "jp": "もう、世話が焼けるわね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}風使いがダメなら、なにかほかの方法を{nl}考えればいいでしょ！！",
-   "en": "",
+   "en": "Honestly, you're hopeless{esc:09}{esc:20}!{esc:09}{esc:02}{nl}If the Windcallers won't help, we{nl}just have to think of another way!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00ad6",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ほかの？",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Another way?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00b00",
    "jp": "そうよ！{nl}例えば、わたしの魔法で、なんとか{nl}似たような力を作るとか{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "That's right!{nl}Like, I could use my magic to make{nl}a similar power somehow{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00b82",
    "jp": "ティオ、あきらめろ。{nl}キミに風の魔法の素質はない。",
-   "en": "",
+   "en": "Give it up, Tio.{nl}You have no talent for wind magic.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00bcb",
    "jp": "そんなの、やってみなくちゃ{nl}わからないじゃない！！",
-   "en": "",
+   "en": "You don't know that until{nl}I try!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00c14",
    "jp": "ヒントでもあれば、もしかして…。",
-   "en": "",
+   "en": "If I just had a hint, maybe...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00c70",
    "jp": "ふぅん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ヒント{esc:09}{esc:20}…{esc:09}{esc:02}ヒントね。",
-   "en": "",
+   "en": "Hmmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A hint{esc:09}{esc:20}...{esc:09}{esc:02} a hint, huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00cb5",
    "jp": "アロマさん。{nl}なにか心当たりでもあるの？",
-   "en": "",
+   "en": "Aroma-san.{nl}Do you have an idea?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00cf4",
    "jp": "実は、村の近くに遺跡があるのよね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その名も、{esc:05}風の遺跡{esc:01}！",
-   "en": "",
+   "en": "Thing is, there are ruins near the{nl}village{esc:09}{esc:20}.{esc:09}{esc:02} Their name? The {esc:05}Wind Ruins{esc:01}!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00d4f",
    "jp": "それと、さっきの村長さんの言葉。{nl}ヒントくらいあるんじゃないかしら？",
-   "en": "",
+   "en": "Plus, what the chief said just now.{nl}Bet there's a hint in there, hmm?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00daa",
    "jp": "確か、風の力を封じた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とか言ってたわよね？",
-   "en": "",
+   "en": "He did say they sealed away{nl}the wind's power{esc:09}{esc:20}.{esc:09}{esc:02} Didn't he?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00e19",
    "jp": "確かに、手がかりはあるかもしれないが{nl}あまり遺跡を荒らすようなマネは{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "There may well be a clue there,{nl}but we shouldn't go ransacking{nl}ruins too much{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00e7a",
    "jp": "でも、森も港町もほっとけないわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うん。ダメで元々{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたし…行ってみるわ！",
-   "en": "",
+   "en": "But we can't just ignore the forest{nl}or the port town{esc:09}{esc:20}.{esc:09}{esc:02} Yeah, worth a try{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'm...going to go see!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00f0d",
    "jp": "ティオちゃんの言う通りだね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まだ、できることがあるうちは{nl}あきらめちゃいけないんだ。行こう！",
-   "en": "",
+   "en": "Tio-chan is right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}While there's still something we{nl}can do, we can't give up. Let's go!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00fa7",
    "jp": "そうそうそう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}村のヒゲじじいも、遺跡に行くなとは{nl}言ってねーし、気にするこたねーよ！",
-   "en": "",
+   "en": "Yeah, yeah, yeah{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That bearded geezer never said not{nl}to go to the ruins, so who cares!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:01039",
    "jp": "人々のため、正当な理由もある{esc:09}{esc:20}…{esc:09}{esc:02}か。",
-   "en": "",
+   "en": "For the people's sake, we do have{nl}a just cause{esc:09}{esc:20}...{esc:09}{esc:02} I suppose.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:0107b",
    "jp": "わかりました。{nl}勇者様、行きましょう。",
-   "en": "",
+   "en": "Very well.{nl}Let us go, Hero.",
    "max": 255,
    "op": "msg"
   },
