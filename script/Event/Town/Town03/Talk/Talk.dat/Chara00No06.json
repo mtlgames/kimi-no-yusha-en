@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No06:0005a",
    "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おねえちゃんにおにいちゃん！{nl}これ、あげる！！",
-   "en": "Oh{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Big Sis! Big Bro!{nl}Here, this is for you!!",
+   "en": "Oh{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Miss! Mister!{nl}Here, this is for you!!",
    "max": 255,
    "op": "msg"
   },
@@ -19,7 +19,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No06:000ea",
    "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}でもね、おにいちゃんと{nl}おねえちゃんたちになら{nl}あげてもいいんだ！",
-   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} But it's you guys!{nl}I'd be happy to give it to{nl}Big Bro, Big Sis and everyone!",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} But you know what?{nl}I don't mind giving it to you,{nl}mister, miss, and everybody!",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No06:00221",
    "jp": "おにいちゃんに、おねえちゃん。{nl}お外に行くなら気をつけてね？",
-   "en": "Big Bro, Big Sis,{nl}be careful if you go outside, okay?",
+   "en": "Mister, miss,{nl}be careful if you go outside, okay?",
    "max": 255,
    "op": "msg"
   },

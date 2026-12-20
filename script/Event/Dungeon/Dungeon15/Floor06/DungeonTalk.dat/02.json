@@ -250,7 +250,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00c91",
    "jp": "わけあって、この先にいるという{nl}星に仕える者、先代従者に会いに来た。",
-   "en": "We have our reasons: we seek the one{nl}who serves the stars, the previous{nl}servant, said to dwell beyond here.",
+   "en": "We have cause to seek one who serves{nl}the stars: the previous Hero's{nl}servant, said to dwell beyond here.",
    "max": 255,
    "op": "msg"
   },
@@ -334,7 +334,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:0102c",
    "jp": "だが、俺たちはあなたに{esc:0F}{esc:10}{nl}先代の従者に会えば{nl}星鍵を直せると聞いた。",
-   "en": "Yet we were told if we met you{esc:0F}{esc:10}{nl}if we met the previous servant,{nl}we could have the Star Key repaired.",
+   "en": "Yet we heard that if we met you{esc:0F}{esc:10}{nl}the previous Hero's servant, we{nl}could have the Star Key repaired.",
    "max": 255,
    "op": "msg"
   },

@@ -166,7 +166,7 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:009c2",
    "jp": "ちょっと待てよ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そういや、変なやつがいたな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…旅の占い師とか言ってたか。",
-   "en": "Hang on a sec...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Come to think of it, there was this{nl}odd guy{esc:09}{esc:20}.{esc:09}{esc:02} A travelin' fortune-teller?",
+   "en": "Hang on a sec...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Come to think of it, there was this{nl}odd gal{esc:09}{esc:20}.{esc:09}{esc:02} A travelin' fortune-teller?",
    "max": 255,
    "op": "msg"
   },
@@ -180,21 +180,21 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:00a7c",
    "jp": "あんたらが砦を出た後の話だ。{nl}勇者に会いたいとかいうやつが{nl}来たらしい。",
-   "en": "This is after you left the fortress.{nl}Some guy showed up sayin' he{nl}wanted to meet the Hero.",
+   "en": "This is after you left the fortress.{nl}Some woman showed up sayin' she{nl}wanted to meet the Hero.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:00acd",
    "jp": "力になれるとか言ってたらしいが、{nl}肝心の勇者がいないっていうんで、{nl}そのまま帰ってもらったって話だ。",
-   "en": "Said he could help, apparently.{nl}But the Hero wasn't around, so{nl}they just sent him on his way.",
+   "en": "Said she could help, apparently.{nl}But the Hero wasn't around, so{nl}they just sent her on her way.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:00b47",
    "jp": "その人、今はどこにいるの？",
-   "en": "Where is he now?",
+   "en": "Where is she now?",
    "max": 255,
    "op": "msg"
   },
@@ -222,7 +222,7 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:00c47",
    "jp": "{esc:05}ファルコン{esc:01}で待ってるとさ。{nl}今もいるかはわからねぇけどな。",
-   "en": "Said he'd be waitin' in {esc:05}Falcon{esc:01}.{nl}No tellin' if he's still there.",
+   "en": "Said she'd be waitin' in {esc:05}Falcon{esc:01}.{nl}No tellin' if she's still there.",
    "max": 255,
    "op": "msg"
   },

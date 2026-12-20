@@ -691,14 +691,14 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:01d9d",
    "jp": "あぁ{esc:09}{esc:20}！{esc:09}{esc:02}　勇者の仲間の日焼け女！",
-   "en": "Ah{esc:09}{esc:20}!{esc:09}{esc:02} The tanned girl with the Hero!",
+   "en": "Ah{esc:09}{esc:20}!{esc:09}{esc:02} The Hero's little Miss Suntan!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:01ddb",
    "jp": "誰が日焼け女じゃ！{nl}そなたに言われとうない！",
-   "en": "Who are you calling \"tanned\"!{nl}I'll not hear that from you!",
+   "en": "Who are you calling Miss Suntan!?{nl}I'll not hear that from you!",
    "max": 255,
    "op": "msg"
   },

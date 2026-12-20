@@ -152,7 +152,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:00b1b",
    "jp": "もー、ティオちゃんは{nl}短気だから失敗するんだよ。",
-   "en": "Aw, Tio-chan, it goes wrong{nl}because you rush things.",
+   "en": "Aw, Tio-chan, it's that temper{nl}of yours that trips you up.",
    "max": 255,
    "op": "msg"
   },
@@ -649,7 +649,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:02303",
    "jp": "（そういえば{esc:09}{esc:20}、{esc:09}{esc:02}初めて会ったときは、{nl}　魔法でケガを治して{nl}　あげられなかったんだっけ…）",
-   "en": "(That's right{esc:09}{esc:20},{esc:09}{esc:02} when we first met,{nl} I couldn't heal her wound{nl} with magic, could I...)",
+   "en": "(Come to think of it{esc:09}{esc:20},{esc:09}{esc:02} when I first{nl} met Wanda-san, I couldn't heal{nl} his arm with magic...)",
    "max": 255,
    "op": "msg"
   },

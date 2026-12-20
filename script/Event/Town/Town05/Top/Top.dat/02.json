@@ -411,14 +411,14 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:0110c",
    "jp": "…ダメじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}星の坑道{esc:01}ごときで、あんなに困っている{nl}ようでは、この旅はムリじゃ。",
-   "en": "...No{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If the {esc:05}Star Mine{esc:01} alone troubled thee{nl}so, this journey is beyond thee.",
+   "en": "...No{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If even the {esc:05}Star Mine{esc:01} gave you{nl}trouble, this journey is beyond you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:0117e",
    "jp": "じゃが…スジはなかなかじゃったぞ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}将来、わらわと一緒に冒険が{nl}できるようになるかもしれんな。",
-   "en": "But...thou didst show promise{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Someday, thou mayest be able{nl}to adventure alongside me.",
+   "en": "But... you showed real promise{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Someday, you may well be able{nl}to adventure alongside me.",
    "max": 255,
    "op": "msg"
   },
@@ -432,7 +432,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:01223",
    "jp": "わらわはウソはつかん、本当じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃが、今はまだあぶないことをしては{nl}ならぬぞ？",
-   "en": "I do not lie. It is true{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But for now, thou must not do{nl}anything dangerous, hear?",
+   "en": "I do not lie. It is true{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But for now, you must not do{nl}anything dangerous, understood?",
    "max": 255,
    "op": "msg"
   },

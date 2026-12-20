@@ -313,7 +313,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:0125f",
    "jp": "だから、身をていしてまで{nl}助けてくれたんですよ？{nl}だから{esc:09}{esc:20}…{esc:09}{esc:02}だから{esc:0F}{esc:10}",
-   "en": "That's why Maa-san shielded you{nl}with its own body, you know?{nl}So{esc:09}{esc:20}...{esc:09}{esc:02}so{esc:0F}{esc:10}",
+   "en": "That's why Maa-san risked his life{nl}to save you, you know?{nl}So{esc:09}{esc:20}...{esc:09}{esc:02}so{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -453,7 +453,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:01936",
    "jp": "（こんなとき、勇者様ならば{nl}　どう考えただろうか…）",
-   "en": "(At a time like this, what{nl}would the Hero have thought...)",
+   "en": "(What would our Hero think{nl}at a time like this...?)",
    "max": 255,
    "op": "msg"
   },

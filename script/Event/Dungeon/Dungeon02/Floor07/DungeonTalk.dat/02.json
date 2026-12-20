@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/02:0016d",
    "jp": "あぶないし、離れたら困るから{nl}おねえさんと手をつなぎましょう。",
-   "en": "It's dangerous here. Take my hand{nl}so we don't get separated, okay?",
+   "en": "It's dangerous here. Hold on to{nl}your big sis so we stay together.",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/02:0025d",
    "jp": "お兄ちゃん、手、つないでいい？",
-   "en": "Mister, can I hold your hand?",
+   "en": "Big brother, can I hold your hand?",
    "max": 255,
    "op": "msg"
   },

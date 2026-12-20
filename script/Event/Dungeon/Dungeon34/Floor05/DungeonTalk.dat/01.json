@@ -698,7 +698,7 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:02122",
    "jp": "そうね。昔からいつも、私のことばかり{nl}気にしてくれた人だから{esc:0F}{esc:0E}{esc:10}{nl}ううん{esc:09}{esc:20}…{esc:09}{esc:02}今もそうだったわね。",
-   "en": "Yes. All along, he only ever{nl}worried about me{esc:0F}{esc:0E}{esc:10}{nl}No{esc:09}{esc:20}...{esc:09}{esc:02}and he still did, even now.",
+   "en": "Yes. He always worried about me{nl}more than anything else{esc:0F}{esc:0E}{esc:10}{nl}No{esc:09}{esc:20}...{esc:09}{esc:02}he still does, even now.",
    "max": 255,
    "op": "msg"
   },

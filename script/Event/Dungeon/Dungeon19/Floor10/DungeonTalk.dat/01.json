@@ -285,7 +285,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00e43",
    "jp": "そうじゃなくて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}もうこんなことはしないって{esc:09}{esc:20}…{esc:09}{esc:02}グレイ{esc:09}{esc:09}、{esc:09}{esc:02}{nl}キミにそう約束して欲しいんだ。",
-   "en": "No, I mean{esc:09}{esc:20}...{esc:09}{esc:02}{nl}never doing this again{esc:09}{esc:20}...{esc:09}{esc:02}Gray{esc:09}{esc:09},{esc:09}{esc:02}{nl}I want you to promise me that.",
+   "en": "No, I want you to say{esc:09}{esc:20}...{esc:09}{esc:02}{nl}you'll never do this again{esc:09}{esc:20}...{esc:09}{esc:02}Gray{esc:09}{esc:09},{esc:09}{esc:02}{nl}please, promise me that.",
    "max": 255,
    "op": "msg"
   },

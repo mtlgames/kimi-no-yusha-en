@@ -866,7 +866,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:029a6",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}勇者さまのソルシィエ{esc:09}{esc:20}、{esc:09}{esc:02}{nl}{esc:05}ティオ＝リッヂモンド{esc:01}{nl}初めて勇者さまのお役に立ちます！",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}The Hero's Sorciere{esc:09}{esc:20},{esc:09}{esc:02}{nl}{esc:05}Tio Ridgemond{esc:01}, now helps{nl}her Hero for the very first time!",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}I, the Hero's Sorciere{esc:09}{esc:20},{esc:09}{esc:02}{nl}{esc:05}Tio Ridgemond{esc:01}, will be of use{nl}to my Hero for the very first time!",
    "max": 255,
    "op": "msg"
   },
@@ -1111,7 +1111,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:033ca",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}軽い{esc:09}{esc:20}…{esc:09}{esc:02}冗談。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Just{esc:09}{esc:20}...{esc:09}{esc:02}a light joke.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Kidding{esc:09}{esc:20}...{esc:09}{esc:02}Lighten up.",
    "max": 255,
    "op": "msg"
   },
@@ -1272,7 +1272,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:03caa",
    "jp": "神が{esc:05}世界を賭けて戦{esc:09}{esc:20}う{esc:09}{esc:02}{esc:01}という魔王の{nl}誘いにのり、世界のバランスが{nl}崩れ始めた{esc:09}{esc:20}。{esc:09}{esc:02}その頃でしょうか？",
-   "en": "God accepted the Demon King's dare{nl}to {esc:05}stake the world on a battle{esc:09}{esc:20}...{esc:09}{esc:02}{esc:01}{nl}The balance began to shift then{esc:09}{esc:20}.{esc:09}{esc:02}",
+   "en": "God accepted the Demon King's dare{nl}to {esc:05}stake the world on a battle{esc:09}{esc:20}...{esc:09}{esc:02}{esc:01}{nl}The balance shifted{esc:09}{esc:20}.{esc:09}{esc:02} Around then?",
    "max": 255,
    "op": "msg"
   },
@@ -1664,7 +1664,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:04f96",
    "jp": "この世界の勇者が不在である今{esc:09}{esc:20}、{esc:09}{esc:02}{nl}これは、あなた以外に{nl}任せられる者がおりません。",
-   "en": "With this world now without a Hero{esc:09}{esc:20},{esc:09}{esc:02}{nl}there is no one but you{nl}whom I can entrust with this.",
+   "en": "With this world's own Hero gone{esc:09}{esc:20},{esc:09}{esc:02}{nl}there is no one but you{nl}whom I can entrust with this.",
    "max": 255,
    "op": "msg"
   },

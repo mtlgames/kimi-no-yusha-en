@@ -40,7 +40,7 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00239",
    "jp": "{esc:09}{esc:08}私の命運も…ここまでのようだ{esc:09}{esc:20}。{nl}{esc:09}{esc:08}彼ら…兵器たちの意識とともに{nl}…私は往こう。",
-   "en": "{esc:09}{esc:08}My fate too, it seems, ends here{esc:09}{esc:20}.{nl}{esc:09}{esc:08}With them... the weapons' minds,{nl}...I shall go.",
+   "en": "{esc:09}{esc:08}My fate too, it seems, ends here{esc:09}{esc:20}.{nl}{esc:09}{esc:08}I shall go with them...{nl}the minds within those weapons.",
    "max": 255,
    "op": "msg"
   },
@@ -131,7 +131,7 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00605",
    "jp": "強力な勇者の力が{nl}封印されているほかの古代兵器を{nl}目覚めさせてしまう前に…。",
-   "en": "Before we wake other ancient weapons{nl}in which a mighty Hero's power{nl}lies sealed...",
+   "en": "Before the Hero's mighty power{nl}awakens the other ancient weapons{nl}that lie sealed away...",
    "max": 255,
    "op": "msg"
   },

@@ -348,7 +348,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0106a",
    "jp": "その割には偉そうだね？",
-   "en": "Then how come you're acting{nl}like such a know-it-all?",
+   "en": "Then how come you sound{nl}so sure of yourself?",
    "max": 255,
    "op": "msg"
   },
@@ -411,7 +411,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01415",
    "jp": "そう、最初は{esc:09}{esc:20}…{esc:09}{esc:02}{nl}おとうさまが読んでくださった{nl}一冊の絵本がキッカケ。",
-   "en": "Yes, in the beginning{esc:09}{esc:20}...{esc:09}{esc:02}{nl}it was a picture book Father{nl}read to me that started it all.",
+   "en": "It all started{esc:09}{esc:20}...{esc:09}{esc:02}{nl}with a picture book{nl}Father read to me.",
    "max": 255,
    "op": "msg"
   },

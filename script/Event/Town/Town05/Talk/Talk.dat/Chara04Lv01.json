@@ -873,7 +873,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02fa3",
    "jp": "事情はわかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、うかつに洞窟を攻めては{nl}人質が危険なのではないか？",
-   "en": "I understand the situation{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But if we rashly storm the cave,{nl}won't the hostage be in danger?",
+   "en": "I understand the situation{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But if we rashly storm the cave,{nl}won't any hostages be in danger?",
    "max": 255,
    "op": "msg"
   },
@@ -957,7 +957,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:033af",
    "jp": "ねぇ、シルクさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もしも、人質を盾にされた場合、{nl}どうすればいいの？　作戦は失敗…？",
-   "en": "Hey, Silk-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If they use the hostage as a shield,{nl}what then? Does the plan fail...?",
+   "en": "Hey, Silk-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If they use a hostage as a shield,{nl}what then? Does the plan fail...?",
    "max": 255,
    "op": "msg"
   },
