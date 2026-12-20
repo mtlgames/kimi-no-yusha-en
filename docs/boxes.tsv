@@ -6,8 +6,9 @@ script_center	stored	36	work/qa/boxes/script_center.png	Centered narration band 
 script_choice	none	36	work/qa/boxes/script_choice.png	Event choice bar (op 2C); centered in ~240 px bar, 1 line
 script_caption	stored	20	work/qa/boxes/script_caption.png	Centered caption popup (op A9); ~126 px inner, 2 lines max
 chara_name	none	24	work/qa/boxes/chara_name.png	Speaker name plate (CharaName.dat); resizes dynamically, 24 cells measured cleanly
-item_name	none	18	work/qa/boxes/item_name.png	Item/Weapon/Armor/Acc/SkillBook/StarDust names (*Param.dat); tightest box is battle item list before x05 (18 cells)
-item_desc	stored	32	work/qa/boxes/item_desc.png	Item/equip descriptions (*Info.dat); ~196 px bottom help bar, 2 lines max
+item_name	none	20	work/qa/boxes/item_name.png	Item/Weapon/Armor/Acc/SkillBook/StarDust names (*Param.dat); battle item list & canvas widened +16 px in phase 7 (patches/arm9.tsv, D4/D15) -> 20 cells before x05
+equip_desc	stored	32	work/qa/boxes/equip_desc.png	WeaponInfo/ArmorInfo descriptions; bottom help bar prepends stat line (Strength+N Intellect+N), leaving 1 line (32 cells) for description
+item_desc	stored	32	work/qa/boxes/item_desc.png	Item/Accessory/SkillBook/StarDust descriptions (*Info.dat); ~196 px bottom help bar, 2 lines max
 magic_skill_name	none	18	work/qa/boxes/magic_skill_name.png	MagicData/SkillData names; battle & menu lists before SP column (18 cells = 18 B structural max)
 magic_skill_desc	stored	32	work/qa/boxes/magic_skill_desc.png	MagicInfoData/SkillInfoData descriptions; ~196 px bottom bar, 2 lines max (66 B structural max)
 battle_help	none	18	work/qa/boxes/battle_help.png	BattleHelpData.dat INFO box & Starbook short summary; 18 cells visual width (17 B NUL-terminated structural max for EN)

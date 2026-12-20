@@ -42,8 +42,8 @@
 - [ ] System/ItemData/SkillBookInfo:112-115 - 全体初級星術, basic all-target Star Arts - Japanese itself repeats the preceding tier despite the Hex names occupying the middle position. Verify the actual tier before changing it - A Star Tome for casting{nl}intermediate all-target fire Star Arts (if confirmed, rewrap for the 32-cell limit and apply to all four elements)
 - [ ] System/ItemData/WeaponInfo:074 - 翠鉛石, Green Lead ore - Match the established material capitalization - A ceremonial axe made{nl}of Green Lead ore
 - [ ] System/ItemData/WeaponParam:130 - ルルイエの異本, R'lyeh apocrypha - "Text" loses the connection to Shadow Apocrypha at WeaponParam:122 and the distinction from R'lyeh Manuscript - R'lyeh Apocrypha
-- [ ] `Chapter10:0033a` - Zolva's prolonged silence - Blank EN retains Japanese punctuation and timing. Normalize to ASCII during polish. - `{esc:09}{esc:09}............{nl}............`
-- [ ] `Chapter11:00797` - Tio silently considers Wanda's origins - Blank EN retains Japanese punctuation. Preserve the reflective pause in ASCII. - `({esc:09}{esc:09}.........{esc:09}{esc:02})`
+- [x] `Chapter10:0033a` - Zolva's prolonged silence - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
+- [x] `Chapter11:00797` - Tio silently considers Wanda's origins - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
 - [ ] `Chapter11:00b4c` - Wanda thinks the ritual finished while everyone slept - His certainty sounds slightly odd after Tio witnessed him awake at the spring. Restore his tentative phrasing. - `Well{esc:09}{esc:20}.{esc:09}{esc:02} I guess it all happened{nl}while everyone was asleep.{nl}So nobody saw it.`
 - [ ] `Chapter12:0135b` - Tango apologizes for his companions' behavior - Singular "companion's" overlooks Tom and Sera's contribution to the confrontation. - `My apologies for my companions'{nl}rudeness earlier{esc:09}{esc:20}.{esc:09}{esc:02} We are mercenaries{nl}sent here on a Guild contract.`
 - [ ] `Chapter13:002fb` - Wanda reads Face's expression - "Your face, Face" introduces an accidental punchline into a sincere exchange. - `I thought so, Face{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I could kinda tell from the look{nl}on your face.`
@@ -518,18 +518,18 @@
 - [ ] Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:0275d - Wanda urges the receptionist to escape - "More importantly" sounds overly formal during an immediate rescue - `I'm okay{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Can you run?{nl}Go on, get out of here!`
 - [ ] Event/Town/Town02/Top/Top.dat/01:00943 - Heim insists demons and the Hero are destined to fight - Lowercase generic "heroes" weakens her appeal to their established roles - `A{esc:09}{esc:0C}-ny-{esc:09}{esc:02}way{esc:09}{esc:20},{esc:09}{esc:02} demons and the Hero{nl}have always been fated to fight!`
 - [ ] Event/Town/Town02/Top/Top.dat/01:00cab - Wanda redirects Tio after sparing Heim - Repeated "More importantly" sounds unusually formal for Wanda - `Anyway, aren't we{nl}in a hurry?`
-- [ ] Event/Town/Town00/Talk/Talk.dat/Chara00No00:001d6 - Tio silently stares down Alan's invented hunch - Blank EN retains Japanese punctuation - `{esc:09}{esc:09}.................................{esc:09}{esc:02}.`
-- [ ] Event/Town/Town00/Talk/Talk.dat/Chara02No04:00380 - Tio silently processes Gramps's bargaining - Blank EN retains Japanese punctuation - `({esc:09}{esc:09}..............................{esc:09}{esc:02})`
-- [ ] Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:0015f - Tio recoils from Basilio's invitation - Blank EN retains Japanese punctuation - `{esc:09}{esc:09}.....................{esc:09}{esc:02}.`
-- [ ] Event/Town/Town01/Top/Top.dat/01:015a4 - Wanda falls quiet after Tio celebrates their adventure - Blank EN retains Japanese punctuation - `{esc:09}{esc:09}.........{esc:09}{esc:02}.`
-- [ ] Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00500 - Tango silently judges Tio's failed introduction - Blank EN retains Japanese punctuation - `{esc:09}{esc:09}......................`
-- [ ] Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:015c0 - Tio reflects on her childhood resolve - Blank EN retains Japanese punctuation - `{esc:09}{esc:09}.................................{esc:09}{esc:02}.`
-- [ ] Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:0043c - Contestant A silently glares - Blank EN retains Japanese punctuation - `{esc:09}{esc:09}...........................{esc:09}{esc:02}.`
-- [ ] Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:00463 - Contestant B prolongs the glaring gag - Blank EN retains Japanese punctuation - `{esc:09}{esc:09}..............................{esc:09}{esc:02}.`
-- [ ] Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:007b3 - Wanda quietly considers the disappearances - Blank EN retains Japanese punctuation - `{esc:09}{esc:09}........................{esc:09}{esc:02}.`
-- [ ] Event/Town/Town02/Top/Top.dat/01:01c09 - Dranco silently communicates with the Missus - Blank EN retains Japanese punctuation - `{esc:09}{esc:09}........................{esc:09}{esc:02}.`
-- [ ] Event/Town/Town02/Top/Top.dat/02:00052 - Tango broods over the investigation - Blank EN retains Japanese punctuation - `{esc:09}{esc:09}..............................{esc:09}{esc:02}.`
-- [ ] Event/Town/Town02/Top/Top.dat/02:00331 - Tango silently recognizes the suspected culprit - Blank EN retains Japanese punctuation - `{esc:09}{esc:09}........................{esc:09}{esc:02}.`
+- [x] Event/Town/Town00/Talk/Talk.dat/Chara00No00:001d6 - Tio silently stares down Alan's invented hunch - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
+- [x] Event/Town/Town00/Talk/Talk.dat/Chara02No04:00380 - Tio silently processes Gramps's bargaining - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
+- [x] Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:0015f - Tio recoils from Basilio's invitation - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
+- [x] Event/Town/Town01/Top/Top.dat/01:015a4 - Wanda falls quiet after Tio celebrates their adventure - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
+- [x] Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00500 - Tango silently judges Tio's failed introduction - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
+- [x] Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:015c0 - Tio reflects on her childhood resolve - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
+- [x] Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:0043c - Contestant A silently glares - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
+- [x] Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:00463 - Contestant B prolongs the glaring gag - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
+- [x] Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:007b3 - Wanda quietly considers the disappearances - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
+- [x] Event/Town/Town02/Top/Top.dat/01:01c09 - Dranco silently communicates with the Missus - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
+- [x] Event/Town/Town02/Top/Top.dat/02:00052 - Tango broods over the investigation - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
+- [x] Event/Town/Town02/Top/Top.dat/02:00331 - Tango silently recognizes the suspected culprit - Normalized to ASCII punctuation (`work/tl/fix_punct.tsv`)
 - [ ] Event/Town/Town12/Top/Top.dat/04:01538 - Tio decides to leave her companions guarding the village - "I'll go on my own" sounds contradictory when she immediately tells Lara they're going together. - (Wanda-san and the others have to{nl}protect the village..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll have to handle this myself.)
 - [ ] Event/Town/Town12/Top/Top.dat/05:0227b - Tango repeats his familiar instruction to Tio - Slightly different wording obscures the verbal callback to Chara10Lv00:00220. - I have a plan.{nl}Just watch quietly.
 - [ ] Event/Town/Town12/Top/Top.dat/05:02d0c - Aroma observes that the breaking point is near - "I'm right at my limit" assigns the frustration to Aroma despite the preceding buildup of Bud's exasperation. - Mmmm!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Just about at breaking point.{nl}Maybe it's about time?
@@ -606,3 +606,11 @@
 - [ ] Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:009bb - Wanda catches himself calling Tio an old man - Completing the insult weakens his abrupt denial two lines later - `Tio-chan, you sound just like{nl}an old ma{esc:0F}{esc:10}`
 - [ ] Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/03:00f54 - Tio discovers her family's mainland reputation - "Continent" obscures the distinction between Riverhill and the mainland - `They know me on the mainland, too?{nl}Am I actually kind of famous?`
 - [ ] Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:01040 - Wanda agrees that Melvi resembles a chick - "She really does" lacks a matching verb in Tio's preceding comparison - `Oh, you're right. She looks like one!`
+- [ ] StoryPiece/ChapterName:04.1 - 「穿て！」 commands the meteor to strike through something - "Pierce" sounds incomplete as a standalone command - `Strike, Silver Meteor!!`
+- [ ] System/ItemData/AccessoryInfo:072 - 「長い戦いの末に生まれた友情の証」 means a token of friendship forged through long battles - The description loses the token imagery - `A bond forged in long battles.{nl}Combos trigger far more often`
+- [ ] System/MagicData/MagicData:045-049 - リグレス lowers the named attribute - "Regress" sounds unnatural as an offensive spell verb - Sap Might / Sap Armor / Sap Magic / Sap Mind / Sap Speed
+- [ ] `Dungeon15/Floor06/02:00e3e` - 「おまえたちの捜している従者とやら…それは、おそらく」 sets up the dragon's identity reveal - Restructure with the following box to avoid doubling the hedge - `This servant you seek{esc:09}{esc:20}...{esc:09}{esc:02}{nl}In all likelihood,{esc:0F}{esc:0E}{esc:0E}{esc:10}`
+- [ ] Chara08:00253 - 「了解しましたキー」 is the bat's characteristic squeaky acknowledgment - The lowercase, flat ending undersells the prescribed voice - `Understood! Kee!`
+- [ ] Quest_031/Entry:002cc - 「心理戦に持ち込む」 means turning the contest into psychological warfare - "Battle of wits" loses some of Tango's comically elaborate strategy - `Hmm..{esc:09}{esc:20}.{esc:09}{esc:02} It comes down to odds{esc:09}{esc:20}...{esc:09}{esc:02}{nl}But to win, I must work out how{nl}to get inside my opponents' heads...`
+- [ ] Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:00152 - 「旅の役に立つと思いマス」 expresses confidence that the gift will prove useful - The trailing "I am thinking" sounds artificially broken - `I am quite certain it will prove{nl}most useful on your travels. Please.`
+- [ ] `Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:0015f` - 「とてもとても、儲かりました！」 enthusiastically boasts of profits. Preserve the repetition without "very much money". - `Yes{esc:09}{esc:20}!{esc:09}{esc:02} That is right!{nl}I made a very, very tidy profit!`

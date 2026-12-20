@@ -131,7 +131,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/02:004fa",
    "jp": "{esc:09}{esc:09}………………………………。",
-   "en": "",
+   "en": "{esc:09}{esc:09}............",
    "max": 255,
    "op": "msg"
   },
@@ -334,7 +334,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/02:00d51",
    "jp": "{esc:09}{esc:09}…………………………。",
-   "en": "",
+   "en": "{esc:09}{esc:09}..........",
    "max": 255,
    "op": "msg"
   },

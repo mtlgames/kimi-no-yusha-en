@@ -194,7 +194,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara09:00801",
    "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}..........{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -579,7 +579,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara09:0175c",
    "jp": "{esc:09}{esc:09}………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },

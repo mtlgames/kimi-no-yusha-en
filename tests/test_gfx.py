@@ -133,3 +133,22 @@ def test_bg_edit_of_shared_tile_allocates_a_new_tile(pristine, tmp_path):
     a, b = Image.open(orig / f"{name}.png"), Image.open(again / f"{name}.png")
     diff = [(x, y) for y in range(a.height) for x in range(a.width) if a.getpixel((x, y)) != b.getpixel((x, y))]
     assert diff == [(mx + 1, my + 1)]
+
+
+def test_indexed_sheet_with_all_black_palette_applies(pristine, tmp_path):
+    """SysMenuBgStr.NCLR is all black at rest (palette loaded dynamically); diff_sheet must compare indices, not RGB."""
+    import gfx
+    orig, out = tmp_path / "orig", tmp_path / "out"
+    gfx.export("menu", tree=pristine, out=orig)
+    (out / "menu").mkdir(parents=True)
+    src_png = orig / "SysMenuBgStr.NCGR.png"
+    dst_png = out / "menu" / "SysMenuBgStr.NCGR.png"
+    im = Image.open(src_png)
+    new_idx = 15 if im.getpixel((205, 5)) != 15 else 9
+    im.putpixel((205, 5), new_idx)
+    im.save(dst_png, optimize=False)
+    data = make_tree(pristine, "menu", tmp_path / "tree")
+    assert gfx.apply(data, gfx_dir=out) == 1
+    again = tmp_path / "again"
+    gfx.export("menu", tree=data, out=again)
+    assert Image.open(again / "SysMenuBgStr.NCGR.png").getpixel((205, 5)) == new_idx

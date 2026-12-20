@@ -560,6 +560,21 @@ ARM9_AUTOLOAD_END = 0x000FB2F8
 ARM9_AUTOLOAD_DATA = 0x020FAF60
 ARM9_BSS_END = 0x02215540
 ARM9_ARENA_LO_OFF = 0x00006C70
+# Fixed layout at the start of the 3rd NitroSDK resident autoload block (0x02215540):
+#   0x02215540..0x02216F3F (0x1A00 B): widened 16x13-tile (128x104 px) battle text canvas buffer (patches/arm9.tsv)
+#   0x02216F40..0x02216F5F (0x20 B):   two tiny ARM helpers returning 0x02215540 in r0 (0x02216F40) or r2 (0x02216F48)
+#   0x02216F60..:                      relocated arm9.bin English strings
+ARM9_BATTLE_CANVAS_SIZE = 0x1A00
+ARM9_BATTLE_TRAMP_ADDR = ARM9_BSS_END + ARM9_BATTLE_CANVAS_SIZE
+ARM9_BATTLE_TRAMP = struct.pack(
+    "<5I",
+    0xE59F0008,  # 02216F40: ldr r0, [pc, #8]  ; =0x02215540
+    0xE12FFF1E,  # 02216F44: bx lr
+    0xE59F2000,  # 02216F48: ldr r2, [pc, #0]  ; =0x02215540
+    0xE12FFF1E,  # 02216F4C: bx lr
+    ARM9_BSS_END,  # 02216F50: .word 0x02215540
+) + b"\0" * 12
+ARM9_STRINGS_START = ARM9_BATTLE_TRAMP_ADDR + len(ARM9_BATTLE_TRAMP)
 
 
 def _apply_arm9(data, fields, edits):
@@ -585,7 +600,7 @@ def _apply_arm9(data, fields, edits):
         ), f"unexpected arm9 moduleParams: {(al_s, al_e, al_d, bss_s, bss_e)}"
         arena_lo = struct.unpack_from("<I", buf, ARM9_ARENA_LO_OFF)[0]
         assert arena_lo == ARM9_BSS_END, f"unexpected arena_lo {arena_lo:#x}"
-        blob = bytearray()
+        blob = bytearray(ARM9_BATTLE_CANVAS_SIZE) + bytearray(ARM9_BATTLE_TRAMP)
         for f, new in append:
             while len(blob) % 4:
                 blob.append(0)

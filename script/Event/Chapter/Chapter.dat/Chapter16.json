@@ -404,7 +404,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:01698",
    "jp": "{esc:09}{esc:09}………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}...{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -537,7 +537,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:01d9c",
    "jp": "{esc:09}{esc:09}………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}...{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -887,7 +887,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:02f46",
    "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}.........{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },

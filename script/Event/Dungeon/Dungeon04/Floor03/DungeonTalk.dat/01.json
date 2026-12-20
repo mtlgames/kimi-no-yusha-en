@@ -75,7 +75,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/01:00360",
    "jp": "！？",
-   "en": "",
+   "en": "!?",
    "max": 255,
    "op": "msg"
   },
@@ -285,7 +285,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/01:00f0a",
    "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}..........{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/01:01112",
    "jp": "{esc:09}{esc:09}………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },

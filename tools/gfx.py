@@ -282,6 +282,22 @@ def save_indexed(path, values, w, h, pal):
     im.save(path, optimize=False)
 
 
+def load_indexed(path, pal):
+    """If path is an indexed 'P' PNG whose palette matches pal, return (w, h, bytes of indices), else None.
+    Reading indices directly preserves exact palette entries when multiple indices share an RGB colour (e.g.
+    transparent index 0 vs opaque black, or SysMenuBgStr.NCLR whose static palette is all black)."""
+    im = Image.open(path)
+    if im.mode != "P":
+        return None
+    raw_pal = im.getpalette() or []
+    n = min(len(pal), len(raw_pal) // 3)
+    if n < 16:
+        return None
+    if any(tuple(raw_pal[i * 3:i * 3 + 3]) != tuple(pal[i]) for i in range(n)):
+        return None
+    return im.size[0], im.size[1], im.tobytes()
+
+
 def load_png(path, pal):
     """-> (w, h, [candidate palette-index tuple or None (transparent) per pixel], [rgb])."""
     im = Image.open(path).convert("RGBA")
@@ -378,11 +394,49 @@ class Edits:
 
 def diff_cell(g, ed, name, cell, png):
     x0, y0, W, H = g.cell_bbox(cell)
+    base = g.cell_values(cell)
+    covers = g.cell_covers_cached(cell)
+    idx_img = load_indexed(png, g.pal)
+    if idx_img is not None:
+        w, h, idxs = idx_img
+        if (w, h) != (W, H):
+            raise GfxError(f"{name}: image is {w}x{h}, the cell is {W}x{H}")
+        n = 0
+        for k in range(W * H):
+            idx = idxs[k]
+            if idx == base[k]:
+                continue
+            if not covers[k]:
+                raise GfxError(f"{name}: pixel ({k % W},{k // W}) changed but no sprite piece covers it")
+            n += 1
+            if idx == 0:
+                for o2, s2 in covers[k]:
+                    ed.put(s2, 0, name)
+                continue
+            o, si = covers[k][0]
+            _, bpp = g.obj_start(o)
+            if bpp == 4:
+                if (idx >> 4) != o["pal"]:
+                    # allow matching colour in the piece's bank if drawn with another bank's duplicate colour
+                    rgb = g.pal[idx]
+                    cands = [j for j in range(16) if g.pal[o["pal"] * 16 + j] == rgb]
+                    if not cands:
+                        raise GfxError(f"{name}: pixel ({k % W},{k // W}) index {idx} is not in palette bank "
+                                       f"{o['pal']} used by this cell (use only that bank's colours)")
+                    i = cands[0]
+                else:
+                    i = idx & 15
+                if i == 0:
+                    for o2, s2 in covers[k]:
+                        ed.put(s2, 0, name)
+                    continue
+            else:
+                i = idx
+            ed.put(si, i, name)
+        return n
     w, h, cand, rgbs = load_png(png, g.pal)
     if (w, h) != (W, H):
         raise GfxError(f"{name}: image is {w}x{h}, the cell is {W}x{H}")
-    base = g.cell_values(cell)
-    covers = g.cell_covers_cached(cell)
     n = 0
     for k in range(W * H):
         b = base[k]
@@ -420,6 +474,22 @@ def diff_cell(g, ed, name, cell, png):
 
 def diff_sheet(g, ed, name, png):
     vals, W, H = g.sheet_values()
+    idx_img = load_indexed(png, g.pal)
+    if idx_img is not None:
+        w, h, idxs = idx_img
+        if (w, h) != (W, H):
+            raise GfxError(f"{name}: image is {w}x{h}, the sheet is {W}x{H}")
+        n = 0
+        for k in range(W * H):
+            idx = idxs[k]
+            if idx == vals[k]:
+                continue
+            si = g.sheet_index(k % W, k // W, W)
+            if si >= len(g.px):
+                raise GfxError(f"{name}: pixel ({k % W},{k // W}) is outside the tile data")
+            ed.put(si, idx if g.t.bpp == 8 else (idx & 15), name)
+            n += 1
+        return n
     w, h, cand, rgbs = load_png(png, g.pal)
     if (w, h) != (W, H):
         raise GfxError(f"{name}: image is {w}x{h}, the sheet is {W}x{H}")
@@ -440,11 +510,36 @@ def diff_sheet(g, ed, name, png):
 
 def diff_screen(g, ed, name, png):
     vals, W, H = g.screen_values()
+    _, _, _, ent = g.screen()
+    tw = W // 8
+    idx_img = load_indexed(png, g.pal)
+    if idx_img is not None:
+        w, h, idxs = idx_img
+        if (w, h) != (W, H):
+            raise GfxError(f"{name}: image is {w}x{h}, the screen is {W}x{H}")
+        n = 0
+        for mk, e in enumerate(ent):
+            ox, oy = (mk % tw) * 8, (mk // tw) * 8
+            pix = [(oy + r) * W + ox + c for r in range(8) for c in range(8)]
+            if all(idxs[p] == vals[p] for p in pix):
+                continue
+            bank = e >> 12 if g.t.bpp == 4 else 0
+            if g.t.bpp == 8:
+                idx = [idxs[p] for p in pix]
+                nb = 0
+            else:
+                banks = {idxs[p] >> 4 for p in pix if (idxs[p] & 15) != 0}
+                if len(banks) > 1:
+                    raise GfxError(f"{name}: map cell ({mk % tw},{mk // tw}) mixes palette banks; keep each 8x8 "
+                                   f"cell inside one bank's colours")
+                nb = next(iter(banks), bank)
+                idx = [idxs[p] & 15 for p in pix]
+            ed.screen_new[mk] = (nb, idx)
+            n += 1
+        return n
     w, h, cand, rgbs = load_png(png, g.pal)
     if (w, h) != (W, H):
         raise GfxError(f"{name}: image is {w}x{h}, the screen is {W}x{H}")
-    _, _, _, ent = g.screen()
-    tw = W // 8
     n = 0
     for mk, e in enumerate(ent):
         ox, oy = (mk % tw) * 8, (mk // tw) * 8

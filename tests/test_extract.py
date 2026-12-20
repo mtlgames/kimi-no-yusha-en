@@ -123,15 +123,19 @@ def test_arm9_relocation_uses_resident_autoload_block(tree):
     e2 = struct.unpack_from("<3I", out, al_s - extract_text.ARM9_BASE + 24)
     assert e0 == (0x01FF8000, 0x320, 0)
     assert e1 == (0x027E0000, 0x60, 0x20)
-    assert e2[0] == 0x02215540 and e2[1] >= len(new_bytes) + 1 and e2[1] % 32 == 0 and e2[2] == 0
+    str_off = extract_text.ARM9_STRINGS_START - extract_text.ARM9_BSS_END
+    assert e2[0] == 0x02215540 and e2[1] >= str_off + len(new_bytes) + 1 and e2[1] % 32 == 0 and e2[2] == 0
     # OS_GetInitArenaLo(MAIN) raised past our resident block
     arena_lo = struct.unpack_from("<I", out, extract_text.ARM9_ARENA_LO_OFF)[0]
     assert arena_lo == 0x02215540 + e2[1]
-    # Pointer word updated to 0x02215540 and original .rodata bytes zeroed
+    # Pointer word updated to ARM9_STRINGS_START and original .rodata bytes zeroed
     for ref in f.refs:
-        assert struct.unpack_from("<I", out, ref - extract_text.ARM9_BASE)[0] == 0x02215540
+        assert struct.unpack_from("<I", out, ref - extract_text.ARM9_BASE)[0] == extract_text.ARM9_STRINGS_START
     assert out[f.offset:f.offset + len(f.raw)] == b"\0" * len(f.raw)
-    assert out[extract_text.ARM9_AUTOLOAD_OFF:extract_text.ARM9_AUTOLOAD_OFF + len(new_bytes) + 1] == new_bytes + b"\0"
+    assert out[extract_text.ARM9_AUTOLOAD_OFF:extract_text.ARM9_AUTOLOAD_OFF + extract_text.ARM9_BATTLE_CANVAS_SIZE] == b"\0" * extract_text.ARM9_BATTLE_CANVAS_SIZE
+    tramp_off = extract_text.ARM9_AUTOLOAD_OFF + extract_text.ARM9_BATTLE_CANVAS_SIZE
+    assert out[tramp_off:tramp_off + len(extract_text.ARM9_BATTLE_TRAMP)] == extract_text.ARM9_BATTLE_TRAMP
+    assert out[extract_text.ARM9_AUTOLOAD_OFF + str_off:extract_text.ARM9_AUTOLOAD_OFF + str_off + len(new_bytes) + 1] == new_bytes + b"\0"
 
 
 def test_export_boxes_covers_all_entries(tmp_path):

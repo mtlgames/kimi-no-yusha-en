@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00500",
    "jp": "{esc:09}{esc:09}…………………。",
-   "en": "",
+   "en": "{esc:09}{esc:09}.......",
    "max": 255,
    "op": "msg"
   },
@@ -439,7 +439,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:015c0",
    "jp": "{esc:09}{esc:09}……………………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}...........{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },

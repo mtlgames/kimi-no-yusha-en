@@ -39,6 +39,7 @@ GLOSSARY = ROOT / "glossary.md"
 MAX_ENTRIES = 150
 STUB = 6  # a multi-line entry's last line shorter than this is an orphaned word
 JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
+JP_PUNCT = re.compile(r"[、。！？…・―～「」『』（）【】♪]")
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
@@ -142,9 +143,10 @@ def write_doc(path, doc):
 
 
 def needs_english(entry):
-    """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
-    already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
-    return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
+    """JP holding Japanese kana/kanji OR visible Japanese punctuation (e.g. `！？`, `………`, `？？？`) needs English
+    under glossary.md's ASCII rule; control-only records (`{esc:09}...`) and plain ASCII stay excluded."""
+    plain = TOKEN.sub("", entry.get("jp") or "")
+    return bool(JAPANESE.search(plain) or JP_PUNCT.search(plain)) and not entry.get("en")
 
 
 def group_of(entry):
@@ -164,22 +166,19 @@ def entry_key(entry):
 # Multi-line description boxes whose JP already uses more lines keep the JP's line count as their limit.
 BOXES = {
     "script_msg": (36, 3), "script_center": (36, 3), "script_choice": (36, 1), "script_caption": (20, 2),
-    "chara_name": (24, 1), "item_name": (18, 1), "item_desc": (32, 2), "magic_skill_name": (18, 1),
-    "magic_skill_desc": (32, 2), "battle_help": (17, 1), "combo_name": (18, 1), "enemy_name": (18, 1),
-    "enemy_atk": (19, 1), "place_name": (20, 1), "place_desc": (20, 10), "dungeon_desc": (20, 10),
-    "data_message": (36, 3), "quest_title": (24, 1), "quest_detail": (22, 6), "quest_summary": (36, 3),
-    "epilogue_name": (22, 1), "epilogue_desc": (18, 9), "help_title": (22, 1), "help_body": (36, 3),
-    "chapter_num": (12, 1), "story_title": (24, 1), "arm9_symbol": (2, 1), "arm9_auto": (6, 1),
-    "arm9_short": (10, 1), "arm9_party_name": (10, 1), "arm9_label": (24, 2), "arm9_popup": (38, 3),
+    "chara_name": (24, 1), "item_name": (20, 1), "equip_desc": (32, 1), "item_desc": (32, 2),
+    "magic_skill_name": (18, 1), "magic_skill_desc": (32, 2), "battle_help": (17, 1), "combo_name": (18, 1),
+    "enemy_name": (18, 1), "enemy_atk": (19, 1), "place_name": (20, 1), "place_desc": (20, 10),
+    "dungeon_desc": (20, 10), "data_message": (36, 3), "quest_title": (24, 1), "quest_detail": (22, 6),
+    "quest_summary": (36, 3), "epilogue_name": (22, 1), "epilogue_desc": (18, 9), "help_title": (22, 1),
+    "help_body": (36, 3), "chapter_num": (12, 1), "story_title": (24, 1), "arm9_symbol": (2, 1),
+    "arm9_auto": (6, 1), "arm9_short": (10, 1), "arm9_party_name": (10, 1), "arm9_label": (24, 2),
+    "arm9_popup": (38, 3),
 }
 CENTER_BYTES = 220  # centred narration: TextWindow::Center adds 1B 0C 1B x 1B y per line into a 256 B buffer
 
-# id -> cells: entries allowed past their box's measured width ONLY because phase 7 widens that box (D4: engine work
-# before abbreviating; docs/decisions.md D15). Phase 7 cannot pass until the widening is built and shot in the emulator;
-# if it fails, shorten these and empty the table.
-WIDENED = {
-    "System/ItemData/ItemParam:096": 20,  # Red Tower of God Orb: battle item list 18 -> 20 cells (count moved right)
-}
+# id -> cells: empty — battle item list widened 18 -> 20 cells in phase 7 (patches/arm9.tsv, D4/D15).
+WIDENED = {}
 
 
 def limit_label(entry):

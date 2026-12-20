@@ -12,7 +12,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00086",
    "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}..........{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -96,7 +96,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00441",
    "jp": "！！",
-   "en": "",
+   "en": "!!",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00620",
    "jp": "！？",
-   "en": "",
+   "en": "!?",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0068d",
    "jp": "{esc:09}{esc:09}………………………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}............{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },

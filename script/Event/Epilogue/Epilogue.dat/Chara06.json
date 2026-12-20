@@ -89,7 +89,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:00380",
    "jp": "？",
-   "en": "",
+   "en": "?",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:00be6",
    "jp": "{esc:09}{esc:09}……………………。",
-   "en": "",
+   "en": "{esc:09}{esc:09}........",
    "max": 255,
    "op": "msg"
   },
@@ -572,7 +572,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:01b8f",
    "jp": "{esc:09}{esc:09}………………………。",
-   "en": "",
+   "en": "{esc:09}{esc:09}.........",
    "max": 255,
    "op": "msg"
   },

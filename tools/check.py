@@ -36,9 +36,7 @@ def main():
     if rc:
         return rc
     if (ROOT / "script").is_dir() and has_english():
-        # check: every shipped English line passes (codes, widths, glossary); lint (every JP line has English)
-        # is the phase-7 gate, so a half-translated script can still be committed during phase 6
-        rc = run(PY + ["tools/batches.py", "check"])
+        rc = run(PY + ["tools/batches.py", "lint"])
     return rc
 
 

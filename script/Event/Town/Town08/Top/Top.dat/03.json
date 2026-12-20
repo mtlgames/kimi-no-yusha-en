@@ -89,7 +89,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:004b9",
    "jp": "{esc:09}{esc:09}…………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}....{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:00551",
    "jp": "{esc:09}{esc:09}………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -131,7 +131,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:006cc",
    "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}........{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -516,7 +516,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:019c1",
    "jp": "……………。",
-   "en": "",
+   "en": ".....",
    "max": 255,
    "op": "msg"
   },
@@ -579,7 +579,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:01d48",
    "jp": "…………。",
-   "en": "",
+   "en": "....",
    "max": 255,
    "op": "msg"
   },
@@ -705,7 +705,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:021ff",
    "jp": "…………………！！",
-   "en": "",
+   "en": ".......!!",
    "max": 255,
    "op": "msg"
   },
@@ -782,7 +782,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:0262c",
    "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}！！",
-   "en": "",
+   "en": "{esc:09}{esc:09}.......{esc:09}{esc:02}!!",
    "max": 255,
    "op": "msg"
   },
@@ -845,7 +845,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:02930",
    "jp": "…………………！！",
-   "en": "",
+   "en": ".......!!",
    "max": 255,
    "op": "msg"
   },
@@ -964,7 +964,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:02dda",
    "jp": "{esc:09}{esc:09}………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}...{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -978,7 +978,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:02e77",
    "jp": "{esc:09}{esc:09}………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}...{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },

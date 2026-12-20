@@ -82,14 +82,14 @@
   {
    "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00345",
    "jp": "{esc:09}{esc:09}………………………。",
-   "en": "",
+   "en": "{esc:09}{esc:09}.........",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:0042b",
    "jp": "{esc:09}{esc:09}…………………。",
-   "en": "",
+   "en": "{esc:09}{esc:09}.......",
    "max": 255,
    "op": "msg"
   },
@@ -110,14 +110,14 @@
   {
    "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00528",
    "jp": "{esc:09}{esc:09}………………。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00552",
    "jp": "{esc:09}{esc:09}……………………。",
-   "en": "",
+   "en": "{esc:09}{esc:09}........",
    "max": 255,
    "op": "msg"
   },
@@ -131,7 +131,7 @@
   {
    "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00597",
    "jp": "！？",
-   "en": "",
+   "en": "!?",
    "max": 255,
    "op": "msg"
   },

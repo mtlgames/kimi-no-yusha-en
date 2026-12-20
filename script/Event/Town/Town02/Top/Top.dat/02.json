@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:00052",
    "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}..........{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:00331",
    "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}........{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },

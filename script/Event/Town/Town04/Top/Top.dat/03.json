@@ -236,7 +236,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:00c00",
    "jp": "{esc:09}{esc:09}……………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}.....{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -271,7 +271,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:00e13",
    "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}.......{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:00eb9",
    "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}.......{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -348,7 +348,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:01121",
    "jp": "{esc:09}{esc:09}…………………………………。",
-   "en": "",
+   "en": "{esc:09}{esc:09}.............",
    "max": 255,
    "op": "msg"
   },
@@ -418,7 +418,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:014e2",
    "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}..........{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -516,7 +516,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:01a0c",
    "jp": "{esc:09}{esc:09}………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}...{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -586,7 +586,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:01d95",
    "jp": "…………………………。",
-   "en": "",
+   "en": "..........",
    "max": 255,
    "op": "msg"
   },
@@ -670,7 +670,7 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/03:021a1",
    "jp": "…………………。",
-   "en": "",
+   "en": ".......",
    "max": 255,
    "op": "msg"
   },

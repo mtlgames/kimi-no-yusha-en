@@ -48,10 +48,12 @@ ARM9_LABEL_JP = {
 
 # Build a lookup of centered opcode-03 script IDs (byte a != 0 -> calls TextWindow::Center 0x0201FF7C)
 def centered_script_ids():
-    """Return set of script entry IDs whose opcode 03 has a != 0 (centered narration band)."""
+    """Return set of script entry IDs whose opcode 03 has a != 0 (centered narration band).
+    Reads the pristine original tree first so IDs match script/**/*.json even after build.py shifts offsets."""
     out = set()
-    tree = ROOT / "work" / "build_fs"
-    if not (tree / "data").is_dir():
+    tree = next((p for p in (ROOT / "work" / "extract_fs", ROOT / "work" / "gfx" / "pristine",
+                             ROOT / "work" / "build_fs") if (p / "data").is_dir()), None)
+    if tree is None:
         return out
     for root in extract_text.SCRIPT_ROOTS:
         for p in sorted((tree / "data" / "_Data" / root).rglob("*.dat")):
@@ -106,6 +108,8 @@ def classify(doc: dict, entry: dict, centered_ids: set) -> str:
         return "chara_name"
     if base.endswith("Param.dat"):
         return "item_name"
+    if base in ("WeaponInfo.dat", "ArmorInfo.dat"):
+        return "equip_desc"
     if base.endswith("Info.dat"):
         return "item_desc"
     if base in ("MagicData.dat", "SkillData.dat"):

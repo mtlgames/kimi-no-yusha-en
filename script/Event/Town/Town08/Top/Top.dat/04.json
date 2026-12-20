@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/04:0062d",
    "jp": "{esc:09}{esc:09}…………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}....{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/04:006de",
    "jp": "！？",
-   "en": "",
+   "en": "!?",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/04:00c6c",
    "jp": "……！？",
-   "en": "",
+   "en": "...!?",
    "max": 255,
    "op": "msg"
   },
@@ -236,7 +236,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/04:00e08",
    "jp": "{esc:09}{esc:09}……………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}.....{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -299,7 +299,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/04:01053",
    "jp": "{esc:09}{esc:09}………………{esc:09}{esc:02}。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },

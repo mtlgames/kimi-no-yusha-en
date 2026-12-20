@@ -11,7 +11,7 @@
   {
    "id": "System/ItemData/ArmorInfo:001",
    "jp": "コーンパルで採れる鉛石を使った鎧",
-   "en": "Armor forged from lead ore{nl}mined in Cornpal",
+   "en": "Armor of Cornpal lead ore",
    "max": 65535
   },
   {
@@ -23,13 +23,13 @@
   {
    "id": "System/ItemData/ArmorInfo:003",
    "jp": "星海の力が身につける者を守る",
-   "en": "The Star Sea's power protects{nl}its wearer",
+   "en": "Star Sea power shields wearer",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:004",
    "jp": "風の力で装備者を外部から守る",
-   "en": "The power of wind shields{nl}the wearer from harm",
+   "en": "Wind power shields the wearer",
    "max": 65535
   },
   {
@@ -41,19 +41,19 @@
   {
    "id": "System/ItemData/ArmorInfo:006",
    "jp": "重量を無視して頑丈さを追求",
-   "en": "Built for toughness, with no{nl}regard for weight",
+   "en": "Pure toughness, ignoring weight",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:007",
    "jp": "伝説の不死鳥を模様した鎧",
-   "en": "Armor patterned after the{nl}legendary phoenix",
+   "en": "Armor of a legendary phoenix",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:008",
    "jp": "皇帝の側近が使用している鎧",
-   "en": "Armor worn by the emperor's{nl}closest aides",
+   "en": "Armor worn by imperial aides",
    "max": 65535
   },
   {
@@ -71,13 +71,13 @@
   {
    "id": "System/ItemData/ArmorInfo:011",
    "jp": "月が生み出す影のもとで作られる鎧",
-   "en": "Armor forged in the shadows cast{nl}by the moon",
+   "en": "Armor forged in lunar shadows",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:012",
    "jp": "幸運の女神の名を冠する鎧",
-   "en": "Armor bearing the name of the{nl}goddess of luck",
+   "en": "Armor named for luck's goddess",
    "max": 65535
   },
   {
@@ -89,7 +89,7 @@
   {
    "id": "System/ItemData/ArmorInfo:014",
    "jp": "中央に丸い目が描かれた鎧",
-   "en": "Armor painted with a round eye{nl}in the middle",
+   "en": "Armor with a round center eye",
    "max": 65535
   },
   {
@@ -119,7 +119,7 @@
   {
    "id": "System/ItemData/ArmorInfo:019",
    "jp": "硬い骨をつなぎ合わせた軽量鎧",
-   "en": "Light armor pieced together from{nl}hard bones",
+   "en": "Light armor of joined hard bones",
    "max": 65535
   },
   {
@@ -131,13 +131,13 @@
   {
    "id": "System/ItemData/ArmorInfo:021",
    "jp": "魔力を増幅する青色の胸当て",
-   "en": "A blue breastplate that{nl}amplifies magic",
+   "en": "Blue breastplate boosting magic",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:022",
    "jp": "胸部を防御する赤色の胸当て",
-   "en": "A red breastplate that protects{nl}the chest",
+   "en": "Red breastplate guarding chest",
    "max": 65535
   },
   {
@@ -197,31 +197,31 @@
   {
    "id": "System/ItemData/ArmorInfo:032",
    "jp": "昼と夜の合間に生きる者の鎧",
-   "en": "Armor of those who live between{nl}day and night",
+   "en": "Armor of day-and-night dwellers",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:033",
    "jp": "俊足の獣が刻印された軽鎧",
-   "en": "Light armor engraved with a{nl}fleet-footed beast",
+   "en": "Light armor with swift beast art",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:034",
    "jp": "地獄の竜をかたどった鎧",
-   "en": "Armor modeled on a dragon of the{nl}underworld",
+   "en": "Armor of an underworld dragon",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:035",
    "jp": "統治者の証を兼ねた鎧",
-   "en": "Armor that doubles as a ruler's{nl}insignia",
+   "en": "Armor serving as ruler's mark",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:036",
    "jp": "皮の服よりも少しお洒落",
-   "en": "A bit more stylish than{nl}Leather Clothes",
+   "en": "Nicer than Leather Clothes",
    "max": 65535
   },
   {
@@ -233,7 +233,7 @@
   {
    "id": "System/ItemData/ArmorInfo:038",
    "jp": "魔法攻撃の耐性があるドレス",
-   "en": "A dress that resists{nl}magic attacks",
+   "en": "A dress resisting magic attacks",
    "max": 65535
   },
   {
@@ -269,19 +269,19 @@
   {
    "id": "System/ItemData/ArmorInfo:044",
    "jp": "蜃気楼で相手を惑わし先手を取る",
-   "en": "Mirages fool foes so you can{nl}strike first",
+   "en": "Mirages fool foes for first hit",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:045",
    "jp": "闇の力が働き、魔力を回復する",
-   "en": "Its dark power restores the{nl}wearer's magic",
+   "en": "Dark power restores magic power",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:046",
    "jp": "癒しの光に包まれた不思議なドレス",
-   "en": "A mysterious dress wrapped in{nl}healing light",
+   "en": "Mystic dress of healing light",
    "max": 65535
   },
   {
@@ -299,7 +299,7 @@
   {
    "id": "System/ItemData/ArmorInfo:049",
    "jp": "魔力を込めた糸で編まれたローブ",
-   "en": "A robe woven from magic-infused{nl}thread",
+   "en": "Robe woven of magic thread",
    "max": 65535
   },
   {
@@ -317,7 +317,7 @@
   {
    "id": "System/ItemData/ArmorInfo:052",
    "jp": "精霊の力が宿ったローブ",
-   "en": "A robe that holds the power of{nl}the spirits",
+   "en": "A robe holding spirit power",
    "max": 65535
   },
   {
@@ -329,7 +329,7 @@
   {
    "id": "System/ItemData/ArmorInfo:054",
    "jp": "闘争本能を刺激する真紅の衣",
-   "en": "Crimson garb that stirs the{nl}fighting instinct",
+   "en": "Crimson garb stirs battle urge",
    "max": 65535
   },
   {
@@ -347,7 +347,7 @@
   {
    "id": "System/ItemData/ArmorInfo:057",
    "jp": "邪念を払い心を清らかにする法衣",
-   "en": "Vestments that banish wicked{nl}thoughts and purify the heart",
+   "en": "Robes purging evil and mind",
    "max": 65535
   },
   {
@@ -365,13 +365,13 @@
   {
    "id": "System/ItemData/ArmorInfo:060",
    "jp": "装備者の心を蝕む闇の衣",
-   "en": "Garb of darkness that eats away{nl}at its wearer's heart",
+   "en": "Dark garb gnawing wearer's heart",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:061",
    "jp": "ミディアリアスの力を感じるローブ",
-   "en": "The power of Midiarias can be{nl}felt in this robe",
+   "en": "Robe holding Midiarias's power",
    "max": 65535
   },
   {
@@ -389,13 +389,13 @@
   {
    "id": "System/ItemData/ArmorInfo:064",
    "jp": "安全な船旅を祈って作られた服",
-   "en": "Made with prayers for a safe{nl}voyage",
+   "en": "Made with safe-voyage prayers",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:065",
    "jp": "流れる水の模様の服。暑さを忘れる",
-   "en": "Patterned with flowing water.{nl}Makes you forget the heat",
+   "en": "Water print cools off the heat",
    "max": 65535
   },
   {
@@ -413,7 +413,7 @@
   {
    "id": "System/ItemData/ArmorInfo:068",
    "jp": "縫い込んだ古代文字が魔力を高める",
-   "en": "Its stitched ancient script{nl}boosts magic power",
+   "en": "Stitched runes boost magic power",
    "max": 65535
   },
   {
@@ -431,7 +431,7 @@
   {
    "id": "System/ItemData/ArmorInfo:071",
    "jp": "モンスターの特性を生かした硬い服",
-   "en": "Monster traits give these{nl}clothes their toughness",
+   "en": "Tough garb using monster traits",
    "max": 65535
   },
   {
@@ -449,7 +449,7 @@
   {
    "id": "System/ItemData/ArmorInfo:074",
    "jp": "知識を追い続ける者に与えられる",
-   "en": "Given to those who never stop{nl}seeking knowledge",
+   "en": "Awarded to seekers of knowledge",
    "max": 65535
   },
   {
@@ -461,7 +461,7 @@
   {
    "id": "System/ItemData/ArmorInfo:076",
    "jp": "眩い光を放つ服",
-   "en": "Clothes that shine with a{nl}dazzling light",
+   "en": "Garb shining with dazzling light",
    "max": 65535
   },
   {
@@ -497,7 +497,7 @@
   {
    "id": "System/ItemData/ArmorInfo:082",
    "jp": "錬銀術師が一般的に着用する衣",
-   "en": "Garb commonly worn by{nl}Silver Alchemists",
+   "en": "Common garb of Silver Alchemists",
    "max": 65535
   },
   {
@@ -533,25 +533,25 @@
   {
    "id": "System/ItemData/ArmorInfo:088",
    "jp": "魔界では一般的で魔力も含む服",
-   "en": "Common in the demon realm, and{nl}imbued with magic",
+   "en": "Common magic Demon Realm garb",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:089",
    "jp": "ミディアリアスの力を感じる鎧",
-   "en": "The power of Midiarias can be{nl}felt in this armor",
+   "en": "Armor of Midiarias's power",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:090",
    "jp": "騎士隊で採用されている儀式服",
-   "en": "Ceremonial attire worn by{nl}the order of knights",
+   "en": "Ceremonial attire of the knights",
    "max": 65535
   },
   {
    "id": "System/ItemData/ArmorInfo:091",
    "jp": "風を操る者のみが着用を許される",
-   "en": "Only those who command the wind{nl}may wear it",
+   "en": "Worn only by masters of wind",
    "max": 65535
   },
   {
