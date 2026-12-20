@@ -40,7 +40,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:001e7",
    "jp": "偵察によると、勇者たちは{nl}この奥にいるキー。",
-   "en": "Our scouting says the Hero and{nl}the rest are up ahead, kee.",
+   "en": "We checked, kee! The Hero and his{nl}pals are up ahead, kee.",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:002d7",
    "jp": "うぅ…{esc:09}{esc:20}。{esc:09}{esc:02}そ、そうでげすね～…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あっしなら、待ち伏せするで{nl}げすかね～…。",
-   "en": "Ooh{esc:09}{esc:20}...{esc:09}{esc:02}L-lemme see, now{esc:09}{esc:20}...{esc:09}{esc:02}{nl}If it were me, I reckon I'd lay{nl}an ambush, yessir...",
+   "en": "Ooh..{esc:09}{esc:20}.{esc:09}{esc:02}L-lemme see, now..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If it were me, I reckon I'd lay{nl}an ambush, yessir...",
    "max": 255,
    "op": "msg"
   },
@@ -89,14 +89,14 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00420",
    "jp": "そしたら、勇者たちは出られず、{nl}餓えに苦しんだ末に死ぬキー！",
-   "en": "Then the Hero and co. can't get out,{nl}and they'll starve to death, kee!",
+   "en": "The Hero and his pals can't get out!{nl}They'll starve to death, kee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00466",
    "jp": "あわよくば、その岩の下敷きに{nl}なればよいキー。",
-   "en": "With any luck, they'll get crushed{nl}under the rocks, too, kee.",
+   "en": "With any luck, that rock will{nl}squash 'em flat, kee.",
    "max": 255,
    "op": "msg"
   },
@@ -131,7 +131,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0063d",
    "jp": "（もう！　タンゴさんって{nl}　じいみたい…小言ばっかり！）",
-   "en": "(Ugh! Tango-san's like some old{nl}geezer... Nag, nag, nag!)",
+   "en": "(Ugh! Tango-san's just like{nl}Gramps... Nag, nag, nag!)",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:006be",
    "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　な、なによ…？",
-   "en": "Wh{esc:09}{esc:20}?{esc:09}{esc:02} Wh-what do you mean...?",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} Wh-what do you mean...?",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0071a",
    "jp": "わ、わたし、タンゴさんがじいみたい{nl}なんて思ってないわよ！",
-   "en": "I-I do NOT think you're like some{nl}old geezer, Tango-san!",
+   "en": "I-I do NOT think you're just like{nl}Gramps, Tango-san!",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00997",
    "jp": "いいでげすが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ベージュコウモリも手伝うでげす～…。",
-   "en": "Ready I am, but{esc:09}{esc:20}...{esc:09}{esc:02}{nl}you oughta help too, Beige Bat...",
+   "en": "I'm ready, yessir, but{esc:09}{esc:20}...{esc:09}{esc:02}{nl}give me a hand here, Beige Bat...",
    "max": 255,
    "op": "msg"
   },
@@ -271,14 +271,14 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00bcc",
    "jp": "これなら、勇者たちもキー…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}セバス、よくやったキー。",
-   "en": "That'll fix the Hero and co., kee{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Good job, Sebas, kee.",
+   "en": "That'll fix the Hero's gang, kee{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Nice work, Sebas, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00c21",
    "jp": "で、でもベージュコウモリ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者たちが怪我をしてしまったら{nl}かわいそうでげすよ？",
-   "en": "B-but, Beige Bat{esc:09}{esc:20}...{esc:09}{esc:02}{nl}if the Hero and them get hurt,{nl}that'd be a cryin' shame, sir.",
+   "en": "B-but, Beige Bat..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}if the Hero and them get hurt,{nl}that'd be a cryin' shame, sir.",
    "max": 255,
    "op": "msg"
   },
@@ -320,7 +320,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00de5",
    "jp": "うるさいキー！{nl}その通りだキー！{nl}あぶなくしたかったキー！",
-   "en": "Shut up, kee!{nl}That's right, kee!{nl}We WANTED it dangerous, kee!",
+   "en": "Shut up, kee!{nl}That's right, kee!{nl}It's SUPPOSED to be dangerous, kee!",
    "max": 255,
    "op": "msg"
   },
@@ -355,7 +355,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00fb9",
    "jp": "ベ、ベージュコウモリ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これは…やばいでげすよ～…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}囲まれてるでげす～…。",
-   "en": "B-Beige Bat{esc:09}{esc:20}...{esc:09}{esc:02}{nl}this is...real bad, ain't it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We're surrounded, sir...",
+   "en": "B-Beige Bat..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}this is...real bad, ain't it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We're surrounded, sir...",
    "max": 255,
    "op": "msg"
   },
@@ -397,14 +397,14 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0112e",
    "jp": "セバス…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえのことは忘れないキー！{nl}さよならだキー…。",
-   "en": "Sebas{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'll never forget you, kee!{nl}Farewell, kee...",
+   "en": "Sebas..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll never forget you, kee!{nl}Farewell, kee...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:011a9",
    "jp": "……う{esc:09}{esc:20}、{esc:09}{esc:02}うう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}べ、ベージュコウモリー！　あっしを{nl}置いて行かないでげすよ～！",
-   "en": "......Ooh{esc:09}{esc:20},{esc:09}{esc:02} ooooh{esc:09}{esc:20}...{esc:09}{esc:02}{nl}B-Beige Baaat! Don't you go{nl}leavin' me behind, sirrr!",
+   "en": "......Ooh{esc:09}{esc:20},{esc:09}{esc:02} ooooh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}B-Beige Baaat! Don't you go{nl}leavin' me behind, sirrr!",
    "max": 255,
    "op": "msg"
   },
@@ -432,14 +432,14 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01301",
    "jp": "面白くないわよ{esc:09}{esc:20}！{esc:09}{esc:02}　こっちはあやうく、{nl}岩の下敷きになるところだったのよ！",
-   "en": "It was NOT fun{esc:09}{esc:20}!{esc:09}{esc:02} I nearly got{nl}squashed flat under those rocks!",
+   "en": "It was NOT fun{esc:09}{esc:20}!{esc:09}{esc:02} I nearly got{nl}squashed flat under that rock!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01368",
    "jp": "大丈夫だよ。{nl}岩が落ちる前にあれだけかけ声が{nl}聞こえれば{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "It's okay.{nl}With all that shouting before the{nl}rocks fell{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "It's okay.{nl}With all that shouting before{nl}the rock fell{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },

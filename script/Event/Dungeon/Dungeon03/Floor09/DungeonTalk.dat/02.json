@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:00048",
    "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}はぁ…。",
-   "en": "Huff{esc:09}{esc:20}...{esc:09}{esc:02} huff...",
+   "en": "*Huff*{esc:09}{esc:20}...{esc:09}{esc:02} *huff*...",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:002d9",
    "jp": "お主にやられた、{nl}友の苦しみ{esc:09}{esc:20}…{esc:09}{esc:02}味わうのじゃ！！",
-   "en": "The pain you dealt{nl}my old friend{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Now you'll taste it!!",
+   "en": "You struck down my friend!{nl}Now{esc:09}{esc:20}...{esc:09}{esc:02}{nl}taste my friend's pain!!",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor09/DungeonTalk.dat/02:004e7",
    "jp": "お主ら子供には{nl}見せたくなかったからのぅ…。",
-   "en": "Because I didn't want you children{nl}to see it, eh...",
+   "en": "Didn't want you young'uns{nl}to see me like this...",
    "max": 255,
    "op": "msg"
   },

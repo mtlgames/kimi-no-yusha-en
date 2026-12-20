@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:000f1",
    "jp": "ドワーフだわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もしかしてあなたが、{nl}ここに住んでいる鍛冶師さん？",
-   "en": "A dwarf{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Could you be the smith{nl}who lives down here?",
+   "en": "A Dwarf..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Are you the smith{nl}who lives down here?",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:0020c",
    "jp": "話を聞きました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたが、古い時代から生き続ける{nl}鍛冶師で、その腕前は大陸一だと。",
-   "en": "We've heard about you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A smith alive since ancient times,{nl}the finest on the continent.",
+   "en": "We've heard about you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A smith alive since ancient times,{nl}the finest on the mainland.",
    "max": 255,
    "op": "msg"
   },
@@ -110,7 +110,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:005e8",
    "jp": "鍛冶師にも無理か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}では一体、何者なら{nl}この星鍵を直せるというのだ。",
-   "en": "Not even a smith can do it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Then who on earth could possibly{nl}repair this Star Key?",
+   "en": "Not even a smith can do it..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Then who on earth could possibly{nl}repair this Star Key?",
    "max": 255,
    "op": "msg"
   },
@@ -152,14 +152,14 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:008e4",
    "jp": "まぁ{esc:09}{esc:20}…{esc:09}{esc:02}大陸一のドワーフの鍛冶師に{nl}直せないなら、ほかの鍛冶師でも{nl}まず無理ということでしょうが…。",
-   "en": "Well{esc:09}{esc:20}...{esc:09}{esc:02}if the continent's finest{nl}dwarf smith can't fix it, no other{nl}smith likely can, I suppose...",
+   "en": "Well{esc:09}{esc:20}...{esc:09}{esc:02}if the mainland's finest{nl}dwarven smith cannot fix it, I doubt{nl}any other smith can...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00967",
    "jp": "うん！{nl}だから、次は鍛冶師さん以外の方法を{nl}探していこうよ。",
-   "en": "Yeah!{nl}So next, let's look for some way{nl}besides a smith.",
+   "en": "Yeah!{nl}So let's find a way to fix it{nl}without a smith!",
    "max": 255,
    "op": "msg"
   },

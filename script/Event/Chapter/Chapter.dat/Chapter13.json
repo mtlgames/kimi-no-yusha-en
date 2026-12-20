@@ -33,7 +33,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter13:00221",
    "jp": "別にいいよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}兵士の人たちも準備で忙しいんだし、{nl}そう言ってくれるだけで充分だよ。",
-   "en": "We're fine{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The soldiers are busy getting ready,{nl}so just you saying that is enough.",
+   "en": "We're fine{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The soldiers are busy getting ready.{nl}It's nice of you just to offer!",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter13:002fb",
    "jp": "そうだと思った{esc:09}{esc:20}。{esc:09}{esc:02}{nl}フェイスの顔見てたら、{nl}なんとなく、そんな気がしたんだ。",
-   "en": "I thought so{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just looking at your face, I kind of{nl}had a feeling that was it.",
+   "en": "I thought so{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I could kinda tell by the look{nl}on your face, Face.",
    "max": 255,
    "op": "msg"
   },
@@ -89,7 +89,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter13:0051d",
    "jp": "ま、死なない程度にがんばりますか…。",
-   "en": "Eh, guess I'll work hard enough{nl}not to get myself killed...",
+   "en": "Well, I'll give it my best shot.{nl}Short of gettin' myself killed...",
    "max": 255,
    "op": "msg"
   }

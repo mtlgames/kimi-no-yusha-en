@@ -54,7 +54,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:00237",
    "jp": "うーん。ボクはそうでもないかな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だって、先の人生を知ったら{nl}つまんないでしょ？",
-   "en": "Hmm. Not really, for me{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I mean, if you knew your life ahead{nl}of time, it'd be boring, right?",
+   "en": "Hmm. I don't think so{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If you knew how your whole life{nl}would go, wouldn't that be boring?",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:0030d",
    "jp": "う…。それもそうね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}えっと、タンゴさんは？{nl}見てみたいと思わない？",
-   "en": "Ugh... Fair point{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Um, what about you, Tango-san?{nl}Don't you want to see it?",
+   "en": "Ugh... Fair point..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Um, what about you, Tango-san?{nl}Don't you want to see it?",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:005fa",
    "jp": "そう…{esc:09}{esc:20}。{esc:09}{esc:02}じゃあ次はフィジェさん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}フィジェさんはどう！？",
-   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02} Then next, Fije-san{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What about you, Fije-san!?",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02} Then next, Fije-san{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What about you, Fije-san!?",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:006c0",
    "jp": "未来を映し出すっていうのは{nl}タンゴさんと同様に{nl}とても興味深いんですが、",
-   "en": "A mirror that shows the future{nl}fascinates me too, just like{nl}Tango-san, but...",
+   "en": "Like Tango-san, I'm fascinated{nl}by the idea of a mirror that{nl}shows the future, but...",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:007d5",
    "jp": "う…{esc:09}{esc:20}。{esc:09}{esc:02}じゃ、じゃあ{esc:0F}{esc:10}",
-   "en": "Ugh{esc:09}{esc:20}.{esc:09}{esc:02} Th-then{esc:0F}{esc:10}",
+   "en": "Ugh..{esc:09}{esc:20}.{esc:09}{esc:02} Th-then{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },

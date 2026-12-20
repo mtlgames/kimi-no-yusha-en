@@ -173,7 +173,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:007b5",
    "jp": "あんなやつ放っておきましょうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}愛想はないし、かわいくないわ！",
-   "en": "Just leave a guy like that alone{esc:09}{esc:20}.{esc:09}{esc:02}{nl}He's surly, and not cute at all!",
+   "en": "Just leave him alone{esc:09}{esc:20}.{esc:09}{esc:02}{nl}He's a grouch with zero charm!",
    "max": 255,
    "op": "msg"
   },
@@ -208,7 +208,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:009bb",
    "jp": "ティオちゃん、なんだかオヤジくさ{esc:0F}{esc:10}",
-   "en": "Tio-chan, you sound kind of like{nl}an old ma{esc:0F}{esc:10}",
+   "en": "Tio-chan, you sound just like{nl}an old man{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },

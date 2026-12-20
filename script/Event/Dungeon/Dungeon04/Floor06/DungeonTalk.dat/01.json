@@ -152,7 +152,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:006c1",
    "jp": "さ、最高の武器を作ることです…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そのために、星の鉱石が{esc:0F}{esc:0E}{esc:10}",
-   "en": "B-by making the finest weapon{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And for that, I need star ore{esc:0F}{esc:0E}{esc:10}",
+   "en": "B-by making the finest weapon..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And for that, I need star ore{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:007dd",
    "jp": "族長…{esc:09}{esc:20}。{esc:09}{esc:02}もう、戻りましょう。",
-   "en": "Chief{esc:09}{esc:20}.{esc:09}{esc:02} Let's go back now.",
+   "en": "Chief..{esc:09}{esc:20}.{esc:09}{esc:02} Let's go back now.",
    "max": 255,
    "op": "msg"
   },

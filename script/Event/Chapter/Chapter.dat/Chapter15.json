@@ -12,7 +12,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter15:000c0",
    "jp": "力を使いすぎたため星鍵にヒビが入り、{nl}壊れてしまうのだった。",
-   "en": "having used too much power, the{nl}Star Key cracked and broke.",
+   "en": "the Star Key cracked and broke{nl}from overuse.",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter15:0030e",
    "jp": "いくら力を使いすぎたからって{esc:09}{esc:20}、{esc:09}{esc:02}{nl}そんなことって！？",
-   "en": "Sure, it used too much power{esc:09}{esc:20},{esc:09}{esc:02}{nl}but how could that happen!?",
+   "en": "Even if we drew too much power{esc:09}{esc:20},{esc:09}{esc:02}{nl}how could that happen!?",
    "max": 255,
    "op": "msg"
   },
@@ -89,7 +89,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter15:00494",
    "jp": "今までと違うことと言えば{nl}砦の争いを止めたことか…。",
-   "en": "If anything was different this time,{nl}it was stopping the fort conflict...",
+   "en": "We did stop the fighting at the fort{nl}...Perhaps that was the difference.",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter15:00b0a",
    "jp": "簡単に言ってくれる…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}星鍵とは神が勇者に与えた伝説の武器。{nl}人の世に直す方法があるとは{esc:0F}{esc:0E}{esc:10}",
-   "en": "You make it sound easy..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The Star Key is God's legendary gift{nl}to the Hero. No mortal could{esc:0F}{esc:0E}{esc:10}",
+   "en": "Easily said..{esc:09}{esc:20}.{esc:09}{esc:02} The Star Key is a{nl}legendary weapon God gave the Hero.{nl}I doubt mortals could repair{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -334,14 +334,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter15:01191",
    "jp": "ふぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どっちにしても、アテなんてないし{nl}大陸中を歩き回ることになりそうね。",
-   "en": "Haah..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Either way, we've got no leads.{nl}Looks like we'll roam the continent.",
+   "en": "*sigh*{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Either way, we've got no leads.{nl}We'll be trekking all over creation!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter15:0121e",
    "jp": "もう一つ、{nl}重要なことを忘れてはいないか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…確かに、星鍵の復活は重要だ。",
-   "en": "Are you not forgetting one other{nl}important matter{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...Granted, the Star Key is vital.",
+   "en": "Have you forgotten another{nl}important matter{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Yes, we must restore the Star Key.",
    "max": 255,
    "op": "msg"
   },
@@ -355,7 +355,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter15:012f0",
    "jp": "すっかり忘れてたわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そっちの情報も旅のついでに{nl}手に入ればいいんだけど。",
-   "en": "I totally forgot..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hopefully we'll pick up some info{nl}on that along the way, too.",
+   "en": "I totally forgot..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Maybe we'll pick up a lead on that{nl}along the way, too.",
    "max": 255,
    "op": "msg"
   },
@@ -418,7 +418,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter15:01662",
    "jp": "久しぶりだな、お嬢ちゃんたち。",
-   "en": "Long time no see, little lady!",
+   "en": "Long time no see, little ladies!",
    "max": 255,
    "op": "msg"
   },
@@ -481,7 +481,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter15:01a48",
    "jp": "いや、砦の兵士たちの多くは{nl}{esc:05}ファルコン{esc:01}から来た人たちだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}砦以上の情報があるとは思えない。",
-   "en": "No, most of the soldiers at the fort{nl}came from {esc:05}Falcon{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02} I doubt it{nl}knows any more than the fort did.",
+   "en": "No. Many soldiers at the fort came{nl}from {esc:05}Falcon{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02} I doubt we would{nl}learn more there than at the fort.",
    "max": 255,
    "op": "msg"
   },

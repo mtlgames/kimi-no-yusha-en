@@ -5,7 +5,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter10:00047",
    "jp": "シルクとともに、神殿を占拠していた{nl}フォイヴォスを倒し、奥の部屋で{nl}グレイと再会したワンダたち。",
-   "en": "Together with Silk, Wanda and the{nl}others beat Foivos, who had seized{nl}the temple, and met Gray inside.",
+   "en": "Wanda's party and Silk defeated{nl}Foivos, who'd seized the temple, and{nl}met Gray again in the back room.",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter10:0028e",
    "jp": "これより我が力と軍勢をもって{nl}人の砦、城、街{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ことごとく灰塵と化し…。",
-   "en": "From now, with my might and my army,{nl}the forts, castles and towns of men{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I shall reduce them all to ash...",
+   "en": "My army and I shall lay waste to{nl}every human fort, castle and town{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I shall burn them all to ash...",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter10:00538",
    "jp": "ケッ！　遠い目なんかしやがって、{nl}まーったく、{nl}いちいち年寄りくさいやつだぜ。",
-   "en": "Tch! Gettin' all misty-eyed! Jeez,{nl}you're such an old fogey about{nl}everything, ya know that?",
+   "en": "Tch! Look at ya, starin' off{nl}into space! Jeez, every little{nl}thing ya do screams 'old fogey'!",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter10:00688",
    "jp": "（ウズウズ……）",
-   "en": "(*fidget fidget*......)",
+   "en": "(*fidget fidget*...)",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter10:00779",
    "jp": "え、ええ。{nl}そうだけど……。",
-   "en": "Y-yes.{nl}That's right, but......",
+   "en": "Y-yes.{nl}That's right, but...",
    "max": 255,
    "op": "msg"
   },
@@ -208,7 +208,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter10:00a3b",
    "jp": "に、人魚……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…ってことは{esc:09}{esc:20}…{esc:09}{esc:02}黒雲を止めるのに{nl}人魚族も協力してたってのか？",
-   "en": "A m-mermaid......{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Wait, so{esc:09}{esc:20}...{esc:09}{esc:02}the Merfolk helped{nl}stop the black cloud too?",
+   "en": "A m-mermaid..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Wait, so{esc:09}{esc:20}...{esc:09}{esc:02}the Merfolk helped{nl}stop the black cloud too?",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter10:00eca",
    "jp": "情けねー魔法使いだけどな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオ{esc:09}{esc:20}！{esc:09}{esc:02}　ここにいる魔法使いは、{nl}おまえさんだけなんだからよぉ！",
-   "en": "Pathetic as your magic is{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tio{esc:09}{esc:20}!{esc:09}{esc:02} You're the only mage we{nl}got around here, ya hear!",
+   "en": "You're one pathetic mage, though{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tio{esc:09}{esc:20}!{esc:09}{esc:02} You're the only mage we've{nl}got around here, ya hear!",
    "max": 255,
    "op": "msg"
   },
@@ -376,7 +376,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter10:013a2",
    "jp": "ふん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}どうせ、わたしにはムリですよ！",
-   "en": "Hmph{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Fine, I'm useless anyway!",
+   "en": "Hmph{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Yeah, yeah, I can't do it!",
    "max": 255,
    "op": "msg"
   },
@@ -453,7 +453,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter10:01696",
    "jp": "（さて、それでは風使いの村{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　{esc:05}フローディア{esc:01}を目指すとするか）",
-   "en": "(Now then. The Windcaller village{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:05}Flordia{esc:01} is our next destination.)",
+   "en": "(On to the Windcaller village{esc:09}{esc:20}...{esc:09}{esc:02}{nl}{esc:05}Flordia{esc:01}.)",
    "max": 255,
    "op": "msg"
   },

@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:00108",
    "jp": "でも{esc:09}{esc:20}…{esc:09}{esc:02}これだけ捜していないんじゃ…。",
-   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}if we've searched this much...",
+   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}we looked all over. No sign...",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:001ae",
    "jp": "そ、そうね…。{nl}みんな、もう一度捜しましょ{esc:0F}{esc:0E}{esc:10}",
-   "en": "R-right...{nl}Everyone, let's search agai{esc:0F}{esc:0E}{esc:10}",
+   "en": "R-right...{nl}Everyone, let's search again{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:003bc",
    "jp": "そなた{esc:09}{esc:20}…{esc:09}{esc:02}無事か…？",
-   "en": "Thou{esc:09}{esc:20}...{esc:09}{esc:02}art unharmed...?",
+   "en": "Art thou{esc:09}{esc:20}...{esc:09}{esc:02}unharmed?",
    "max": 255,
    "op": "msg"
   },
@@ -89,7 +89,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor08/DungeonTalk.dat/01:00439",
    "jp": "ケガをしておるな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちょっと見せるのじゃ。",
-   "en": "You are injured{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come, let me have a look.",
+   "en": "Thou art hurt..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come, let me see.",
    "max": 255,
    "op": "msg"
   },

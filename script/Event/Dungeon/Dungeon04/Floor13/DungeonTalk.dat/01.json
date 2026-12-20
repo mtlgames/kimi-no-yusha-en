@@ -61,7 +61,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/01:003a2",
    "jp": "勇者め、ようやく追いついたわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今日こそ倒してやるんだから！",
-   "en": "Hero! I've finally caught up{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Today I'll beat you for sure!",
+   "en": "Hero! I've finally caught up..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Today I'll beat you for sure!",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/01:006f4",
    "jp": "だからって、わかり合えるとは{nl}思えないけど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まぁいいわ、納得してあげる！",
-   "en": "Not that I think we'll ever see{nl}eye to eye with them{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But fine, I'll let it slide!",
+   "en": "I still don't think we'll ever{nl}see eye to eye with them{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But fine, you've got a point!",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/01:0090e",
    "jp": "セバスもたまにはイイこと言うキー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}引き上げるキー！{nl}逃げるんだキー！",
-   "en": "For once Sebas said something smart{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Pull back, kee!{nl}Run away, kee!",
+   "en": "For once, Sebas has a point, kee{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Pull back, kee!{nl}Run away, kee!",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/01:00aaf",
    "jp": "あんのぅ{esc:09}{esc:20}…{esc:09}{esc:02}あっしらブラックバード隊は{nl}勇者を倒せって命令を、魔王様から{nl}受けとるんで、ほかに選べる道が{esc:0F}{esc:10}",
-   "en": "Well, y'see{esc:09}{esc:20}...{esc:09}{esc:02}us Blackbird Squad{nl}got orders from the Demon King to{nl}beat the Hero. We ain't got no{esc:0F}{esc:10}",
+   "en": "Well, y'see{esc:09}{esc:20}...{esc:09}{esc:02}the Lord Demon King{nl}ordered our Blackbird Squad to beat{nl}the Hero. We got no choice but{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -236,7 +236,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/01:00e1f",
    "jp": "それよりも今は、鍛冶師捜しです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確か、この坑道の最奥で暮らしている{nl}という話でしたが…。",
-   "en": "More importantly, the smith{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I believe we were told he lives in{nl}the deepest part of this mine...",
+   "en": "We must find the smith first{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I believe we were told he lives in{nl}the deepest part of this mine...",
    "max": 255,
    "op": "msg"
   },

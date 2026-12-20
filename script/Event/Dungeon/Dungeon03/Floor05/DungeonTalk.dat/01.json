@@ -194,7 +194,7 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/01:00931",
    "jp": "あんなやつのことまで心配するなんて{nl}本っ当、ワンダさんって{esc:0F}{esc:0E}{esc:10}",
-   "en": "Worrying even about a guy like him{nl}Seriously, Wanda-san, you're{esc:0F}{esc:0E}{esc:10}",
+   "en": "You're even worried about him?!{nl}Seriously, Wanda-san, you're{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -250,7 +250,7 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/01:00bea",
    "jp": "助けるつもりなら、{nl}ちゃんと最後まで{nl}責任持って助けなさいよね！！",
-   "en": "If you're going to save someone,{nl}take responsibility and do it{nl}properly till the end!!",
+   "en": "If you're gonna save me,{nl}you're responsible for getting me{nl}out in one piece, got it!?",
    "max": 255,
    "op": "msg"
   },
@@ -271,7 +271,7 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/01:00d7c",
    "jp": "ふん、余計なマネを。{nl}この程度のザコ、オレ一人で充分だ。",
-   "en": "Hmph. Needless meddling.{nl}These weaklings, I can handle alone.",
+   "en": "Hmph. Stay out of it.{nl}I can handle these weaklings alone.",
    "max": 255,
    "op": "msg"
   },
@@ -320,7 +320,7 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/01:00fd1",
    "jp": "後ろの気配を潰しただけだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}文句を言われる覚えはない。",
-   "en": "I dealt with what was tailing us{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I have done nothing to deserve this.",
+   "en": "I dealt with what was tailing us{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Spare me the lecture.",
    "max": 255,
    "op": "msg"
   },

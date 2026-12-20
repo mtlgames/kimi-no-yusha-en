@@ -12,7 +12,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/01:00086",
    "jp": "ハ、ハイム様～！{nl}おいていかねぇでくだせぇでげす～！",
-   "en": "H-Heim-sama!{nl}Don't leave me behind, yessir!",
+   "en": "H-Heim-sama!{nl}Don't go leavin' me behind, ma'am!",
    "max": 255,
    "op": "msg"
   },
@@ -26,7 +26,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/01:000f2",
    "jp": "ワタシの探し物を勝手に飲み込んで{esc:09}{esc:20}…{esc:09}{esc:02}{nl}しかも、なんで暴走なんかしてるのよ！",
-   "en": "You swallowed what I was after{esc:09}{esc:20}...{esc:09}{esc:02}{nl}and now you're on a rampage?! Why?!",
+   "en": "How dare you gulp down my prize{esc:09}{esc:20}...{esc:09}{esc:02}{nl}And now you're running wild, too!?",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/01:006f5",
    "jp": "あんの～ハイム様{esc:09}{esc:20}？{esc:09}{esc:02}　お話の途中、{nl}申す訳ねぇんですけども…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}早く逃げねぇとマズイでげすよ？",
-   "en": "Uhh, Heim-sama{esc:09}{esc:20}?{esc:09}{esc:02} Sorry to butt in{nl}while you're talkin'{esc:09}{esc:20}...{esc:09}{esc:02}{nl}But we'd best skedaddle, yessir!",
+   "en": "Uhh, Heim-sama{esc:09}{esc:20}?{esc:09}{esc:02} Sorry to butt in{nl}while you're talkin'{esc:09}{esc:20}...{esc:09}{esc:02}{nl}But we'd best skedaddle, ma'am!",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/01:00948",
    "jp": "待ってください{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こいつらは、どうするつもりです。{nl}仮にも魔族、放っておくわけには…。",
-   "en": "Wait{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What do you intend to do with them?{nl}They're demons. We can't let them...",
+   "en": "Please wait{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What shall we do with them?{nl}We cannot leave demons at large...",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/01:00d8c",
    "jp": "{esc:05}コーンパル{esc:01}を襲ったのは、{nl}あの人たちじゃないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…きっと。",
-   "en": "The ones who attacked {esc:05}Cornpal{esc:01}{nl}weren't those people{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...I'm sure of it.",
+   "en": "Those people didn't attack{nl}{esc:05}Cornpal{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...I'm sure of it.",
    "max": 255,
    "op": "msg"
   },
@@ -320,7 +320,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/01:011c1",
    "jp": "どれどれ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ゲッ…なによ、あれ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あんなの見たことないわよ！",
-   "en": "Let me see{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Ugh... What the heck is that{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I've never seen anything like it!",
+   "en": "Let me see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ugh... What the heck is that{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I've never seen anything like it!",
    "max": 255,
    "op": "msg"
   },

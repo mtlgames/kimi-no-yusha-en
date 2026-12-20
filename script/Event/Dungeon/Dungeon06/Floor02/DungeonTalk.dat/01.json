@@ -117,7 +117,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:004dd",
    "jp": "わかりました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者様のため、従者として{nl}力をふるわせてもらいます！",
-   "en": "Understood{esc:09}{esc:20}.{esc:09}{esc:02}{nl}For the Hero's sake, as a servant,{nl}I shall give it my all!",
+   "en": "Understood{esc:09}{esc:20}.{esc:09}{esc:02}{nl}As the Hero's servant, I shall{nl}fight with all my strength!",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:0069f",
    "jp": "ううん、アタシは助けただけ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオが叫ばなかったら、{nl}アタシでも間に合わなかったかもね。",
-   "en": "Nuh-uh, I just did the saving{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If Tio hadn't shouted, even I{nl}might not have made it in time.",
+   "en": "Oh, I just helped out{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If Tio hadn't yelled, even I might{nl}have been too late!",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:007ad",
    "jp": "勇者様を狙うとは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}許せん！！",
-   "en": "Daring to target the Hero{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Unforgivable!!",
+   "en": "Daring to target the Hero..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Unforgivable!!",
    "max": 255,
    "op": "msg"
   }

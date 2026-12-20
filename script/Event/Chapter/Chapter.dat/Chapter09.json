@@ -54,7 +54,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:0033e",
    "jp": "それはそうだけど。{nl}こんな空を見てたら、{nl}やる気だってなくなるわよ。",
-   "en": "I know that. But looking at a sky{nl}like this, anyone would lose{nl}their motivation.",
+   "en": "I know, I know!{nl}But who feels like doing anything{nl}with a sky like that?",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:0040b",
    "jp": "あ……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ごめん。",
-   "en": "Oh....{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Sorry.",
+   "en": "Oh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Sorry.",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:004ba",
    "jp": "今の魔物どもに、{nl}村を襲う余裕はないじゃろう。{nl}全ては、お主らのおかげじゃ。",
-   "en": "The monsters now have no strength{nl}to spare for attacking the village.{nl}It is all thanks to thee.",
+   "en": "The monsters can ill afford{nl}to attack the village now.{nl}The credit is yours, one and all.",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:007e4",
    "jp": "われら一族の不手際で、{nl}人死にが出たのは事実じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}正論では仕方あるまい…。",
-   "en": "It is true that lives were lost{nl}through my people's blunder{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They speak only the truth...",
+   "en": "My people's failings did indeed{nl}cost lives{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I can hardly fault their anger...",
    "max": 255,
    "op": "msg"
   },
@@ -271,7 +271,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00e1c",
    "jp": "あ、ああ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まったく、神殿行きのさわぎといい、{nl}近頃のガキは、どうかしてるぞ…。",
-   "en": "Y-yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}First the temple fuss, now this.{nl}Kids these days, I swear...",
+   "en": "Y-yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}First all that fuss about goin' to{nl}the temple, now this. Kids today...",
    "max": 255,
    "op": "msg"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:01005",
    "jp": "大丈夫。ティオちゃんの気持ちは、{nl}ちゃんと伝わってるよ？",
-   "en": "It's okay. Your feelings got{nl}through, Tio-chan. You know?",
+   "en": "It's okay, Tio-chan.{nl}Silk knows how you feel.",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:01131",
    "jp": "聞きちがいじゃないわよ？{nl}ちゃ～んと、この耳で聞いたもの。",
-   "en": "I didn't mishear it, y'know?{nl}I heard it with my own two eaaars.",
+   "en": "You heard right!{nl}I heard it loud and cleaaar!",
    "max": 255,
    "op": "msg"
   },

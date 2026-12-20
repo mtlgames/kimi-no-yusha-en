@@ -89,7 +89,7 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:0037c",
    "jp": "こいつらです。",
-   "en": "These ones here.",
+   "en": "These two, boss.",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00cd2",
    "jp": "くっ…{esc:09}{esc:20}！{esc:09}{esc:02}　こうなったら…！！",
-   "en": "Ngh...{esc:09}{esc:20}!{esc:09}{esc:02} If it comes to this...!!",
+   "en": "Ngh...{esc:09}{esc:20}!{esc:09}{esc:02} You leave me no choice...!!",
    "max": 255,
    "op": "msg"
   }

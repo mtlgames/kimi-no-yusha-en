@@ -12,7 +12,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:000bb",
    "jp": "それから、魔境へと向かった。{nl}そこで、先代従者のドラゴンと出会い、{nl}この先で待てと言われた一行は{esc:0F}{esc:10}",
-   "en": "Next they entered the Magic Wilds,{nl}where the dragon, a past servant,{nl}told them to wait up ahead{esc:0F}{esc:10}",
+   "en": "In the Magic Wilds, they met a{nl}dragon who served the previous Hero.{nl}He told them to wait up ahead{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:0086a",
    "jp": "（なんだろう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　顔立ちでも、仕草でもない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　でも…………………………）",
-   "en": "(What is it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Not her face, not her gestures{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But......)",
+   "en": "(What is it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Not her face, not her gestures{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But...)",
    "max": 255,
    "op": "msg"
   },
@@ -215,14 +215,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:00bc9",
    "jp": "…{esc:09}{esc:20}…{esc:09}{esc:02}ふぅ。",
-   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}*sigh*",
+   "en": ".{esc:09}{esc:20}..{esc:09}{esc:02}*sigh*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:00bf3",
    "jp": "ほら、あんまりあなたの帰りが遅いから{nl}ワンダさんたちも、お待ちかねよ？",
-   "en": "See, you took so long getting back{nl}that Wanda-san and the others{nl}are tired of waiting.",
+   "en": "You took so long getting back{nl}that Wanda-san and the others{nl}can hardly wait to talk to you.",
    "max": 255,
    "op": "msg"
   },
@@ -341,7 +341,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:011f2",
    "jp": "しかも１０代の女の子にしか{nl}見えないわ。",
-   "en": "And you look like nothing but{nl}a teenage girl.",
+   "en": "And you look like you're still{nl}in your teens!",
    "max": 255,
    "op": "msg"
   },
@@ -425,14 +425,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:0160e",
    "jp": "ワンダさん。{nl}あなたは、とてもいい目をしている…。",
-   "en": "Wanda-san.{nl}You have very good eyes...",
+   "en": "Wanda-san.{nl}There's such a light in your eyes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:0164a",
    "jp": "それは、辛い戦いの中にあっても{nl}決して失われない輝き。",
-   "en": "A light that is never lost, even{nl}in the midst of painful battles.",
+   "en": "Even the fiercest battles{nl}could never dim that light.",
    "max": 255,
    "op": "msg"
   },
@@ -467,7 +467,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:01891",
    "jp": "星鍵が無事に返される証拠{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いや、あなたが確実に直せるという{nl}保証をいただきたい。",
-   "en": "Proof the Star Key will come back{nl}safe{esc:09}{esc:20}...{esc:09}{esc:02} No. I would have a guarantee{nl}that you can surely fix it.",
+   "en": "We need proof the Star Key will be{nl}returned safely{esc:09}{esc:20}...{esc:09}{esc:02} No, a guarantee{nl}that you can repair it.",
    "max": 255,
    "op": "msg"
   },
@@ -516,7 +516,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:01aeb",
    "jp": "今みたいに、あまり疑ってばかりいると{nl}怒り出す人もいるから、気をつけて{esc:09}{esc:20}？{esc:09}{esc:02}{nl}このデュークみたいに{esc:09}{esc:20}。{esc:09}{esc:02}うふふっ…。",
-   "en": "If you're always this suspicious,{nl}some people will get angry. Careful{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Like Duke here{esc:09}{esc:20}.{esc:09}{esc:02} Ufufu...",
+   "en": "Do be careful. Some people get{nl}upset if you doubt them, you know{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Like Duke here{esc:09}{esc:20}.{esc:09}{esc:02} *giggle*",
    "max": 255,
    "op": "msg"
   },
@@ -593,14 +593,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:0204c",
    "jp": "ありがとう…………。",
-   "en": "Thank you......",
+   "en": "Thank you...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:0207c",
    "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}そう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうだったの……。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:02}I see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So that's how it is...",
+   "en": "{esc:09}{esc:09}...{esc:09}{esc:02}I see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So that's how it is...",
    "max": 255,
    "op": "msg"
   },
@@ -649,7 +649,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:02206",
    "jp": "はい………………。",
-   "en": "As you wish......",
+   "en": "As you wish...",
    "max": 255,
    "op": "msg"
   },
@@ -691,7 +691,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:02473",
    "jp": "そうだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}先代の勇者様であるあなたが、{nl}なぜ、今もここに存在するのか。",
-   "en": "Indeed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Why you, the previous Hero,{nl}are still here today.",
+   "en": "Indeed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}How is it that you, the previous{nl}Hero, are still alive today?",
    "max": 255,
    "op": "msg"
   },
@@ -733,7 +733,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:02725",
    "jp": "だから私たちは、{nl}別の世界の時間で年をとるの…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ずっと、ずっと{esc:09}{esc:20}…{esc:09}{esc:02}ゆっくりとね。",
-   "en": "So we age by our other world's{nl}time..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ever, ever{esc:09}{esc:20}...{esc:09}{esc:02} so slowly.",
+   "en": "So we still age at the same rate{nl}we would back home..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Much, much{esc:09}{esc:20}...{esc:09}{esc:02} more slowly.",
    "max": 255,
    "op": "msg"
   },
@@ -768,7 +768,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:028fa",
    "jp": "私たちの旅では気づかなかったけど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたの言う通り、私よりずっと昔の{nl}勇者たち{esc:09}{esc:20}…{esc:09}{esc:02}その命のカケラだと思う。",
-   "en": "We never noticed on our journey{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But you're right. The Heroes long{nl}before me{esc:09}{esc:20}...{esc:09}{esc:02} shards of their lives.",
+   "en": "We never noticed on our journey{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I think you're right{esc:09}{esc:20}...{esc:09}{esc:02} The Orbs are{nl}shards of ancient Heroes' lives.",
    "max": 255,
    "op": "msg"
   },
@@ -782,7 +782,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:02a44",
    "jp": "恐らく、魔王だろうな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}我ら以前の戦いで、魔王に勝てた{nl}勇者は一人もいないはずだ。",
-   "en": "The Demon King, most likely{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Before us, not a single Hero ever{nl}defeated the Demon King.",
+   "en": "The Demon King, most likely{esc:09}{esc:20}.{esc:09}{esc:02}{nl}To my knowledge, no Hero before{nl}us ever defeated the Demon King.",
    "max": 255,
    "op": "msg"
   },
@@ -817,14 +817,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:02ca0",
    "jp": "続けよう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}侵攻に使われた門に魔王を追い込み、{nl}それを封じたのが我らだ。",
-   "en": "I shall continue..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We drove the Demon King back into{nl}his invasion gate and sealed it.",
+   "en": "I shall continue..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We drove the Demon King back into{nl}the gate he used and sealed it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:02cfb",
    "jp": "場所は、大陸の北東の端{esc:09}{esc:20}。{esc:09}{esc:02}{nl}永久氷壁に囲まれた、{esc:05}死の大地{esc:01}の奥…。",
-   "en": "It lies at the continent's northeast{nl}tip{esc:09}{esc:20}.{esc:09}{esc:02} Deep in the {esc:05}Dead Land{esc:01}, ringed{nl}by the Eternal Icewall...",
+   "en": "It lies at the mainland's northeast{nl}tip{esc:09}{esc:20}.{esc:09}{esc:02} Deep in the {esc:05}Dead Land{esc:01}, ringed{nl}by the Eternal Icewall...",
    "max": 255,
    "op": "msg"
   },
@@ -852,7 +852,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:02e91",
    "jp": "はぁ…それにしても永久氷壁ねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}噂だと、飛空船でも越えられない{nl}ような場所なんでしょ？",
-   "en": "Haah... The Eternal Icewall, huh{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Rumor says even airships can't{nl}get over it, right?",
+   "en": "*sigh*... The Eternal Icewall, huh{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I hear even airships can't fly{nl}over it, right?",
    "max": 255,
    "op": "msg"
   },
@@ -873,7 +873,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:02fee",
    "jp": "そこを抜ければ、{esc:05}魔界の門{esc:01}がある{nl}{esc:05}死の大地{esc:01}までたどりつけるの。",
-   "en": "Pass through it, and you'll reach{nl}the {esc:05}Dead Land{esc:01} and the {esc:05}Demon Gate{esc:01}.",
+   "en": "It leads to the {esc:05}Dead Land{esc:01},{nl}where the {esc:05}Demon Gate{esc:01} stands.",
    "max": 255,
    "op": "msg"
   },
@@ -887,7 +887,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:030dc",
    "jp": "そのおかげで、たまに抜け出してくる{nl}魔物以外はみんな、{nl}大人しくしてくれているわ。",
-   "en": "Thanks to it, apart from the odd{nl}monster that slips out, they all{nl}stay quiet.",
+   "en": "The barrier keeps the monsters{nl}in check, though one does slip{nl}through now and then.",
    "max": 255,
    "op": "msg"
   },

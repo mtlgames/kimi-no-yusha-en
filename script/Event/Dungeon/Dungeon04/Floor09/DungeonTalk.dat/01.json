@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:0011f",
    "jp": "ハイム様がいないのに{nl}それはマズイでげすよ！",
-   "en": "With Heim-sama gone, that's{nl}a bad idea, no sir!",
+   "en": "We can't do that while Heim-sama's{nl}away! No, sir!",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:003cd",
    "jp": "勇者様…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この奥です。",
-   "en": "Hero{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's just ahead.",
+   "en": "Hero..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's just ahead.",
    "max": 255,
    "op": "msg"
   },

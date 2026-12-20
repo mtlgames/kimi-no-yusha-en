@@ -33,7 +33,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:0020d",
    "jp": "よかった。{nl}ティオちゃん、気がついたんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここはね、{esc:05}エルフの人の集落{esc:01}だよ。",
-   "en": "Thank goodness.{nl}You're awake, Tio-chan{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We're in the {esc:05}Elf people's village{esc:01}.",
+   "en": "Thank goodness.{nl}You're awake, Tio-chan{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We're in the {esc:05}Elf Village{esc:01}.",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:002c1",
    "jp": "人に近くして、人にあらず{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お主らが亜人と呼ぶ存在{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さしずめ、丘の人魚族じゃな？",
-   "en": "Near to human, yet not human{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What you call demi-humans{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Merfolk of the hills, so to speak.",
+   "en": "Near to human, yet not human{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What you call demi-humans{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Merfolk on dry land, if you will.",
    "max": 255,
    "op": "msg"
   },
@@ -236,7 +236,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:00d79",
    "jp": "うふふふふ{esc:09}{esc:20}…{esc:09}{esc:02}慌てないで。{nl}今、ちょうどその話を{nl}していたところなの。",
-   "en": "Ufufufu{esc:09}{esc:20}...{esc:09}{esc:02} Don't panic.{nl}We were just talking{nl}about that.",
+   "en": "Hee hee{esc:09}{esc:20}...{esc:09}{esc:02} Don't panic!{nl}We were just talking{nl}about that.",
    "max": 255,
    "op": "msg"
   },
@@ -264,7 +264,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:00f3e",
    "jp": "{esc:05}バシャーン{esc:01}や{esc:05}フローディア{esc:01}での{nl}活躍のことですわ～。",
-   "en": "Not to mention our heroics in{nl}{esc:05}Bashaan{esc:01} and {esc:05}Flordia{esc:01}, my dear!",
+   "en": "Oh, the Hero's exploits in{nl}{esc:05}Bashaan{esc:01} and {esc:05}Flordia{esc:01}, my dear!",
    "max": 255,
    "op": "msg"
   },
@@ -299,7 +299,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:01148",
    "jp": "そうだわ！{nl}あのハイムとかいう魔族は！？",
-   "en": "Oh, right!{nl}What about that demon, that Heim!?",
+   "en": "Oh, right! What about that demon?{nl}Heim or whatever her name was!?",
    "max": 255,
    "op": "msg"
   },
@@ -362,21 +362,21 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:01441",
    "jp": "エルフは、数千年というその長い一生を{nl}知識の探求に費やすと言われている。",
-   "en": "It is said that Elves spend their{nl}long lives of thousands of years{nl}in the pursuit of knowledge.",
+   "en": "Elves are said to devote their{nl}entire lives, millennia in all,{nl}to the pursuit of knowledge.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:01493",
    "jp": "外の世界にかかわるヒマを嫌い、{nl}今もひたすら、失われた魔法や技術、{nl}世界の真理を追求しているのだろう。",
-   "en": "They shun the outside world, and are{nl}surely still pursuing lost magic and{nl}lore, and the truths of the world.",
+   "en": "They shun the outside world and are{nl}surely still seeking lost magic and{nl}technology, and the world's truths.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:0152d",
    "jp": "それなら、僕も知っています{esc:09}{esc:20}。{esc:09}{esc:02}{nl}人間よりずっと細身で、力は弱いけど{nl}知識や精神が優れている種族だとか？",
-   "en": "I know about that, too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They're much slimmer and weaker than{nl}humans, but superior in mind, right?",
+   "en": "I've heard that, too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Slimmer and weaker than humans,{nl}but wiser and stronger in spirit?",
    "max": 255,
    "op": "msg"
   },
@@ -390,7 +390,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:01616",
    "jp": "う～ん{esc:09}{esc:09}……{esc:09}{esc:02}。",
-   "en": "Hmmm{esc:09}{esc:09}...{esc:09}{esc:02}.",
+   "en": "Hmmm{esc:09}{esc:09}..{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -418,7 +418,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:01757",
    "jp": "ゆ、勇者様{esc:09}{esc:20}…{esc:09}{esc:02}{nl}彼らは、そういう存在ではありません。",
-   "en": "H-Hero{esc:09}{esc:20}...{esc:09}{esc:02}{nl}They are not that sort of being.",
+   "en": "H-Hero{esc:09}{esc:20}...{esc:09}{esc:02}{nl}They are nothing of the sort.",
    "max": 255,
    "op": "msg"
   },
@@ -481,7 +481,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:01a3a",
    "jp": "…コホン{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これが、案内役を務めるワシの孫娘。{nl}リュネートと申しますのじゃ。",
-   "en": "...Ahem{esc:09}{esc:20}!{esc:09}{esc:02}{nl}This is my granddaughter, who'll be{nl}your guide. She's called Lunate, eh.",
+   "en": "...Ahem{esc:09}{esc:20}!{esc:09}{esc:02}{nl}This is my granddaughter Lunate.{nl}She'll be your guide, my friends.",
    "max": 255,
    "op": "msg"
   },
@@ -502,14 +502,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:01b5c",
    "jp": "は、はいっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…そ{esc:09}{esc:20}、{esc:09}{esc:02}それで、おじ{esc:0F}{esc:10}{nl}長老様、この方たちは？",
-   "en": "Y-yes{esc:09}{esc:20}!{esc:09}{esc:02}{nl}...S{esc:09}{esc:20},{esc:09}{esc:02} so, Grandpa{esc:0F}{esc:10}{nl}Elder, who might these people be?",
+   "en": "Y-yes{esc:09}{esc:20}!{esc:09}{esc:02}{nl}...S{esc:09}{esc:20}-{esc:09}{esc:02}so, Grand{esc:0F}{esc:10}{nl}Elder, who might these people be?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:01be2",
    "jp": "先ほども話したはずじゃが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この方々は、星の勇者様{esc:0F}{esc:0E}{esc:10}",
-   "en": "I'm sure I told you earlier..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}These folks are the Star Hero{esc:0F}{esc:0E}{esc:10}",
+   "en": "I told you earlier, lass..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Here we have the Star Hero{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -530,7 +530,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:01d35",
    "jp": "それで{esc:09}{esc:20}…{esc:09}{esc:02}{nl}この中の誰が勇者さんなんですか？",
-   "en": "So{esc:09}{esc:20}...{esc:09}{esc:02}{nl}which one of you is Hero-san?",
+   "en": "So{esc:09}{esc:20}...{esc:09}{esc:02}{nl}which one of you is the Hero?",
    "max": 255,
    "op": "msg"
   },
@@ -565,7 +565,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:01f33",
    "jp": "（エルフ族の中で、{esc:05}魔境{esc:01}に関する知識を{nl}　一番持っているのが、彼女らしい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　長老の言葉を信じるならば…な）",
-   "en": "(Apparently she knows more about{nl}the {esc:05}Magic Wilds{esc:01} than any Elf{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If the elder is to be believed...)",
+   "en": "(She knows more about the{nl}{esc:05}Magic Wilds{esc:01} than any other Elf{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If the elder is to be believed...)",
    "max": 255,
    "op": "msg"
   },
@@ -628,7 +628,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:021ec",
    "jp": "森を生きる者のたしなみとして、{nl}魔法も弓での戦いも、人並み以上には{nl}仕込んでありますのでな。",
-   "en": "As is proper for a forest-dweller,{nl}she's been trained in magic and the{nl}bow beyond the common folk, eh.",
+   "en": "I've taught her magic and archery,{nl}as befits a child of the forest.{nl}She can best most folk at both.",
    "max": 255,
    "op": "msg"
   },
@@ -656,7 +656,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:023fb",
    "jp": "へぇ、エルフの人たちって{nl}すごいんだね。",
-   "en": "Wow, Elf people{nl}sure are amazing.",
+   "en": "Wow, Elves{nl}sure are amazing.",
    "max": 255,
    "op": "msg"
   },
@@ -698,7 +698,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:0262c",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}本当にあの人で、大丈夫なのかしら。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Is she really going to be okay?",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Can we really count on her?",
    "max": 255,
    "op": "msg"
   },
@@ -740,7 +740,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:0281d",
    "jp": "{esc:09}{esc:01}絶対にニセモノっぽくならないように{nl}素材選びのときから、控え目な色を{nl}選んで、退色までさせてるんです。",
-   "en": "{esc:09}{esc:01}So it'd never look fake, I picked{nl}subdued colors right from choosing{nl}the fabric, and even faded them!",
+   "en": "{esc:09}{esc:01}I wanted it to look authentic,{nl}so I picked fabric in muted colors{nl}and even faded it myself!",
    "max": 255,
    "op": "msg"
   },
@@ -768,7 +768,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:029bf",
    "jp": "{esc:09}{esc:01}くやしくて、五回もやりなおしてたら、{nl}朝になっちゃったのは、{nl}今ではいい思い出ですねー。",
-   "en": "{esc:09}{esc:01}It bugged me so much I redid it{nl}five times, and morning came! That's{nl}a fond memory now, though.",
+   "en": "{esc:09}{esc:01}I was so mad I redid it five times!{nl}By then it was morning!{nl}I look back fondly on it now.",
    "max": 255,
    "op": "msg"
   },
@@ -796,7 +796,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:02b30",
    "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}この調子じゃ、なんだか不安ね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}リュネートさんの能力も、確かめて{nl}おいたほうがよさそうだわ。",
-   "en": "Haah{esc:09}{esc:20}...{esc:09}{esc:02} At this rate, I'm uneasy{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'd better check what Lunate-san{nl}can actually do.",
+   "en": "*sigh*{esc:09}{esc:20}...{esc:09}{esc:02} This isn't looking good{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'd better see what Lunate-san{nl}can actually do.",
    "max": 255,
    "op": "msg"
   },
@@ -901,7 +901,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:02fde",
    "jp": "うん。ばっちり当たるところだったよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオちゃんに。",
-   "en": "Yeah. It almost hit dead center{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Of Tio-chan.",
+   "en": "Yup. Almost a direct hit{esc:09}{esc:20}.{esc:09}{esc:02}{nl}On Tio-chan.",
    "max": 255,
    "op": "msg"
   },
@@ -978,7 +978,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:03447",
    "jp": "精度も威力も充分だ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}銃と弓の違いはあるが、彼女の腕前、{nl}俺はすでに実戦レベルと見た。",
-   "en": "Ample accuracy and power{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Guns and bows differ, but I judge{nl}her skill to be combat-ready.",
+   "en": "Fine accuracy and power{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I use a gun, not a bow, but I would{nl}say she is ready for combat.",
    "max": 255,
    "op": "msg"
   },
@@ -1048,7 +1048,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:03815",
    "jp": "エルフ族の研究成果か！{nl}確かに興味深いな…。",
-   "en": "The fruits of Elf research!{nl}Fascinating indeed...",
+   "en": "The fruits of elven research!{nl}Fascinating indeed...",
    "max": 255,
    "op": "msg"
   },
@@ -1104,7 +1104,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter16:03b02",
    "jp": "勇者と男従者の関係が{nl}信頼や友情さえも越えて、{nl}やがて二人は{esc:0F}{esc:0E}{esc:10}",
-   "en": "The Hero and his male servant's bond{nl}transcends trust, even friendship,{nl}and soon the two of them{esc:0F}{esc:0E}{esc:10}",
+   "en": "The Hero and his male servant{nl}share a bond beyond trust, beyond{nl}even friendship! And soon they{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },

@@ -159,7 +159,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter01:00838",
    "jp": "よう。オレに用があるって言うのは、{nl}お嬢ちゃんたちか？",
-   "en": "Yo. Are you the little lady and{nl}friend who wanted to see me?",
+   "en": "Hey there, little lady. You two{nl}wanted to see me?",
    "max": 255,
    "op": "msg"
   },
@@ -243,7 +243,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter01:00cb7",
    "jp": "そうそう代わりは、用意できねぇんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}探しに行こうにも、こう魔物が多いと{nl}あぶなっかしくてな。",
-   "en": "Can't just whip up a new one{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And with this many monsters about,{nl}lookin' for it's too risky.",
+   "en": "Can't just whip up a new one{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And with all these monsters around,{nl}it's too risky to go lookin' for it.",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter01:00ef5",
    "jp": "ワンダさんは、ほら{esc:09}{esc:20}！{esc:09}{esc:02}{nl}勇者の武具の一つ、{nl}{esc:05}ウイングブーツ{esc:01}があるじゃない！",
-   "en": "And you, Wanda-san, look{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You've got the Hero's sacred gear,{nl}the {esc:05}Wing Boots{esc:01}!",
+   "en": "And you, Wanda-san, look{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You've got the Hero's sacred armor,{nl}the {esc:05}Wing Boots{esc:01}!",
    "max": 255,
    "op": "msg"
   },
@@ -306,21 +306,21 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter01:0105d",
    "jp": "で、でも、やってみなくちゃ{nl}わからないじゃない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あきらめないのが勇者の第一条件よ！",
-   "en": "B-but you never know until{nl}you try{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Rule one of heroism: never give up!",
+   "en": "B-but you never know until{nl}you try{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A Hero's first rule? Never give up!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter01:010cf",
    "jp": "無謀と勇気をはきちがえるなって{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今までだって、{nl}誰一人成功しちゃいねぇんだ。",
-   "en": "Don't confuse reckless with brave{esc:09}{esc:20}.{esc:09}{esc:02}{nl}To this day, not one person's{nl}pulled it off.",
+   "en": "Don't mistake recklessness for guts{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Not one person's ever pulled it off.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter01:0112e",
    "jp": "半分も進まないうちに疲れ果てて{nl}飛空船で引きあげてやったやつが{nl}一体、何人いたことか。",
-   "en": "I've lost count of the folks who{nl}wore out halfway and had to get{nl}hauled back by airship.",
+   "en": "I've lost count of the folks we{nl}rescued by airship. They wore out{nl}before they even got halfway!",
    "max": 255,
    "op": "msg"
   },
@@ -411,7 +411,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter01:01543",
    "jp": "ソルシィエだぁ{esc:09}{esc:20}？{esc:09}{esc:02}　さっきもそんなこと{nl}言ってたが{esc:09}{esc:20}…{esc:09}{esc:02}それじゃなんだ。{nl}このちっこいほうは勇者だってか？",
-   "en": "A Sorciere{esc:09}{esc:20}?{esc:09}{esc:02} You said that earlier,{nl}too{esc:09}{esc:20}...{esc:09}{esc:02}so what's next?{nl}So this little guy's a Hero, huh?",
+   "en": "A Sorciere{esc:09}{esc:20}?{esc:09}{esc:02} You were sayin'{nl}somethin' like that earlier{esc:09}{esc:20}...{esc:09}{esc:02}{nl}What, is the little guy the Hero?",
    "max": 255,
    "op": "msg"
   },
@@ -488,7 +488,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter01:01910",
    "jp": "それって、{nl}誰かが盗んだってことかしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}う～ん………。",
-   "en": "You mean{nl}someone stole it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Hmmm.........",
+   "en": "You mean{nl}someone stole it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Hmmm...",
    "max": 255,
    "op": "msg"
   },
@@ -544,7 +544,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter01:01ccd",
    "jp": "大丈夫。大して怖くないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それよりさっきの話、{nl}もう少し詳しく教えてよ。",
-   "en": "It's okay. She's not that scary{esc:09}{esc:20}.{esc:09}{esc:02}{nl}More importantly, tell me more{nl}about what you saw.",
+   "en": "It's okay. She's not that scary{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Can you tell me a little more{nl}about what you saw?",
    "max": 255,
    "op": "msg"
   },

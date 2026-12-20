@@ -159,7 +159,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter12:008c8",
    "jp": "攻撃が急に激しくなったので、{nl}街を守る兵士たちもみんな、{nl}そちらにまわされているみたいです。",
-   "en": "The attacks suddenly got fiercer, so{nl}even the soldiers guarding the town{nl}seem to have been sent there.",
+   "en": "The attacks got worse so suddenly,{nl}it seems even the town guards have{nl}all been sent to the front.",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter12:00a31",
    "jp": "はいは～い。{nl}価値のある情報なら、任せて。",
-   "en": "Okey-dokeyyy!{nl}Valuable info? Leave it to me.",
+   "en": "Okey-dokeyyy!{nl}Valuable information? I'm your girl!",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter12:00b23",
    "jp": "悪い情報ですまぬのじゃが、{nl}砦近くの魔物は、{nl}かなり組織的に動くらしいのぅ？",
-   "en": "I fear my tidings are grim, but it{nl}seems the monsters near the fort act{nl}with great organization, hmm?",
+   "en": "I bring grim tidings, I fear.{nl}The monsters near the fort are{nl}quite well organized, it seems.",
    "max": 255,
    "op": "msg"
   },
@@ -229,7 +229,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter12:00cc1",
    "jp": "じゃ、じゃあ{nl}また、あの四天王みたいなやつが{nl}いたりするわけ！？",
-   "en": "Th-then there might be someone{nl}like the Four Heavenly Kings{nl}there again!?",
+   "en": "Th-then we might face someone{nl}like one of the Four Heavenly Kings{nl}again!?",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter12:00f5f",
    "jp": "ま、詳しい事情は知らねーんだがな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオとその兵士のヤローが、{nl}スゲー言い争ってやがったんでな。",
-   "en": "Well, I dunno the details{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But Tio an' that soldier jerk were{nl}goin' at it somethin' fierce.",
+   "en": "Well, I dunno the details{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But Tio an' that jerk at the gate{nl}were goin' at it somethin' fierce.",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter12:0104f",
    "jp": "ったく、万年小役人とか、{nl}税金ドロボーとか、{nl}テンプレ衛兵くらいで怒りやがって！",
-   "en": "Sheesh! Just 'cause we called him{nl}'lifer paper-pusher,' 'tax thief,'{nl}an' 'Generic Guard #2,' he blows up!",
+   "en": "Sheesh! We call him 'pencil pusher{nl}for life,' 'waste of tax money' an'{nl}'Generic Guard #2' an' he flips!",
    "max": 255,
    "op": "msg"
   },
@@ -376,7 +376,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter12:01516",
    "jp": "前線に行きたいって言うなら、{nl}街を守るなり、魔物を倒すなりして、{nl}おエライさんに認めてもらうんだな。",
-   "en": "If you wanna go to the front line,{nl}defend the town, slay some monsters,{nl}and earn the brass's approval.",
+   "en": "Wanna go to the front line?{nl}Defend the town or slay monsters{nl}to impress the higher-ups.",
    "max": 255,
    "op": "msg"
   },
@@ -509,7 +509,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter12:01b3e",
    "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　…ま{esc:09}{esc:20}、{esc:09}{esc:02}オレも傭兵としては、{nl}ちょっとばかり、名が知れてるからな。",
-   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} ...Eh{esc:09}{esc:20},{esc:09}{esc:02} I've got a bit of{nl}a name for myself as a mercenary.",
+   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} ...Eh{esc:09}{esc:20},{esc:09}{esc:02} I've made a bit of{nl}a name for myself as a mercenary.",
    "max": 255,
    "op": "msg"
   },

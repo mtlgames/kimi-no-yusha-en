@@ -89,7 +89,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor10/DungeonTalk.dat/01:003f5",
    "jp": "ない{esc:09}{esc:20}…{esc:09}{esc:02}ですね。",
-   "en": "It's not{esc:09}{esc:20}...{esc:09}{esc:02}here, is it.",
+   "en": "It's not{esc:09}{esc:20}...{esc:09}{esc:02}here, is it?",
    "max": 255,
    "op": "msg"
   },
@@ -166,7 +166,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor10/DungeonTalk.dat/01:0064f",
    "jp": "不安になっちゃってね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これから、私は将来幸せになれるのか。{nl}…それを鏡で確かめたかったの…。",
-   "en": "I got so anxious{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Will I ever be happy from here on?{nl}...I wanted the mirror to tell me...",
+   "en": "I've been so worried{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Will I ever be happy again?{nl}...I wanted the mirror to tell me.",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor10/DungeonTalk.dat/01:00703",
    "jp": "すいません。辛いことを{nl}思い出させてしまって…。",
-   "en": "I'm sorry. I made you remember{nl}something painful...",
+   "en": "I'm sorry I brought back{nl}such painful memories...",
    "max": 255,
    "op": "msg"
   },
@@ -229,7 +229,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor10/DungeonTalk.dat/01:0087b",
    "jp": "未来を見るよりも、今の自分が{nl}幸せになれるように、一生懸命努力して{nl}生きてみようと思うわ。",
-   "en": "Rather than peeking at the future,{nl}I'll live trying my very hardest{nl}to be happy as I am now.",
+   "en": "Instead of peeking at the future,{nl}I'll work as hard as I can{nl}to build a happy life, starting now.",
    "max": 255,
    "op": "msg"
   },

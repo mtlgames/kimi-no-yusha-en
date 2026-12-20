@@ -33,14 +33,14 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor01/DungeonTalk.dat/01:001fc",
    "jp": "まだ先は長ぇし、休憩は大切だわな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}見ろよ、オレなんか疲れ果てて{nl}足が棒みたいだぜ！",
-   "en": "Still a long way to go, so breaks{nl}matter, right{esc:09}{esc:20}?{esc:09}{esc:02} Look at me, I'm so{nl}beat my legs are like sticks!",
+   "en": "Long way to go yet. Gotta rest,{nl}right{esc:09}{esc:20}?{esc:09}{esc:02} Look at me! I'm so beat{nl}my legs feel like lead!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor01/DungeonTalk.dat/01:0028c",
    "jp": "賛成するにしても、うるさいの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そもそも、人形のあんたのドコに{nl}足があるって言うのよ！",
-   "en": "Agree all you want, you're loud{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And anyway, where on a DOLL like{nl}you are there any legs?!",
+   "en": "Even when you agree, you yell{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And you're a doll! Where exactly{nl}are these legs of yours?!",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor01/DungeonTalk.dat/01:0037e",
    "jp": "マー、キミもか？{nl}やれやれ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}仕方ない、ここで休憩をとろう。",
-   "en": "You too, Maa?{nl}Good grief{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Very well, we'll rest here.",
+   "en": "You too, Maa?{nl}Good grief..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Very well, we'll rest here.",
    "max": 255,
    "op": "msg"
   },
@@ -96,7 +96,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor01/DungeonTalk.dat/01:0055c",
    "jp": "怖さなら{nl}ティオちゃんのほうがマシっぽい…。",
-   "en": "For scariness, I think Tio-chan's{nl}face is a little better...",
+   "en": "I think Tio-chan's face is{nl}a little less scary...",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor01/DungeonTalk.dat/01:00622",
    "jp": "バッタじゃないわよね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこにいるのは誰！？{nl}出てきなさい！",
-   "en": "That's no grasshopper{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Who's there!?{nl}Come out!",
+   "en": "That's no grasshopper..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Who's there!?{nl}Come out!",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor01/DungeonTalk.dat/01:00927",
    "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それを言ったら、オレより{nl}あんたらのほうが怪しいだろうが？",
-   "en": "Whoa, whoa{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If we're talkin' suspicious, you{nl}lot have me beat, don't ya think?",
+   "en": "Whoa, whoa..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If we're talkin' suspicious, you{nl}lot have me beat, don't ya think?",
    "max": 255,
    "op": "msg"
   },
@@ -208,7 +208,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor01/DungeonTalk.dat/01:00af4",
    "jp": "た、退治って…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}凶暴化した魔物のはずでしょう？",
-   "en": "T-took care of it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}But it's supposed to be a crazed{nl}monster, isn't it?",
+   "en": "T-took care of it..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But it's supposed to be a crazed{nl}monster, isn't it?",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor01/DungeonTalk.dat/01:00d5c",
    "jp": "信じる信じないはともかく、{nl}その話、聞いてみたくなった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}理由は{esc:09}{esc:20}…{esc:09}{esc:02}{esc:05}傭兵のカン{esc:01}ってやつだな。",
-   "en": "Believe it or not, now I kinda{nl}wanna hear it{esc:09}{esc:20}.{esc:09}{esc:02} Why? Call it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}{esc:05}a mercenary's hunch{esc:01}.",
+   "en": "Whether I buy it or not, I wanna{nl}hear it{esc:09}{esc:20}.{esc:09}{esc:02} Why? Call it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}{esc:05}a mercenary's hunch{esc:01}.",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor01/DungeonTalk.dat/01:00ed6",
    "jp": "そうこなくっちゃ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}聞くだけ、話すだけならお互いタダだ。{nl}信じてもらえりゃ、もうけ物ってな。",
-   "en": "That's more like it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Listenin' and talkin' cost nothin'.{nl}If you're believed, that's a bonus.",
+   "en": "That's more like it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Talk's free. So's listenin'.{nl}If I buy it, that's a bonus.",
    "max": 255,
    "op": "msg"
   },
@@ -383,7 +383,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor01/DungeonTalk.dat/01:013cc",
    "jp": "やれやれ。こーんな色男を捕まえて{nl}犯人扱いかい{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ヒデェ言い方するなぁ。",
-   "en": "Sheesh. Nab a handsome guy like me{nl}and treat him like a crook{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That's harsh.",
+   "en": "Sheesh. You're treatin' a guy{nl}this handsome like a crook{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That's harsh.",
    "max": 255,
    "op": "msg"
   },
@@ -481,7 +481,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor01/DungeonTalk.dat/01:018f9",
    "jp": "いや{esc:09}{esc:20}…{esc:09}{esc:02}昔、貴族のパーティーで見た{nl}女の子によく似てたんでな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんなことより、急ぐんだろ？",
-   "en": "Nah{esc:09}{esc:20}...{esc:09}{esc:02}you just look a lot like a{nl}girl I saw at a nobles' party once{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Anyway, you're in a hurry, right?",
+   "en": "Nah{esc:09}{esc:20}...{esc:09}{esc:02}you just look a lot like a{nl}girl I saw at some noble's party..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Anyway, you're in a hurry, right?",
    "max": 255,
    "op": "msg"
   },

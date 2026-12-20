@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:001c7",
    "jp": "それって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうよ！　やっぱり星の記憶！！",
-   "en": "Is that{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Yes! I knew it! A Star Memory!!",
+   "en": "Is that..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Yes! I knew it! A Star Memory!!",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00298",
    "jp": "{esc:09}{esc:08}先代の力を借りても…この様か…{esc:09}{esc:20}。{nl}{esc:09}{esc:08}く…このようなところで{esc:09}{esc:20}…{nl}{esc:09}{esc:08}朽ち…果て…ようと…は…。",
-   "en": "{esc:09}{esc:08}Even with my predecessor's power...{nl}{esc:09}{esc:08}this is all...{esc:09}{esc:20}. Ngh...that here{esc:09}{esc:20}...{nl}{esc:09}{esc:08}I should...wither...and...fall...",
+   "en": "{esc:09}{esc:08}I borrowed my predecessor's power,{nl}{esc:09}{esc:08}and still fell..{esc:09}{esc:20}. Ngh... Here{esc:09}{esc:20}...{nl}{esc:09}{esc:08}of all places...to...waste...away...",
    "max": 255,
    "op": "msg"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00445",
    "jp": "その通り、勇者様が負けることなど{nl}あるものか{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そう、今の俺たちのようにな。",
-   "en": "Precisely. A Hero would never{nl}be defeated{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Just as we were not, just now.",
+   "en": "Precisely. A Hero could never{nl}lose{esc:09}{esc:20}!{esc:09}{esc:02}{nl}As we have just demonstrated.",
    "max": 255,
    "op": "msg"
   },
@@ -166,7 +166,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:009d8",
    "jp": "よかった。{nl}ボク、本当にホッとしたよ。",
-   "en": "Thank goodness.{nl}I was really, really worried.",
+   "en": "Thank goodness.{nl}I'm so relieved!",
    "max": 255,
    "op": "msg"
   },
@@ -229,7 +229,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00e0c",
    "jp": "街のドワーフたちが、{nl}気づいてくれればいいが…。",
-   "en": "If only the dwarves in town{nl}would notice...",
+   "en": "I hope the Dwarves in town{nl}realize we're trapped...",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:00fad",
    "jp": "大したものだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どこかの取り得のないやつとは{nl}大違いだな。",
-   "en": "Impressive{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Quite unlike a certain someone{nl}with no redeeming qualities.",
+   "en": "Impressive..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Quite unlike a certain someone{nl}with no redeeming qualities.",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:010aa",
    "jp": "一時はどうなることかと思ったけど、{nl}ドワーフの言うことを聞いて正解ね。",
-   "en": "For a moment there I was worried,{nl}but trusting the dwarves was smart.",
+   "en": "I was worried there for a minute,{nl}but the Dwarves had the right idea.",
    "max": 255,
    "op": "msg"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Dungeon/Dungeon04/Floor03/DungeonTalk.dat/02:011e7",
    "jp": "それほど珍しい物ではありませんが、{nl}換金すれば、旅の資金になるでしょう。",
-   "en": "It's not especially rare, but sold,{nl}it will help fund our travels.",
+   "en": "It is fairly common, but selling it{nl}would help fund our travels.",
    "max": 255,
    "op": "msg"
   },

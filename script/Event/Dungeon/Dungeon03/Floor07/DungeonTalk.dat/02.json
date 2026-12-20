@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/02:00038",
    "jp": "く{esc:09}{esc:20}…{esc:09}{esc:02}くそっ{esc:09}{esc:20}！{esc:09}{esc:02}　覚えてろっ！！{nl}いつか、仕返ししてやるっ！",
-   "en": "D{esc:09}{esc:20}...{esc:09}{esc:02}Damn it{esc:09}{esc:20}!{esc:09}{esc:02} Remember this!!{nl}I'll get back at you someday!",
+   "en": "D{esc:09}{esc:20}...{esc:09}{esc:02}Damn it{esc:09}{esc:20}!{esc:09}{esc:02} This ain't over!!{nl}I'll get even with ya someday!",
    "max": 255,
    "op": "msg"
   },
@@ -26,14 +26,14 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/02:00142",
    "jp": "ああいう輩は、大抵、{nl}あのような捨て台詞を吐いていきます。",
-   "en": "Riffraff like that usually{nl}spit out a parting shot like that.",
+   "en": "Scoundrels of that sort rarely{nl}leave without a parting shot.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/02:00186",
    "jp": "うん…{esc:09}{esc:20}。{esc:09}{esc:02}そうだけど{esc:09}{esc:20}…{esc:09}{esc:02}結局、{nl}戦わなきゃいけないんだね。",
-   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} I know, but{esc:09}{esc:20}...{esc:09}{esc:02} in the end,{nl}we still had to fight, didn't we.",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} I know, but{esc:09}{esc:20}...{esc:09}{esc:02} in the end,{nl}we still had to fight, didn't we?",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor07/DungeonTalk.dat/02:00254",
    "jp": "ですが…早く{esc:09}{esc:20}…{esc:09}{esc:02}{nl}戦わなくていいような{nl}世の中にしたい…ですね。",
-   "en": "But... soon{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I would like to make a world{nl}where no one has to fight... truly.",
+   "en": "But I do hope{esc:09}{esc:20}...{esc:09}{esc:02}{nl}we can soon build a world{nl}where no one has to fight.",
    "max": 255,
    "op": "msg"
   },

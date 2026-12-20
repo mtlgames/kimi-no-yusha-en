@@ -12,7 +12,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter04:0007a",
    "jp": "グレイからもらった星の記憶が、{nl}勇者や魔王に関わるものだと踏んだ{nl}一行は、勇者に関する情報を求め{esc:0F}{esc:10}",
-   "en": "Guessing that Gray's Star Memory was{nl}tied to the Hero and the Demon King,{nl}they sought word of the Hero{esc:0F}{esc:10}",
+   "en": "Guessing the Star Memory from Gray{nl}concerned the Hero and Demon King,{nl}they sought word of the Hero{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter04:0036b",
    "jp": "街はすでに、ワシが押さえておる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ドワーフどもが出しゃばることも{nl}あるまいて。",
-   "en": "The town is already in my grip{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Those dwarves will hardly dare{nl}to meddle, heh heh.",
+   "en": "The town is already in my grip{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Those wretched Dwarves will hardly{nl}dare to meddle.",
    "max": 255,
    "op": "msg"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter04:00446",
    "jp": "でも、アンタが{nl}こんな情報を教えてくれるなんて、{nl}どういう風の吹きまわし？",
-   "en": "But you, of all people, sharing{nl}info like this with me?{nl}What's gotten into you?",
+   "en": "But you, of all people,{nl}tipping me off like this?{nl}What's gotten into you?",
    "max": 255,
    "op": "msg"
   },
@@ -103,14 +103,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter04:005d8",
    "jp": "さーてと…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}悪くない情報も手に入ったし、{nl}あとは行動あるのみ！",
-   "en": "Well then..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I got some pretty decent info,{nl}so now all that's left is action!",
+   "en": "Well, well..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That's quite a tip I got!{nl}Time to make my move!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter04:00629",
    "jp": "力を手に入れて、勇者を倒す{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そうすれば一族は安泰！！{nl}なーんだ。結構、カンタンじゃない。",
-   "en": "Grab the power, defeat the Hero{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Then our clan is set for life!!{nl}Pfft. That's easy as pie!",
+   "en": "Grab the power, defeat the Hero{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Then our whole clan will be safe!!{nl}Ha! That's easy as pie!",
    "max": 255,
    "op": "msg"
   },
@@ -124,14 +124,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter04:00719",
    "jp": "了解だキー！",
-   "en": "Roger that! Kee!",
+   "en": "Roger that, kee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter04:00730",
    "jp": "任せるでげす！",
-   "en": "You can count on me, yes'm!",
+   "en": "Leave it to me, ma'am, yessir!",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter04:00821",
    "jp": "はーはー{esc:09}{esc:20}…{esc:09}{esc:02}なぁんで、わたしが、{nl}わざわざ、山登りなんてしなきゃ、{nl}ならないのよー…。",
-   "en": "Huff, puff{esc:09}{esc:20}...{esc:09}{esc:02}Why, do I, of all{nl}people, have to, go climbing,{nl}mountains...?",
+   "en": "*huff* *puff*{esc:09}{esc:20}...{esc:09}{esc:02} Why do I...{nl}of all people... have to climb...{nl}a stupid mountain?",
    "max": 255,
    "op": "msg"
   },
@@ -222,14 +222,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter04:00b4d",
    "jp": "違うわよっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そうじゃなくて、あそこ。{nl}もしかして、あれが{esc:05}コーンパル{esc:01}！？",
-   "en": "That's not it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Not that, over there.{nl}Could that be {esc:05}Cornpal{esc:01}!?",
+   "en": "That's not it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Look over there!{nl}Could that be {esc:05}Cornpal{esc:01}!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter04:00bb7",
    "jp": "恐らく、そうだろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}情報によれば、多くのドワーフたちが{nl}暮らすにぎやかな{esc:0F}{esc:10}",
-   "en": "Most likely{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I hear it is home to many dwarves,{nl}a bustling{esc:0F}{esc:10}",
+   "en": "Most likely{esc:09}{esc:20}.{esc:09}{esc:02}{nl}My sources say many Dwarves{nl}live here. It is a bustling{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },

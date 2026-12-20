@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00095",
    "jp": "ハイム様～どうしたでげすか～{esc:09}{esc:20}？{esc:09}{esc:02}{nl}お体の調子でも悪いでげすか～？",
-   "en": "Heim-samaaa, what's wrong, ma'am{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Ya feelin' poorly, ma'am?",
+   "en": "Heim-sama! What's wrong, ma'am{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Ya feelin' poorly, ma'am?",
    "max": 255,
    "op": "msg"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:002b9",
    "jp": "第２６回！　勇者対策会議{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今回の議題{esc:09}{esc:20}は{esc:09}{esc:02}{nl}{esc:05}どうしたら勇者に勝てるか{esc:01}よ！",
-   "en": "Anti-Hero Strategy Meeting No. 26{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Today's topic{esc:09}{esc:20} is{esc:09}{esc:02}{nl}{esc:05}how to beat the Hero{esc:01}!",
+   "en": "26th Hero Countermeasures Meeting{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Today's topic{esc:09}{esc:20} is{esc:09}{esc:02}{nl}{esc:05}how to beat the Hero{esc:01}!",
    "max": 255,
    "op": "msg"
   },
@@ -89,7 +89,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00394",
    "jp": "えーと、あのーそのぉ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}料理勝負なら負けねえんでげすが。{nl}とくにオムライスなら。",
-   "en": "Um, well, uh, y'see{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'd never lose a cookin' contest.{nl}'Specially not with omurice.",
+   "en": "Um, well, uh, y'see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'd never lose a cookin' contest.{nl}'Specially not with omurice.",
    "max": 255,
    "op": "msg"
   },
@@ -117,21 +117,21 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00502",
    "jp": "勇者をおびき出してやっつければ{nl}探す手間もないし、一石二鳥で{nl}魔王様もお喜びだキー。",
-   "en": "Lure out the Hero and beat him--{nl}no searching, two birds, one stone,{nl}and the Demon King's pleased, kee.",
+   "en": "Lure out the Hero and beat him!{nl}No searching, two birds, one stone!{nl}Lord Demon King'll be pleased, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:0055f",
    "jp": "勇者たちは常にギルドを{nl}利用してるキー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、そこをつくキー。",
-   "en": "The Hero and co. always use the{nl}Guild, kee{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So that's where we strike, kee.",
+   "en": "The Hero and his friends use the{nl}Guild all the time, kee{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So that's where we strike, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:005bf",
    "jp": "ふむふむ…よくできてるわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ウソの依頼を出して勇者たちが{nl}来るのを待つ。いい作戦ね！",
-   "en": "Hmm, hmm... Very well thought out{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Post a fake request and wait for the{nl}Hero and co. to come. Nice plan!",
+   "en": "Hmm, hmm... Clever, very clever{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Post a fake request and wait for{nl}the Hero and his gang. I like it!",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00657",
    "jp": "そうねぇ、あいつらなら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうだわ！！",
-   "en": "Let's see, for that lot{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I've got it!!",
+   "en": "Let's see, for that lot..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I've got it!!",
    "max": 255,
    "op": "msg"
   },
@@ -166,7 +166,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00759",
    "jp": "そ、そうでげすかねえ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あっしには、うさんくさすぎて{nl}上手くいくとは思え…。",
-   "en": "I-I dunno 'bout that{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Seems mighty fishy to me. I can't{nl}see it workin' out...",
+   "en": "I-I dunno 'bout that..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Seems mighty fishy to me. I can't{nl}see it workin' out...",
    "max": 255,
    "op": "msg"
   },

@@ -61,7 +61,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter02:003bf",
    "jp": "おかしなことねぇ……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ。そういう話なら、{nl}表通りに居るタンゴに聞くといい。",
-   "en": "Somethin' strange, huh....{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ah. For that sort of thing, ask{nl}Tango, over on the main street.",
+   "en": "Somethin' strange, huh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ah. For that sort of thing, ask{nl}Tango, over on the main street.",
    "max": 255,
    "op": "msg"
   },

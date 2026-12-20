@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:0028d",
    "jp": "まったく{esc:09}{esc:20}…{esc:09}{esc:02}{nl}どこまで短慮な頭をしている。{nl}少しは自分で考えろ！",
-   "en": "Honestly{esc:09}{esc:20}...{esc:09}{esc:02}{nl}How rash can one head be?{nl}Think for yourself for once!",
+   "en": "Honestly{esc:09}{esc:20}...{esc:09}{esc:02}{nl}How can you be so shortsighted?{nl}Think for yourself for once!",
    "max": 255,
    "op": "msg"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:0037f",
    "jp": "ああ。フェイスが倒した分を{nl}もう１匹の魔物が飲み込んだ可能性だ。",
-   "en": "Yes. That another monster swallowed{nl}the one Face defeated.",
+   "en": "Yes. A second monster may have eaten{nl}the Star Memory Face left behind.",
    "max": 255,
    "op": "msg"
   },

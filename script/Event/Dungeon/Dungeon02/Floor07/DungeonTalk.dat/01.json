@@ -40,7 +40,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:001d2",
    "jp": "グス{esc:09}{esc:20}…{esc:09}{esc:02}グス…。",
-   "en": "Sniff{esc:09}{esc:20}...{esc:09}{esc:02} sniff...",
+   "en": "*Sniff*{esc:09}{esc:20}...{esc:09}{esc:02} *sniff*...",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00270",
    "jp": "お、おい！　近寄るな！{nl}裾を握るな。放せ！",
-   "en": "H-hey! Stay back!{nl}Do not hold my coat. Let go!",
+   "en": "H-hey! Stay back!{nl}Hands off my coat! Let go!",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00772",
    "jp": "うぅ…グスグス…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こわいよぉ…！！",
-   "en": "Uuu... sniff, sniff{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'm so scared...!!",
+   "en": "Uuu... *sniff* *sniff*{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'm so scared...!!",
    "max": 255,
    "op": "msg"
   },
@@ -194,14 +194,14 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:007bf",
    "jp": "うぅ…グスグス…。",
-   "en": "Uuu... sniff, sniff...",
+   "en": "Uuu... *sniff* *sniff*...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:007e9",
    "jp": "泣いても、何も変わらない…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}黙って、前を向いて歩き続けろ。",
-   "en": "Crying changes nothing{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Hush, look ahead, and keep walking.",
+   "en": "Crying changes nothing{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Quiet. Eyes ahead. Keep walking.",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:00d35",
    "jp": "…向こうにいた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}カン違いするなよ。{nl}あくまでついでだ。",
-   "en": "...She was over there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do not get the wrong idea.{nl}It was merely on my way.",
+   "en": "...She was over there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do not get the wrong idea.{nl}I just happened to be passing by.",
    "max": 255,
    "op": "msg"
   },
@@ -432,7 +432,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor07/DungeonTalk.dat/01:0123c",
    "jp": "魔物か…。ウサ晴らしに{nl}ちょうどいい。{nl}叩き斬ってやる！",
-   "en": "Monsters... Good. Just what I need{nl}to vent my anger.{nl}I will cut you down!",
+   "en": "Monsters... Perfect.{nl}I needed to let off some steam.{nl}I will cut you down!",
    "max": 255,
    "op": "msg"
   }

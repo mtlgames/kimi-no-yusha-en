@@ -54,7 +54,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/02:0027c",
    "jp": "はぁはぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダさんったら、足速すぎよー！",
-   "en": "Huff, huff{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Wanda-san, you're way too fast!",
+   "en": "*Huff, huff*{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Wanda-san, you're way too fast!",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/02:0061a",
    "jp": "目の前でやられちゃうのは、{nl}もっと気に入らないのっ！",
-   "en": "But watching you get beaten{nl}right in front of me is even worse!",
+   "en": "I hate seeing you get clobbered{nl}right in front of me even more!",
    "max": 255,
    "op": "msg"
   },

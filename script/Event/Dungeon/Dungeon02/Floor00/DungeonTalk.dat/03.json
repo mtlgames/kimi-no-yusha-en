@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:000cc",
    "jp": "幽霊だけにね…。",
-   "en": "So the ghost really was a Ghost...",
+   "en": "So it really was a Ghost story...",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:006e5",
    "jp": "だって、タダで泊まれるから{nl}旅費が浮く{esc:0F}{esc:0E}{esc:10}",
-   "en": "Well, we get to stay for free,{nl}so we save on travel money{esc:0F}{esc:0E}{esc:10}",
+   "en": "Well, we get to stay for free,{nl}so that saves us some money{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },

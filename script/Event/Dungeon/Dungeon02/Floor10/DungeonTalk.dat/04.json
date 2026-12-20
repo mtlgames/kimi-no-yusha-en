@@ -26,7 +26,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:0015d",
    "jp": "それはあの偽物の魔物に負わせた傷が{nl}致命傷だったからだ。",
-   "en": "Because the wounds we dealt the fake{nl}were fatal ones.",
+   "en": "Because the wounds we inflicted{nl}on the fake were fatal.",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:0024f",
    "jp": "これは偽物{esc:09}{esc:20}…{esc:09}{esc:02}つまり、{nl}本体は別にあるのではないかとな。",
-   "en": "That it was a fake{esc:09}{esc:20}...{esc:09}{esc:02} meaning{nl}the real one might be elsewhere.",
+   "en": "What if it was a fake{esc:09}{esc:20}...{esc:09}{esc:02} and{nl}the real one was somewhere else?",
    "max": 255,
    "op": "msg"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/04:00373",
    "jp": "砂漠の王も倒したし、{nl}キロクもつけたし、街に戻ろうか？",
-   "en": "We beat the Desert King, and it's{nl}on record. Shall we go back to town?",
+   "en": "We beat the Desert King and wrote{nl}it down. Ready to go back to town?",
    "max": 255,
    "op": "msg"
   },

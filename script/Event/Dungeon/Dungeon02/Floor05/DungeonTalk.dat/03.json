@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/03:001ab",
    "jp": "（お互い様か…考えたこともなかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　しかもそれを、なんの気負いもなく{nl}　サラリと言ってのけるとはな）",
-   "en": "(It goes both ways... I never once{nl}thought of it like that{esc:09}{esc:20}.{esc:09}{esc:02} And he{nl}says it so easily, without a care.)",
+   "en": "(It goes both ways... That never{nl}occurred to me{esc:09}{esc:20}.{esc:09}{esc:02} Yet he says it{nl}as if it were only natural.)",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/03:0039b",
    "jp": "ふぅん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、退治って言うよりは、{nl}撃退されてたみたいだけどね？",
-   "en": "Huh{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But it looked more like they{nl}were the ones driving you off?",
+   "en": "Huh{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Dealing with them? Looked more like{nl}they were dealing with you!",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/03:0080d",
    "jp": "えー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あれだけ人をバカにしたくせに、{nl}今さらそんな…。",
-   "en": "Ehhh{esc:09}{esc:20}...{esc:09}{esc:02}{nl}You made fun of me all that time,{nl}and now you say this...?",
+   "en": "Ehhh{esc:09}{esc:20}...{esc:09}{esc:02}{nl}After all the insults you threw{nl}at me, now you want to join us?",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/03:009db",
    "jp": "{esc:0F}{esc:0E}{esc:10}もし、そうじゃないなら、{nl}人の目ばかり気にしちゃダメだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}人の心を縛ったりしちゃいけないよ。",
-   "en": "{esc:0F}{esc:0E}{esc:10}If it wasn't, then{nl}don't worry so much about others{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Don't put chains on others' hearts.",
+   "en": "{esc:0F}{esc:0E}{esc:10}If that wasn't why, then{nl}don't worry what other people think{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You can't tell them how to feel.",
    "max": 255,
    "op": "msg"
   },
@@ -271,7 +271,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/03:00e48",
    "jp": "そーそー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんまりエラくなさそうだし、{nl}そんな紹介いらないわ。",
-   "en": "Yeah, yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You don't seem all that important,{nl}so we don't need that intro.",
+   "en": "Yeah, yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You don't seem all that important,{nl}so spare us the introduction.",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/03:00f54",
    "jp": "あら、大陸でも知られてるなんて、{nl}もしかして、わたしって結構有名人？",
-   "en": "Oh my, even known on the continent?{nl}Am I actually kind of famous?",
+   "en": "They know me on the continent, too?{nl}Am I actually kind of famous?",
    "max": 255,
    "op": "msg"
   },
@@ -362,7 +362,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/03:012e8",
    "jp": "…はぁ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっぱりあなたのこと{nl}好きになれそうにないわ。",
-   "en": "...Sigh{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I really don't think I'll{nl}ever like you.",
+   "en": "...*Sigh*{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I really don't think I'll{nl}ever like you.",
    "max": 255,
    "op": "msg"
   },
@@ -439,7 +439,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/03:016d4",
    "jp": "お言葉ですが、ともに旅をする以上、{nl}これだけはゆずれません{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺なりのケジメです。",
-   "en": "With respect, as we travel together,{nl}this is one thing I cannot yield{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It is a matter of principle for me.",
+   "en": "With respect, so long as we travel{nl}together, I must insist on this{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It is a matter of principle for me.",
    "max": 255,
    "op": "msg"
   },
@@ -460,7 +460,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/03:017e4",
    "jp": "そうねぇ。数が増えてるかな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それと人を騙すとか、ちょっと今までの{nl}魔物っぽくないわね。",
-   "en": "Hmm. There are more of them, maybe{esc:09}{esc:20}?{esc:09}{esc:02}{nl}And tricking people... That's not{nl}really like monsters used to be.",
+   "en": "Hmm. There are more of them, maybe{esc:09}{esc:20}?{esc:09}{esc:02}{nl}And tricking people? Monsters{nl}never used to do that.",
    "max": 255,
    "op": "msg"
   },

@@ -40,7 +40,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter03:00227",
    "jp": "やっと着いたー……{esc:09}{esc:20}…{esc:09}{esc:02}はぁ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}砂漠越えなんて、もーうんざりよ。",
-   "en": "Finally made it......{esc:09}{esc:20}...{esc:09}{esc:02}Phew{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I've had it with crossing deserts.",
+   "en": "We made it, finallyyy{esc:09}{esc:20}...{esc:09}{esc:02}Phew{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I've had it with crossing deserts.",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter03:003e8",
    "jp": "うん。{nl}それじゃ、さっそく情報集めだね。",
-   "en": "Okay.{nl}Then let's start gathering info!",
+   "en": "Okay.{nl}Then let's go gather information!",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter03:008ba",
    "jp": "大切なのは見た目より中身だ。{nl}見た目だけ立派に飾って、本当は実力が{nl}無いようなやつよりはマシ{esc:0F}{esc:0E}{esc:10}",
-   "en": "Substance matters more than looks.{nl}Better this than some gilded show{nl}with no real skill behind it{esc:0F}{esc:0E}{esc:10}",
+   "en": "Substance matters more than looks.{nl}Better this than some show-off{nl}with no talent to back it up{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter03:00c19",
    "jp": "ん……{esc:09}{esc:20}？{esc:09}{esc:02}{nl}おお{esc:09}{esc:20}！{esc:09}{esc:02}　あんたら、{nl}ちょうどいいところに来てくれた。",
-   "en": "Hm......{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Oh{esc:09}{esc:20}!{esc:09}{esc:02} You folks came{nl}at just the right time.",
+   "en": "Hm...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Oh{esc:09}{esc:20}!{esc:09}{esc:02} You folks came{nl}at just the right time.",
    "max": 255,
    "op": "msg"
   },
@@ -313,7 +313,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter03:01094",
    "jp": "ボクは構わないよ。{nl}このおじさんも、困ってるんでしょ？",
-   "en": "I don't mind.{nl}This mister's in trouble too, right?",
+   "en": "I don't mind.{nl}He needs our help too, right?",
    "max": 255,
    "op": "msg"
   },
@@ -397,7 +397,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter03:01483",
    "jp": "それじゃ、こういうのはどうかな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}さっき、おじさんが言ってたように、{nl}ボクたちが一緒に魔物退治に行く。",
-   "en": "Then how about this{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Like the mister said earlier,{nl}we go monster hunting together.",
+   "en": "Then how about this{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Like he said earlier, we all go{nl}hunt the monsters together.",
    "max": 255,
    "op": "msg"
   },
@@ -446,7 +446,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter03:01764",
    "jp": "自分から苦労を引き受けようなんて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}もう{esc:09}{esc:20}！{esc:09}{esc:02}　本当にお人好しなんだから。",
-   "en": "Taking on trouble on purpose{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Ugh{esc:09}{esc:20}!{esc:09}{esc:02} You're such a softie, honestly.",
+   "en": "Volunteering for all that work{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Ugh{esc:09}{esc:20}!{esc:09}{esc:02} You're such a softie!",
    "max": 255,
    "op": "msg"
   },
@@ -488,14 +488,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter03:0199b",
    "jp": "時間の無駄だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…全て叩き潰す{esc:09}{esc:20}。{esc:09}{esc:02}それでいいだろう？",
-   "en": "A waste of time{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...I crush them all{esc:09}{esc:20}.{esc:09}{esc:02} Satisfied?",
+   "en": "A waste of time{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...I will crush them all{esc:09}{esc:20}.{esc:09}{esc:02} Satisfied?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter03:019eb",
    "jp": "時間の無駄だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…全て叩き潰す{esc:09}{esc:20}。{esc:09}{esc:02}それでいいだろう？",
-   "en": "A waste of time{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...I crush them all{esc:09}{esc:20}.{esc:09}{esc:02} Satisfied?",
+   "en": "A waste of time{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...I will crush them all{esc:09}{esc:20}.{esc:09}{esc:02} Satisfied?",
    "max": 255,
    "op": "msg"
   },

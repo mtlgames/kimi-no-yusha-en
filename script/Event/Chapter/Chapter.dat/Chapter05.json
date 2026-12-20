@@ -61,7 +61,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:003a7",
    "jp": "この程度のにぎわいで驚くなんて{nl}やっぱりネコ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}じゃなくてドワーフ、田舎者ね。",
-   "en": "Wowed by a crowd this small? What{nl}a cat{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I mean, dwarf. Such a bumpkin.",
+   "en": "Impressed by this little crowd?{nl}You cats{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I mean, Dwarves, really are hicks!",
    "max": 255,
    "op": "msg"
   },
@@ -96,14 +96,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:00586",
    "jp": "今までの情報から考えれば、捜している{nl}魔物は、魔王の腹心の可能性もある{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それを忘れるな！",
-   "en": "From what we know, the monster we{nl}seek may be the Demon King's aide{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do not forget that!",
+   "en": "From what we know, our quarry may{nl}be one of the Demon King's closest{nl}allies{esc:09}{esc:20}.{esc:09}{esc:02} Do not forget that!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:0061f",
    "jp": "タンゴ様の言う通りですわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}物珍しいのはわかりますが、{nl}よそ見ばかりしてはいけませんわよ。",
-   "en": "Tango-sama is quite right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I know it's all very novel, dear,{nl}but you mustn't keep gawking about.",
+   "en": "Tango-sama is quite right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I know it's all very novel, dear,{nl}but do try to pay attention.",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:00790",
    "jp": "ほぅほぅ、新顔はドワーフかい{esc:09}{esc:20}？{esc:09}{esc:02}{nl}相変わらず、変わったパーティーだな。{nl}それで、今日はなんの用だ？",
-   "en": "Ho ho, the new face is a dwarf{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Still the oddest party around, eh?{nl}So, what can I do for ya today?",
+   "en": "Ho ho, two new faces! Dwarves{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Still the oddest party around, eh?{nl}What can I do for ya today?",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:00a61",
    "jp": "……ん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ああ、それじゃこいつだ。{nl}西の村に住むベックさんの家畜を{esc:0F}{esc:10}",
-   "en": "......Hm{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Ah, then here's one. Beck-san, in{nl}the west village, had his cattle{esc:0F}{esc:10}",
+   "en": "...Hm{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Ah, here's one. Beck-san, from the{nl}village out west, had his herd{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:00b1e",
    "jp": "ええと{esc:09}{esc:20}……{esc:09}{esc:02}あったあった！{nl}魔将軍…これだな。",
-   "en": "Lessee{esc:09}{esc:20}......{esc:09}{esc:02}here it is!{nl}The Demon General... this one.",
+   "en": "Lessee{esc:09}{esc:20}...{esc:09}{esc:02}here it is!{nl}The Demon General... this one.",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:00bc1",
    "jp": "つい２、３日前の話だが、{nl}近くの塔に、魔物が棲みついたらしい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんな、噂が流れてな。",
-   "en": "Just two or three days back, a rumor{nl}went round that monsters had moved{nl}into a nearby tower{esc:09}{esc:20}.{esc:09}{esc:02}",
+   "en": "Just two or three days back, word{nl}got around that a monster had{nl}moved into a nearby tower{esc:09}{esc:20}.{esc:09}{esc:02}",
    "max": 255,
    "op": "msg"
   },
@@ -348,7 +348,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:012d4",
    "jp": "あんたらが強いのは知ってる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、いきなり勇者だ魔王だなんて{nl}言われてもなぁ…。",
-   "en": "I know you folks are strong{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But you spring Heroes and Demon{nl}Kings on me outta nowhere...",
+   "en": "I know you folks are strong{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But all this talk of the Hero and{nl}the Demon King outta nowhere...",
    "max": 255,
    "op": "msg"
   },
@@ -376,7 +376,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:01472",
    "jp": "おっと、こいつはセンベツ代わりだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それと、あんたらが本当に勇者だったと{nl}しても、無茶はするんじゃねえぞ？",
-   "en": "Oh, and here's a parting gift{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And even if you really are Heroes,{nl}don't do anything reckless, ya hear?",
+   "en": "Oh, and here's a parting gift{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Even if you've got the real Hero{nl}with ya, don't get reckless, hear?",
    "max": 255,
    "op": "msg"
   },
@@ -404,14 +404,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:01688",
    "jp": "ティオ{esc:09}{esc:20}。{esc:09}{esc:02}何の証拠もないまま、{nl}勇者や魔王の話をされたとして{nl}キミは信じられるのか？",
-   "en": "Tio{esc:09}{esc:20}.{esc:09}{esc:02} If someone, with no proof,{nl}told you of Heroes and Demon Kings,{nl}could you believe them?",
+   "en": "Tio{esc:09}{esc:20}.{esc:09}{esc:02} If someone spoke of the Hero{nl}and the Demon King without proof,{nl}would you believe them?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:016f8",
    "jp": "それは……。",
-   "en": "Well......",
+   "en": "Well...",
    "max": 255,
    "op": "msg"
   },
@@ -432,7 +432,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:0183e",
    "jp": "まぁね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（ワンダさんって、{nl}　たまにスルドイこと言うわね…）",
-   "en": "I guess{esc:09}{esc:20}.{esc:09}{esc:02}{nl}(Wanda-san says some pretty{nl}sharp things sometimes...)",
+   "en": "I guess{esc:09}{esc:20}.{esc:09}{esc:02}{nl}(Wanda-san can be pretty{nl}sharp sometimes...)",
    "max": 255,
    "op": "msg"
   },
@@ -460,7 +460,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:019be",
    "jp": "ということは、なんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこにいるドワーフの父親が、{nl}その魔物に殺されたってわけか？",
-   "en": "So, let me get this straight{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That dwarf's father there got{nl}killed by this monster?",
+   "en": "So, let me get this straight{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This monster killed the father{nl}of that Dwarf over there?",
    "max": 255,
    "op": "msg"
   },
@@ -558,7 +558,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter05:01f06",
    "jp": "すごいね。{nl}ウソの天才だね！",
-   "en": "Wow.{nl}You're a lying genius!",
+   "en": "Wow!{nl}You're a genius at lying!",
    "max": 255,
    "op": "msg"
   },

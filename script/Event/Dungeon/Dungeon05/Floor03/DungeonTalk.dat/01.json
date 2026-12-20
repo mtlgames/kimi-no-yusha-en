@@ -40,7 +40,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor03/DungeonTalk.dat/01:001b1",
    "jp": "はいはい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}本っ当{esc:09}{esc:20}…{esc:09}{esc:02}口うるさいんだから。",
-   "en": "Yeah, yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Seriously{esc:09}{esc:20}...{esc:09}{esc:02}what a nag.",
+   "en": "Yeah, yeah..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Seriously{esc:09}{esc:20}...{esc:09}{esc:02}what a nag.",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor03/DungeonTalk.dat/01:0061d",
    "jp": "お、俺に振られても…{esc:09}{esc:20}…{esc:09}{esc:02}な。",
-   "en": "D-don't ask me{esc:09}{esc:20}...{esc:09}{esc:02}really.",
+   "en": "H-how should I{esc:09}{esc:20}...{esc:09}{esc:02}know?",
    "max": 255,
    "op": "msg"
   },
@@ -131,7 +131,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor03/DungeonTalk.dat/01:006f8",
    "jp": "ふふふふ。あぶないことは承知の上よ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにをしているのかですって{esc:09}{esc:20}？{esc:09}{esc:02}{nl}答えは一つしかないでしょう！",
-   "en": "Fufufu. We know it's dangerous{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What are we doing, you ask{esc:09}{esc:20}?{esc:09}{esc:02}{nl}There's only one answer to that!",
+   "en": "Hee hee. We know it's dangerous{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What are we doing, you ask{esc:09}{esc:20}?{esc:09}{esc:02}{nl}There's only one answer to that!",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor03/DungeonTalk.dat/01:009f4",
    "jp": "うふふ。お先に～！",
-   "en": "Ufufu. See ya laterrr!",
+   "en": "Hee hee! We'll go on ahead!",
    "max": 255,
    "op": "msg"
   },
@@ -222,7 +222,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor03/DungeonTalk.dat/01:00c38",
    "jp": "まったく…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}従者の使命をなんだと思っているんだ。",
-   "en": "Honestly{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Does she even know what a servant's{nl}duty is?",
+   "en": "Honestly..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Does she even know what a servant's{nl}duty is?",
    "max": 255,
    "op": "msg"
   },

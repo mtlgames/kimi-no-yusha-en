@@ -5,7 +5,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter06:0004b",
    "jp": "慟哭の塔で魔族を倒し、{nl}その後、一緒に旅をすることになった{nl}アロマとセラ。",
-   "en": "Having defeated the demon in the{nl}Tower of Lament, Aroma and Sera{nl}then joined the journey.",
+   "en": "Once the demon fell at the{nl}Tower of Lament, Aroma and Sera{nl}joined the party.",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter06:00266",
    "jp": "だが、むしろ気になるのは{nl}勇者を名乗るあの連中。",
-   "en": "But what concerns me more is that{nl}lot who call themselves Heroes.",
+   "en": "But I am more concerned about{nl}that band and their supposed Hero.",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter06:00654",
    "jp": "いいえ、ティオさま{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これはもはや、ドワーフだけの{nl}問題ではありません。",
-   "en": "No, Tio-sama{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is no longer a problem{nl}for the dwarves alone.",
+   "en": "No, Tio-sama{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is no longer a matter{nl}for the Dwarves alone.",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter06:007fa",
    "jp": "よかった！{nl}これからもよろしくね。",
-   "en": "Great!{nl}Let's keep working together.",
+   "en": "Great!{nl}I'm glad you're staying with us!",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter06:00a20",
    "jp": "ギルドだね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それじゃ、いつものおじさんに{nl}話を聞きに行こう！",
-   "en": "The Guild, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Then let's go see the mister{nl}like always!",
+   "en": "The Guild, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Let's go ask the Guild Master{nl}like we always do!",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter06:00b90",
    "jp": "なるほど。それっぽい話なら、{nl}いくつか新しい情報が入ってるぜ。",
-   "en": "I see. If that's what you're after,{nl}I got some new info in.",
+   "en": "I see. Well, I've got a few new{nl}leads that might fit the bill.",
    "max": 255,
    "op": "msg"
   },
