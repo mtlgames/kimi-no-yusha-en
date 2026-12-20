@@ -5,21 +5,21 @@
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00049",
    "jp": "おう、受けてくれるのか。{nl}助かるぜ。",
-   "en": "",
+   "en": "Oh, you'll take it?{nl}That's a big help.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00084",
    "jp": "これはな、この街一番の薬屋、{nl}アカツキ屋からの依頼で…。",
-   "en": "",
+   "en": "This one's a request from the best{nl}pharmacy in town, the Akatsuki{nl}Pharmacy...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:000d3",
    "jp": "そうだな。{nl}詳しくは、依頼人に聞いてくれ。",
-   "en": "",
+   "en": "Let's see.{nl}Ask the client for the details.",
    "max": 255,
    "op": "msg"
   },
@@ -33,112 +33,112 @@
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00154",
    "jp": "も、もしや{esc:09}{esc:20}…{esc:09}{esc:02}あなたは{nl}リッヂモンド家のご令嬢では{nl}ありませんか？",
-   "en": "",
+   "en": "C-could it be{esc:09}{esc:20}...{esc:09}{esc:02} you're{nl}the daughter of the Ridgemond{nl}family?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:001a5",
    "jp": "そ、そのような方に{nl}こんなお仕事をさせるわけには{esc:0F}{esc:10}",
-   "en": "",
+   "en": "I-I couldn't possibly have someone{nl}like you do this sort of work{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:001f0",
    "jp": "確かにわたしの名前は{nl}ティオ＝リッヂモンドだけど、{nl}今はそんなの気にしないわ。",
-   "en": "",
+   "en": "Sure, my name is Tio Ridgemond,{nl}but I don't care about that now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00247",
    "jp": "し、しかし…。",
-   "en": "",
+   "en": "B-but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:0026d",
    "jp": "わたしがいいって言えば、{nl}{esc:09}{esc:0C}い・い・{esc:09}{esc:02}の{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっさと用件言いなさいよ！",
-   "en": "",
+   "en": "If I say it's fine, then it's{nl}{esc:09}{esc:0C}F-I-N-{esc:09}{esc:02}E{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Now hurry up and tell me the job!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:002d5",
    "jp": "わ、わかりました…。",
-   "en": "",
+   "en": "V-very well...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:002f4",
    "jp": "実は私どもの店が、{nl}繁盛しておりまして{esc:0F}{esc:10}",
-   "en": "",
+   "en": "The truth is, our shop has{nl}been doing very well{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00335",
    "jp": "なぁに{esc:09}{esc:20}？{esc:09}{esc:02}{nl}繁盛してるなら別にいいじゃない。",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}If business is booming,{nl}isn't that a good thing?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:0037e",
    "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}ですが、その影響で人手が不足{nl}しておりまして、困っているのです。",
-   "en": "",
+   "en": "Well{esc:09}{esc:20}...{esc:09}{esc:02} yes, but because of it,{nl}we're terribly short-handed{nl}and at our wits' end.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:003d6",
    "jp": "そこで、ティオ様にはお客様に{nl}注文を取ってきていただきたいのです。",
-   "en": "",
+   "en": "So, Tio-sama, I'd like you to go{nl}and take orders from our customers.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:0042f",
    "jp": "お客様は全部で四名様おりまして{esc:09}{esc:20}、{esc:09}{esc:02}{nl}皆様、大通りにいると思いますので{nl}そこへ行って、聞いてみてください。",
-   "en": "",
+   "en": "There are four customers in all{esc:09}{esc:20},{esc:09}{esc:02}{nl}and I believe they're all on the{nl}main street. Please go ask them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:004b3",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}なんだか面倒くさそうね。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}This sounds like a pain.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:004ed",
    "jp": "は、はぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}申し訳ございません。",
-   "en": "",
+   "en": "Uh, um..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm terribly sorry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00552",
    "jp": "おいおい、お嬢ちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}依頼人あやまらせてどうすんだ。{nl}さっさと、仕事行ってこい。",
-   "en": "",
+   "en": "Hey now, little lady..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What're ya doin' makin' the client{nl}apologize? Get to work already.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:005c2",
    "jp": "わかってるわよ。{nl}じゃあ、行くわよ、マー！",
-   "en": "",
+   "en": "I know, I know!{nl}Come on, let's go, Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00624",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   }

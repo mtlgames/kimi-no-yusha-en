@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor01/DungeonTalk.dat/02:0003f",
    "jp": "いたたた{esc:09}{esc:20}…{esc:09}{esc:02}覚えてろでしっ！",
-   "en": "",
+   "en": "Owowow{esc:09}{esc:20}...{esc:09}{esc:02}I won't forget thith!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor01/DungeonTalk.dat/02:000bd",
    "jp": "…逃げた…。",
-   "en": "",
+   "en": "...It ran...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor01/DungeonTalk.dat/02:000e1",
    "jp": "セラ{esc:09}{esc:20}！{esc:09}{esc:02}　みんな{esc:09}{esc:20}！{esc:09}{esc:02}　追うわよ！",
-   "en": "",
+   "en": "Sera{esc:09}{esc:20}!{esc:09}{esc:02} Everyone{esc:09}{esc:20}!{esc:09}{esc:02} After it!",
    "max": 255,
    "op": "msg"
   }

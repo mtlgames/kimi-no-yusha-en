@@ -5,168 +5,168 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:0006d",
    "jp": "なに{esc:09}{esc:20}…{esc:09}{esc:02}これ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんで、こんな大きなものが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}こんなところにあるの…？",
-   "en": "",
+   "en": "What{esc:09}{esc:20}...{esc:09}{esc:02}is this{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Why is something this huge{esc:09}{esc:20}...{esc:09}{esc:02}{nl}sitting in a place like this...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:000d4",
    "jp": "まさか{esc:09}{esc:20}…{esc:09}{esc:02}これは…！",
-   "en": "",
+   "en": "Could it{esc:09}{esc:20}...{esc:09}{esc:02}be...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:00106",
    "jp": "タンゴさん知ってるの？",
-   "en": "",
+   "en": "Tango-san, you know what it is?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:00138",
    "jp": "ああ、曖昧な記憶だが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}昔読んだ書物の中に記述があった。{nl}確か名前は…{esc:09}{esc:20}…{esc:09}{esc:02}エクサ…。",
-   "en": "",
+   "en": "Yes, though my memory is hazy{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I read of it in an old book once.{nl}It was called{esc:09}{esc:20}...{esc:09}{esc:02}Exa, I believe.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:001b0",
    "jp": "エクサ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}って{esc:09}{esc:20}…{esc:09}{esc:02}なんで昔にこんなもんが{nl}あるのよ？　おかしくない？",
-   "en": "",
+   "en": "Exa...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Wait{esc:09}{esc:20}...{esc:09}{esc:02}why would a thing like this{nl}exist back then? Isn't that weird?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:0021a",
    "jp": "信じられないかもしれないが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ここには昔、高度な文明で栄えていた{nl}国があったんだ。",
-   "en": "",
+   "en": "You may not believe it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but long ago, a nation stood here{nl}with a highly advanced civilization.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:0027d",
    "jp": "迫りくる魔王軍に対抗すべく{nl}人々が神の遺産を掘り起こし{nl}作り上げた超兵器…。",
-   "en": "",
+   "en": "To fight off the Demon King's army,{nl}people dug up the legacy of God{nl}and built a superweapon...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:002df",
    "jp": "ただのおとぎ話だと思っていたが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}本当に…あるなんて…。",
-   "en": "",
+   "en": "I took it for a mere fairy tale..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}To think it... truly exists...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:0035c",
    "jp": "ねぇ、なんで今は国がないの？",
-   "en": "",
+   "en": "Hey, why isn't that nation here now?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:00390",
    "jp": "エクサは、生きている兵器です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その内部は、神が作った{nl}魔生物だと言われています。",
-   "en": "",
+   "en": "Exa is a living weapon{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They say that inside it is a magic{nl}creature made by God.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:00400",
    "jp": "いつしか、エクサは制御不能に陥り、{nl}抑えも効かなくなり、暴走…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その力で、一夜で国は滅びました。",
-   "en": "",
+   "en": "In time, Exa slipped out of control.{nl}Nothing held it. It went berserk..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The nation fell to it in one night.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:00473",
    "jp": "そして{esc:09}{esc:20}…{esc:09}{esc:02}そのことを、風の噂で{nl}聞きつけた、当時の星の勇者様は、{nl}巨大な力で{esc:09}{esc:20}…{esc:09}{esc:02}兵器を封印したんです。",
-   "en": "",
+   "en": "And then{esc:09}{esc:20}...{esc:09}{esc:02}the Star Hero of that age{nl}heard the rumors, and with immense{nl}power{esc:09}{esc:20}...{esc:09}{esc:02}sealed the weapon away.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:004ee",
    "jp": "巨大な力…。",
-   "en": "",
+   "en": "Immense power...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:00505",
    "jp": "巨大な力については、今までどの文献を{nl}見ても謎でしたが、入り口の一件で、{nl}全ての謎が解けました。",
-   "en": "",
+   "en": "No text I have read ever explained{nl}that immense power. But the incident{nl}at the entrance solved every riddle.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:0056e",
    "jp": "当時の技術力で、これだけの兵器を{nl}封印するのは、不可能なはずですから{esc:09}{esc:20}…{esc:09}{esc:02}{nl}おそらくは星の記憶の力…。",
-   "en": "",
+   "en": "That era's technology could never{nl}have sealed a weapon like this{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Likely the power of a Star Memory...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:005ee",
    "jp": "そっか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、星鍵が入り口で{esc:0F}{esc:10}",
-   "en": "",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So that's why, at the entrance,{nl}the Star Key{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:006f0",
    "jp": "ちょ、ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんで動くのよ…！",
-   "en": "",
+   "en": "W-wait a sec{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Why is it moving...!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:00726",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}封印が解けたからだ。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Because the seal is broken.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:0075c",
    "jp": "そんな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だ、だったら今のうちに逃げましょう！{nl}勝てる相手じゃないわ！",
-   "en": "",
+   "en": "No way..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Th-then let's run while we can!{nl}We can't beat something like that!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:007e6",
    "jp": "それはできないよ。{nl}これを放っておいたら{esc:09}{esc:20}…{esc:09}{esc:02}{nl}きっと、また…。",
-   "en": "",
+   "en": "We can't do that.{nl}If we leave this thing alone{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I just know it'll happen again...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:00840",
    "jp": "…やつは、目覚めたばかりで、{nl}本来の力を出し切れてない。",
-   "en": "",
+   "en": "...It has only just woken.{nl}It cannot use its full power yet.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:008b3",
    "jp": "隙は充分にあるというわけか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…勝てない戦いではない！",
-   "en": "",
+   "en": "So it has openings to spare{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...This is no unwinnable fight!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:0092c",
    "jp": "はあ{esc:09}{esc:20}…{esc:09}{esc:02}こうなると思ったわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こ、こうなったらイチかバチかね！",
-   "en": "",
+   "en": "*sigh*{esc:09}{esc:20}...{esc:09}{esc:02}I knew it'd come to this..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}W-well, then it's all or nothing!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:009b3",
    "jp": "みんな、行こう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あの兵器を{esc:09}{esc:20}…{esc:09}{esc:02}壊すよっ！！",
-   "en": "",
+   "en": "Come on, everyone{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We'll{esc:09}{esc:20}...{esc:09}{esc:02}destroy that weapon!!",
    "max": 255,
    "op": "msg"
   }

@@ -5,42 +5,42 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/05:0007a",
    "jp": "あっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…グレイ！",
-   "en": "",
+   "en": "Ah{esc:09}{esc:20}!{esc:09}{esc:02}{nl}...Gray!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/05:000ab",
    "jp": "ふふふふふ。{nl}キサマか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}首を長くして、待っていたぞ？",
-   "en": "",
+   "en": "Heheheheh.{nl}So it's you..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I've been dying to see you, y'know?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/05:00101",
    "jp": "グレイ。また、ボクたちに{nl}協力してくれるんだね。{nl}うれしいよ。",
-   "en": "",
+   "en": "Gray. You're going to help{nl}us again, aren't you?{nl}I'm so glad.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/05:00155",
    "jp": "ふふ、その通りだ。{nl}まあ、おしゃべりはここまでだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そろそろ、中に入るぞ。",
-   "en": "",
+   "en": "Heh, that's right.{nl}Well, enough chitchat{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Time we went inside.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/05:001bd",
    "jp": "うん、そうだね。{nl}一緒に頑張ろう！",
-   "en": "",
+   "en": "Yeah, you're right.{nl}Let's do our best together!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/05:0020a",
    "jp": "グレイが{nl}仲間になった！",
-   "en": "",
+   "en": "Gray joined{nl}the party!",
    "max": 255,
    "op": "caption"
   }

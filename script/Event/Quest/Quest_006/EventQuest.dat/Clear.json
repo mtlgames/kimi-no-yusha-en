@@ -5,98 +5,98 @@
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:0004f",
    "jp": "よう、おかえり{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その顔だと、上手くいったみたいだな。",
-   "en": "",
+   "en": "Hey, welcome back{esc:09}{esc:20}.{esc:09}{esc:02}{nl}From the look on your faces,{nl}seems it went well.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:00097",
    "jp": "まさか本当に解決するとは{nl}思ってなかったから驚きだぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}てっきり、逃げて帰ってくるかと…。",
-   "en": "",
+   "en": "Didn't think you'd actually solve{nl}it, so I'm surprised{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Figured you'd come runnin' back...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:0010f",
    "jp": "え？{nl}だ、だって呪われ{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Huh?{nl}B-but you said we'd get curs{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:00140",
    "jp": "呪われるってのはウソだ。",
-   "en": "",
+   "en": "That curse thing was a lie.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:00170",
    "jp": "え{esc:09}{esc:20}…{esc:09}{esc:02}えぇぇぇえ！？",
-   "en": "",
+   "en": "Wh{esc:09}{esc:20}...{esc:09}{esc:02}WHAAAT!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:001a2",
    "jp": "誰も引き受けてくれねぇから{nl}つい、ウソを{esc:09}{esc:20}…{esc:09}{esc:02}な…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すまんな。",
-   "en": "",
+   "en": "Nobody'd take the job, so I{nl}kinda told a fib{esc:09}{esc:20}...{esc:09}{esc:02} y'know..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Sorry 'bout that.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:00204",
    "jp": "んもう{esc:09}{esc:20}！{esc:09}{esc:02}　ひどいわよ！",
-   "en": "",
+   "en": "Ugh{esc:09}{esc:20}!{esc:09}{esc:02} That's so mean!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:0023a",
    "jp": "だから、謝ってるじゃねぇか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほら、これ報酬だ。",
-   "en": "",
+   "en": "Hey, I said I'm sorry, didn't I..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Here, your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:0028a",
    "jp": "{esc:03}浴衣{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Yukata{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:002b4",
    "jp": "{esc:03}魔除けのお守り{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Warding Charm{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:002fa",
    "jp": "まったく…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もうそんなハッタリは二度と{nl}言わないでちょうだい。",
-   "en": "",
+   "en": "Honestly..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Don't you ever pull a bluff{nl}like that again.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:00376",
    "jp": "そうそう。{nl}ウソをつくのは、よくないって{nl}マーも言ってるよ。",
-   "en": "",
+   "en": "That's right.{nl}Maa says lying is bad, too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:003e9",
    "jp": "マー！！",
-   "en": "",
+   "en": "Maa!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:00409",
    "jp": "ははは…悪い悪い{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあ、この次も頼むぜ！",
-   "en": "",
+   "en": "Haha... my bad, my bad{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Well, countin' on ya next time!",
    "max": 255,
    "op": "msg"
   }

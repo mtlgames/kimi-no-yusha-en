@@ -5,49 +5,49 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:0004f",
    "jp": "さて{esc:09}{esc:20}…{esc:09}{esc:02}それじゃ{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Well{esc:09}{esc:20}...{esc:09}{esc:02}then{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:000a2",
    "jp": "どこに魔物が潜んでいるか、{nl}わかりません{esc:09}{esc:20}。{esc:09}{esc:02}危険ですから、{nl}俺たちから離れないでください。",
-   "en": "",
+   "en": "There is no telling where monsters{nl}may lurk{esc:09}{esc:20}.{esc:09}{esc:02} It is dangerous, so{nl}please stay close to us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:00118",
    "jp": "ええ。{nl}魔物が出たときはお願いしますね。",
-   "en": "",
+   "en": "Yes.{nl}Please handle any monsters for me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:00157",
    "jp": "はい。{nl}勇者様の従者として{nl}あなたを全力でお守りします。",
-   "en": "",
+   "en": "Of course.{nl}As the Hero's servant, I shall{nl}protect you with all my strength.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:001c9",
    "jp": "ちょっと！{nl}人のセリフとらないでよっ！",
-   "en": "",
+   "en": "Hey!{nl}Don't steal my line!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:001ff",
    "jp": "二人ともー！　おいてっちゃうよ？",
-   "en": "",
+   "en": "Hey, you two! I'll leave you behind!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:00249",
    "jp": "ちょ、ちょっと待って～！",
-   "en": "",
+   "en": "W-wait for meee!",
    "max": 255,
    "op": "msg"
   }

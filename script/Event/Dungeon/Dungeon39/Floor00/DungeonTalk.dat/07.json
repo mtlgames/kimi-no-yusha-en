@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/07:00052",
    "jp": "で、出口よ！{nl}なんとか生きて帰ってこれたわ！",
-   "en": "",
+   "en": "Th-the exit!{nl}We somehow made it out alive!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/07:000d3",
    "jp": "グレイ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}キミの…おかげだよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}グレ…………イ？",
-   "en": "",
+   "en": "Gray...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's all...thanks to you..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Gra............y?",
    "max": 255,
    "op": "msg"
   },
@@ -26,28 +26,28 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/07:0017c",
    "jp": "そっか…。{nl}もう行っちゃうんだね。",
-   "en": "",
+   "en": "I see...{nl}You're leaving already.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/07:001de",
    "jp": "グレイさん…。",
-   "en": "",
+   "en": "Gray-san...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/07:00204",
    "jp": "ありがとう、グレイ…。",
-   "en": "",
+   "en": "Thank you, Gray...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/07:00242",
    "jp": "グレイと別れた",
-   "en": "",
+   "en": "Parted ways{nl}with Gray.",
    "max": 255,
    "op": "caption"
   }

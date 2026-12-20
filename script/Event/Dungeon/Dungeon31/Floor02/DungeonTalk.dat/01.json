@@ -54,7 +54,7 @@
   {
    "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:001db",
    "jp": "…最上階まで行こう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}上から見ればなにか、{nl}見えるかもしれない。",
-   "en": "...Let's go to the top floor{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Looking down from above, we may{nl}be able to see something.",
+   "en": "...Let's go to the top floor{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We may be able to see something{nl}from up there.",
    "max": 255,
    "op": "msg"
   },

@@ -5,21 +5,21 @@
   {
    "id": "Event/Help/Help.dat/12:0002e",
    "jp": "ダンジョンを攻略すると、{nl}特定の場所に転送してくれる魔方陣が{nl}利用可能になることがあります。",
-   "en": "",
+   "en": "Clearing a dungeon sometimes opens{nl}up a warp circle that sends you to{nl}a specific place.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/12:00093",
    "jp": "ダンジョンの深いところにある宝箱を{nl}取り逃してしまった場合や、",
-   "en": "",
+   "en": "If you missed a treasure chest deep{nl}inside a dungeon,",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/12:000db",
    "jp": "依頼で再度そのダンジョンを{nl}訪れることになった場合などに{nl}利用すると便利です。",
-   "en": "",
+   "en": "or a quest sends you back to that{nl}dungeon, the circle comes in handy.",
    "max": 255,
    "op": "msg"
   }

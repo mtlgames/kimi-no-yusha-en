@@ -5,175 +5,175 @@
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00064",
    "jp": "お、おかえり。{nl}どうだ{esc:09}{esc:20}？{esc:09}{esc:02}　見つかったか？",
-   "en": "",
+   "en": "Oh, welcome back.{nl}How'd it go{esc:09}{esc:20}?{esc:09}{esc:02} Find it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0009e",
    "jp": "皆さんが協力してくださった{nl}おかげで、無事見つかりました。",
-   "en": "",
+   "en": "Thanks to everyone's help,{nl}we found it without a hitch.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:000ef",
    "jp": "おぉ！　そうか。",
-   "en": "",
+   "en": "Oh! That so.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0013b",
    "jp": "ほらよ、報酬だ。",
-   "en": "",
+   "en": "Here ya go, your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00162",
    "jp": "{esc:03}戦斧術・強壁{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Axe: Iron Wall{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0019c",
    "jp": "また次も頼むぜ。",
-   "en": "",
+   "en": "Count on ya next time too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:001c4",
    "jp": "ええ。それじゃ、失礼するわね。",
-   "en": "",
+   "en": "Sure. Well, we'll be going.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0022b",
    "jp": "族長…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたの言葉で気づかされました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ありがとうございます。",
-   "en": "",
+   "en": "Chief..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Your words opened my eyes{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thank you so much.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00286",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:002cc",
    "jp": "はい。師匠様にも認められるよう、{nl}わたくしたち、祈っておりますわ～。",
-   "en": "",
+   "en": "Yes. We shall pray your master{nl}approves of your work, my dear.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0031a",
    "jp": "では、族長、奥方、失礼します。",
-   "en": "",
+   "en": "Well then, Chief, Madam, farewell.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0037d",
    "jp": "認められるといいですわね～。",
-   "en": "",
+   "en": "I do hope his master approves.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:003c7",
    "jp": "そうね。あれだけ必死なんだから{nl}受かって欲しいわね。",
-   "en": "",
+   "en": "Yeah. He's trying so hard,{nl}I really hope he passes.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00436",
    "jp": "きっと大丈夫だよ。",
-   "en": "",
+   "en": "I'm sure he'll be fine.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00460",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0047c",
    "jp": "ね{esc:09}{esc:20}？{esc:09}{esc:02}　ドランコ。",
-   "en": "",
+   "en": "Right{esc:09}{esc:20}?{esc:09}{esc:02} Dranco.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:004d0",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00516",
    "jp": "なんか怪しいわねー。",
-   "en": "",
+   "en": "Something smells fishy...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00535",
    "jp": "ワンダさん、なにか隠してるでしょ？",
-   "en": "",
+   "en": "Wanda-san, you're hiding{nl}something, aren't you?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0056f",
    "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　なにも隠してないよ？",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} I'm not hiding anything?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:005c5",
    "jp": "いーえ、わたしの女のカンが{nl}怪しいって言ってるわ！{nl}さぁ、白状しなさい！",
-   "en": "",
+   "en": "Nuh-uh, my woman's intuition{nl}says something's fishy!{nl}Now, spill it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00658",
    "jp": "わぁ！？",
-   "en": "",
+   "en": "Whoa!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00697",
    "jp": "勇者様！",
-   "en": "",
+   "en": "Hero!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:006ca",
    "jp": "ふふ～。楽しそうでいいですわね～。",
-   "en": "",
+   "en": "Hee hee. They seem to be having fun.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00725",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   }

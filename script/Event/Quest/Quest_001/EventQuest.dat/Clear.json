@@ -5,70 +5,70 @@
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:0004f",
    "jp": "ティ、ティオ様{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おかえりなさいませ。{nl}ど、どうでしたか…？",
-   "en": "",
+   "en": "T-Tio-sama{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Welcome back.{nl}H-how did it go...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:000a9",
    "jp": "一通り聞いてきたわ。{nl}はい、これ、メモよ。",
-   "en": "",
+   "en": "I went around and asked them all.{nl}Here you go, the memo.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:000ea",
    "jp": "あ、ありがたくちょうだいします{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こ{esc:09}{esc:20}…{esc:09}{esc:02}こんなに取って来て{nl}くださったんですね！！",
-   "en": "",
+   "en": "I-I gratefully accept{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Y{esc:09}{esc:20}...{esc:09}{esc:02}you brought back{nl}so many orders!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:0018f",
    "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}依頼人なんだから、{nl}相手がどうであれ堂々としてろよ…。",
-   "en": "",
+   "en": "Come on..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You're the client. No matter who{nl}you're dealin' with, stand tall...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00229",
    "jp": "依頼人も喜んでるし…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほらよ、報酬だ。",
-   "en": "",
+   "en": "Well, the client's happy..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Here ya go, your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00273",
    "jp": "{esc:03}やくそう{esc:01}を{nl}３個手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Herb{esc:01} x3!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:002a1",
    "jp": "{esc:03}聖者の十字架{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Saint's Cross{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:002f8",
    "jp": "あ、あの{esc:09}{esc:20}…{esc:09}{esc:02}ティオ様…。",
-   "en": "",
+   "en": "U-um{esc:09}{esc:20}...{esc:09}{esc:02} Tio-sama...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:0032e",
    "jp": "なぁに？",
-   "en": "",
+   "en": "What is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00341",
    "jp": "そ、その…。",
-   "en": "",
+   "en": "W-well...",
    "max": 255,
    "op": "msg"
   },
@@ -82,70 +82,70 @@
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00386",
    "jp": "ハッキリいいなさいよ！{nl}イライラするじゃない！",
-   "en": "",
+   "en": "Just spit it out!{nl}You're getting on my nerves!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:003cb",
    "jp": "は、はい！{nl}申し訳ございませんっ！！",
-   "en": "",
+   "en": "Y-yes!{nl}I'm terribly sorry!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00406",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}普通に接してくれて構わないから{nl}ちゃんと言ってくれる？",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}You can treat me like anyone{nl}else, so just say it, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:0045d",
    "jp": "あ、ありがとうございます！",
-   "en": "",
+   "en": "Th-thank you very much!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:0048f",
    "jp": "父君に今後ともアカツキ屋を{nl}よろしくお願いしますと{nl}お伝えいただけますか？",
-   "en": "",
+   "en": "Could you please tell your father{nl}that we at the Akatsuki Pharmacy{nl}hope for his continued patronage?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:004ef",
    "jp": "ふふっ、それくらい別にいいわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}次も何かあったら引き受けてあげる。{nl}でも、報酬はちゃんとちょうだいね。",
-   "en": "",
+   "en": "Hehe, sure, no problem{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Next time something comes up, I'll{nl}help again. Just be sure to pay me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00575",
    "jp": "もちろんです！",
-   "en": "",
+   "en": "Of course!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:005bf",
    "jp": "またなにかあったら{nl}頼むぜ。お嬢ちゃん。",
-   "en": "",
+   "en": "If anything else comes up,{nl}I'm countin' on ya, little lady.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:005fe",
    "jp": "ええ。{nl}さ、マー、行きましょう。",
-   "en": "",
+   "en": "Sure.{nl}Come on, Maa, let's go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00656",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   }

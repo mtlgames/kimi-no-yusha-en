@@ -5,49 +5,49 @@
   {
    "id": "Event/Help/Help.dat/02:0002e",
    "jp": "探索中に、リジェネーターと呼ばれる{nl}ものを目にすることがあります。",
-   "en": "",
+   "en": "While exploring, you may come{nl}across devices called Regenerators.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/02:00090",
    "jp": "回復、セーブ、{nl}ワールドマップへの帰還が、{nl}この装置の機能です。",
-   "en": "",
+   "en": "Their functions are Recovery, Save{nl}and Return to the World Map.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/02:000d9",
    "jp": "回復はＨＰとＳＰ、状態異常を{nl}回復させることができます。",
-   "en": "",
+   "en": "Recovery restores HP and SP and{nl}cures status ailments.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/02:0011b",
    "jp": "セーブは現在進行中のデータを保存し、{nl}次回からは保存した状態から{nl}再開することができます。",
-   "en": "",
+   "en": "Save stores your current progress,{nl}so next time you can resume from{nl}where you saved.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/02:0017e",
    "jp": "ワールドマップへの帰還は{nl}探索マップを抜け、ワールドマップへ{nl}戻ることができます。",
-   "en": "",
+   "en": "Return to the World Map takes you{nl}out of the area you're exploring{nl}and back to the world map.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/02:001d9",
    "jp": "これらの機能は色別に{nl}割り振られていて、",
-   "en": "",
+   "en": "These functions are assigned{nl}by color:",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/02:0020b",
    "jp": "緑色は回復のみ、{nl}青色はセーブと帰還、{nl}黄色はすべての機能を備えています。",
-   "en": "",
+   "en": "Green: Recovery only.{nl}Blue: Save and Return.{nl}Yellow: all functions.",
    "max": 255,
    "op": "msg"
   }

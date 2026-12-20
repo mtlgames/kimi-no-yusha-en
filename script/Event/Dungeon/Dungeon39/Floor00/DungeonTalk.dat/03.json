@@ -5,49 +5,49 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:00074",
    "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…来たか…。",
-   "en": "",
+   "en": "{esc:09}{esc:09}..............{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...So you came...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:000a8",
    "jp": "…グレイ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ここに…いたんだね。",
-   "en": "",
+   "en": "...Gray{esc:09}{esc:20}!{esc:09}{esc:02}{nl}So you...were here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:000e7",
    "jp": "グレイ…。{nl}また、助けてくれるの？",
-   "en": "",
+   "en": "Gray...{nl}Will you help us again?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:00120",
    "jp": "ふん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…足手まといには…なるなよ。",
-   "en": "",
+   "en": "Hmph..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Do not...slow me down.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:00189",
    "jp": "久しぶりの再会と言うのに{nl}相変わらず、素直じゃないのぅ…。",
-   "en": "",
+   "en": "Our first reunion in so long, and{nl}still he will not be candid, hmm...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:001fb",
    "jp": "さぁ、ワタシたちもあとを追うわよ！",
-   "en": "",
+   "en": "Come on, we're going after him too!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:00249",
    "jp": "グレイが{nl}仲間になった！",
-   "en": "",
+   "en": "Gray joined{nl}the party!",
    "max": 255,
    "op": "caption"
   }

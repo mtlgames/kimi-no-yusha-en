@@ -12,14 +12,14 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00100",
    "jp": "か、完全に止まったわね…。",
-   "en": "",
+   "en": "I-it's stopped completely...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00132",
    "jp": "…うん。",
-   "en": "",
+   "en": "...Yeah.",
    "max": 255,
    "op": "msg"
   },
@@ -33,42 +33,42 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:001a0",
    "jp": "あ…{esc:09}{esc:20}。{esc:09}{esc:02}星の記憶…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ありがとう。",
-   "en": "",
+   "en": "Oh..{esc:09}{esc:20}.{esc:09}{esc:02} A Star Memory..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thank you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00239",
    "jp": "{esc:09}{esc:08}私の命運も…ここまでのようだ{esc:09}{esc:20}。{nl}{esc:09}{esc:08}彼ら…兵器たちの意識とともに{nl}…私は往こう。",
-   "en": "",
+   "en": "{esc:09}{esc:08}My fate too, it seems, ends here{esc:09}{esc:20}.{nl}{esc:09}{esc:08}With them... the weapons' souls,{nl}...I shall go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:0029a",
    "jp": "{esc:09}{esc:08}そして……この思い…この力が{nl}次代の勇者の礎にならんことを{nl}願う……。",
-   "en": "",
+   "en": "{esc:09}{esc:08}And... may this will... this power{nl}lay the foundation for the next{nl}Hero. This I pray......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:002ed",
    "jp": "{esc:09}{esc:08}{esc:0F}{esc:0E}{esc:10}別れの、時だ…。",
-   "en": "",
+   "en": "{esc:09}{esc:08}{esc:0F}{esc:0E}{esc:10}It is time... to part...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00357",
    "jp": "{esc:03}勇者の記憶{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Hero Memory{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:0038f",
    "jp": "ありがとう{esc:09}{esc:20}…{esc:09}{esc:02}{nl}キミの力、大切に使わせてもらうね。",
-   "en": "",
+   "en": "Thank you{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'll use your power with care.",
    "max": 255,
    "op": "msg"
   },
@@ -82,14 +82,14 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00407",
    "jp": "…ねぇ、グレイ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミは、ここにこれがあるって{nl}知ってたんだよね…？",
-   "en": "",
+   "en": "...Hey, Gray{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You knew this thing was here,{nl}didn't you...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:0045c",
    "jp": "それでも、{nl}一人で倒そうとここにきた…。",
-   "en": "",
+   "en": "And still, you came here{nl}to beat it all on your own...",
    "max": 255,
    "op": "msg"
   },
@@ -103,91 +103,91 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:004b8",
    "jp": "キミは、自分がどうなっても、{nl}この世界を守ろうとしてるんだね。",
-   "en": "",
+   "en": "No matter what happens to you,{nl}you're trying to protect this world.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:0050f",
    "jp": "{esc:09}{esc:09}……………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダ……。",
-   "en": "",
+   "en": "{esc:09}{esc:09}.....{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Wanda......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00585",
    "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　グレイ！",
-   "en": "",
+   "en": "Ah{esc:09}{esc:20}!{esc:09}{esc:02} Gray!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:005c6",
    "jp": "勇者様。{nl}我々も早々に引き上げましょう。",
-   "en": "",
+   "en": "Hero.{nl}We should withdraw quickly as well.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00605",
    "jp": "強力な勇者の力が{nl}封印されているほかの古代兵器を{nl}目覚めさせてしまう前に…。",
-   "en": "",
+   "en": "Before we wake other ancient weapons{nl}in which a mighty Hero's power{nl}lies sealed...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00688",
    "jp": "ちょっとそれ、どういうことよ！",
-   "en": "",
+   "en": "Hey, what's that supposed to mean!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:006b1",
    "jp": "軍勢に対抗するための兵器が{nl}たった一体だと思っているのか？",
-   "en": "",
+   "en": "Do you think they built only one{nl}weapon to stand against an army?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00702",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}キミも気づいているはずだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あれは、確かに強力な兵器だったが、{nl}戦局をくつがえすほどの力は{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}You must have noticed too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It was powerful, but did it have the{nl}might to turn the tide of war{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:0078a",
    "jp": "…{esc:09}{esc:20}…{esc:09}{esc:02}ないわね。",
-   "en": "",
+   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}No, it didn't.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:007ab",
    "jp": "そういうことだ。",
-   "en": "",
+   "en": "Precisely.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:007f7",
    "jp": "それじゃ、{nl}見つけ次第倒していくしか、{nl}方法はないみたいだね。",
-   "en": "",
+   "en": "Then it looks like{nl}the only way is to beat them{nl}as we find them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:0084b",
    "jp": "ええ{esc:09}{esc:20}。{esc:09}{esc:02}では、行きましょう。{nl}囲まれたら厄介です。",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02} Now, let us go.{nl}Being surrounded would be trouble.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:0089a",
    "jp": "うん。{nl}でも、その前にちょっといいかな？",
-   "en": "",
+   "en": "Okay.{nl}But first, can I have a moment?",
    "max": 255,
    "op": "msg"
   },
@@ -201,56 +201,56 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00976",
    "jp": "勇者様…？",
-   "en": "",
+   "en": "Hero...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00998",
    "jp": "これで{esc:09}{esc:20}…{esc:09}{esc:02}いいかな…。",
-   "en": "",
+   "en": "There{esc:09}{esc:20}...{esc:09}{esc:02}that should do...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:009bf",
    "jp": "勇者様、今、なにを…？",
-   "en": "",
+   "en": "Hero, what did you just...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:009ed",
    "jp": "…お祈り{esc:09}{esc:20}。{esc:09}{esc:02}{nl}みんなが{esc:09}{esc:20}…{esc:09}{esc:02}静かに眠れるようにね。",
-   "en": "",
+   "en": "...A prayer{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So everyone{esc:09}{esc:20}...{esc:09}{esc:02}can rest in peace.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00a40",
    "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者様の祈りならば{esc:09}{esc:20}…{esc:09}{esc:02}{nl}きっと、届くと思います…。",
-   "en": "",
+   "en": "{esc:09}{esc:09}.......{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If it is your prayer, Hero{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I am sure it will reach them...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00aae",
    "jp": "…うん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうだと…いいね。",
-   "en": "",
+   "en": "...Yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I hope... it does.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00b1e",
    "jp": "で、出口よ！{nl}なんとか生きて帰ってこれたわ！",
-   "en": "",
+   "en": "Th-there's the exit!{nl}We actually made it out alive!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00b9f",
    "jp": "グレイ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}キミの…おかげだよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}グレ…………イ？",
-   "en": "",
+   "en": "Gray...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's all... thanks to you..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Gra............y?",
    "max": 255,
    "op": "msg"
   },
@@ -264,56 +264,56 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00c63",
    "jp": "グ…グレイッ！！",
-   "en": "",
+   "en": "G... Gray!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00cba",
    "jp": "グレイさんが！{nl}き、消えた！",
-   "en": "",
+   "en": "Gray-san!{nl}H-he vanished!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00ce0",
    "jp": "ど、どういうことだ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}確かに、俺たちと一緒に{nl}戦ってくれたはずだ！",
-   "en": "",
+   "en": "Wh-what is going on{esc:09}{esc:20}!{esc:09}{esc:02}{nl}He was fighting right{nl}alongside us, I am certain!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00d6b",
    "jp": "グ…{esc:09}{esc:20}…{esc:09}{esc:02}レ…イ…。",
-   "en": "",
+   "en": "G...{esc:09}{esc:20}...{esc:09}{esc:02}ra...y...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00d8e",
    "jp": "キミは{esc:09}{esc:20}…{esc:09}{esc:02}キミの強い想いは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}今でもボクたちを…。",
-   "en": "",
+   "en": "You{esc:09}{esc:20}...{esc:09}{esc:02}your strong will{esc:09}{esc:20}...{esc:09}{esc:02}{nl}even now, for our sake...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00de5",
    "jp": "そして、世界を守るために…。",
-   "en": "",
+   "en": "And to protect the world...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00e19",
    "jp": "ありがとう、グレイ…。",
-   "en": "",
+   "en": "Thank you, Gray...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00e57",
    "jp": "グレイと別れた",
-   "en": "",
+   "en": "Parted ways{nl}with Gray.",
    "max": 255,
    "op": "caption"
   }

@@ -61,7 +61,7 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00263",
    "jp": "こうなれば、あの魔族を追いつめて{nl}魔王もろとも、一気に倒しましょう！",
-   "en": "In that case, let us run that demon{nl}down and defeat it, Demon King and{nl}all, in one fell swoop!",
+   "en": "Let us corner that demon, then,{nl}and dispatch it and the Demon King{nl}in a single stroke!",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00492",
    "jp": "この力…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そして、我らは屈辱さえも受け入れた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}全てはおまえたちを倒すため…。",
-   "en": "This power..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We have even swallowed humiliation{esc:09}{esc:20}.{esc:09}{esc:02}{nl}All to defeat you...",
+   "en": "This power..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We have borne even this disgrace{esc:09}{esc:20}.{esc:09}{esc:02}{nl}All to defeat you...",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:008db",
    "jp": "みんな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}行こう……前に！！",
-   "en": "Everyone{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Let's go......forward!!",
+   "en": "Everyone{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Let's go... Keep moving forward!!",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00baf",
    "jp": "一歩でも前に{esc:09}{esc:20}…{esc:09}{esc:02}{nl}魔王の下に急ぐんだ！",
-   "en": "Even one step further{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Press on toward the Demon King!",
+   "en": "Keep moving, one step at a time{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Hurry! We must reach the Demon King!",
    "max": 255,
    "op": "msg"
   },
@@ -362,7 +362,7 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01346",
    "jp": "…残念だが、おまえたちを{nl}このまま帰すわけにはいかなくてな。",
-   "en": "...Regrettably, I cannot let you{nl}leave here as you are.",
+   "en": "...A pity, but I cannot simply{nl}let you walk away.",
    "max": 255,
    "op": "msg"
   },
@@ -516,7 +516,7 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01ad3",
    "jp": "…それは、本当のことでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ボクにだって、{nl}守りたい大切な物があるんだ。",
-   "en": "...That's the truth, isn't it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Even I have{nl}precious things I want to protect.",
+   "en": "...You know that's true, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}There are things I care about too.{nl}I want to keep them safe!",
    "max": 255,
    "op": "msg"
   },

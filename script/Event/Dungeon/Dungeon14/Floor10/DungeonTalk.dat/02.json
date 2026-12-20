@@ -110,7 +110,7 @@
   {
    "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/02:003d8",
    "jp": "ギルドのおじさんも叩きのめして{nl}出頭させるか、説得してつれて行くかは{nl}任せるって言ってたよね？",
-   "en": "The man at the Guild said it's up{nl}to us: beat you up and turn you in,{nl}or talk you into coming, right?",
+   "en": "The man at the Guild said we could{nl}beat them into turning themselves in{nl}or talk them into coming, right?",
    "max": 255,
    "op": "msg"
   },
@@ -131,7 +131,7 @@
   {
    "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/02:004c3",
    "jp": "悪いことをしたのならば、{nl}きちんと教えて自覚させてあげなきゃ。",
-   "en": "If someone does wrong, we have to{nl}teach them properly so they see it.",
+   "en": "If someone does something wrong,{nl}we have to help them see why.",
    "max": 255,
    "op": "msg"
   },

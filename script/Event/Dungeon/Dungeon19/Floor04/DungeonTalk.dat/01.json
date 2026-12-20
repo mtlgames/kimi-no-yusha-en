@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:0043b",
    "jp": "それに{esc:09}{esc:20}、{esc:09}{esc:02}ドランコたちの見立てでは、{nl}材質も、地上の物じゃないかも{nl}しれないんでしょう？",
-   "en": "Plus{esc:09}{esc:20},{esc:09}{esc:02} Dranco and the Missus figure{nl}even the material might not be{nl}of this earth, right?",
+   "en": "Plus{esc:09}{esc:20},{esc:09}{esc:02} Dranco and the Missus figure{nl}even the material might not come{nl}from anywhere down here, right?",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:008bd",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}最初から{nl}{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}塔にある仕掛け。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}From the start{nl}{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}built into the tower.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}A mechanism{nl}{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}in the tower all along.",
    "max": 255,
    "op": "msg"
   },
@@ -166,7 +166,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00a89",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}攻撃方法{esc:09}{esc:20}…{esc:09}{esc:02}威力。{nl}{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}魔力の循環経路。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Attack method{esc:09}{esc:20}...{esc:09}{esc:02}firepower.{nl}{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}The flow of magic.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}How it fires{esc:09}{esc:20}...{esc:09}{esc:02}its power.{nl}{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}The path the magic takes.",
    "max": 255,
    "op": "msg"
   },

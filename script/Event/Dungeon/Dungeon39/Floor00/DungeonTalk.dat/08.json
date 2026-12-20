@@ -12,49 +12,49 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:00084",
    "jp": "グレイ…。{nl}もう{esc:05}行く{esc:01}んだよね？",
-   "en": "",
+   "en": "Gray...{nl}You have to {esc:05}go{esc:01} now, don't you?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:000bd",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ああ…。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Yes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:000e7",
    "jp": "グレイ…ありがとう！",
-   "en": "",
+   "en": "Gray...thank you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:0014b",
    "jp": "オレは…{nl}{esc:09}{esc:09}…いつまでもおまえと{nl}ともにいる…。",
-   "en": "",
+   "en": "I...{nl}{esc:09}{esc:09}...will always be{nl}with you...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:001ba",
    "jp": "グレイ…。",
-   "en": "",
+   "en": "Gray...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:001cf",
    "jp": "…ボクは信じてる。{nl}キミにまた会える事を。",
-   "en": "",
+   "en": "...I believe it.{nl}I believe I'll see you again.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:00223",
    "jp": "グレイと別れた",
-   "en": "",
+   "en": "Parted ways{nl}with Gray.",
    "max": 255,
    "op": "caption"
   }

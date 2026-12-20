@@ -5,98 +5,98 @@
   {
    "id": "Event/Help/Help.dat/01:0002e",
    "jp": "敵の特殊な攻撃を受けてしまうことで、{nl}状態異常に陥ることがあります。",
-   "en": "",
+   "en": "Some special enemy attacks{nl}can inflict status ailments.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:0007c",
    "jp": "状態異常になってしまうと、{nl}画面のようなアイコンが{nl}キャラクターに表示されます。",
-   "en": "",
+   "en": "A character with a status ailment{nl}shows an icon like the one{nl}on screen.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:000d5",
    "jp": "毒状態になると、{nl}戦闘中や探索移動中に{nl}ＨＰが徐々に減少していきます。",
-   "en": "",
+   "en": "When poisoned, a character{nl}slowly loses HP in battle and{nl}while exploring.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:00124",
    "jp": "解毒薬やアンチドートなどで{nl}治療して下さい。",
-   "en": "",
+   "en": "Treat it with the Antidote item{nl}or the Antidote Star Skill.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:0015a",
    "jp": "麻痺状態になると、{nl}戦闘、及びメニューでの行動が{nl}不能になってしまいます。",
-   "en": "",
+   "en": "When paralyzed, a character can't{nl}act in battle or from the menu.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:001ad",
    "jp": "精霊の粉やバインドクリアなどで{nl}治療して下さい。",
-   "en": "",
+   "en": "Treat it with Spirit Dust{nl}or Bind Clear.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:001e7",
    "jp": "暗闇状態になると、{nl}攻撃が当たり難くなり、さらに、{nl}ダメージの幅が安定しなくなります。",
-   "en": "",
+   "en": "When blinded, attacks are more{nl}likely to miss, and the damage{nl}they deal becomes erratic.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:00246",
    "jp": "目薬やアイクリアなどで{nl}治療して下さい。",
-   "en": "",
+   "en": "Cure it with Eye Drops,{nl}Eye Clear and the like.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:00278",
    "jp": "封印状態になると、{nl}戦闘、及びメニューでの星技が{nl}使用できなくなってしまいます。",
-   "en": "",
+   "en": "When sealed, a character can no{nl}longer use Star Skills, either in{nl}battle or from the menu.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:002d1",
    "jp": "清めのおふだやシールブレイクなどで{nl}解除して下さい。",
-   "en": "",
+   "en": "Remove it with a Purifying Ward,{nl}Seal Break and the like.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:0030f",
    "jp": "眠り状態になると、{nl}戦闘中に行動が{nl}できなくなってしまいます。",
-   "en": "",
+   "en": "When asleep, a character{nl}can't act in battle.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:00356",
    "jp": "星のミントやスリープレスで{nl}目覚めさせてください。",
-   "en": "",
+   "en": "Wake them up with a Star Mint,{nl}Sleepless and the like.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:00392",
    "jp": "また、攻撃を受けることでも{nl}目を覚まします。",
-   "en": "",
+   "en": "Taking a hit will also{nl}wake them up.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:003c8",
    "jp": "各状態異常は早めの治療を{nl}お勧めします。",
-   "en": "",
+   "en": "We recommend curing any status{nl}ailment as soon as possible.",
    "max": 255,
    "op": "msg"
   }

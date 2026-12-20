@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon98/Floor02/DungeonTalk.dat/02:0003c",
    "jp": "戦闘終了後のイベントを開始します。",
-   "en": "",
+   "en": "Starting the post-battle event.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor02/DungeonTalk.dat/02:0008c",
    "jp": "なんとか勝てたね。",
-   "en": "",
+   "en": "We somehow managed to win.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor02/DungeonTalk.dat/02:000a9",
    "jp": "イベント前に戻ります。",
-   "en": "",
+   "en": "Returning to before the event.",
    "max": 255,
    "op": "msg"
   }

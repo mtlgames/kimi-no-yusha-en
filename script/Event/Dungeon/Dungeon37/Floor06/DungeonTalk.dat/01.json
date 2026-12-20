@@ -5,84 +5,84 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:00054",
    "jp": "ねぇ、さっきっから、{nl}同じようなところばかり歩いてない？",
-   "en": "",
+   "en": "Hey, doesn't it feel like we keep{nl}walking past the same spots?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:000b9",
    "jp": "それはキミの気のせいだ。{nl}俺たちはちゃんと進んでいるぞ。",
-   "en": "",
+   "en": "That is just your imagination.{nl}We are making steady progress.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:00108",
    "jp": "えー…{esc:09}{esc:20}。{esc:09}{esc:02}でも、どっからどう見ても{nl}同じような…{esc:09}{esc:20}。{esc:09}{esc:02}あ、ほら{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あの壁なんて、さっき見たし！",
-   "en": "",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02} But any way you look at it,{nl}it's all the same..{esc:09}{esc:20}.{esc:09}{esc:02} Ah, look{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I saw that wall a minute ago!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:0018e",
    "jp": "先ほどの壁は若干だが右上から{nl}真中にかけて傷がついていたが？",
-   "en": "",
+   "en": "That wall had a slight scratch from{nl}its upper right to its center, no?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:001e1",
    "jp": "なんでそんな細かいところまで{nl}覚えてるのよ！",
-   "en": "",
+   "en": "How do you even remember{nl}details like that!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:00224",
    "jp": "キミと違って、迷わないように{nl}記憶だけはしているからな。",
-   "en": "",
+   "en": "Unlike you, I memorize our route{nl}so that we do not get lost.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:00273",
    "jp": "なんですってー！！",
-   "en": "",
+   "en": "What did you saaay!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:0029a",
    "jp": "うわぁぁぁ！！",
-   "en": "",
+   "en": "Waaaah!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:002d0",
    "jp": "あっちから…{esc:09}{esc:20}！{esc:09}{esc:02}　行きましょう！！",
-   "en": "",
+   "en": "Over there...{esc:09}{esc:20}!{esc:09}{esc:02} Let's go!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:00340",
    "jp": "く{esc:09}{esc:20}…{esc:09}{esc:02}来るな！",
-   "en": "",
+   "en": "S{esc:09}{esc:20}...{esc:09}{esc:02}stay back!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:00373",
    "jp": "えぇぇい！！",
-   "en": "",
+   "en": "Hyaaah!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:003fd",
    "jp": "あなたたちの相手はこっちよ！！",
-   "en": "",
+   "en": "Over here! Your fight is with me!!",
    "max": 255,
    "op": "msg"
   }

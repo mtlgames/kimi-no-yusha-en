@@ -5,91 +5,91 @@
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Clear:0004f",
    "jp": "おかえり{esc:09}{esc:20}。{esc:09}{esc:02}聞いたぜ。{nl}今回の討伐は{nl}大成功だったみたいじゃねえか。",
-   "en": "",
+   "en": "Welcome back{esc:09}{esc:20}.{esc:09}{esc:02} I heard all about it.{nl}Sounds like this hunt was{nl}a smashing success.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Clear:000af",
    "jp": "みたいだね。",
-   "en": "",
+   "en": "Looks like it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Clear:000d3",
    "jp": "依頼人たち大満足だったぜ。{nl}ほらよ、報酬だ。",
-   "en": "",
+   "en": "The clients were real happy.{nl}Here ya go, your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Clear:00115",
    "jp": "{esc:03}パーリイングダガー{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Parrying Dagger{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Clear:00162",
    "jp": "また次も参加してくれ～って{nl}言われたよ。",
-   "en": "",
+   "en": "They told me, \"Come join us again{nl}next time, okay?\"",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Clear:001a1",
    "jp": "はは。{nl}そりゃ相当気に入られたな。",
-   "en": "",
+   "en": "Ha.{nl}Sounds like they really took{nl}a shine to ya.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Clear:00209",
    "jp": "ワンダさん、そろそろ行きましょう。",
-   "en": "",
+   "en": "Wanda-san, we should get going.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Clear:00236",
    "jp": "あの錬銀術師も同じ依頼を受けてるし、{nl}もしかしたら、{nl}ここに来るかもしれないわ。",
-   "en": "",
+   "en": "That Silver Alchemist took the same{nl}job, so there's a chance{nl}he'll show up here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Clear:0029c",
    "jp": "ボクは別に構わないけど？",
-   "en": "",
+   "en": "I don't mind, though?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Clear:002cc",
    "jp": "わたしが構うの{esc:09}{esc:20}！{esc:09}{esc:02}　ほら、行くわよ！",
-   "en": "",
+   "en": "Well, I do{esc:09}{esc:20}!{esc:09}{esc:02} Come on, let's go!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Clear:00322",
    "jp": "わぁ！？",
-   "en": "",
+   "en": "Whoa!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Clear:003a1",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Clear:003c8",
    "jp": "あのお嬢ちゃん、{nl}いつもあわただしいなあ。",
-   "en": "",
+   "en": "That little lady's always{nl}in such a hurry.",
    "max": 255,
    "op": "msg"
   }

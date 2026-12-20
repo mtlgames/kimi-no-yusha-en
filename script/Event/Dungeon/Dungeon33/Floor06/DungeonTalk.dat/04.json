@@ -5,28 +5,28 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/04:000d8",
    "jp": "こんな恐ろしい兵器が、{nl}まだほかにあるとしたら{esc:09}{esc:20}…{esc:09}{esc:02}{nl}本当に厄介だわ…。",
-   "en": "",
+   "en": "If there are still other weapons{nl}this terrifying out there{esc:09}{esc:20}...{esc:09}{esc:02}{nl}that's really bad news...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/04:0013a",
    "jp": "……{esc:09}{esc:20}…{esc:09}{esc:02}これは…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}外に出しちゃいけないものだよ。",
-   "en": "",
+   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}This{esc:09}{esc:20}...{esc:09}{esc:02}{nl}is something we must never let out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/04:001cc",
    "jp": "で、出口よ！{nl}なんとか生きて帰ってこれたわ！",
-   "en": "",
+   "en": "Th-there's the exit!{nl}We actually made it out alive!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/04:0024d",
    "jp": "グレイ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}キミの…おかげだよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}グレ…………イ？",
-   "en": "",
+   "en": "Gray...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's all... thanks to you..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Gra............y?",
    "max": 255,
    "op": "msg"
   },
@@ -40,28 +40,28 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/04:002f6",
    "jp": "そっか…。{nl}もう行っちゃうんだね。",
-   "en": "",
+   "en": "I see...{nl}You're leaving already, huh.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/04:00358",
    "jp": "グレイさん…。",
-   "en": "",
+   "en": "Gray-san...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/04:0037e",
    "jp": "ありがとう、グレイ…。",
-   "en": "",
+   "en": "Thank you, Gray...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/04:003bc",
    "jp": "グレイと別れた",
-   "en": "",
+   "en": "Parted ways{nl}with Gray.",
    "max": 255,
    "op": "caption"
   }

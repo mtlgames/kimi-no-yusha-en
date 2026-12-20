@@ -5,385 +5,385 @@
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0004c",
    "jp": "今回は{esc:05}街外れの洞窟{esc:01}{esc:09}{esc:20}…{esc:09}{esc:02}{nl}その奥を根城にしている、{nl}盗賊たちを退治する依頼だ。",
-   "en": "",
+   "en": "This time it's the {esc:05}Outskirts Cave{esc:01}{esc:09}{esc:20}...{esc:09}{esc:02}{nl}a job to wipe out the bandits{nl}holed up deep inside.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:000b8",
    "jp": "…この依頼を受けたやつらは、{nl}みんな返り討ちにあっている…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、油断だけはするなよ。",
-   "en": "",
+   "en": "...Everyone who's taken this job{nl}so far got sent packin'{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So whatever you do, stay sharp.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0014c",
    "jp": "よし、策を練ってから行くぞ。{nl}無策のまま、突っ込むのは自殺行為だ。",
-   "en": "",
+   "en": "Right, we form a plan before going.{nl}Charging in with no strategy{nl}is suicide.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:001b8",
    "jp": "そうだね。{nl}どうするか、考えよう。",
-   "en": "",
+   "en": "Yeah.{nl}Let's think about what to do.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0020f",
    "jp": "ふん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}来るものは全て斬ればいいものを…。",
-   "en": "",
+   "en": "Hmph..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just cut down all who come...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00284",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}無駄に労力を使っても仕方ないな。",
-   "en": "",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}No sense wasting our strength.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:002c0",
    "jp": "ねぇ、ここはさ、{nl}真正面から行ってみない？",
-   "en": "",
+   "en": "Hey, how about we{nl}go in through the front?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00301",
    "jp": "し、しかし…。",
-   "en": "",
+   "en": "B-but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0034b",
    "jp": "ワンダさん、なにか考えがあるの？",
-   "en": "",
+   "en": "Wanda-san, do you have an idea?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00383",
    "jp": "うん。ボクたち、{nl}盗賊になればいいんだよ。",
-   "en": "",
+   "en": "Yeah. We just have to{nl}become bandits!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:003c4",
    "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　ど、どういうこと…？",
-   "en": "",
+   "en": "Huh...{esc:09}{esc:20}?{esc:09}{esc:02} Wh-what do you mean...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:003f3",
    "jp": "盗賊になるフリをして、{nl}反乱を起こすんだ。",
-   "en": "",
+   "en": "We pretend to be bandits,{nl}then start a rebellion.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00434",
    "jp": "そうすれば、みんなビックリして{nl}統率が乱れるんじゃない？",
-   "en": "",
+   "en": "That'll shock them all, and their{nl}ranks will fall apart, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00483",
    "jp": "そ、そうだけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}失敗したら危険よ！{nl}囲まれちゃうものっ！！",
-   "en": "",
+   "en": "W-well, sure, but..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If it fails, it's dangerous!{nl}We'd be surrounded!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00503",
    "jp": "大胆な作戦ですね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…勇者様のお考えは、確かに{nl}危険を伴うかもしれません。",
-   "en": "",
+   "en": "A daring strategy{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Your plan, Hero, may well{nl}carry some risk.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0056b",
    "jp": "しかし、うまくいけば、{nl}正面から攻めるよりも容易く{nl}崩すことができる。",
-   "en": "",
+   "en": "But if it works, we could break{nl}them more easily than with a{nl}frontal assault.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:005cb",
    "jp": "そ、そうね。{nl}それじゃ行きま{esc:0F}{esc:10}",
-   "en": "",
+   "en": "R-right.{nl}Then let's g{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00635",
    "jp": "おいおい{esc:09}{esc:20}！{esc:09}{esc:02}　ガキどもに{nl}あの盗賊団が潰せるかよっ！",
-   "en": "",
+   "en": "Hey now{esc:09}{esc:20}!{esc:09}{esc:02} You think a bunch of{nl}brats can take down that gang?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00679",
    "jp": "そうそう{esc:09}{esc:20}！{esc:09}{esc:02}　ガキはおとなしく{nl}家で遊んでろっての。",
-   "en": "",
+   "en": "Yeah, yeah{esc:09}{esc:20}!{esc:09}{esc:02} Brats oughta stay{nl}home and play nice.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:006f9",
    "jp": "なぁに{esc:09}{esc:20}？{esc:09}{esc:02}　あの人たち、失礼ね。{nl}ちょっと、言って{esc:0F}{esc:10}",
-   "en": "",
+   "en": "What{esc:09}{esc:20}?{esc:09}{esc:02} Those people are so rude.{nl}Hey, I'll give them a piece of{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0073f",
    "jp": "ティオ、やめておけ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんなのは相手にするな。{nl}ややこしくなるだけだ。",
-   "en": "",
+   "en": "Tio, stop{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Don't bother with the likes of them.{nl}It'll only complicate things.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:007a3",
    "jp": "わ、わかったわ。",
-   "en": "",
+   "en": "F-fine.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:007ef",
    "jp": "…ふん。",
-   "en": "",
+   "en": "...Hmph.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0080f",
    "jp": "では、行こう。",
-   "en": "",
+   "en": "Now, let's go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00864",
    "jp": "おいおい！　無視かよ！",
-   "en": "",
+   "en": "Hey! You're just gonna ignore us?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00892",
    "jp": "どうせ行ったって退治なんて{nl}できねぇっての{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんな{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Ya couldn't take 'em out even if ya{nl}went, I'm tellin' ya{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I mean{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0091a",
    "jp": "頭のかたそうなメガネに{esc:0F}{esc:10}",
-   "en": "",
+   "en": "A stiff-necked four-eyes{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00973",
    "jp": "ワガママそうなお嬢ちゃんに{esc:0F}{esc:10}",
-   "en": "",
+   "en": "A spoiled little princess{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:009d0",
    "jp": "スカしたガキに{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "A stuck-up brat{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00a23",
    "jp": "ボケたガキになにができるんだ？",
-   "en": "",
+   "en": "And a dopey kid? What can you do?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00a85",
    "jp": "な、なんですってーー！！",
-   "en": "",
+   "en": "Wh-what did you say?!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00aa8",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺のことはいいとして…。",
-   "en": "",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Insults to me, I can let slide...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00aed",
    "jp": "勇者様を愚弄するのは見過ごせない！",
-   "en": "",
+   "en": "But I cannot let you mock the Hero!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00b48",
    "jp": "…………くだらん連中だ。",
-   "en": "",
+   "en": "......What a pathetic bunch.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00b96",
    "jp": "ふ、二人とも落ち着いて{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この人たち、きっと、{nl}悪気があって言ったんじゃないよ。",
-   "en": "",
+   "en": "C-calm down, you two{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm sure these guys didn't{nl}mean anything bad by it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00c04",
    "jp": "あぶないから気をつけろって、{nl}言ってるんだよ。",
-   "en": "",
+   "en": "They're just telling us to be{nl}careful 'cause it's dangerous.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00c49",
    "jp": "この人たちも、{nl}盗賊を退治しようと思って、{nl}逆にやられちゃった人だと思うし。",
-   "en": "",
+   "en": "I think they went to beat the{nl}bandits too, and got beaten{nl}instead.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00cca",
    "jp": "やられてねぇ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なにカン違いしてんだよ！{nl}どんだけボケてんだ、おい！！",
-   "en": "",
+   "en": "We didn't get beat!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What're ya goin' on about!?{nl}How dopey are you, huh!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00d46",
    "jp": "勇者様に暴言を吐くなっ！{nl}それ以上、愚弄するなら許さん！",
-   "en": "",
+   "en": "Do not insult the Hero!{nl}Mock him any further, and I{nl}will not forgive you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00d88",
    "jp": "ケッ。なに言ってんだ。{nl}誰も許してくれなんて{nl}言ってねぇっての。",
-   "en": "",
+   "en": "Pfft. What're you talkin' about?{nl}Nobody asked you to forgive us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00dff",
    "jp": "そうそう。",
-   "en": "",
+   "en": "Yeah, yeah.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00e21",
    "jp": "それに、実力行使に出たって、{nl}てめぇらみてぇなガキに{nl}オレたちは倒せねぇぜ。",
-   "en": "",
+   "en": "Besides, even if it came to blows,{nl}brats like you could never beat us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00ea1",
    "jp": "やってみなきゃわからないわ！",
-   "en": "",
+   "en": "You won't know till you try!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00ef6",
    "jp": "へぇ{esc:09}{esc:20}…{esc:09}{esc:02}じゃあ、どっちが早く{nl}盗賊団を壊滅させられるか{nl}競争しねぇか？",
-   "en": "",
+   "en": "Heh{esc:09}{esc:20}...{esc:09}{esc:02}then how 'bout a race?{nl}Whoever wipes out the bandit gang{nl}first wins. Ya game?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00f58",
    "jp": "いいわ。やってやろうじゃない！",
-   "en": "",
+   "en": "Fine. You're on!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00fad",
    "jp": "ティ、ティオちゃん！",
-   "en": "",
+   "en": "T-Tio-chan!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:01002",
    "jp": "こういう賭け事は好まないが…。",
-   "en": "",
+   "en": "I don't care for such wagers, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:01038",
    "jp": "俺たちが勝利したら、{nl}勇者様に言った言葉を{nl}取り消してもらおう。",
-   "en": "",
+   "en": "If we win, you will take back{nl}what you said about the Hero.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:01081",
    "jp": "へ、構わねぇぜ。{nl}あとでやっぱ勝負はなし{nl}ってのはナシだぜ！",
-   "en": "",
+   "en": "Heh, fine by me.{nl}And no backin' out later{nl}sayin' the bet's off!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:010f7",
    "jp": "ええ{esc:09}{esc:20}！{esc:09}{esc:02}　負けないわっ！",
-   "en": "",
+   "en": "Deal{esc:09}{esc:20}!{esc:09}{esc:02} We won't lose!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:01120",
    "jp": "よし、相棒、行くぜ。",
-   "en": "",
+   "en": "All right, partner, let's roll.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0116d",
    "jp": "おう！",
-   "en": "",
+   "en": "Yeah!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:011a2",
    "jp": "絶対に負けないんだからっ！",
-   "en": "",
+   "en": "There's no way we're losing this!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:011eb",
    "jp": "ああ。この勝負だけは{nl}負けられないな。",
-   "en": "",
+   "en": "Indeed. This is one contest{nl}we cannot afford to lose.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:01254",
    "jp": "うーん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}二人とも大丈夫かな…。",
-   "en": "",
+   "en": "Ummm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I hope they'll both be okay...",
    "max": 255,
    "op": "msg"
   },

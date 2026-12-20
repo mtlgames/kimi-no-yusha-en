@@ -201,7 +201,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:007a1",
    "jp": "（行動は勇者っぽく、{nl}　魔王を捜す旅をしてたらしいけど…）",
-   "en": "(He acts like a Hero, and he's been{nl}traveling to find the Demon King...)",
+   "en": "(Sounds like he's been hunting{nl}the Demon King, like a real Hero...)",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00843",
    "jp": "（ソルシィエのわたしも{nl}　誇らしいように{esc:09}{esc:20}！{esc:09}{esc:02}　うふふっ…！！）",
-   "en": "(So his Sorciere can be proud{nl}of him too{esc:09}{esc:20}!{esc:09}{esc:02} Ufufu...!!)",
+   "en": "(So his Sorciere can be proud{nl}of him too{esc:09}{esc:20}!{esc:09}{esc:02} Hee hee...!!)",
    "max": 255,
    "op": "msg"
   },
@@ -250,7 +250,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:009a0",
    "jp": "こちらで見つからなかった{nl}魔王の手がかりが、{nl}大陸で見つかるよう祈っております。",
-   "en": "I pray you find the clues to the{nl}Demon King on the mainland that{nl}you could not find here.",
+   "en": "I pray you find on the mainland{nl}what eluded you here...{nl}a lead on the Demon King.",
    "max": 255,
    "op": "msg"
   },
@@ -264,7 +264,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00a8e",
    "jp": "ふふふふふ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}目指すは大陸よー！！",
-   "en": "Ufufufufu{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Next stop, the mainland!!",
+   "en": "Hee hee hee{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Next stop, the mainland!!",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00bd0",
    "jp": "でも{esc:09}{esc:20}、{esc:09}{esc:02}不思議と心が躍るような、{nl}とてもステキな予感がしています！",
-   "en": "But{esc:09}{esc:20},{esc:09}{esc:02} my heart is strangely aflutter,{nl}with a feeling something wonderful{nl}is on its way!",
+   "en": "But{esc:09}{esc:20},{esc:09}{esc:02} my heart is racing!{nl}I've got a feeling something{nl}wonderful is in store for us!",
    "max": 255,
    "op": "msg"
   },

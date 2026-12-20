@@ -12,49 +12,49 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:00076",
    "jp": "ティオちゃん、ウキウキしてるね。{nl}そんなにうれしいの？",
-   "en": "",
+   "en": "Tio-chan, you're all excited.{nl}Are you that happy?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:000b6",
    "jp": "あったり前じゃない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたしの憧れの人よ！！",
-   "en": "",
+   "en": "Well, obviously{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's my idol we're talking about!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:00101",
    "jp": "そうなんだ。{nl}じゃあ、楽しみだね。",
-   "en": "",
+   "en": "I see.{nl}Then you must be excited to go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:0012d",
    "jp": "ええ！",
-   "en": "",
+   "en": "Yes!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:0016f",
    "jp": "おい、浮かれるのはいいが、{nl}{esc:05}会えるかも{esc:01}という程度だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あまり過度に期待するな。",
-   "en": "",
+   "en": "Hey, be giddy if you like, but we{nl}only {esc:05}might get to meet{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do not get your hopes up too high.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:001fb",
    "jp": "う…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そ、それはそうだけど…。",
-   "en": "",
+   "en": "Ugh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}W-well, that's true, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:0025e",
    "jp": "まぁまぁ。{nl}さ、{esc:03}聖者の像{esc:01}、探しに行こう。",
-   "en": "",
+   "en": "Now, now.{nl}Let's go look for the {esc:03}Saint Statue{esc:01}.",
    "max": 255,
    "op": "msg"
   }

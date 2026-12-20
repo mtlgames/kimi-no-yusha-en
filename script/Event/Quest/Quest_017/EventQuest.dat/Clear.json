@@ -5,28 +5,28 @@
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:00051",
    "jp": "よう、おまえたち、無事だったか{esc:09}{esc:20}！{esc:09}{esc:02}{nl}で、星海のお宝は見つかったか？",
-   "en": "",
+   "en": "Hey, you made it back safe{esc:09}{esc:20}!{esc:09}{esc:02}{nl}So, find the Star Sea treasure?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:000b0",
    "jp": "え、ええ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こ、これよ。{nl}たぶん。",
-   "en": "",
+   "en": "Y-yeah..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}H-here it is.{nl}Probably.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:000f1",
    "jp": "{esc:03}古い銀貨{esc:01}を{nl}手渡した！",
-   "en": "",
+   "en": "Handed over the{nl}{esc:03}Old Silver Coin{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:00132",
    "jp": "なんだぁ？　これが宝{esc:09}{esc:20}？{esc:09}{esc:02}{nl}おいおい…こりゃ、本当か？",
-   "en": "",
+   "en": "Huh? This is the treasure{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Hey now...you serious?",
    "max": 255,
    "op": "msg"
   },
@@ -40,119 +40,119 @@
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:001a4",
    "jp": "おまえたちには悪いが、{nl}どうにも、この銀貨がお宝にはなぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まあ、価値がなくはないが…。",
-   "en": "",
+   "en": "Sorry to say it, but I just{nl}can't see this coin as treasure..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Well, it ain't worthless, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:00240",
    "jp": "…ここを…見て…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この刻印…この光り方…。",
-   "en": "",
+   "en": "...Look...here..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This mark...the way it shines...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:0028b",
    "jp": "ああん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…んんっ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}こ、これは…！！",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...Hm!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Wh-why, this is...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:002fd",
    "jp": "セラ、これはミスリル銀じゃないの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}凄いわ！{nl}あんなところにこんな宝が！",
-   "en": "",
+   "en": "Sera, this is mithril silver{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Amazing!{nl}Such treasure, in a place like that!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:00356",
    "jp": "な、なにぃ～！！{nl}ミスリル銀だとぉ！！",
-   "en": "",
+   "en": "Wh-whaaat!!{nl}Mithril silver, ya say!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:00393",
    "jp": "こ、これなら依頼主も喜ぶぜ。{nl}あんたたちを疑って悪かったな。",
-   "en": "",
+   "en": "W-with this, the client'll be happy.{nl}Sorry for doubtin' you folks.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:003f2",
    "jp": "{esc:03}獣撃・風牙{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Beast: Wind Fang{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:00427",
    "jp": "今日はすまなかったな。{nl}また、よろしくな！",
-   "en": "",
+   "en": "Sorry about today.{nl}See ya next time!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:0049c",
    "jp": "はぁー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}散々な目にあっちゃったわねえ。",
-   "en": "",
+   "en": "Haaah..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What an ordeal that was.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:004e5",
    "jp": "でも、セラさん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あなた、どうしてあの銀貨が{nl}ミスリル銀だって言わなかったの？",
-   "en": "",
+   "en": "But, Sera-san{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Why didn't you tell us that coin{nl}was mithril silver?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:00544",
    "jp": "私はただ…古い銀貨って言っただけ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ウソは…言ってないし{esc:09}{esc:20}…{esc:09}{esc:02}{nl}別に…言う必要もないから…。",
-   "en": "",
+   "en": "I only...said 'old silver coin'{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It wasn't...a lie{esc:09}{esc:20}...{esc:09}{esc:02}{nl}And...no need to say more...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:005e3",
    "jp": "でも、ギルドで言わなきゃ{nl}ひょっとして自分の物にできたかも{nl}しれないのにねえ。",
-   "en": "",
+   "en": "Still, if you hadn't said it at the{nl}Guild, maybe you could've kept it{nl}for yourself, y'know.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:00668",
    "jp": "そういえばそうね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何だか、あなたらしくないわね。",
-   "en": "",
+   "en": "Now that you mention it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That's not really like you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:006ac",
    "jp": "…なんとなく…。",
-   "en": "",
+   "en": "...Just...because...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:006f8",
    "jp": "セラって、本当は親切なんだね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今回は本当に助かったよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ありがとう。",
-   "en": "",
+   "en": "Sera, you're actually really kind{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You were a big help this time{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thank you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:00764",
    "jp": "そんな…こと…ない…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}恥ずか…しい。",
-   "en": "",
+   "en": "That's...not...true..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Embarr...assing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:0079c",
    "jp": "ボク、キミたちが{nl}ますます好きになったよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これからも、よろしくね！",
-   "en": "",
+   "en": "You know, I like you two{nl}more and more{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's keep sticking together, okay?",
    "max": 255,
    "op": "msg"
   }

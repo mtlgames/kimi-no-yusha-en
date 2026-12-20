@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:00030",
    "jp": "なんとか、脱出{esc:09}{esc:20}…{esc:09}{esc:02}成功か。",
-   "en": "Somehow, our escape{esc:09}{esc:20}...{esc:09}{esc:02}succeeded.",
+   "en": "Somehow{esc:09}{esc:20}...{esc:09}{esc:02}we made it out.",
    "max": 255,
    "op": "msg"
   },
@@ -19,14 +19,14 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:0007e",
    "jp": "ごめんね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクのせいで、みんなをあぶない目に{nl}あわせちゃって。",
-   "en": "I'm sorry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Because of me, everyone ended up{nl}in danger.",
+   "en": "I'm sorry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I ended up putting you all{nl}in danger.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:000cf",
    "jp": "今さら、なに言ってるのよ。",
-   "en": "What are you saying at this point?",
+   "en": "Oh, come on! Why apologize now?",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:0013f",
    "jp": "それに、魔王退治の旅をしてるんだから{nl}これくらいのことであやまってたら{nl}キリがないわよ？",
-   "en": "Besides, we're out to defeat the{nl}Demon King. If you apologize for{nl}this much, you'll never be done!",
+   "en": "Besides, we're out to beat the{nl}Demon King! Say sorry for every{nl}little scare and you'll never stop!",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:00533",
    "jp": "（さようなら{esc:09}{esc:20}……{esc:09}{esc:02}姉さん）",
-   "en": "(Goodbye{esc:09}{esc:20}......{esc:09}{esc:02}Sister.)",
+   "en": "(Goodbye{esc:09}{esc:20}......{esc:09}{esc:02}Sis.)",
    "max": 255,
    "op": "msg"
   }

@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/02:0014a",
    "jp": "常用結界の永久化に封印を重ねていた？{nl}しかも、視覚作用まで…幻覚効果か{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いや、むしろこれは転視効果では…？",
-   "en": "A permanent barrier under a seal?{nl}Visual effects too...an illusion{esc:09}{esc:20}!{esc:09}{esc:02}{nl}No...is this a view-shift effect...?",
+   "en": "A standard barrier made permanent,{nl}then sealed? A visual illusion{esc:09}{esc:20}!{esc:09}{esc:02}{nl}No...a shift in viewpoint...?",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/02:00282",
    "jp": "ほら、タンゴさん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いつまでもブツブツ言ってないで、{nl}さっさと進むわよ。",
-   "en": "Come on, Tango-san{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Quit muttering to yourself,{nl}we're moving on.",
+   "en": "Come on, Tango-san{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Quit muttering to yourself{nl}and get moving!",
    "max": 255,
    "op": "msg"
   }

@@ -106,6 +106,10 @@ class Gfx:
         self.scr_path = scr if scr.exists() else None
         self.cer_path = cer if cer.exists() else None
         self.kind = "screen" if self.scr_path else ("cells" if self.cer_path else "sheet")
+        if self.kind == "screen" and self.screen_empty():
+            # an NSCR whose map is all tile 0 draws nothing (the game maps these tiles itself, e.g. Menu/Bg/SysMenuBgStr):
+            # treat the NCGR as a plain tile sheet and leave the NSCR untouched
+            self.kind, self.scr_path = "sheet", None
         if self.kind == "cells":
             self.cells, self.mapping = ng.cells(self.cer_path.read_bytes())
         self.extra = {}          # path -> bytes for other files this edit changes (NSCR)
@@ -197,6 +201,13 @@ class Gfx:
         return c[n]
 
     # --- screens
+    def screen_empty(self):
+        d = self.scr_path.read_bytes()
+        w, h = ng.u16(d, 0x18), ng.u16(d, 0x1A)
+        size = ng.u32(d, 0x20)
+        n = min(size // 2, (w // 8) * (h // 8))
+        return n > 0 and not any(ng.u16(d, 0x24 + 2 * k) for k in range(n))
+
     def screen(self):
         d = self.scr_path.read_bytes()
         w, h = ng.u16(d, 0x18), ng.u16(d, 0x1A)

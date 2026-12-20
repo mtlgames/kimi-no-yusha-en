@@ -5,42 +5,42 @@
   {
    "id": "Event/Help/Help.dat/13:0002e",
    "jp": "物語の中で、{nl}星の記憶と呼ばれるものを{nl}手に入れることがあります。",
-   "en": "",
+   "en": "During the story, you may obtain{nl}things called Star Memories.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/13:00079",
    "jp": "これは勇者の記憶を宿したもので{nl}力の源とも言えます。",
-   "en": "",
+   "en": "They hold a Hero's memories and{nl}could be called a source of power.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/13:000b7",
    "jp": "その記憶を装備したキャラクターは{nl}二つの効果を受けることになります。",
-   "en": "",
+   "en": "A character equipped with a memory{nl}gains two effects.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/13:0011b",
    "jp": "一つはパラメーターの補正。{nl}もう一つはレベルアップ時の{nl}パラメーター上昇値の変動です。",
-   "en": "",
+   "en": "One is a stat bonus. The other{nl}changes how much their stats grow{nl}on level-up.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/13:0017a",
    "jp": "星の記憶を装備しない場合は、{nl}そのキャラクターが本来持っている{nl}基本補正値になります。",
-   "en": "",
+   "en": "Without a Star Memory equipped,{nl}a character keeps the base bonuses{nl}that are naturally their own.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/13:001d9",
    "jp": "中にはとてつもない力を発揮する{nl}星の記憶も存在します。",
-   "en": "",
+   "en": "Some Star Memories even unleash{nl}tremendous power.",
    "max": 255,
    "op": "msg"
   }

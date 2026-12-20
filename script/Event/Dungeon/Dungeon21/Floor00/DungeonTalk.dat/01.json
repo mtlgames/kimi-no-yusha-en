@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00044",
    "jp": "とうちゃーく！　うふふふ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}急ぎすぎて、追いこしちゃったかも。",
-   "en": "Here at last! Ufufufu..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I was so fast I might've beat him.",
+   "en": "I'm here! Hehe..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Maybe I rushed right past him!",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:001a9",
    "jp": "ええ、そうよ。勇者さまだもの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}きっと、辺りの魔物を退治しながら、{nl}ここに向かっているはずだわ！！",
-   "en": "No, of course not. He's the Hero{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I bet he's slaying all the monsters{nl}around here on his way over!!",
+   "en": "Oh, that's it! He's the Hero{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I bet he's slaying monsters{nl}on his way here!!",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:005b8",
    "jp": "なによ？　マー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}静かにしてなさい。",
-   "en": "What is it? Maa{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Be quiet.",
+   "en": "What is it, Maa{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Keep it down.",
    "max": 255,
    "op": "msg"
   },
@@ -208,7 +208,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00899",
    "jp": "キミ、変わってるね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこまでして{nl}待たなきゃいけない人なの？",
-   "en": "You're kind of strange{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Is this person really worth{nl}waiting for that badly?",
+   "en": "You're kind of strange{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Is this person really worth{nl}all the risks you're taking?",
    "max": 255,
    "op": "msg"
   },
@@ -537,7 +537,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01771",
    "jp": "ケガ人にぶつかってあやまらせた{nl}なんて、気分が悪いでしょ。",
-   "en": "I bumped into an injured person and{nl}made him apologize. I'd feel awful.",
+   "en": "You're hurt, I bump into you, and{nl}you apologize? I feel awful!",
    "max": 255,
    "op": "msg"
   },
@@ -572,7 +572,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:018ea",
    "jp": "ねぇ、それより、{nl}この近くにあるはずなんだけど、{nl}{esc:05}街外れの遺跡{esc:01}って知らないかな？",
-   "en": "Hey, more importantly, do you know{nl}where the {esc:05}Outskirts Ruins{esc:01} are?{nl}They should be near here somewhere.",
+   "en": "Hey, do you know a place called{nl}the {esc:05}Outskirts Ruins{esc:01}?{nl}I think they're somewhere nearby.",
    "max": 255,
    "op": "msg"
   },

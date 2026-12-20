@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:0017b",
    "jp": "さっきも言ったが、{nl}注意力不足だからだろう。",
-   "en": "As I said before,{nl}it's probably a lack of attention.",
+   "en": "As I said,{nl}you are not paying attention.",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:00220",
    "jp": "注意力が足りないんじゃないの？",
-   "en": "Isn't that a lack of attention?",
+   "en": "Who's not paying attention now?",
    "max": 255,
    "op": "msg"
   },

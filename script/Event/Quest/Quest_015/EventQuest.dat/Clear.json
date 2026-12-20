@@ -5,231 +5,231 @@
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:0004f",
    "jp": "よう、おかえり。その様子じゃ、{nl}うまくいったみたいだな。",
-   "en": "",
+   "en": "Hey, welcome back. From the{nl}look of ya, it went well.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:00091",
    "jp": "ええ…。",
-   "en": "",
+   "en": "Yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:000a7",
    "jp": "なんだ？　どうした{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あのじーさんにいじめられたか？",
-   "en": "",
+   "en": "What? What's wrong{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That old geezer pick on ya?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:0011e",
    "jp": "なんじゃ、失礼じゃの。",
-   "en": "",
+   "en": "What's that? How rude, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:0014c",
    "jp": "うお、いたのか…。",
-   "en": "",
+   "en": "Whoa, you're here...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:00169",
    "jp": "ワシは依頼人じゃからな。{nl}いて当然じゃ。",
-   "en": "",
+   "en": "I'm the client, after all.{nl}Naturally I'm here, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:001a8",
    "jp": "んじゃ、依頼人さんよ。{nl}こいつら、どうだった？",
-   "en": "",
+   "en": "Well then, Mister Client.{nl}How'd these guys do?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:001ed",
    "jp": "満足じゃ。{nl}見事にワシの依頼をこなしてくれた。",
-   "en": "",
+   "en": "I'm satisfied.{nl}They handled my request splendidly.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:00225",
    "jp": "わかった。",
-   "en": "",
+   "en": "Got it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:00268",
    "jp": "ほら、おまえら、これ報酬だ。",
-   "en": "",
+   "en": "Here, you lot, here's your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:0029d",
    "jp": "{esc:03}９００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}900 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:002cb",
    "jp": "{esc:03}潤しの水{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Refreshing Water{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:0030b",
    "jp": "また次も頼むぜ？",
-   "en": "",
+   "en": "I'm countin' on ya next time too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:00336",
    "jp": "わかってるわ。",
-   "en": "",
+   "en": "I know, I know.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:0037d",
    "jp": "さて{esc:09}{esc:20}…{esc:09}{esc:02}それじゃ、{nl}ワシはもう帰るとするかのぅ…。",
-   "en": "",
+   "en": "Well{esc:09}{esc:20}...{esc:09}{esc:02}then I suppose{nl}I'll be heading home now, eh...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:003bf",
    "jp": "そうじゃ、一つ…。",
-   "en": "",
+   "en": "Oh yes, one thing...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:003ec",
    "jp": "な、なに…？",
-   "en": "",
+   "en": "Wh-what...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:00403",
    "jp": "お主の名前はなんじゃ？",
-   "en": "",
+   "en": "What's your name, girl?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:00431",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:0044f",
    "jp": "お主の名はなんじゃと{nl}聞いておるんじゃ。",
-   "en": "",
+   "en": "I asked what your name was,{nl}didn't I?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:0048e",
    "jp": "ティ、ティオよ。{nl}ティオ＝リッヂモンド。",
-   "en": "",
+   "en": "T-Tio.{nl}Tio Ridgemond.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:004cd",
    "jp": "ティオか…{esc:09}{esc:20}。{esc:09}{esc:02}よし、覚えた。",
-   "en": "",
+   "en": "Tio, eh..{esc:09}{esc:20}.{esc:09}{esc:02} Right, I'll remember.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:004fa",
    "jp": "また今度、依頼を頼むかもしれん。{nl}そのときは頼んだのじゃ。",
-   "en": "",
+   "en": "I may well have another job for{nl}you someday. I'll count on you{nl}then, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:0054b",
    "jp": "わ、わかったわ。",
-   "en": "",
+   "en": "O-okay.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:00566",
    "jp": "そこのメガネと、{nl}小僧も頼んだのじゃ。",
-   "en": "",
+   "en": "You too, Four-Eyes,{nl}and you, sonny.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:005c4",
    "jp": "メ、メガネ…。",
-   "en": "",
+   "en": "F-Four-Eyes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:0060b",
    "jp": "うん！",
-   "en": "",
+   "en": "Okay!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:0062c",
    "jp": "それじゃ、ワシは失礼する。",
-   "en": "",
+   "en": "Well then, I'll take my leave.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:00692",
    "jp": "おまえら{esc:09}{esc:20}…{esc:09}{esc:02}よくあの{nl}偏屈じーさんを手なずけたな。{nl}一体、どうやったんだ？",
-   "en": "",
+   "en": "You guys{esc:09}{esc:20}...{esc:09}{esc:02}how'd you ever tame{nl}that cranky old coot?{nl}How'd you pull it off?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:00719",
    "jp": "さぁー…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}わたしにもよくわからないわ…。",
-   "en": "",
+   "en": "Who knows...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I'm not really sure myself...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:00783",
    "jp": "ちょっと変わったおじいさんだけど{nl}悪い人じゃなさそうだよね。",
-   "en": "",
+   "en": "He's a bit of an odd old man,{nl}but I don't think he's a bad person.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:007f7",
    "jp": "勇者様、そろそろ…。",
-   "en": "",
+   "en": "Hero, it's about time...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Clear:00819",
    "jp": "そうだね。{nl}じゃあ、行こう。",
-   "en": "",
+   "en": "Right.{nl}Let's go, then.",
    "max": 255,
    "op": "msg"
   }

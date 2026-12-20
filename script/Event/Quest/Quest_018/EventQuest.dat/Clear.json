@@ -5,35 +5,35 @@
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Clear:0004e",
    "jp": "よう、おかえり{esc:09}{esc:20}。{esc:09}{esc:02}{nl}たった今、母親から連絡があったぜ。{nl}無事に見つかったみてぇだな。",
-   "en": "",
+   "en": "Hey, welcome back{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The mother just got in touch.{nl}Sounds like the kid was found safe.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Clear:000be",
    "jp": "ほら、報酬だ。",
-   "en": "",
+   "en": "Here, your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Clear:000e4",
    "jp": "{esc:03}放撃・回転翼{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Throw: Spin Wing{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Clear:00112",
    "jp": "{esc:03}ハートフルストーン{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Heartful Stone{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Clear:0015f",
    "jp": "今日は、シルクさんの意外な一面も{nl}見れたし、面白い依頼だったわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふふっ。",
-   "en": "",
+   "en": "We got to see a new side of{nl}Silk-san today, too. That was a{nl}fun job{esc:09}{esc:20}.{esc:09}{esc:02} Hee hee.",
    "max": 255,
    "op": "msg"
   }

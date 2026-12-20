@@ -5,42 +5,42 @@
   {
    "id": "Event/Quest/Quest_000/EventQuest.dat/Clear:0004f",
    "jp": "今帰ったわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}約束通り、魔物は倒してきたわ。{nl}証拠は…ええと……ええと{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "I'm back{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I beat the monsters like I promised.{nl}My proof is... um... uhh{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_000/EventQuest.dat/Clear:000ae",
    "jp": "ふむ{esc:09}{esc:20}…{esc:09}{esc:02}あれから目撃情報はないし、{nl}そのボロボロの格好を見れば{nl}何をしてきたか、わかるってモンだ。",
-   "en": "",
+   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02} No sightings since then,{nl}and one look at how beat-up you are{nl}tells me what you've been up to.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_000/EventQuest.dat/Clear:0012c",
    "jp": "ほら、報酬だ。{nl}その代わり、なにかあったら、{nl}また頼むぜ？",
-   "en": "",
+   "en": "Here, your reward.{nl}In exchange, if anything comes up,{nl}I'm countin' on you again, got it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_000/EventQuest.dat/Clear:0017c",
    "jp": "{esc:03}３００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}300 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_000/EventQuest.dat/Clear:001c3",
    "jp": "もちろんよ。{nl}これからもわたしに任せなさい！",
-   "en": "",
+   "en": "Of course.{nl}Leave everything to me from now on!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_000/EventQuest.dat/Clear:001f9",
    "jp": "ちょちょいのちょいで{nl}片付けてあげる！",
-   "en": "",
+   "en": "I'll wrap it up, easy-peasy!",
    "max": 255,
    "op": "msg"
   }

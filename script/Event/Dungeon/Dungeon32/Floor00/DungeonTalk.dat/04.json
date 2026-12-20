@@ -159,7 +159,7 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/04:005dd",
    "jp": "これでは従者の名が泣くな…。",
-   "en": "You are a disgrace to{nl}the name of servant...",
+   "en": "You bring shame upon{nl}all who serve the Hero...",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/04:006b6",
    "jp": "あの聞き耳頭巾については{nl}書物にも滅多に書かれていないものだ。",
-   "en": "That Listening Hood is something{nl}books scarcely ever mention.",
+   "en": "Few books so much as mention{nl}the Listening Hood.",
    "max": 255,
    "op": "msg"
   },

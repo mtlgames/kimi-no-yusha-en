@@ -12,7 +12,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:00167",
    "jp": "これで終わりだね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}みんなの想いが、{nl}キミの欲望を止めたんだよ。",
-   "en": "It's over..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Everyone's hearts put a stop{nl}to your greed.",
+   "en": "It's over..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Everyone's hearts stopped{nl}your hunger for destruction.",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:002fd",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}まだ負けぬ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こうなれば、おまえたちもろとも！！",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}I will not lose yet{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Then I take you all down with me!!",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}I am not beaten yet{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Then you shall all perish with me!!",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:006ff",
    "jp": "まだ生きているのか…{nl}しぶといやつめ。",
-   "en": "Still alive...{nl}Tenacious thing.",
+   "en": "Still alive...{nl}You die hard.",
    "max": 255,
    "op": "msg"
   },
@@ -243,7 +243,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:00acb",
    "jp": "色々{esc:09}{esc:20}、{esc:09}{esc:02}ありがとう！",
-   "en": "For everything{esc:09}{esc:20},{esc:09}{esc:02} thank you!",
+   "en": "Thank you{esc:09}{esc:20}...{esc:09}{esc:02} for everything!",
    "max": 255,
    "op": "msg"
   },
@@ -264,7 +264,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:00b7c",
    "jp": "…おまえには{esc:09}{esc:20}、{esc:09}{esc:02}{nl}話しておくべきかも{esc:0F}{esc:0E}{esc:10}",
-   "en": "...You{esc:09}{esc:20},{esc:09}{esc:02}{nl}perhaps I should tell you{esc:0F}{esc:0E}{esc:10}",
+   "en": "...Perhaps{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I should tell you{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -341,7 +341,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:00eff",
    "jp": "{esc:09}{esc:09}………認めぬ…{esc:09}{esc:20}。{esc:09}{esc:09}{nl}我こそ{esc:09}{esc:20}…{esc:09}{esc:09}絶対にして{esc:09}{esc:20}…{esc:09}{esc:09}{nl}唯一の破壊者……{esc:09}{esc:02}。",
-   "en": "{esc:09}{esc:09}.........I refuse it..{esc:09}{esc:20}.{esc:09}{esc:09}{nl}I alone{esc:09}{esc:20}...{esc:09}{esc:09}am the absolute{esc:09}{esc:20}...{esc:09}{esc:09}{nl}the one and only destroyer..{esc:09}{esc:02}.",
+   "en": "{esc:09}{esc:09}.........I will not allow it..{esc:09}{esc:20}.{esc:09}{esc:09}{nl}I alone{esc:09}{esc:20}...{esc:09}{esc:09} am supreme{esc:09}{esc:20}...{esc:09}{esc:09}{nl}the one and only destroyer..{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -355,7 +355,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:00fb4",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:09}神などに……{esc:09}{esc:02}。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:09}To the likes of God..{esc:09}{esc:02}.",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:09}Never to the likes of God..{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },
@@ -404,7 +404,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:01246",
    "jp": "やりましたわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ついに魔王を倒したのですわ～。",
-   "en": "We did it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The Demon King is defeated at last!",
+   "en": "Why, we did it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We've beaten the Demon King at last!",
    "max": 255,
    "op": "msg"
   },
@@ -439,7 +439,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:01484",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}そ{esc:09}{esc:20}。{nl}{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}勇者だから勝ってあたりまえ。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Hm{esc:09}{esc:20}.{nl}{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}A Hero winning is a given.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Hm{esc:09}{esc:20}.{nl}{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}He won. He's the Hero.",
    "max": 255,
    "op": "msg"
   },
@@ -537,7 +537,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:01a0f",
    "jp": "旅の間には色々あったけ{esc:09}{esc:20}ど{esc:09}{esc:02}{nl}結局ワンダさんが{nl}魔王を倒しちゃったわけだし…。",
-   "en": "A lot happened on our trip, bu{esc:09}{esc:20}t{esc:09}{esc:02}{nl}in the end, Wanda-san went and{nl}beat the Demon King...",
+   "en": "A lot happened on our trip, but{esc:09}{esc:20},{esc:09}{esc:02}{nl}in the end, Wanda-san went and{nl}beat the Demon King...",
    "max": 255,
    "op": "msg"
   },
@@ -600,7 +600,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:01d2d",
    "jp": "もう、今さらなに言ってるのよ！",
-   "en": "Oh, come on, why say that now!",
+   "en": "Oh, come on! Why get all mushy now?",
    "max": 255,
    "op": "msg"
   },

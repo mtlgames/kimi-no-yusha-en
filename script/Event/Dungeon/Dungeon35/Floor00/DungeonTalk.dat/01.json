@@ -5,42 +5,42 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/01:00044",
    "jp": "（それにしても、やっぱり変よ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　フェイスさんって、一体…）",
-   "en": "",
+   "en": "(Still, something's definitely off{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just who is Face-san, anyway...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/01:000b2",
    "jp": "ティオ、何をしている{esc:09}{esc:20}？{esc:09}{esc:02}{nl}南に砦があるとはいえ、ここも安全と{nl}言える場所ではない。",
-   "en": "",
+   "en": "Tio, what are you doing{esc:09}{esc:20}?{esc:09}{esc:02}{nl}A fort lies to the south, yes, but{nl}this place is not safe either.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/01:00141",
    "jp": "それなら知ってるよ。{nl}ユダンはキンモツでしょ？",
-   "en": "",
+   "en": "Oh, I know that one!{nl}\"Never-drop-your-guard,\" right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/01:00186",
    "jp": "は、はい…。",
-   "en": "",
+   "en": "Y-yes, quite...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/01:001cb",
    "jp": "（ワンダさん。本当に意味が{nl}　わかってるのかしら？）",
-   "en": "",
+   "en": "(Wanda-san. Does he really know{nl}what that means?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/01:00216",
    "jp": "（でも、タンゴさんの言う通りだわ。{nl}　今はこの旅に集中しなくっちゃ！）",
-   "en": "",
+   "en": "(But Tango-san's right.{nl}I have to focus on our journey now!)",
    "max": 255,
    "op": "msg"
   }

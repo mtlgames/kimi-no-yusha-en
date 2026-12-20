@@ -5,28 +5,28 @@
   {
    "id": "Event/Help/Help.dat/07:0002e",
    "jp": "メインメニューから{nl}戦闘に参加するパーティーを{nl}選択することができます。",
-   "en": "",
+   "en": "From the main menu, you can choose{nl}which party takes part in battle.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/07:0007f",
    "jp": "パーティーは最大四人まで{nl}選択可能です。",
-   "en": "",
+   "en": "A party can have up to{nl}four members.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/07:000b1",
    "jp": "ただし、戦闘不能キャラクターや{nl}麻痺しているキャラクターのみの{nl}パーティー編成にはできません。",
-   "en": "",
+   "en": "However, you can't form a party{nl}made up only of knocked-out or{nl}paralyzed characters.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/07:00118",
    "jp": "戦闘で得る経験値は、値は減りますが{nl}戦闘に参加していないメンバーにも{nl}割り振られます。",
-   "en": "",
+   "en": "Experience earned in battle is also{nl}shared with members who didn't{nl}fight, though at a reduced amount.",
    "max": 255,
    "op": "msg"
   }

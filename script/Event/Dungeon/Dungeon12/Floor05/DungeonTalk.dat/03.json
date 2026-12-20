@@ -89,14 +89,14 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:0045c",
    "jp": "ティオちゃん。{nl}それくらい我慢しよう。{nl}たまには野宿も楽しいよ。",
-   "en": "Tio-chan.{nl}Let's put up with that much.{nl}Sleeping outdoors is fun sometimes!",
+   "en": "Tio-chan.{nl}We can rough it for one night.{nl}Camping out can be fun!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:004a9",
    "jp": "やっぱり我慢する",
-   "en": "Put up with it after all",
+   "en": "Rough it after all",
    "max": 255,
    "op": "choice"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00819",
    "jp": "ティオさん、本当にごめんなさい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そ、それと、理解してくれて{nl}{esc:02}ありがとうございます{esc:01}！",
-   "en": "Tio-san, I'm truly sorry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A-and, for understanding,{nl}{esc:02}thank you so much{esc:01}!",
+   "en": "Tio-san, I'm truly sorry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Y-you've been so understanding.{nl}{esc:02}Thank you so much{esc:01}!",
    "max": 255,
    "op": "msg"
   },
@@ -215,14 +215,14 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00ba1",
    "jp": "かたいのが嫌だってんなら、{nl}軟水の泉にでも沈めてやろうか？",
-   "en": "If ya hate hard so much, how 'bout{nl}I dunk ya in the soft-water spring?",
+   "en": "Too hard for ya? Want me to dunk{nl}ya in the spring? The water's soft!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00bf2",
    "jp": "これが本当のウォーターベッ{esc:09}{esc:20}ド{esc:09}{esc:02}ってな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ほれほれ！{nl}どうなんだ{esc:09}{esc:20}？{esc:09}{esc:02}　どうするんだっ！？",
-   "en": "Now that's a real water be{esc:09}{esc:20}d{esc:09}{esc:02}, ha{esc:09}{esc:20}!{esc:09}{esc:02}{nl}C'mon, c'mon!{nl}Well{esc:09}{esc:20}?{esc:09}{esc:02} Whaddaya say!?",
+   "en": "Now that's a real waterbe{esc:09}{esc:20}d{esc:09}{esc:02}, ha{esc:09}{esc:20}!{esc:09}{esc:02}{nl}C'mon, c'mon!{nl}Well{esc:09}{esc:20}?{esc:09}{esc:02} Whaddaya say!?",
    "max": 255,
    "op": "msg"
   },
@@ -327,14 +327,14 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:01207",
    "jp": "はぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっぱり、勇者さまの旅に{nl}ついて来たのは失敗だったかしら。",
-   "en": "Sigh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Maybe tagging along on the Hero's{nl}journey was a mistake after all.",
+   "en": "*sigh*..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Maybe tagging along on the Hero's{nl}journey was a mistake after all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:01269",
    "jp": "わたしって本当に、{nl}なんて不幸な少女なのかしら…。",
-   "en": "Truly, what an unfortunate{nl}young lady I am...",
+   "en": "Is there a girl in the whole world{nl}as unlucky as me...?",
    "max": 255,
    "op": "msg"
   },

@@ -5,98 +5,98 @@
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:00052",
    "jp": "これはな、この街の住人からの依頼で、{nl}行方不明になった家族を捜して欲しい{nl}そうなんだ。",
-   "en": "",
+   "en": "This one's from a local. Seems a{nl}family member's gone missin', and{nl}they want 'em found.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:000be",
    "jp": "た…大変じゃない！{nl}その子の特徴は？",
-   "en": "",
+   "en": "Th-that's terrible!{nl}What does the child look like?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:000f9",
    "jp": "名前はメル{esc:09}{esc:20}。{esc:09}{esc:02}５歳の女の子だ。{nl}一緒に{esc:05}恵みの森{esc:01}に出かけたときに{nl}はぐれたらしいんだ。",
-   "en": "",
+   "en": "Name's Mel{esc:09}{esc:20}.{esc:09}{esc:02} A five-year-old girl.{nl}Seems she got separated when they{nl}went out to the {esc:05}Bountiful Forest{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:0016d",
    "jp": "{esc:05}恵みの森{esc:01}…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ねぇ、それっておかしくない？",
-   "en": "",
+   "en": "The {esc:05}Bountiful Forest{esc:01}...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Hey, isn't that kind of strange?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:001ba",
    "jp": "{esc:05}恵みの森{esc:01}で行方不明になったなら、{nl}{esc:05}ディンク{esc:01}や{esc:05}リバーヒル{esc:01}のギルドに{nl}お願いするほうが普通じゃない？",
-   "en": "",
+   "en": "If she went missing in the{nl}{esc:05}Bountiful Forest{esc:01}, you'd normally ask{nl}the Guild in {esc:05}Dink{esc:01} or {esc:05}Riverhill{esc:01}, no?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:0022f",
    "jp": "ああ…。それはそうなんだが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}依頼人がな…混乱して、つい、ここに{nl}駆け込んできちまったんだ。",
-   "en": "",
+   "en": "Yeah... That's true, but{esc:09}{esc:20}...{esc:09}{esc:02}{nl}the client panicked and came{nl}runnin' straight here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:002a9",
    "jp": "大変ね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すぐに見つけてあげなきゃ。{nl}それじゃ、早く行きましょう！",
-   "en": "",
+   "en": "That's awful..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We have to find her right away.{nl}Come on, let's hurry!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:0033a",
    "jp": "うん。",
-   "en": "",
+   "en": "Okay.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:00358",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:003d2",
    "jp": "…って、おい！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}行っちまったか…。",
-   "en": "",
+   "en": "...H-hey!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Aaand they're gone...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:00415",
    "jp": "すいません、別の者を{esc:0F}{esc:10}",
-   "en": "",
+   "en": "I'm sorry, I'll get someone{nl}else to{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:00438",
    "jp": "いや、いい。{nl}今からなら、追いつく。",
-   "en": "",
+   "en": "No, no, it's all right.{nl}I can still catch 'em if I{nl}set off now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:00466",
    "jp": "し、しかし…。",
-   "en": "",
+   "en": "B-but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:0047f",
    "jp": "では、行ってくるとするかのぅ。",
-   "en": "",
+   "en": "Well then, I'd best be off, eh?",
    "max": 255,
    "op": "msg"
   }

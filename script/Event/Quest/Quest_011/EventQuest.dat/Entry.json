@@ -5,105 +5,105 @@
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00053",
    "jp": "おう、今回はな、{esc:05}紅鏡の砂漠{esc:01}で{nl}迷子になった少女の捜索だ。",
-   "en": "",
+   "en": "Right, this time it's a search for{nl}a little girl lost in the{nl}{esc:05}Red Mirror Desert{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:000aa",
    "jp": "砂漠…って、大変じゃない！",
-   "en": "",
+   "en": "The desert...? But that's terrible!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00100",
    "jp": "あの、どうか娘を{esc:09}{esc:20}…{esc:09}{esc:02}{nl}{esc:05}メルヴィ{esc:01}をお願いします…。",
-   "en": "",
+   "en": "Please, my daughter{esc:09}{esc:20}...{esc:09}{esc:02}{nl}please find my {esc:05}Melvi{esc:01}...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00151",
    "jp": "（この人…母親ね）",
-   "en": "",
+   "en": "(This woman... she's the mother.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:0017b",
    "jp": "必ず、見つけ出しますから{nl}落ち着いて、待っていてください。",
-   "en": "",
+   "en": "We'll find her, I promise.{nl}So please, stay calm and wait.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:001bf",
    "jp": "お願いします…！",
-   "en": "",
+   "en": "Please, I beg you...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00221",
    "jp": "おい。",
-   "en": "",
+   "en": "Hey.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:0023f",
    "jp": "グレイさん？",
-   "en": "",
+   "en": "Gray-san?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00256",
    "jp": "…面倒ごとに巻き込むな。",
-   "en": "",
+   "en": "...Do not drag me into your messes.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00279",
    "jp": "オレはこんなことをするために{nl}キサマらと行動を{nl}ともにしているわけではない。",
-   "en": "",
+   "en": "I am not traveling with you{nl}to do this sort of thing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:002db",
    "jp": "…行かないなら、{nl}オレ一人で先に行く。",
-   "en": "",
+   "en": "...If you will not go,{nl}I will go on ahead alone.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00339",
    "jp": "待て、グレイ。{nl}先を急ぐのならば{nl}キミも手伝えばいいだろう。",
-   "en": "",
+   "en": "Wait, Gray.{nl}If you're in such a hurry,{nl}then you should help as well.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:003a9",
    "jp": "そうだよ、みんなで手分けして{nl}捜せば、早く見つかるよ！",
-   "en": "",
+   "en": "That's right! If we all split up{nl}and search, we'll find her fast!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00417",
    "jp": "そうそう。ほら、行きましょう。",
-   "en": "",
+   "en": "Right, right. Come on, let's go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:0044d",
    "jp": "…ちっ。",
-   "en": "",
+   "en": "...Tch.",
    "max": 255,
    "op": "msg"
   }

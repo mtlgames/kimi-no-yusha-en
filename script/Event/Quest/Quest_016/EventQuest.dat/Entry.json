@@ -5,147 +5,147 @@
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0004f",
    "jp": "これはな、{nl}ドワーフの鍛冶師見習いからの依頼だ。",
-   "en": "",
+   "en": "This one's a request from{nl}a dwarf apprentice blacksmith.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00089",
    "jp": "なんでも、一人前になるための{nl}試験で{esc:03}星の鉱石{esc:01}が必要らしいぜ。",
-   "en": "",
+   "en": "Seems he needs {esc:03}Star Ore{esc:01} for the{nl}test to become a full-fledged smith.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:000d3",
    "jp": "今回はそのドワーフと協力して{nl}{esc:03}星の鉱石{esc:01}を採ってきてもらいたいんだ。",
-   "en": "",
+   "en": "This time, I want ya to work with{nl}that dwarf and bring back {esc:03}Star Ore{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00161",
    "jp": "わかりましたわ～。{nl}それでそのドワーフはどちらに？",
-   "en": "",
+   "en": "Understood, dear.{nl}And where is this dwarf?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0019d",
    "jp": "おう、依頼人ならさっきっから{nl}あんたらの後ろにいるぜ。",
-   "en": "",
+   "en": "Oh, the client? He's been standin'{nl}right behind ya this whole time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0022b",
    "jp": "あの、ボク、ダリルといいます{esc:09}{esc:20}。{esc:09}{esc:02}{nl}族長と奥方にお会いできるなんて{nl}光栄です。",
-   "en": "",
+   "en": "Um, my name is Daryl{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's an honor to meet you, Chief,{nl}and you, Madam.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:002b7",
    "jp": "もっと楽にしてくださいませ～。",
-   "en": "",
+   "en": "Oh, please, do make yourself{nl}at ease, dear.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00311",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00357",
    "jp": "鍛冶師見習いのお主に{nl}与えられた課題はなんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}と、この人が申しておりますわ～。",
-   "en": "",
+   "en": "'What task were you given as{nl}an apprentice smith{esc:09}{esc:20}?'{esc:09}{esc:02}{nl}So says my husband, dear.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:003c5",
    "jp": "は、はい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今までの経験を生かして{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Y-yes{esc:09}{esc:20}!{esc:09}{esc:02}{nl}'Put all your experience{nl}to use{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:003ff",
    "jp": "{esc:05}最高の武器{esc:01}を作ってこい。{nl}と言われています。",
-   "en": "",
+   "en": "and make {esc:05}the finest weapon{esc:01}.'{nl}That's what I was told.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00439",
    "jp": "まぁ、それは大変でしょう？",
-   "en": "",
+   "en": "Oh my, that must be quite a task.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0046b",
    "jp": "ええ…。",
-   "en": "",
+   "en": "Yes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:004ba",
    "jp": "そういえば、ドワーフって{nl}しゃべるんだったわね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}忘れてたわ…。",
-   "en": "",
+   "en": "Come to think of it, dwarves{nl}do talk, don't they..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I forgot...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0051a",
    "jp": "ドランコは普段、無口だからね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それになれちゃってるから、{nl}仕方ないよ。",
-   "en": "",
+   "en": "Dranco's usually so quiet{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We're used to that, so{nl}it can't be helped.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:005af",
    "jp": "それで、それを師匠に見せて{nl}認められれば一人前になれるんです。",
-   "en": "",
+   "en": "Then I show it to my master, and if{nl}he approves, I become a full smith.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00604",
    "jp": "なるほど。{nl}それで{esc:03}星の鉱石{esc:01}が必要なんだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人が申しておりますわ。",
-   "en": "",
+   "en": "I see.{nl}'So that's why you need {esc:03}Star Ore{esc:01}{esc:09}{esc:20}.'{esc:09}{esc:02}{nl}So says my husband.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00670",
    "jp": "ええ。ボク{esc:09}{esc:20}…{esc:09}{esc:02}どうしても{nl}一人前になりたくて{esc:09}{esc:20}…{esc:09}{esc:02}だから{nl}そのためにはそれが必要なんです！",
-   "en": "",
+   "en": "Yes. I{esc:09}{esc:20}...{esc:09}{esc:02}I want so badly{nl}to become a full smith{esc:09}{esc:20}...{esc:09}{esc:02}and{nl}for that, I need it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:006ea",
    "jp": "まさか族長たちのお力を借りるとは{nl}夢にも思いませんでしたが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}よろしくお願いします。",
-   "en": "",
+   "en": "I never dreamed I'd have the help{nl}of the Chief and Madam{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but please, I'm in your hands.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0075c",
    "jp": "鉱石は{esc:05}星の坑道{esc:01}の奥で{nl}採れると聞いています。",
-   "en": "",
+   "en": "I hear the ore can be mined{nl}deep in the {esc:05}Star Mine{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:007a3",
    "jp": "わかりましたわ。{nl}では、皆さま、参りましょう。",
-   "en": "",
+   "en": "Very well.{nl}Then, everyone, shall we go?",
    "max": 255,
    "op": "msg"
   },

@@ -5,280 +5,280 @@
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:0004f",
    "jp": "お、おかえり。{nl}どうやら無事だったみてぇだな。",
-   "en": "",
+   "en": "Oh, welcome back.{nl}Looks like you made it out okay.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00094",
    "jp": "もちろんよ{esc:09}{esc:20}！{esc:09}{esc:02}　はい、これキロク。",
-   "en": "",
+   "en": "Of course{esc:09}{esc:20}!{esc:09}{esc:02} Here, the record.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:000d4",
    "jp": "ふむふむ{esc:09}{esc:09}…………{esc:09}{esc:20}…{esc:09}{esc:02}おぉ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あの盗賊たちを倒したんだな！！{nl}おまえたちに頼んでよかったぜ！",
-   "en": "",
+   "en": "Hm, hm{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Ohh!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You took down those bandits!!{nl}Glad I asked you lot!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:0014b",
    "jp": "当然よ！",
-   "en": "",
+   "en": "Naturally!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:0019a",
    "jp": "すげぇな！{nl}あの盗賊を倒しちまうなんてっ！",
-   "en": "",
+   "en": "Amazing!{nl}You actually beat those bandits!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:001ce",
    "jp": "まだ子供なのに…すごいぜ！",
-   "en": "",
+   "en": "And you're still just kids...{nl}That's incredible!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:0022f",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00240",
    "jp": "ボクたち、なんだか注目されてるね。",
-   "en": "",
+   "en": "Looks like everyone's{nl}watching us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:0029b",
    "jp": "みんな、あの盗賊には{nl}手を焼いていたんだ。",
-   "en": "",
+   "en": "Everybody's had a heck of a time{nl}with those bandits.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:002dc",
    "jp": "だから、それを倒したおまえらは{nl}救世主ってわけだ。",
-   "en": "",
+   "en": "So you lot takin' 'em down{nl}makes you their saviors.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00346",
    "jp": "ふむ…。勇者様が救世主か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}悪くはないな。",
-   "en": "",
+   "en": "Hmm... The Hero as a savior..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Not bad at all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00384",
    "jp": "おまえらもこんなに注目されてると{nl}悪い気はしないだろう？{nl}ほらよ、報酬だ。",
-   "en": "",
+   "en": "Bet it don't feel half bad, havin'{nl}all eyes on ya, huh?{nl}Here ya go, your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:003e3",
    "jp": "{esc:03}ギャンブラーハット{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Gambler's Hat{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:0041b",
    "jp": "{esc:03}クイックストーン{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Quick Stone{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00456",
    "jp": "だが、ここにいつまでもいると{nl}変な依頼をされるぜ。さっさと{nl}出て行ったほうがいいぞ。",
-   "en": "",
+   "en": "But hang around here too long and{nl}folks'll start askin' weird favors.{nl}Better clear out quick.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:004de",
    "jp": "そ、そうねっ！{nl}それじゃ、行きましょう。",
-   "en": "",
+   "en": "R-right!{nl}Then let's get going.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:0053b",
    "jp": "あれ…{esc:09}{esc:20}？{esc:09}{esc:02}　あれって…。",
-   "en": "",
+   "en": "Huh...{esc:09}{esc:20}?{esc:09}{esc:02} Isn't that...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00591",
    "jp": "…おい。",
-   "en": "",
+   "en": "...Hey.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:005c7",
    "jp": "あーー！！　忘れてた！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}勝負なら、わたしたちの勝ちよ！！",
-   "en": "",
+   "en": "Ahhh!! I almost forgot!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}If this was a contest, we won!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00613",
    "jp": "うるせぇな。",
-   "en": "",
+   "en": "Pipe down.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:0062a",
    "jp": "なんですって{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "What did you just{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:006a1",
    "jp": "…すまなかった。",
-   "en": "",
+   "en": "...Sorry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:006c9",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:006d8",
    "jp": "あんなこと言って悪かった。",
-   "en": "",
+   "en": "I was wrong to say all that stuff.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:0072b",
    "jp": "すまなかった…。",
-   "en": "",
+   "en": "Sorry...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00774",
    "jp": "それと、助けてくれてありがとう。",
-   "en": "",
+   "en": "And... thanks for savin' us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:007ac",
    "jp": "気にしてないよ。{nl}キミたちも無事だったんだし、{nl}それでいいんじゃないかな？",
-   "en": "",
+   "en": "I don't mind.{nl}You're all safe, so{nl}isn't that what matters?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:0080c",
    "jp": "おまえ…。",
-   "en": "",
+   "en": "You...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:0084f",
    "jp": "あなたたちねぇ！　あれだけボロクソに{nl}言っておきながら、今更その態度は{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Hey, you guys! After all that trash{nl}talk, you think you can just act{nl}like this now{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:008ce",
    "jp": "ほらほら、ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}行くよ！　早くしないと{nl}おいてっちゃうよ？",
-   "en": "",
+   "en": "Come on, come on, Tio-chan{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's go! If you don't hurry,{nl}I'll leave you behind!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00946",
    "jp": "ああ、もう！　わかったわよ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}待ちなさ～～～い！！",
-   "en": "",
+   "en": "Ugh, fine! I'm coming!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Waaait right theeere!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:009c0",
    "jp": "マスター、あいつら、いいやつらだな。",
-   "en": "",
+   "en": "Master, those guys are all right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:009fc",
    "jp": "おう。今更、気がついたのか？",
-   "en": "",
+   "en": "Yup. Took ya long enough to notice.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00a30",
    "jp": "い、嫌な言い方するなよ…。",
-   "en": "",
+   "en": "D-don't put it like that...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00a62",
    "jp": "人は見かけによらんってことが{nl}よくわかっただろう{esc:09}{esc:20}？{esc:09}{esc:02}　だから、{nl}あんまり相手を甘く見るなよ？",
-   "en": "",
+   "en": "Now ya know you can't judge folks{nl}by their looks{esc:09}{esc:20}?{esc:09}{esc:02} So quit{nl}underestimatin' people, got it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00ada",
    "jp": "ああ。今回の件で痛感したよ。{nl}だから、もうあんなことはしねぇ。",
-   "en": "",
+   "en": "Yeah. This whole thing drove it{nl}home. So I won't do that again.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00b2f",
    "jp": "そうか。{nl}で、今日はどんな依頼をお望みだ？",
-   "en": "",
+   "en": "Good.{nl}So, what kind of job are ya{nl}lookin' for today?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00b70",
    "jp": "そうだな、簡単なものがいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}初心に帰ったつもりでやってみるよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…あいつらのようにな。",
-   "en": "",
+   "en": "Let's see, somethin' easy{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll get back to basics this time{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Like those guys.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00c15",
    "jp": "ティオちゃーん！{nl}早く早くーー！",
-   "en": "",
+   "en": "Tio-chaaan!{nl}Hurry, hurryyy!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00c65",
    "jp": "こーらー！　待ちなさ～～い！！",
-   "en": "",
+   "en": "Heyyy, you! Waaait up!!",
    "max": 255,
    "op": "msg"
   }

@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/01:00044",
    "jp": "ねぇ、やっぱりなにか変よ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あいつは、間違いなく倒したはずよ。",
-   "en": "Hey, something's definitely off{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We beat that guy for sure.",
+   "en": "Hey, something's off, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I know we beat that guy!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/01:000a1",
    "jp": "星鍵と相打ちになった相手だもの。{nl}今でもハッキリ覚えてるわ。",
-   "en": "He's the one we beat at the cost of{nl}the Star Key. I still remember it{nl}clearly.",
+   "en": "The Star Key broke when we beat him.{nl}I still remember it clear as day.",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/01:001f5",
    "jp": "わからない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも…今は、考えるよりも先に進もう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}魔界の門{esc:01}まで、たどり着くんだ！",
-   "en": "I don't know{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But...let's think later and go on{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We have to reach the {esc:05}Demon Gate{esc:01}!",
+   "en": "I don't know{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But...let's keep moving for now{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We have to reach the {esc:05}Demon Gate{esc:01}!",
    "max": 255,
    "op": "msg"
   },

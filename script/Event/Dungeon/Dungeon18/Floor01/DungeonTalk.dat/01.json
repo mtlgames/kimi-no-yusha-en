@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00392",
    "jp": "従者の力も合わせた封印強化{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それこそが、俺たち錬銀術師の{nl}長年の研究の成果だ！",
-   "en": "A seal bolstered by servants' power{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That is the fruit of long research{nl}by us Silver Alchemists!",
+   "en": "A seal bolstered by servants' power{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We Silver Alchemists spent years{nl}researching how to achieve this!",
    "max": 255,
    "op": "msg"
   },
@@ -138,14 +138,14 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00720",
    "jp": "しかし{esc:09}{esc:20}！{esc:09}{esc:02}　門を守りながら、{nl}ここまで封印を弱らせた我らの悲願{esc:0F}{esc:10}{nl}邪魔はさせません！",
-   "en": "But{esc:09}{esc:20}!{esc:09}{esc:02} We guarded the Gate and{nl}wore down the seal for our wish{esc:0F}{esc:10}{nl}I will not let you spoil it!",
+   "en": "But{esc:09}{esc:20}!{esc:09}{esc:02} Guarding the Gate, we wore{nl}the seal thin, all for our dream{esc:0F}{esc:10}{nl}I will not let you thwart it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:007ba",
    "jp": "フン{esc:09}{esc:20}…{esc:09}{esc:02}そうまで吠えるのなら{nl}かかって来い。",
-   "en": "Hmph{esc:09}{esc:20}...{esc:09}{esc:02} if you bark that loudly,{nl}then come at me.",
+   "en": "Hmph{esc:09}{esc:20}...{esc:09}{esc:02} Enough barking.{nl}Come at me.",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0090e",
    "jp": "まさか、あいつ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ムリやり門を開けるつもりなの？",
-   "en": "No way, that guy{esc:09}{esc:20}...{esc:09}{esc:02}{nl}means to force the Gate open?",
+   "en": "No way{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Is he going to force the Gate open?",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00b79",
    "jp": "す{esc:09}{esc:20}、{esc:09}{esc:02}全ては…{nl}魔王様{esc:09}{esc:20}…{esc:09}{esc:02}ため{esc:0F}{esc:10}",
-   "en": "A{esc:09}{esc:20},{esc:09}{esc:02} all of it...{nl}for my lord{esc:09}{esc:20}...{esc:09}{esc:02}the Demon King{esc:0F}{esc:10}",
+   "en": "A{esc:09}{esc:20}-{esc:09}{esc:02}all of it...{nl}for my lord{esc:09}{esc:20}...{esc:09}{esc:02} the Demon King{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -362,7 +362,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01223",
    "jp": "生死の決定さえも{nl}我の持つ当然の権利なのだ…！！！",
-   "en": "Even the choice of life or death{nl}is my natural right...!!!",
+   "en": "Even who lives and who dies is mine{nl}to decide, by right...!!!",
    "max": 255,
    "op": "msg"
   },
@@ -383,14 +383,14 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:012e5",
    "jp": "おまえたちは、この数千年の間{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なにも知らず…また知ろうともせず、{nl}ただ、生きてきたのであろう？",
-   "en": "For these thousands of years{esc:09}{esc:20}...{esc:09}{esc:02}{nl}knowing nothing...seeking nothing,{nl}you have merely lived, have you not?",
+   "en": "For these thousands of years{esc:09}{esc:20}...{esc:09}{esc:02}{nl}you have lived knowing nothing...{nl}and never even tried to learn.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01356",
    "jp": "おまえたちが、真実の大地を{nl}失った理由も、この大陸が浮かべられた{nl}本当の理由も…。",
-   "en": "Nor why you lost the true land,{nl}nor the true reason this continent{nl}was set afloat...",
+   "en": "Why you lost the true land...{nl}why this continent was truly{nl}set afloat...",
    "max": 255,
    "op": "msg"
   },
@@ -418,7 +418,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:014da",
    "jp": "残されたのは、枯れ果てた大地のみ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ミディアリアスが影を落とす大地に…{nl}…命が芽生えることはなかった。",
-   "en": "Only a withered earth was left..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}In the shadow of Midiarias...{nl}...not a single life would sprout.",
+   "en": "Only a wasteland remained..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}In the shadow of Midiarias...{nl}...no life ever took root.",
    "max": 255,
    "op": "msg"
   },
@@ -509,7 +509,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0190c",
    "jp": "数千年の憎しみをたくわえ続けた我と{esc:09}{esc:20}！{esc:09}{esc:02}{nl}戦い、勝利し、{nl}止めるとでも言うつもりか…！？",
-   "en": "Me, who hoarded millennia of hatred{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You would fight me, win,{nl}and stop me...!?",
+   "en": "I have fed my hatred for millennia{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And you think you can fight me,{nl}defeat me and stop me...!?",
    "max": 255,
    "op": "msg"
   },
@@ -551,7 +551,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01ad1",
    "jp": "キサマこそ、何様のつもりだ？{nl}一度は負けた、魔王ふぜいが…。",
-   "en": "And who do you think you are?{nl}You, a Demon King who lost once...",
+   "en": "And who do you think you are?{nl}A mere Demon King who lost once...",
    "max": 255,
    "op": "msg"
   },
@@ -586,21 +586,21 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01c73",
    "jp": "それに{esc:09}{esc:20}…{esc:09}{esc:02}気持ちだって負けません{esc:09}{esc:20}。{esc:09}{esc:02}{nl}僕たちには、負けられない理由が{nl}あるから！",
-   "en": "And{esc:09}{esc:20}...{esc:09}{esc:02} our hearts won't lose either{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Because we have reasons{nl}we cannot lose!",
+   "en": "And{esc:09}{esc:20}...{esc:09}{esc:02} our resolve matches yours{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Because we have a reason{nl}we can't afford to lose!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01cd8",
    "jp": "気持ちだと…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}愚かな{esc:09}{esc:20}…{esc:09}{esc:02}それがなんになる？{nl}そのようなもので我に{esc:0F}{esc:10}",
-   "en": "Hearts, you say...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Fools{esc:09}{esc:20}...{esc:09}{esc:02} what good are those?{nl}Such things could never{esc:0F}{esc:10}",
+   "en": "Resolve, you say...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Fools{esc:09}{esc:20}...{esc:09}{esc:02} What good is resolve?{nl}You think it will let you{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01d66",
    "jp": "当然、勝たせてもらうつもりよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}アタシたちだけ、逃げるわけには{nl}いかないみたいだし……。",
-   "en": "Of course, we fully intend to win{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Seems we can't be the only ones{nl}who run away, after all......",
+   "en": "Beat you? That's the plan{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We can't be the only ones{nl}to turn tail, can we......",
    "max": 255,
    "op": "msg"
   },
@@ -635,28 +635,28 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01f21",
    "jp": "皆さんが仲間だって{esc:09}{esc:20}…{esc:09}{esc:02}{nl}従者と同じ心を持つ仲間だって{nl}認めてくれました。",
-   "en": "You all accepted me{esc:09}{esc:20}...{esc:09}{esc:02}{nl}as a companion with the same heart{nl}as the servants.",
+   "en": "Everyone took me in{esc:09}{esc:20}...{esc:09}{esc:02}{nl}as one of them, with the same heart{nl}as the Hero's servants.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01f85",
    "jp": "だ、だからあたしも{esc:09}{esc:20}…{esc:09}{esc:02}皆さんのため、{nl}最後まで戦うって決めたんです！",
-   "en": "S-so I decided{esc:09}{esc:20}...{esc:09}{esc:02} I'll fight for{nl}all of you, right to the end!",
+   "en": "S-so I decided{esc:09}{esc:20}...{esc:09}{esc:02} I'd fight for{nl}everyone, right to the end!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:02007",
    "jp": "はい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ドワーフも{esc:09}{esc:20}、{esc:09}{esc:02}エルフも{esc:09}{esc:09}、{esc:09}{esc:02}人魚も{esc:09}{esc:09}、{esc:09}{esc:02}獣人も{nl}みんな{esc:09}{esc:20}、{esc:09}{esc:02}勇者様の仲間なのですわ～。",
-   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Dwarves{esc:09}{esc:20},{esc:09}{esc:02} Elves{esc:09}{esc:09},{esc:09}{esc:02} Merfolk{esc:09}{esc:09},{esc:09}{esc:02} Beastkin{nl}we're all{esc:09}{esc:20},{esc:09}{esc:02} the Hero's companions!",
+   "en": "Oh, indeed{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Dwarves{esc:09}{esc:20},{esc:09}{esc:02} Elves{esc:09}{esc:09},{esc:09}{esc:02} Merfolk{esc:09}{esc:09},{esc:09}{esc:02} Beastkin--{nl}we are all{esc:09}{esc:20}...{esc:09}{esc:02} the Hero's companions!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:02088",
    "jp": "その仲間たちが、勇者様の下に{nl}手を取り合ったのですから{nl}負ける理由はありませんわ！",
-   "en": "And with those companions joining{nl}hands under the Hero, there's no{nl}reason we could lose, dear!",
+   "en": "And now that we've all joined hands{nl}at the Hero's side, how could we{nl}possibly lose, my dear?",
    "max": 255,
    "op": "msg"
   },
@@ -670,7 +670,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0215a",
    "jp": "その通りだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この世界に生きる命{esc:09}{esc:20}…{esc:09}{esc:02}{nl}全ておまえの敵だと思え！！",
-   "en": "Exactly{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Every life in this world{esc:09}{esc:20}...{esc:09}{esc:02}{nl}consider it your enemy!!",
+   "en": "Exactly{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Every living soul in this world{esc:09}{esc:20}...{esc:09}{esc:02}{nl}count every one as your enemy!!",
    "max": 255,
    "op": "msg"
   },

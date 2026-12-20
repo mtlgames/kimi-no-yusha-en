@@ -5,49 +5,49 @@
   {
    "id": "Event/Quest/Quest_013/EventQuest.dat/Clear:0004f",
    "jp": "お、おかえり。どうだ？{nl}カタはついたか？",
-   "en": "",
+   "en": "Oh, welcome back. Well?{nl}Get it all settled?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_013/EventQuest.dat/Clear:0008e",
    "jp": "うん{esc:09}{esc:20}…{esc:09}{esc:02}一応はね。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}...{esc:09}{esc:02}more or less.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_013/EventQuest.dat/Clear:000be",
    "jp": "そうか{esc:09}{esc:20}。{esc:09}{esc:02}ほら、報酬だ。{nl}これで、ちょっといいもんでも{nl}食って元気だせや？",
-   "en": "",
+   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02} Here, your reward.{nl}Go eat somethin' nice with it{nl}and cheer up, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_013/EventQuest.dat/Clear:00124",
    "jp": "{esc:03}８００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}800 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_013/EventQuest.dat/Clear:0016b",
    "jp": "おじさん…{esc:09}{esc:20}！{esc:09}{esc:02}　そうだね！",
-   "en": "",
+   "en": "Mister{esc:09}{esc:20}...!{esc:09}{esc:02} You're right!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_013/EventQuest.dat/Clear:001a3",
    "jp": "お、元気出たみたいだな。{nl}じゃあ、また次も頼んだぜ？",
-   "en": "",
+   "en": "Oh, looks like you perked up.{nl}Well then, I'm countin' on ya{nl}next time too, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_013/EventQuest.dat/Clear:001ee",
    "jp": "うん…！",
-   "en": "",
+   "en": "Yeah...!",
    "max": 255,
    "op": "msg"
   }

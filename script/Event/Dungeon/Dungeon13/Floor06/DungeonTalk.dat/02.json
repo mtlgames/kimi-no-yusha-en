@@ -26,7 +26,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0016c",
    "jp": "それが、当然の権利だからだ！",
-   "en": "Because it is our rightful due!",
+   "en": "Because it is our right to do so!",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00268",
    "jp": "そして{esc:0F}{esc:0E}{esc:10}",
-   "en": "And now{esc:0F}{esc:0E}{esc:10}",
+   "en": "And one more thing{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00353",
    "jp": "グ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}邪魔をしおって…！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}イレギュラー…。",
-   "en": "Gh...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You meddling...!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Anomaly...",
+   "en": "Gh...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}How dare you interfere!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Anomaly...",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:009e3",
    "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　倒されたとたんに噴火だなんて{nl}そんな悪党のお約束、{nl}守らなくたっていいのに。",
-   "en": "Oh, come on{esc:09}{esc:20}!{esc:09}{esc:02} Erupting right when{nl}he's beaten? He didn't have to keep{nl}to that old villain cliche!",
+   "en": "Oh, come on{esc:09}{esc:20}!{esc:09}{esc:02} Is there a rule{nl}that the volcano has to blow{nl}the second the villain goes down!?",
    "max": 255,
    "op": "msg"
   },
@@ -208,7 +208,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00cef",
    "jp": "ふぅ{esc:09}{esc:20}…{esc:09}{esc:02}脱出成功。{nl}とりあえず、{nl}ここまでくれば大丈夫よね？",
-   "en": "Phew{esc:09}{esc:20}...{esc:09}{esc:02}escape successful.{nl}We should be safe now that we've{nl}come this far, right?",
+   "en": "Phew{esc:09}{esc:20}...{esc:09}{esc:02}we made it out!{nl}We're far enough away to be safe{nl}for now, right?",
    "max": 255,
    "op": "msg"
   },
@@ -271,7 +271,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00feb",
    "jp": "ごめん。{nl}みんなは先に逃げて。",
-   "en": "Sorry.{nl}You all go on ahead and escape.",
+   "en": "Sorry.{nl}You all go on ahead!",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:010d3",
    "jp": "同感です。{nl}いくら勇者様の決めたことでも、{nl}今回ばかりは認められません！",
-   "en": "I agree.{nl}Even if it is the Hero's decision,{nl}this time I cannot allow it!",
+   "en": "I agree.{nl}Hero, even if that is your wish,{nl}I cannot allow it this time!",
    "max": 255,
    "op": "msg"
   },
@@ -313,14 +313,14 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:011b5",
    "jp": "あたりまえでしょ。{nl}ワンダさんは勇者さまなんだし…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一緒に旅をしてきた仲間じゃない！",
-   "en": "Of course I am.{nl}You're the Hero, Wanda-san..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We've traveled together, haven't we!",
+   "en": "Of course I am!{nl}You're the Hero, Wanda-san..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And we're friends, aren't we!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0121f",
    "jp": "そうだね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一緒に旅をしたり、戦ったり、{nl}そんな仲間だよね。",
-   "en": "That's right..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We travel together, fight together,{nl}we're that kind of friends.",
+   "en": "Yeah..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We've traveled and fought together.{nl}That makes us friends, right?",
    "max": 255,
    "op": "msg"
   },
@@ -362,7 +362,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01371",
    "jp": "一緒に旅をしてきた仲間なんでしょ？{nl}それは、わたしたちも同じじゃない。",
-   "en": "He's a friend you've traveled with,{nl}right? Well, the same goes for us.",
+   "en": "We've all traveled together, right?{nl}That makes us his friends, too!",
    "max": 255,
    "op": "msg"
   },
@@ -411,7 +411,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01698",
    "jp": "従者でもない者たちも行くと言うのだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺一人、ここで{nl}待つわけにはいきません。",
-   "en": "If even non-servants are going{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I cannot be the only one{nl}waiting here.",
+   "en": "They are not even servants{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If they go, I cannot very well{nl}stay behind alone.",
    "max": 255,
    "op": "msg"
   },
@@ -467,7 +467,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:019f3",
    "jp": "脱出するには、ガレキを吹き飛ばし{esc:09}{esc:20}て{esc:09}{esc:02}{nl}…いや{esc:09}{esc:20}、{esc:09}{esc:02}まだだ！{nl}あれを見つけ出すまでは！",
-   "en": "To get out, I'll blast this rubble{nl}awa{esc:09}{esc:20}y{esc:09}{esc:02}... No{esc:09}{esc:20},{esc:09}{esc:02} not yet!{nl}Not until I find it!",
+   "en": "One blast will clear the rubble{esc:09}{esc:20}...{esc:09}{esc:02}{nl}No{esc:09}{esc:20},{esc:09}{esc:02} not yet!{nl}Not until I find it!",
    "max": 255,
    "op": "msg"
   },
@@ -502,7 +502,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01b7f",
    "jp": "姉さ{esc:09}{esc:20}…{esc:09}{esc:02}ん？",
-   "en": "Sis{esc:09}{esc:20}...{esc:09}{esc:02}ter?",
+   "en": "Si{esc:09}{esc:20}...{esc:09}{esc:02}s?",
    "max": 255,
    "op": "msg"
   },
@@ -558,7 +558,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01df4",
    "jp": "でも、探し物はグレイにとって、{nl}命よりも大切な物なんでしょ？",
-   "en": "But what you're looking for matters{nl}more than your life to you, Gray,{nl}doesn't it?",
+   "en": "Gray, what you're looking for{nl}means more to you than your life,{nl}doesn't it?",
    "max": 255,
    "op": "msg"
   },
@@ -628,7 +628,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02153",
    "jp": "脱出だ。",
-   "en": "We're getting out.",
+   "en": "We leave now.",
    "max": 255,
    "op": "msg"
   },
@@ -642,7 +642,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02193",
    "jp": "脱出だと言っている！",
-   "en": "I said we're getting out!",
+   "en": "I said we leave now!",
    "max": 255,
    "op": "msg"
   },
@@ -670,7 +670,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02296",
    "jp": "なんの話{esc:09}{esc:20}？{esc:09}{esc:02}　もしかして、{nl}脱出できちゃったりするの？",
-   "en": "What's going on{esc:09}{esc:20}?{esc:09}{esc:02} Wait, could it be{nl}we can actually escape?",
+   "en": "What's going on{esc:09}{esc:20}?{esc:09}{esc:02} Wait...{nl}You mean we can actually get out?",
    "max": 255,
    "op": "msg"
   },
@@ -796,7 +796,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02763",
    "jp": "（だが、力を溜めれば{nl}　やつらの脱出までには間に合う…）",
-   "en": "(But if I gather my strength, I can{nl}still make it before they escape...)",
+   "en": "(But if I gather my strength,{nl}I can clear their path in time...)",
    "max": 255,
    "op": "msg"
   },
@@ -838,7 +838,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:028d9",
    "jp": "だが、天井はどうするつもりだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もうオレの力だけで、脱出までに{nl}破壊することは不可能だ。",
-   "en": "But what do you plan to do about the{nl}ceiling{esc:09}{esc:20}?{esc:09}{esc:02} My power alone can no{nl}longer break it before we escape.",
+   "en": "But what about the ceiling{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I can no longer break through it{nl}in time on my own.",
    "max": 255,
    "op": "msg"
   },
@@ -880,7 +880,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02aef",
    "jp": "ボク一人の力じゃないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一人きりじゃできないことも{nl}力を合わせれば、きっとできる…。",
-   "en": "It's not just my power{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Things you can't do alone, you can{nl}surely do if you join forces...",
+   "en": "It's not just me{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Even if we can't do it alone,{nl}I know we can do it together...",
    "max": 255,
    "op": "msg"
   },

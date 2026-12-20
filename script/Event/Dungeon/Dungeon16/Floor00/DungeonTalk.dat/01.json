@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:00200",
    "jp": "なんでも、地の底まで通じていて{nl}もっとも古い魔獣たちが棲んでいる{nl}なんて言われているらしいわ。",
-   "en": "Word is, it goes all the way down{nl}to the bottom of the earth, and the{nl}oldest beasts of all live in it.",
+   "en": "Word is, it goes all the way down{nl}to the bottom of the earth, and the{nl}oldest magical beasts dwell there.",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:00413",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}星鍵があれば{esc:09}{esc:20}…{esc:09}{esc:02}平気。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}With the Star Key{esc:09}{esc:20}...{esc:09}{esc:02}fine.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Star Key{esc:09}{esc:20}...{esc:09}{esc:02} We're fine.",
    "max": 255,
    "op": "msg"
   },

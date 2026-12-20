@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/01:00044",
    "jp": "もー、どうなってるのよ、この森は！{nl}広いし、無駄に魔物は強いし…。",
-   "en": "Ugh, what is with this forest!?{nl}It's huge, and the monsters are{nl}pointlessly strong...",
+   "en": "Ugh, what is with this forest!?{nl}It's huge, and the monsters are{nl}ridiculously strong...",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/01:00733",
    "jp": "…ま、魔物！{esc:09}{esc:20}？{esc:09}{esc:02}　しかもかなりの大物{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダさん…気づかれないうちに{nl}早く引き返しましょう！",
-   "en": "...M-monsters!{esc:09}{esc:20}?{esc:09}{esc:02} And a big one, too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Wanda-san...let's turn back quick{nl}before it notices us!",
+   "en": "...A m-monster!{esc:09}{esc:20}?{esc:09}{esc:02} A huge one, too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Wanda-san...let's turn back quick{nl}before it notices us!",
    "max": 255,
    "op": "msg"
   },

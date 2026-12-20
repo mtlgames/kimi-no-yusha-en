@@ -5,70 +5,70 @@
   {
    "id": "Event/Help/Help.dat/04:0002e",
    "jp": "星術には攻撃属性と得意属性{nl}というものがあります。",
-   "en": "",
+   "en": "Star Arts come with attack elements{nl}and favored elements.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/04:0006a",
    "jp": "それは火・氷・雷・風の{nl}４種に分別され、得意属性は{nl}キャラクターごとに決まっています。",
-   "en": "",
+   "en": "There are four: fire, ice, lightning{nl}and wind, and each character has{nl}their own favored element.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/04:000c9",
    "jp": "そして、得意属性の星術を使用すると、{nl}通常よりも大きなダメージを{nl}与えることができます。",
-   "en": "",
+   "en": "Using a Star Art of a character's{nl}favored element deals more damage{nl}than normal.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/04:00140",
    "jp": "得意属性は、メニューの{nl}上画面などに表示される{nl}キャラクター詳細で確認できます。",
-   "en": "",
+   "en": "Favored elements are listed in the{nl}character details, shown on the{nl}menu's top screen and elsewhere.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/04:00199",
    "jp": "また、各属性の星術には、{nl}次のような特徴があります。",
-   "en": "",
+   "en": "Each element's Star Arts also have{nl}the following traits:",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/04:001d7",
    "jp": "火属性の星術は、{nl}単体攻撃に対する威力が高く、",
-   "en": "",
+   "en": "Fire Star Arts are powerful{nl}against single targets.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/04:0020f",
    "jp": "氷属性の星術は、{nl}威力は低いですが、敵に睡眠効果を{nl}与えることがあります。",
-   "en": "",
+   "en": "Ice Star Arts are weaker, but they{nl}can put enemies to sleep.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/04:00262",
    "jp": "雷属性の星術は、{nl}全体的にバランスがよく、{nl}扱いやすい星術となっています。",
-   "en": "",
+   "en": "Lightning Star Arts are well-rounded{nl}and easy to use.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/04:002b5",
    "jp": "風属性の星術は、{nl}全体攻撃に対する威力が{nl}高くなっています。",
-   "en": "",
+   "en": "Wind Star Arts are powerful{nl}against all enemies.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/04:002fa",
    "jp": "パーティーのバランス、{nl}得意属性などを考慮して、どの星術を{nl}使うか考えていきましょう。",
-   "en": "",
+   "en": "Think about party balance, favored{nl}elements and more when choosing{nl}which Star Arts to use.",
    "max": 255,
    "op": "msg"
   }

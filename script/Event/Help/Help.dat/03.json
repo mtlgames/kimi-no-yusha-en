@@ -5,35 +5,35 @@
   {
    "id": "Event/Help/Help.dat/03:0002e",
    "jp": "星書を装備することで{nl}星技が使えるようになります。",
-   "en": "",
+   "en": "Equipping a Star Tome lets you{nl}use Star Skills.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/03:0006a",
    "jp": "星技はＳＰを消費してしまいますが、{nl}その分、通常の攻撃よりも{nl}強力なものも多くあります。",
-   "en": "",
+   "en": "Star Skills cost SP, but in return,{nl}many are more powerful than{nl}a normal attack.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/03:000cb",
    "jp": "星技には、誰でも扱える星術、{nl}格闘系のみ扱える格闘術、{nl}魔法系のみ扱える魔導術、",
-   "en": "",
+   "en": "Star Skills include Star Arts anyone{nl}can use, Melee Arts for fighters{nl}only, Sorcery for mages only,",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/03:00124",
    "jp": "そして、特定のキャラクターのみが{nl}扱うことのできる{nl}固有の星技が存在します。",
-   "en": "",
+   "en": "and unique Star Skills that only{nl}certain characters can use.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/03:00179",
    "jp": "星書は三つまで装備できるので、{nl}状況に合わせて星書を換えて{nl}戦いを有利にしていきましょう。",
-   "en": "",
+   "en": "You can equip up to three Star{nl}Tomes, so switch them to suit the{nl}situation and gain the upper hand.",
    "max": 255,
    "op": "msg"
   }

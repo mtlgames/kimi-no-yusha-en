@@ -5,105 +5,105 @@
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:0006a",
    "jp": "今回の依頼はな、{esc:05}漆黒の森{esc:01}に{nl}眠ってると言われるお宝…。",
-   "en": "",
+   "en": "This job's about a treasure said{nl}to lie in the {esc:05}Pitch-Black Forest{esc:01}...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:000ae",
    "jp": "このお宝について{nl}調べてくる依頼だ。",
-   "en": "",
+   "en": "You're to go look into{nl}that treasure.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:0010d",
    "jp": "ふぅん。お宝{esc:09}{esc:20}…{esc:09}{esc:02}ねぇ…。",
-   "en": "",
+   "en": "Hmm. Treasure{esc:09}{esc:20}...{esc:09}{esc:02}you say...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:00136",
    "jp": "お、美人さんは興味があるみたいだな。",
-   "en": "",
+   "en": "Oh, looks like the pretty lady's{nl}interested.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:00172",
    "jp": "ふふ{esc:09}{esc:20}。{esc:09}{esc:02}お世辞はいらないわ。{nl}お宝の情報…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もう少し詳しく教えてくれる？",
-   "en": "",
+   "en": "Hee hee{esc:09}{esc:20}.{esc:09}{esc:02} Spare me the flattery.{nl}About the treasure..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Mind telling me a bit more?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:001d3",
    "jp": "ああ、構わねぇぜ。",
-   "en": "",
+   "en": "Sure, no problem.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:001f0",
    "jp": "{esc:05}漆黒の森{esc:01}の一番奥にある、{nl}広場に埋まってるって噂だ。",
-   "en": "",
+   "en": "Rumor says it's buried in a clearing{nl}deep in the {esc:05}Pitch-Black Forest{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:00232",
    "jp": "あの辺りは、迷いやすいからな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}行くなら、情報を集めておいたほうが{nl}良さそうだぜ。",
-   "en": "",
+   "en": "It's easy to get lost around there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If you're goin', you'd best{nl}gather some info first.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:00295",
    "jp": "{esc:05}ティアンディリー{esc:01}の住人なら、{nl}詳しいやつがいるかもしれねぇな。",
-   "en": "",
+   "en": "Folks in {esc:05}Tiandilly{esc:01} might{nl}know a thing or two about it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:002ee",
    "jp": "ふふ。わかったわ。{nl}それじゃ、その森に行ってみましょう。",
-   "en": "",
+   "en": "Hee hee. Okay.{nl}Then let's go check out that forest.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:0035e",
    "jp": "ええ。",
-   "en": "",
+   "en": "Sure.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:00398",
    "jp": "{esc:09}{esc:09}………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…トムが、イライラしてる。",
-   "en": "",
+   "en": "{esc:09}{esc:09}.....{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Tom's getting cranky.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:003df",
    "jp": "おうおうおう{esc:09}{esc:20}！{esc:09}{esc:02}　てめぇら{nl}遅せぇんだよ！！　早くしやがれ！{nl}でねぇと、お宝盗られちまうだろ！",
-   "en": "",
+   "en": "Oi oi oi{esc:09}{esc:20}!{esc:09}{esc:02} You lot are{nl}way too slow!! Get movin'!{nl}Or somebody'll swipe the treasure!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:0046c",
    "jp": "もう！{nl}相変わらず、うるさい人形ね！",
-   "en": "",
+   "en": "Honestly!{nl}What a noisy doll, as always!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_022/EventQuest.dat/Entry:004c5",
    "jp": "はいはい。{nl}さ、行きましょう。",
-   "en": "",
+   "en": "Yes, yes.{nl}Come on, let's go.",
    "max": 255,
    "op": "msg"
   }

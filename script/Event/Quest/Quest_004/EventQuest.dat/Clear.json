@@ -5,63 +5,63 @@
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:0006f",
    "jp": "よう、おかえり。{nl}やくそうは手に入ったのか？",
-   "en": "",
+   "en": "Hey, welcome back.{nl}Did you find the herb?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:000a5",
    "jp": "ハイ。{nl}やくそうは見つかりませんデシタが{nl}ワタシ、感謝してマス！",
-   "en": "",
+   "en": "Yes.{nl}We did not find the herb, but{nl}I am very much thankful!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:000fb",
    "jp": "ん？{nl}なんのこっちゃ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ま…まぁ、いいんならいいんだ。",
-   "en": "",
+   "en": "Huh?{nl}What's that supposed to mean{esc:09}{esc:20}?{esc:09}{esc:02}{nl}W-well, if you're happy, fine by me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:00189",
    "jp": "ほら、これ報酬だ。{nl}また次も頼むぜ。",
-   "en": "",
+   "en": "Here, your reward.{nl}Countin' on ya next time, too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:001c8",
    "jp": "{esc:03}３００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}300 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:001f6",
    "jp": "{esc:03}上やくそう{esc:01}を{nl}２個手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Fine Herb{esc:01} x2!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:0024f",
    "jp": "では、ワタシはこれで失礼しマス。{nl}機会があれば、またお会いしましょう！",
-   "en": "",
+   "en": "Now I am taking my leave.{nl}If chance allows, let us meet again!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:002ac",
    "jp": "ええ。気をつけてね。",
-   "en": "",
+   "en": "Sure. Take care.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:002f9",
    "jp": "バイバーイ！",
-   "en": "",
+   "en": "Bye-byeee!",
    "max": 255,
    "op": "msg"
   }

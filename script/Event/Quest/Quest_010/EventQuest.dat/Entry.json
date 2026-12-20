@@ -5,126 +5,126 @@
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:0004f",
    "jp": "助かるぜ、おまえらが{nl}この依頼を受けてくれて。",
-   "en": "",
+   "en": "You're a lifesaver, takin'{nl}this job.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:00094",
    "jp": "なにか神妙ね。{nl}一体、どういうこと？",
-   "en": "",
+   "en": "You seem awfully serious.{nl}What's going on?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:000cf",
    "jp": "いや、実はな、{nl}こういう噂があるんだけどよ…。",
-   "en": "",
+   "en": "Well, see, there's{nl}this rumor goin' around...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:00114",
    "jp": "{esc:05}紅鏡の砂漠{esc:01}にな、突然{nl}巨大な塔が現れるって話があるんだ。",
-   "en": "",
+   "en": "Story is, a giant tower suddenly{nl}appears in the {esc:05}Red Mirror Desert{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:0015a",
    "jp": "今回はその{esc:05}幻の塔{esc:01}があるかどうか、{nl}真相を確かめる仕事だ。",
-   "en": "",
+   "en": "This job's to find out whether that{nl}{esc:05}Phantom Tower{esc:01} really exists.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:001ad",
    "jp": "ふーん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだかめんどくさそうねぇ…。",
-   "en": "",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Sounds like a real pain...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:001e9",
    "jp": "まぁ、見つからなきゃ、{nl}見つからないでいいんだとよ。",
-   "en": "",
+   "en": "Well, if ya can't find it, they{nl}say that's fine too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:00234",
    "jp": "あら、随分いい加減な{nl}依頼主なのね？",
-   "en": "",
+   "en": "My, that's a pretty laid-back{nl}client, isn't it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:0026f",
    "jp": "ただ、今回はお偉い貴族様からの{nl}依頼だから、ちゃんと{nl}まともな報告してくれよ？",
-   "en": "",
+   "en": "Thing is, this one's from a fancy{nl}noble, so make sure you bring back{nl}a proper report, ya hear?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:002d3",
    "jp": "わかってるわよ！{nl}失礼しちゃうわねぇ…。",
-   "en": "",
+   "en": "I know that!{nl}The nerve...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:00336",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}キミの普段の素行が{nl}悪いからだろうな。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Likely because your usual{nl}conduct is so poor.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:0037d",
    "jp": "なっ！？",
-   "en": "",
+   "en": "Wha!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:003be",
    "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}これからってときに{nl}ケンカなんかすんなよなぁ…。",
-   "en": "",
+   "en": "Hey, hey..{esc:09}{esc:20}.{esc:09}{esc:02} Don't go fightin'{nl}just as you're about to head out...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:0043a",
    "jp": "おじさん、{esc:05}紅鏡の砂漠{esc:01}だったよね？",
-   "en": "",
+   "en": "Mister, you said the{nl}{esc:05}Red Mirror Desert{esc:01}, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:00469",
    "jp": "あ、ああ…。",
-   "en": "",
+   "en": "Y-yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:0048d",
    "jp": "じゃあ、みんな、行こう。{nl}早くしないと日が暮れちゃうよ。",
-   "en": "",
+   "en": "Then let's go, everyone.{nl}If we don't hurry, it'll get dark.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:0050d",
    "jp": "わかりました、勇者様。",
-   "en": "",
+   "en": "Understood, Hero.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Entry:00530",
    "jp": "わ、わかったわよ。{nl}塔探しだかなんだか知らないけど、{nl}やってやろうじゃないの。",
-   "en": "",
+   "en": "F-fine.{nl}Tower hunting or whatever it is,{nl}bring it on!",
    "max": 255,
    "op": "msg"
   }

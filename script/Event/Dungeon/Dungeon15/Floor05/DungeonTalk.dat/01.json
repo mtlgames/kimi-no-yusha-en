@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00155",
    "jp": "そ、そんな、あたしなんて生まれてから{nl}１５０年くらいしか経っていない{nl}まだまだ若僧のヒヨっ子ですよ！",
-   "en": "Wh-what? I've only been alive about{nl}150 years! I'm still just a young,{nl}green little fledgling!",
+   "en": "B-but I'm only about 150 years old!{nl}I'm still just a fledgling{nl}as far as Elves go!",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00573",
    "jp": "た、体質的に、その{esc:09}{esc:20}…{esc:09}{esc:02}ま、魔物の気に{nl}弱くなる時期があって、だから{esc:09}{esc:20}…{esc:09}{esc:02}はぅ。{nl}本当にごめんなさいっ！",
-   "en": "B-by nature, um{esc:09}{esc:20}...{esc:09}{esc:02}there are times{nl}monster aura affects us, so{esc:09}{esc:20}...{esc:09}{esc:02}{nl}hauu. I'm really sorry!",
+   "en": "B-by nature, um{esc:09}{esc:20}...{esc:09}{esc:02}we're sometimes{nl}weak to m-monster auras, so{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Hauu. I'm really sorry!",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00b4e",
    "jp": "どうして、うちのメンバーは{nl}こんなに図太いのよ！",
-   "en": "Why is everyone in this party{nl}so thick-skinned!?",
+   "en": "Why does everyone in this party{nl}have such nerves of steel!?",
    "max": 255,
    "op": "msg"
   },

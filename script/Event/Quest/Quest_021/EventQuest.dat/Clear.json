@@ -5,35 +5,35 @@
   {
    "id": "Event/Quest/Quest_021/EventQuest.dat/Clear:0004f",
    "jp": "おう、おかえり。{nl}無事だったみてぇだな。",
-   "en": "",
+   "en": "Hey, welcome back.{nl}Looks like you made it out okay.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_021/EventQuest.dat/Clear:0008e",
    "jp": "なんとかね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ひどい目にはあったけど。",
-   "en": "",
+   "en": "Just barely..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It was rough, though.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_021/EventQuest.dat/Clear:000c8",
    "jp": "まぁ、なんだかよくわからねぇが{nl}ほら、報酬だ。また次も頼むぜ。",
-   "en": "",
+   "en": "Well, not sure what that's about,{nl}but here's your reward.{nl}Countin' on ya next time too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_021/EventQuest.dat/Clear:0011e",
    "jp": "{esc:03}１７００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}1700 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_021/EventQuest.dat/Clear:0014e",
    "jp": "{esc:03}魔法・Ｄチャージ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Magic: D-Charge{esc:01}!",
    "max": 255,
    "op": "caption"
   }

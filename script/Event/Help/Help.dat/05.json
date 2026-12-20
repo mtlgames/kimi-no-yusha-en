@@ -5,70 +5,70 @@
   {
    "id": "Event/Help/Help.dat/05:0002e",
    "jp": "ギルドは冒険者の相互扶助や{nl}情報収集の場として存在します。",
-   "en": "",
+   "en": "The Guild is where adventurers help{nl}one another and gather information.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/05:00072",
    "jp": "ギルドの管理はギルドマスターが{nl}行っています。",
-   "en": "",
+   "en": "The Guild is run by{nl}the Guild Master.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/05:000aa",
    "jp": "ギルドではＨＰやＳＰ、{nl}状態異常の回復を行う施設や、",
-   "en": "",
+   "en": "At the Guild, you'll find a facility{nl}that restores HP and SP and cures{nl}status ailments,",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/05:000e8",
    "jp": "冒険者への依頼が管理され、{nl}それを受けることができる{nl}機構が存在しています。",
-   "en": "",
+   "en": "and a system that manages quests for{nl}adventurers and lets you take them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/05:00153",
    "jp": "ギルドにはさまざまな依頼があり、{nl}依頼内容、報酬、期間、難易度などの{nl}情報がここで確認できます。",
-   "en": "",
+   "en": "The Guild has all kinds of quests,{nl}each with its details, reward, time{nl}limit and difficulty listed here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/05:001bc",
    "jp": "難易度は星の数が多いほど{nl}高くなっています。",
-   "en": "",
+   "en": "The more stars, the higher{nl}the difficulty.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/05:001f2",
    "jp": "自分の力量と難易度、依頼内容をよく{nl}確認してから依頼を受けるように{nl}しましょう。",
-   "en": "",
+   "en": "Check your own strength, the{nl}difficulty and the details carefully{nl}before taking on a quest.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/05:0024b",
    "jp": "期間を過ぎると依頼を達成することが{nl}できなくなるので、期間内に依頼を{nl}完遂するようにしましょう。",
-   "en": "",
+   "en": "Once the time limit passes, the{nl}quest can no longer be completed,{nl}so finish it before time runs out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/05:002b4",
    "jp": "もし、依頼をキャンセルしたい場合は{nl}ギルドに直接行き、{nl}キャンセルを行って下さい。",
-   "en": "",
+   "en": "To cancel a quest, go to the{nl}Guild in person and cancel it there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/05:0030f",
    "jp": "キャンセルをした場合でも{nl}期間内であれば、再チャレンジが{nl}可能です。",
-   "en": "",
+   "en": "Even after canceling, you can try{nl}again as long as it's within{nl}the time limit.",
    "max": 255,
    "op": "msg"
   }

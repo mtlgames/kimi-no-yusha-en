@@ -5,49 +5,49 @@
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:00047",
    "jp": "ほぅ…{esc:09}{esc:20}。{esc:09}{esc:02}この氷結の地に、{nl}人間が迷いこむとは、久しいな…。",
-   "en": "",
+   "en": "Hoh..{esc:09}{esc:20}.{esc:09}{esc:02} It has been long since{nl}any human strayed into these{nl}frozen lands...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:000a0",
    "jp": "誰っ！？",
-   "en": "",
+   "en": "Who's there!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:00169",
    "jp": "ド、ドラゴン…？",
-   "en": "",
+   "en": "A-a dragon...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:00184",
    "jp": "我の地を荒らす人間ども{esc:09}{esc:20}…{esc:09}{esc:02}{nl}おまえたちに忠告する！",
-   "en": "",
+   "en": "Humans who trample my land{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I give you warning!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:001c6",
    "jp": "この場から早々に立ち去れい！",
-   "en": "",
+   "en": "Begone from this place at once!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:0021e",
    "jp": "待って{esc:09}{esc:20}！{esc:09}{esc:02}　ボクたち、{nl}そんなつもりじゃ{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Wait{esc:09}{esc:20}!{esc:09}{esc:02} We didn't{nl}mean any harm{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:0025a",
    "jp": "…忠告を無視するならば{esc:09}{esc:20}…{esc:09}{esc:02}{nl}この地で、朽ち果てるがいい！",
-   "en": "",
+   "en": "...If you ignore my warning{esc:09}{esc:20}...{esc:09}{esc:02}{nl}then rot away in this land!",
    "max": 255,
    "op": "msg"
   }

@@ -5,252 +5,252 @@
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0004f",
    "jp": "これはな、引退した冒険者からの依頼で{nl}ある場所まで護衛して欲しいって話だ。",
-   "en": "",
+   "en": "This is a retired adventurer's job.{nl}He needs an escort somewhere.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:000b0",
    "jp": "ふぅん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}冒険者なのに、一人で行けないなんて{nl}なんだか、情けないわねぇー…。",
-   "en": "",
+   "en": "Hmm{esc:09}{esc:20}.{esc:09}{esc:02}{nl}An adventurer who can't go alone?{nl}Kinda pathetic, isn't it...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0011a",
    "jp": "おいおい、{esc:05}元{esc:01}冒険者だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今となっちゃ、{nl}ただの非力なじーさんだよ。",
-   "en": "",
+   "en": "Hey now, {esc:05}retired{esc:01} adventurer{esc:09}{esc:20}.{esc:09}{esc:02}{nl}These days he's just{nl}a feeble old geezer.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:001a2",
    "jp": "ただのじーさんとは失礼な。{nl}ワシャ、まだまだ現役じゃ！",
-   "en": "",
+   "en": "Just an old geezer? How rude!{nl}I'm still goin' strong, I am!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:001ef",
    "jp": "な、なんだ、いたのか…。",
-   "en": "",
+   "en": "Wh-what, you were here...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00212",
    "jp": "ふん…{esc:09}{esc:20}。{esc:09}{esc:02}ワシャ、{nl}まだまだ、若い者には負けん！",
-   "en": "",
+   "en": "Hmph..{esc:09}{esc:20}.{esc:09}{esc:02} I can still{nl}outdo any young whippersnapper!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0025f",
    "jp": "と、言いたいところじゃが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}老いのせいか、どうにもうまく体が{nl}動かんのじゃ…。",
-   "en": "",
+   "en": "Or so I'd like to say..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}but maybe it's old age. My body{nl}just won't move right anymore...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:002c0",
    "jp": "だったら、{nl}大人しく寝てりゃいいのに…。",
-   "en": "",
+   "en": "Then you oughta just stay{nl}in bed and rest...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:002ff",
    "jp": "ワシを年寄り扱いするでな{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Don't you treat me like some old{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00351",
    "jp": "ぐぉ！{esc:09}{esc:20}？{esc:09}{esc:02}　こ、腰が…！！",
-   "en": "",
+   "en": "Gwah{esc:09}{esc:20}!?{esc:09}{esc:02} M-my back...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00389",
    "jp": "おいおい、じーさん大丈夫かよ…。",
-   "en": "",
+   "en": "Hey, hey, gramps, you okay...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:003eb",
    "jp": "なんなのよ、一体…。",
-   "en": "",
+   "en": "What on earth is with him...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0042a",
    "jp": "マー…。",
-   "en": "",
+   "en": "Maa...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0046c",
    "jp": "おじいさん、どういうふうに{nl}扱ってもらいたいのかな？",
-   "en": "",
+   "en": "I wonder how the old man{nl}wants to be treated?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:004d8",
    "jp": "…老人扱いせず、{nl}常に気を配ればいいかと思います。",
-   "en": "",
+   "en": "...Don't treat him as elderly,{nl}but keep a constant eye on him,{nl}I would think.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00542",
    "jp": "めんどくさいわねぇー…。",
-   "en": "",
+   "en": "What a paaain...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:005a0",
    "jp": "おい、じーさん、あいつらが今回の{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Hey, gramps, these here are{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:005dc",
    "jp": "おぉ{esc:09}{esc:20}！{esc:09}{esc:02}　あのガキどもか！",
-   "en": "",
+   "en": "Oho{esc:09}{esc:20}!{esc:09}{esc:02} Those brats, eh!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00633",
    "jp": "なっ！{esc:09}{esc:20}？{esc:09}{esc:02}　ガキって…！！",
-   "en": "",
+   "en": "Wha{esc:09}{esc:20}!?{esc:09}{esc:02} Brats...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0067e",
    "jp": "ティオちゃん、落ち着いて。",
-   "en": "",
+   "en": "Tio-chan, calm down.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:006db",
    "jp": "そうですわ～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}最初からケンカごしでは{nl}ダメですわ～。",
-   "en": "",
+   "en": "Quite right, dear{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Picking a fight from the start{nl}simply won't do.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0074d",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00790",
    "jp": "ほう、小僧、おまえが今回、{nl}護衛をしてくれるのか…。",
-   "en": "",
+   "en": "Oho, sonny, so you're the one{nl}escortin' me this time...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:007ff",
    "jp": "うん、ワンダっていうんだ。{nl}よろしくね！",
-   "en": "",
+   "en": "Yep, I'm Wanda.{nl}Nice to meet you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00862",
    "jp": "わたしは{esc:0F}{esc:10}",
-   "en": "",
+   "en": "And I'm{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00879",
    "jp": "ふん。別に名乗らんでもいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうせ、一回限りの依頼じゃからな。{nl}二度と会わぬ人間の名など…。",
-   "en": "",
+   "en": "Hmph. Don't bother with your name{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's a one-time job anyhow. Why{nl}learn names I'll never hear again...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:008f5",
    "jp": "…ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんなのよ、その言い方！{nl}さっきっから黙って聞いてれば{esc:0F}{esc:10}",
-   "en": "",
+   "en": "...Hey{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What's with that attitude!?{nl}I've kept quiet so far, but{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0098f",
    "jp": "ティオ、黙れ。",
-   "en": "",
+   "en": "Tio, be quiet.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:009b5",
    "jp": "連れが失礼した。{nl}さっそくだが、目的地はどこだ？",
-   "en": "",
+   "en": "Forgive my companion.{nl}Now then, what is our destination?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:009ef",
    "jp": "ふん。なんじゃ、{nl}話のわかるやつがおるではないか。",
-   "en": "",
+   "en": "Hmph. Well, well,{nl}here's one who talks sense.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00a2b",
    "jp": "ワシャ、遺跡に行きたいんじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}荒廃の遺跡{esc:01}の奥にいる魔物に{nl}ちょいと用事があってな…。",
-   "en": "",
+   "en": "I want to go to the ruins{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I've some business with a monster{nl}deep in the {esc:05}Ruins of Desolation{esc:01}...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00ac7",
    "jp": "遺跡の魔物…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}また…なんで…。",
-   "en": "",
+   "en": "A monster in the ruins...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}But...why...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00af9",
    "jp": "お主らには関係のないことじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほれ、さっさと連れて行ってくれ。{nl}ワシャ、夜、出歩きたくないんでな。",
-   "en": "",
+   "en": "That's none of your concern{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Now hurry up and take me there.{nl}I don't care to be out at night.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00b7b",
    "jp": "はいはい、わかりました！{nl}じゃあ、行くわよ！",
-   "en": "",
+   "en": "Fine, fine, understood!{nl}Let's go, then!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00be2",
    "jp": "おう。{nl}ちょっと厄介なじーさんだけどよ、{nl}頼んだぜ？",
-   "en": "",
+   "en": "Right.{nl}He's a bit of a handful,{nl}but I'm countin' on ya, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00c2c",
    "jp": "厄介すぎて困るわよ！",
-   "en": "",
+   "en": "He's way too much of a handful!",
    "max": 255,
    "op": "msg"
   }

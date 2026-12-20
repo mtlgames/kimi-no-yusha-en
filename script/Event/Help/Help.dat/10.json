@@ -5,42 +5,42 @@
   {
    "id": "Event/Help/Help.dat/10:0002e",
    "jp": "特定の条件を満たすことで、{nl}コンボの最後に、特殊な星技を{nl}発動させることができます。",
-   "en": "",
+   "en": "By meeting certain conditions, you{nl}can unleash a special Star Skill at{nl}the end of a combo.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/10:0008b",
    "jp": "これを上級星技と呼びます。",
-   "en": "",
+   "en": "This is called an{nl}Advanced Star Skill.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/10:000b0",
    "jp": "上級星技は、大前提として、{nl}複数人でのコンボが{nl}発動していること。",
-   "en": "",
+   "en": "First and foremost, an Advanced Star{nl}Skill requires a combo by multiple{nl}party members.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/10:000fb",
    "jp": "そして、そのコンボ中に{nl}火・氷・雷・風の属性値が{nl}多く蓄積していること。",
-   "en": "",
+   "en": "Second, during that combo, lots of{nl}fire, ice, lightning or wind{nl}elemental power must build up.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/10:0017f",
    "jp": "以上の二つの条件が{nl}必要となります。",
-   "en": "",
+   "en": "Both of these conditions{nl}are required.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/10:001ad",
    "jp": "多くの属性値を溜めた方が、{nl}より強力な上級星技を{nl}発動させることができます。",
-   "en": "",
+   "en": "The more elemental power you store,{nl}the stronger the Advanced Star Skill{nl}you can unleash.",
    "max": 255,
    "op": "msg"
   }

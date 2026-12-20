@@ -5,42 +5,42 @@
   {
    "id": "Event/Help/Help.dat/08:0002e",
    "jp": "仲間内で同じターゲットを{nl}連続して攻撃することで{nl}コンボが発動することがあります。",
-   "en": "",
+   "en": "Attacking the same target in a row{nl}with your allies can sometimes{nl}trigger a combo.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/08:00089",
    "jp": "コンボ中は、二人目以降の攻撃に{nl}プラスのダメージ補正がかかります。",
-   "en": "",
+   "en": "During a combo, every attack after{nl}the first gets a damage bonus.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/08:00108",
    "jp": "そして、その補正は{nl}連携人数の後半ほど大きくなるため、{nl}効率よくダメージを与えられます。",
-   "en": "",
+   "en": "And since that bonus grows larger{nl}toward the end of the chain, you{nl}can deal damage efficiently.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/08:00169",
    "jp": "ただし、コンボが発動するのは{nl}連続で同じターゲットを{nl}攻撃した場合のみです。",
-   "en": "",
+   "en": "However, combos only trigger when{nl}you hit the same target in a row.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/08:001be",
    "jp": "敵の攻撃に割り込まれたり、{nl}別のターゲットを攻撃してしまうと、{nl}コンボは成立しません。",
-   "en": "",
+   "en": "If an enemy attack cuts in, or you{nl}hit a different target, the combo{nl}won't connect.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/08:0021d",
    "jp": "行動順を理解し、{nl}より大きなダメージを与えられるように{nl}戦略を練ることが大切です。",
-   "en": "",
+   "en": "Learn the turn order and plan your{nl}strategy to deal even more damage.",
    "max": 255,
    "op": "msg"
   }

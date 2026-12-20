@@ -54,7 +54,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/01:0027a",
    "jp": "そうか{esc:09}{esc:20}…{esc:09}{esc:02}なるほど。{nl}少し面倒な相手かもしれないな。",
-   "en": "I see{esc:09}{esc:20}...{esc:09}{esc:02}is that so.{nl}You might be a bit of a nuisance.",
+   "en": "Ah{esc:09}{esc:20}...{esc:09}{esc:02}I see.{nl}You may prove quite a nuisance.",
    "max": 255,
    "op": "msg"
   },
@@ -110,14 +110,14 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/01:0043c",
    "jp": "きみの力が知りたい。",
-   "en": "I want to know your strength.",
+   "en": "I want to see how strong you are.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/01:0045b",
    "jp": "きみが勇者を助けるソルシィエとして、{nl}どれくらいの力を持っているのか{nl}見せてもらえないかな？",
-   "en": "As a Sorciere sworn to aid the Hero,{nl}just how strong are you?{nl}Won't you show me?",
+   "en": "You're a Sorciere here to help{nl}the Hero, right? Then won't you{nl}show me what you can do?",
    "max": 255,
    "op": "msg"
   },
@@ -166,7 +166,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/01:00669",
    "jp": "クク…{esc:09}{esc:20}…{esc:09}{esc:02}まだその程度か{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これなら一人で充分。{nl}用心する必要もなかったな。",
-   "en": "Heh{esc:09}{esc:20}...{esc:09}{esc:02}is that all you've got{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Then I can handle you alone.{nl}No need to have been so careful.",
+   "en": "Heh{esc:09}{esc:20}...{esc:09}{esc:02}is that all you've got{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I can handle you on my own.{nl}I needn't have been so wary.",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/01:007f7",
    "jp": "ソルシィエハ、ジャマモノ。{nl}消スダケダ。",
-   "en": "Sorrrciere is in the way.{nl}Must be erased.",
+   "en": "The Sorciere is in my way.{nl}I'll get rrrid of her.",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/01:00abb",
    "jp": "コレハ{esc:09}{esc:20}…{esc:09}{esc:02}ジャマナソルシィエヲ{nl}オビキヨセルタメノ、ワナダ。",
-   "en": "This{esc:09}{esc:20}...{esc:09}{esc:02}is a trap to lurrre{nl}the meddling Sorrrciere.",
+   "en": "This{esc:09}{esc:20}...{esc:09}{esc:02}is a trap to lurrre{nl}the meddling Sorciere.",
    "max": 255,
    "op": "msg"
   },
@@ -299,7 +299,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/01:00b80",
    "jp": "クク。シネ{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "Heh heh. Dierrr{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "Heh heh. Die{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -348,7 +348,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/01:00d9a",
    "jp": "…！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}え、ええ。",
-   "en": "...!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Y-yes.",
+   "en": "...!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I-I'm fine.",
    "max": 255,
    "op": "msg"
   },

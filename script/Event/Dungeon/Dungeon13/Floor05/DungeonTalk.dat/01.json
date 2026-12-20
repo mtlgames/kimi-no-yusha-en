@@ -82,7 +82,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:003c3",
    "jp": "それより、グレイも気をつけてね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここには、魔王とか四天王ってやつが{nl}いるかもしれないんだ。",
-   "en": "Anyway, you be careful too, Gray{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The Demon King might be here, or{nl}those Four Heavenly Kings guys.",
+   "en": "Be careful, Gray{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The Demon King might be here.{nl}Or even the Four Heavenly Kings.",
    "max": 255,
    "op": "msg"
   },
@@ -145,14 +145,14 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:006e6",
    "jp": "なにをしている。",
-   "en": "What are you waiting for.",
+   "en": "What are you waiting for?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:0070e",
    "jp": "先に進むんだろう？{nl}四天王とやらを倒すために…。",
-   "en": "You're going on, aren't you?{nl}To beat these Four Heavenly Kings...",
+   "en": "You intend to press on, I take it?{nl}To defeat the Four Heavenly Kings...",
    "max": 255,
    "op": "msg"
   },
@@ -187,14 +187,14 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00917",
    "jp": "なによ、もー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}協力してくれるなら、{nl}早くそう言いなさいよね。",
-   "en": "Ugh, honestly{esc:09}{esc:20}!{esc:09}{esc:02}{nl}If you're going to help us,{nl}just say so sooner!",
+   "en": "Ugh, honestly{esc:09}{esc:20}!{esc:09}{esc:02}{nl}If you were going to help us,{nl}why didn't you just say so?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00992",
    "jp": "…ふん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレは自分のために、キサマらを{nl}利用させてもらうだけだ。",
-   "en": "...Hmph{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm only using you lot{nl}for my own ends.",
+   "en": "...Hmph{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I am using you for my own ends.{nl}Nothing more.",
    "max": 255,
    "op": "msg"
   },

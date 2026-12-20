@@ -5,56 +5,56 @@
   {
    "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:00052",
    "jp": "おう、この依頼はな{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ズバリ、魔物退治だ！",
-   "en": "",
+   "en": "Right, this job here{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Monster huntin', plain and simple!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:0009b",
    "jp": "場所は、{esc:05}恵みの森{esc:01}だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんでもここに{nl}強力な魔物が現れるって話だ。",
-   "en": "",
+   "en": "Place is the {esc:05}Bountiful Forest{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Word is some powerful monster{nl}shows up there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:000f2",
    "jp": "わかったわ。それじゃ、{nl}その魔物を倒してくればいいのね。",
-   "en": "",
+   "en": "Got it. So I just need to go{nl}and beat that monster, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:00134",
    "jp": "ああ。だが、相手は正体不明の魔物だ。{nl}しっかり、準備してから行ってくれよ？",
-   "en": "",
+   "en": "Right. But nobody knows what that{nl}monster is. Get yourselves good and{nl}ready before you go, ya hear?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:00195",
    "jp": "それくらい、わかってるわよ！{nl}まるで、じいみたい…。",
-   "en": "",
+   "en": "I know that much!{nl}Geez, you sound just like Gramps...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:00204",
    "jp": "ティオちゃん、おっさんは{nl}心配して言ってくれてるんだよ？{nl}失礼じゃないか。",
-   "en": "",
+   "en": "Tio-chan, the old geezer's only{nl}saying that 'cause he's worried.{nl}That's rude, you know.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:00264",
    "jp": "失礼なのはワンダさんでしょ！{nl}せめて、おじさんと呼びなさい！{nl}まったくもう！",
-   "en": "",
+   "en": "You're the rude one, Wanda-san!{nl}At least call him \"mister\"!{nl}Honestly!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:002ea",
    "jp": "（こいつらに任せて{nl}　本当に大丈夫なのかな…）",
-   "en": "",
+   "en": "(Can I really trust{nl}these guys with this...?)",
    "max": 255,
    "op": "msg"
   }

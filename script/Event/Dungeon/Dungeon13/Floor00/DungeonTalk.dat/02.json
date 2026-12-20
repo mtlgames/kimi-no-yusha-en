@@ -61,7 +61,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00323",
    "jp": "ま、本当のことじゃ、仕方ねーよな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そして、このクールな顔のオレもまた、{nl}おまえとは、鍛錬に差があるのだ！",
-   "en": "Well, can't argue with the truth{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And this cool-faced guy here? He's{nl}trained way harder than you, too!",
+   "en": "Well, can't argue with the truth{esc:09}{esc:20}.{esc:09}{esc:02}{nl}See how cool I look? That's 'cause{nl}I train harder than you, too!",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00629",
    "jp": "ええと、あれが魔王軍の本隊だから…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}う～ん、よく見えないわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よいしょっと！",
-   "en": "So that's the Demon King's army..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hmmm, I can't see very well{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Up we go!",
+   "en": "The bulk of the Demon King's army..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hmm, I can't see very well{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Up we go!",
    "max": 255,
    "op": "msg"
   },
@@ -250,7 +250,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00d92",
    "jp": "なに言ってんのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あんたには、元々ハナの穴も{nl}なにもないでしょ。",
-   "en": "What are you talking about{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You don't even have nostrils{nl}or anything in the first place.",
+   "en": "What are you talking about{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You don't even have nostrils!",
    "max": 255,
    "op": "msg"
   },
@@ -285,7 +285,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00f9e",
    "jp": "無駄な戦いが避けられてよかったよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:02}ありがとう{esc:01}、タンゴ。",
-   "en": "I'm glad we dodged a useless fight{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:02}Thank you{esc:01}, Tango.",
+   "en": "I'm glad we didn't have to fight{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:02}Thank you{esc:01}, Tango.",
    "max": 255,
    "op": "msg"
   },

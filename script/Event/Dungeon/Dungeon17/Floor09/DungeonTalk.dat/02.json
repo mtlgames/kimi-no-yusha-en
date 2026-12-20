@@ -12,7 +12,7 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/02:000c1",
    "jp": "四天王最後の一人……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なるほど。そちらも、なり振り構っては{nl}いられなくなったということか。",
-   "en": "Last of the Four Heavenly Kings..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I see. So your side, too, can no{nl}longer afford to be particular.",
+   "en": "Last of the Four Heavenly Kings..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I see. You, too, can no longer{nl}afford to keep up appearances.",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/02:001a3",
    "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}アナタたちを確実に止めるため、{nl}その力を消耗させてもらいました。",
-   "en": "Yes{esc:09}{esc:20}...{esc:09}{esc:02} to be sure of stopping you,{nl}I have had your strength sapped.",
+   "en": "Yes{esc:09}{esc:20}...{esc:09}{esc:02} To be sure of stopping you,{nl}I made you wear yourselves out.",
    "max": 255,
    "op": "msg"
   },

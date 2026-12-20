@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/03:0004b",
    "jp": "はぁ…{esc:09}{esc:20}。{esc:09}{esc:02}道は間違えるわ、{nl}魔物に襲われるわ{esc:09}{esc:20}…{esc:09}{esc:02}最悪だわー…。",
-   "en": "",
+   "en": "*sigh*..{esc:09}{esc:20}.{esc:09}{esc:02} We took the wrong path,{nl}got jumped by monsters{esc:09}{esc:20}...{esc:09}{esc:02}{nl}This is the worst...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/03:000ac",
    "jp": "なら次は正解の道を行こう。",
-   "en": "",
+   "en": "Then we take the right path next.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/03:000de",
    "jp": "ええ{esc:09}{esc:20}。{esc:09}{esc:02}それじゃ、行きましょう！",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02} Okay, let's go!",
    "max": 255,
    "op": "msg"
   }

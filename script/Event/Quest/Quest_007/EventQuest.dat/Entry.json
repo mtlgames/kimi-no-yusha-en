@@ -5,49 +5,49 @@
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Entry:0004f",
    "jp": "これはな、{esc:05}ティピカ{esc:01}地方にある{nl}{esc:05}街外れの洞窟{esc:01}で魔物が暴れていてな…。",
-   "en": "",
+   "en": "So, in the {esc:05}Typica{esc:01} region, monsters{nl}are runnin' wild in the{nl}{esc:05}Outskirts Cave{esc:01}...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Entry:000b0",
    "jp": "そこでこの街から{nl}討伐隊が出されることになったんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}で、今回はその手伝いさ。",
-   "en": "",
+   "en": "So a hunting party's bein' sent{nl}out from this town{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This job's to lend 'em a hand.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Entry:0011c",
    "jp": "そこまで人が足りないの？",
-   "en": "",
+   "en": "They're that short on people?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Entry:0014c",
    "jp": "最近じゃ、{nl}強力な魔物が出るようになったからな。",
-   "en": "",
+   "en": "Stronger monsters have been{nl}showin' up lately, see.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Entry:00193",
    "jp": "ケガして参加出来ないやつや{nl}逃げ出しちまうやつが{nl}増えてきてるんだ。",
-   "en": "",
+   "en": "More and more folks are gettin'{nl}hurt and can't join, or just{nl}turnin' tail and runnin'.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Entry:001ed",
    "jp": "なるほどね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それならお役に立てると思うわ。",
-   "en": "",
+   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Then I think we can be of help.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_007/EventQuest.dat/Entry:00238",
    "jp": "おう。{nl}集合場所は{esc:05}街外れの洞窟{esc:01}前だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}気をつけて行ってこい。",
-   "en": "",
+   "en": "Right.{nl}The meetin' point's in front of the{nl}{esc:05}Outskirts Cave{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02} Watch yourselves.",
    "max": 255,
    "op": "msg"
   }

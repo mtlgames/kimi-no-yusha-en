@@ -5,56 +5,56 @@
   {
    "id": "Event/Help/Help.dat/09:0002e",
    "jp": "戦闘中の行動順の決定には{nl}２種類の方法があります。",
-   "en": "",
+   "en": "There are two methods for deciding{nl}turn order in battle.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/09:0006a",
    "jp": "一つは、すばやさに応じて、{nl}先に行動し易くなる{nl}スタンダードな方式。",
-   "en": "",
+   "en": "One is the standard method, where{nl}characters tend to act sooner{nl}based on their Speed.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/09:000b7",
    "jp": "もう一つは、行動順を指定して、{nl}順番通りに行動させる方式です。",
-   "en": "",
+   "en": "The other has everyone act in{nl}an order that you set.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/09:00115",
    "jp": "前者は、すばやさのパラメータが{nl}高いほど先に行動し易くなり、",
-   "en": "",
+   "en": "In the former, the higher a{nl}character's Speed, the sooner{nl}they tend to act,",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/09:0015b",
    "jp": "キャラクターごとに最速の行動が{nl}可能になるという{nl}メリットがあります。",
-   "en": "",
+   "en": "which has the advantage of letting{nl}each character act as quickly{nl}as possible.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/09:001c0",
    "jp": "後者は、最初に行動順を指定した{nl}キャラクターが行動できるまで{nl}ほかのキャラクターは待機しますが、",
-   "en": "",
+   "en": "In the latter, the other characters{nl}wait until the first one in the set{nl}order is able to act, but",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/09:00229",
    "jp": "「誰の次に誰が行動する」という{nl}順番が守られるため、{nl}コンボや回復が制御し易くなります。",
-   "en": "",
+   "en": "the \"who acts after whom\" order{nl}is kept, so combos and healing{nl}are easier to control.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/09:0028a",
    "jp": "状況に応じて切り替えることで、{nl}より有利に戦闘を進めることが{nl}できるでしょう。",
-   "en": "",
+   "en": "Switch between them to suit the{nl}situation, and you'll gain the{nl}upper hand in battle.",
    "max": 255,
    "op": "msg"
   }

@@ -5,98 +5,98 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:0004f",
    "jp": "ふー…。",
-   "en": "",
+   "en": "Phew...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:0006f",
    "jp": "大丈夫？　ケガはない？",
-   "en": "",
+   "en": "Are you okay? Are you hurt?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:000c1",
    "jp": "あ、はい…{esc:09}{esc:20}。{esc:09}{esc:02}大丈夫です。{nl}助けてくれてありがとうございます。",
-   "en": "",
+   "en": "Ah, yes..{esc:09}{esc:20}.{esc:09}{esc:02} We're fine.{nl}Thank you so much for helping us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:0010f",
    "jp": "どういたしまして。",
-   "en": "",
+   "en": "You're welcome.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:0015d",
    "jp": "ねぇ、あなたたち、{nl}なんでこんなところにいるの？",
-   "en": "",
+   "en": "Hey, what are you two{nl}doing in a place like this?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:00197",
    "jp": "見たところ、冒険者って{nl}ワケじゃなさそうだし…。",
-   "en": "",
+   "en": "From the looks of it, you're not{nl}adventurers or anything...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:001d1",
    "jp": "はい{esc:09}{esc:20}。{esc:09}{esc:02}私は医者をしている{nl}グラントと言います。{nl}こっちは息子のアドルフ。",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02} I am a doctor.{nl}My name is Grant.{nl}This is my son, Adolf.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:0025b",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:02}よろしく。",
-   "en": "",
+   "en": "{esc:09}{esc:09}...{esc:09}{esc:02}Nice to meet you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:00289",
    "jp": "ティオよ、よろしくね。",
-   "en": "",
+   "en": "I'm Tio. Nice to meet you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:002d8",
    "jp": "話を戻すが、なぜ、ここにいる？",
-   "en": "",
+   "en": "As I was asking, why are you here?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:0032f",
    "jp": "実は私たちの患者が{nl}とある病で苦しんでおりまして…。",
-   "en": "",
+   "en": "The truth is, a patient of ours{nl}is suffering from an illness...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:0036d",
    "jp": "ここでしか生息していない{nl}やくそうがその病に効くので{esc:09}{esc:20}…{esc:09}{esc:02}{nl}だから、ここに来たのです。",
-   "en": "",
+   "en": "An herb that grows only here{nl}is effective against it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}So that is why we came.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:003dd",
    "jp": "なるほど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}危険を承知の上だろうが、{nl}その行為は賛成出来ないな。",
-   "en": "",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I am sure you knew the risks,{nl}but I cannot say I approve.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:0045e",
    "jp": "そうね…{esc:09}{esc:20}。{esc:09}{esc:02}死んじゃったら、{nl}患者さんも助けられないものね…。",
-   "en": "",
+   "en": "Yeah..{esc:09}{esc:20}.{esc:09}{esc:02} If you die,{nl}you can't save your patient, either.",
    "max": 255,
    "op": "msg"
   },
@@ -110,56 +110,56 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:0051b",
    "jp": "ねぇ、ボクたちでそのやくそうを{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Hey, how about we find that herb{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:00555",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}拒否する。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}I refuse.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:00581",
    "jp": "…オレたちは石を探しに来たんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんなやつらのために、{nl}来たんじゃない…。",
-   "en": "",
+   "en": "...We came to find a stone{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We did not come here{nl}for the likes of them...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:005eb",
    "jp": "でも！",
-   "en": "",
+   "en": "But!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:00609",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}星の記憶を探すんじゃないのか？",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Is a Star Memory not your goal?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:00649",
    "jp": "それは…。",
-   "en": "",
+   "en": "Well...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:0066b",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}足手まといは必要ない。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}We do not need dead weight.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:006a3",
    "jp": "でも{esc:09}{esc:20}！{esc:09}{esc:02}　困っている人がいる。{nl}ボクは見捨てられない。",
-   "en": "",
+   "en": "But{esc:09}{esc:20}!{esc:09}{esc:02} These people are in trouble.{nl}I can't abandon them.",
    "max": 255,
    "op": "msg"
   },
@@ -180,84 +180,84 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:00766",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}勝手にしろ。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Do as you please.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:00794",
    "jp": "ありがとう、グレイ。",
-   "en": "",
+   "en": "Thank you, Gray.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:007b3",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ふん。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Hmph.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:00813",
    "jp": "ボクたちも、{nl}そのやくそうを一緒に探すよ。",
-   "en": "",
+   "en": "We'll help you look{nl}for that herb.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:00854",
    "jp": "さっきみたいに魔物も出るし、{nl}二人でいるよりかは安全だと思う。",
-   "en": "",
+   "en": "There are monsters, like before,{nl}so it's safer than you two alone.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:0089c",
    "jp": "わ、わかりました。お願いします。",
-   "en": "",
+   "en": "V-very well. We're in your hands.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:008d4",
    "jp": "そのやくそうって{nl}どこに生えてるとかわかる？",
-   "en": "",
+   "en": "Do you know where{nl}that herb grows?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:0090a",
    "jp": "い、いえ…。",
-   "en": "",
+   "en": "N-no...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:0092e",
    "jp": "じゃあ、見つけたら言ってね。",
-   "en": "",
+   "en": "Then tell us when you spot it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:00962",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:00980",
    "jp": "グレイ、石を探す{esc:05}ついで{esc:01}{nl}ならいいでしょ？",
-   "en": "",
+   "en": "Gray, we can do it {esc:05}on the side{esc:01}{nl}while we look for the stone, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:009e7",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ふん。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Hmph.",
    "max": 255,
    "op": "msg"
   }

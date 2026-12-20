@@ -5,98 +5,98 @@
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:0004f",
    "jp": "聞いて驚け{esc:09}{esc:20}！{esc:09}{esc:02}{nl}{esc:05}バシャーン{esc:01}の{esc:05}星海の海岸{esc:01}にな、{nl}伝説の宝が眠ってるらしいんだぜ。",
-   "en": "",
+   "en": "Get a load of this{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Word is, there's legendary treasure{nl}hidden on {esc:05}Bashaan{esc:01}'s {esc:05}Star Sea Coast{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:000c1",
    "jp": "伝説の宝？{nl}面白そうな話じゃない。",
-   "en": "",
+   "en": "Legendary treasure?{nl}Now that sounds interesting.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:00126",
    "jp": "興味深いわねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その話、もう少し詳しく{nl}教えてもらえないかしら？",
-   "en": "",
+   "en": "Ooh, how intriguing..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Could you tell us a little more{nl}about that story?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:00188",
    "jp": "もちろん、構わねぇぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今回のあんたらの仕事は、{nl}そのお宝探しってわけなんだからな。",
-   "en": "",
+   "en": "Sure thing{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Your job this time is huntin'{nl}down that very treasure, after all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:001fa",
    "jp": "あら、依頼って言われたら{nl}自分の物にはできないし…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちょっとだけ、残念ね。",
-   "en": "",
+   "en": "Oh, but if it's a job, I can't{nl}keep it for myself..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just a teensy bit of a shame.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:00293",
    "jp": "{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}姉さま？",
-   "en": "",
+   "en": "{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}Sister?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:002c3",
    "jp": "（{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}必要なら…すり替えもできる）",
-   "en": "",
+   "en": "({esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}If need be...{nl}I can switch them.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:00309",
    "jp": "（ふふ。わかってるわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　ただ、ほかのみんなの迷惑に{nl}　ならないように注意しないとね）",
-   "en": "",
+   "en": "(Hee hee. I know{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We just have to be careful not to{nl}cause the others any trouble.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:003ae",
    "jp": "それで、話の続きだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}星海の海岸{esc:01}に眠るお宝を{nl}探してきてもらうわけだが…。",
-   "en": "",
+   "en": "So, back to business{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You'll be searchin' for the treasure{nl}hidden on the {esc:05}Star Sea Coast{esc:01}, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:0041a",
    "jp": "どこに眠ってるとか、{nl}どんなお宝なのかとか{nl}見当はついてるんでしょう？",
-   "en": "",
+   "en": "You've got some idea where it's{nl}hidden, or what kind of treasure{nl}it is, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:00476",
    "jp": "もちろんだ。{nl}海岸の近くに洞窟があるだろ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}その中にあるそうだ。",
-   "en": "",
+   "en": "Sure do.{nl}Ya know the cave by the coast{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Supposedly it's in there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:004d4",
    "jp": "だが、わかっているのは場所だけで{nl}どんなお宝なのかはわからねぇ。",
-   "en": "",
+   "en": "But all we know is the place.{nl}No clue what kind of treasure it is.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:0052b",
    "jp": "了～解{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さぁ、セラ。{nl}はりきって行きましょう！",
-   "en": "",
+   "en": "Okey-dokey{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come on, Sera.{nl}Let's go and give it our all!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Entry:0059a",
    "jp": "うん…{esc:09}{esc:20}…{esc:09}{esc:02}楽しみ。",
-   "en": "",
+   "en": "Mm...{esc:09}{esc:20}...{esc:09}{esc:02}Can't wait.",
    "max": 255,
    "op": "msg"
   }

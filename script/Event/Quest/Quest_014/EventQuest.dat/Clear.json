@@ -5,28 +5,28 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Clear:0004f",
    "jp": "よう。{nl}無事、子守りはできたみてぇだな。",
-   "en": "",
+   "en": "Hey. Looks like the{nl}babysittin' went just fine.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Clear:0008e",
    "jp": "もちろんよ！{nl}なんだかんだで、楽しかったわ！",
-   "en": "",
+   "en": "Of course!{nl}All things considered, it was fun!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Clear:000d1",
    "jp": "ほらよ、報酬だ。{nl}また、この次も頼むぜ？",
-   "en": "",
+   "en": "Here ya go, your reward.{nl}I'm countin' on ya next time too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Clear:0010f",
    "jp": "{esc:03}戦斧術・炎風斬{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Axe: Flame Gale{esc:01}!",
    "max": 255,
    "op": "caption"
   }

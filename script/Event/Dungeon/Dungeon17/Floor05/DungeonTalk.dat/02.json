@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/02:0004c",
    "jp": "これが一族の恨みじゃ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}抱いて……消えよ！！！",
-   "en": "This is my people's grudge{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Take it with you......and vanish!!!",
+   "en": "Feel my people's wrath{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Take it with you......and begone!!!",
    "max": 255,
    "op": "msg"
   },
@@ -236,7 +236,7 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/02:00de2",
    "jp": "（アロマさんたちなら、{nl}　ずっと引きずったりしない）",
-   "en": "(Aroma-san and Sera won't{nl}let it drag on forever.)",
+   "en": "(Aroma-san and Sera won't{nl}dwell on this forever.)",
    "max": 255,
    "op": "msg"
   },
@@ -341,7 +341,7 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/02:013a6",
    "jp": "足がないのは、あんたも一緒でしょ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}大体ね、ゴーストに信用もなにも{nl}あったもんじゃないでしょうが！！",
-   "en": "You don't have legs either{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And anyway, ghosts and trust{nl}don't even go together!!",
+   "en": "You don't have legs either{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And what's trust got to do with{nl}ghosts in the first place!?",
    "max": 255,
    "op": "msg"
   },

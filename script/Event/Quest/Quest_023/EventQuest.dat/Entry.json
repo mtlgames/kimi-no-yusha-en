@@ -5,49 +5,49 @@
   {
    "id": "Event/Quest/Quest_023/EventQuest.dat/Entry:0005e",
    "jp": "さっそくだが、{esc:05}コーンパル{esc:01}の近くにある{nl}{esc:05}ヴィンジー村{esc:01}ってところまで{nl}魔物退治に行って来てくれ。",
-   "en": "",
+   "en": "Right to it, then: I need ya to go{nl}to {esc:05}Vinjee Village{esc:01} near {esc:05}Cornpal{esc:01}{nl}and take care of some monsters.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_023/EventQuest.dat/Entry:000cb",
    "jp": "なんでも村の中にまで{nl}魔物が入ってくることが{nl}あるらしいんだ。",
-   "en": "",
+   "en": "Word is, monsters have even{nl}been gettin' inside{nl}the village.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_023/EventQuest.dat/Entry:0011f",
    "jp": "それは大変ですね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何とかしないと。",
-   "en": "",
+   "en": "That's terrible..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We have to do something.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_023/EventQuest.dat/Entry:00185",
    "jp": "村の中まで{nl}入ってくるなんて…。",
-   "en": "",
+   "en": "Coming right into{nl}the village...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_023/EventQuest.dat/Entry:001dd",
    "jp": "そうじゃな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}早く行って倒さねば、{nl}村人が安心して生活もできぬな。",
-   "en": "",
+   "en": "Indeed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Unless we go and slay them soon,{nl}the villagers cannot live in peace.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_023/EventQuest.dat/Entry:0026e",
    "jp": "村人たちのためにも{nl}村で魔物を待ち伏せして、{nl}見かけたら追い払ってくれ！",
-   "en": "",
+   "en": "For the villagers' sake, lie in wait{nl}in the village, and if you see{nl}any monsters, drive 'em off!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_023/EventQuest.dat/Entry:002cc",
    "jp": "うん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}村はわたしたちが守るわ！{nl}じゃあ、行ってきます。",
-   "en": "",
+   "en": "Right{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We'll protect the village!{nl}Okay, we're off.",
    "max": 255,
    "op": "msg"
   }

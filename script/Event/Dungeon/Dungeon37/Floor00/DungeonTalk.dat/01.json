@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:00051",
    "jp": "ふーん。{esc:05}謎の迷宮{esc:01}ってだけあって、{nl}ちょっと不気味ねー。",
-   "en": "",
+   "en": "Hmm. True to its name, the{nl}{esc:05}Mystery Labyrinth{esc:01} is kinda creepy.",
    "max": 255,
    "op": "msg"
   },
@@ -19,63 +19,63 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:00109",
    "jp": "グレイ{esc:09}{esc:20}？{esc:09}{esc:02}　どうかしたの？",
-   "en": "",
+   "en": "Gray{esc:09}{esc:20}?{esc:09}{esc:02} What's wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:0016d",
    "jp": "ワンダさん、グレイさんがああなのって{nl}いつものことじゃない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}放っておきましょうよ。",
-   "en": "",
+   "en": "Wanda-san, Gray-san is always{nl}like that, isn't he{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's just leave him be.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:001df",
    "jp": "うーん…。",
-   "en": "",
+   "en": "Hmm...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:00225",
    "jp": "勇者様。一つ気になることがあります。",
-   "en": "",
+   "en": "Hero. One thing concerns me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:00261",
    "jp": "なに？",
-   "en": "",
+   "en": "What is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:0027f",
    "jp": "ここにある石ですが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}俺は星の記憶ではないか、{nl}と考えています。",
-   "en": "",
+   "en": "The stone said to be here{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I believe it may be{nl}a Star Memory.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:002d0",
    "jp": "人を癒す石…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}星の記憶は誰にでも力を与えます。{nl}その力がたまたま癒しの力だった。",
-   "en": "",
+   "en": "A stone that heals people..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Star Memories lend power to anyone.{nl}Its power simply happened to heal.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:00340",
    "jp": "ということは考えられませんか？",
-   "en": "",
+   "en": "Could that not be the case?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:00376",
    "jp": "そうだね{esc:09}{esc:20}。{esc:09}{esc:02}それじゃ、{nl}一刻も早く見つけよう。{nl}魔物も狙ってるかもしれないし。",
-   "en": "",
+   "en": "You're right{esc:09}{esc:20}.{esc:09}{esc:02} Then{nl}let's find it as fast as we can.{nl}Monsters might be after it too.",
    "max": 255,
    "op": "msg"
   }

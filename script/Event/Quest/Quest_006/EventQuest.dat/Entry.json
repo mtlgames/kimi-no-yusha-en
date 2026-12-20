@@ -5,49 +5,49 @@
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:0004f",
    "jp": "宿屋に幽霊が出てくるらしい。{nl}それをどうにかしてくれと{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうだ？　簡単な依頼だろ？",
-   "en": "",
+   "en": "Seems a ghost's been showin' up at{nl}the inn. They want it dealt with{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Well? Easy job, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:000c1",
    "jp": "え…？　どうにかって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうするの？",
-   "en": "",
+   "en": "Huh...? \"Deal with it\"..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Deal with it how?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:000f9",
    "jp": "さぁ？{nl}それはおまえたちで考えるんだな。",
-   "en": "",
+   "en": "Who knows?{nl}That's for you to figure out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00138",
    "jp": "えぇ！？{nl}なんていい加減な{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ちょっと、それはないわよ！！",
-   "en": "",
+   "en": "Whaaat!?{nl}How irresponsible can you get{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Come on, that's not okay!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00190",
    "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　なんだ{esc:09}{esc:20}？{esc:09}{esc:02}　断るのか？{nl}別に断ってもいいけどよ…。",
-   "en": "",
+   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} What{esc:09}{esc:20}?{esc:09}{esc:02} You turnin' it down?{nl}Go ahead if you want...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:001ed",
    "jp": "じゃあお断りしま{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Then I'll respectfully decli{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00212",
    "jp": "この依頼を受けて断ると{nl}呪われるって噂だぜ。",
-   "en": "",
+   "en": "Rumor has it anyone who takes this{nl}job and backs out gets cursed.",
    "max": 255,
    "op": "msg"
   },
@@ -61,168 +61,168 @@
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:002b8",
    "jp": "ティオちゃん、断らないの？",
-   "en": "",
+   "en": "Tio-chan, aren't you{nl}going to turn it down?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:002ea",
    "jp": "こ、断らないわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もう！{nl}これじゃやるしかないじゃない！",
-   "en": "",
+   "en": "I-I'm not turning it down{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Ugh!{nl}Now I've got no choice!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00363",
    "jp": "んじゃ、頼んだぜ。",
-   "en": "",
+   "en": "Alright, it's all yours.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:003ae",
    "jp": "ワンダさん、マー、{nl}なんとしても解決させましょう！",
-   "en": "",
+   "en": "Wanda-san, Maa,{nl}we're solving this no matter what!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:003f7",
    "jp": "ティオちゃん{esc:09}{esc:20}…{esc:09}{esc:02}呪いが怖い{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Tio-chan{esc:09}{esc:20}...{esc:09}{esc:02} are you scared{nl}of the cur{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00435",
    "jp": "怖くないわよ！",
-   "en": "",
+   "en": "I'm not scared!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:0045b",
    "jp": "困っている人のために{nl}尽くすのは当然のことよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}だから受けたのよ！",
-   "en": "",
+   "en": "Helping people in need is only{nl}natural, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That's why I took it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:004bb",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}わかった。{nl}それじゃ、行こう。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Okay.{nl}Then let's go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:0051b",
    "jp": "マー。",
-   "en": "",
+   "en": "Maa.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:0057f",
    "jp": "すいませーん！",
-   "en": "",
+   "en": "Excuse meee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:005b8",
    "jp": "おぉ！　キミたちが{esc:09}{esc:20}！{esc:09}{esc:02}{nl}幽霊には、ほとほと困っているんだ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さ、さ、あがってくれ。",
-   "en": "",
+   "en": "Oh! So it's you folks{esc:09}{esc:20}!{esc:09}{esc:02}{nl}This ghost's drivin' me up the wall{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Come in, come in.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:0066e",
    "jp": "ここが例の部屋なんだ。",
-   "en": "",
+   "en": "This is the room I told you about.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:006af",
    "jp": "ふーん…。",
-   "en": "",
+   "en": "Hmm...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:006f2",
    "jp": "とくに変わった様子はないみたいだね。",
-   "en": "",
+   "en": "Doesn't look like anything's{nl}out of the ordinary.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:0072e",
    "jp": "ねぇ、いつその幽霊は出るの？{nl}やっぱり夜？",
-   "en": "",
+   "en": "So, when does this ghost show up?{nl}At night, I bet?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00793",
    "jp": "いや、昼夜問わず出るときは出るぜ。",
-   "en": "",
+   "en": "Nope. Day or night, when it shows,{nl}it shows.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:007cd",
    "jp": "そう…。",
-   "en": "",
+   "en": "I see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00811",
    "jp": "じゃあ、ここで見張りをしようよ。{nl}そしたら、正体がつかめるだろうし。",
-   "en": "",
+   "en": "Then let's keep watch here.{nl}That way, we can find out what{nl}it really is.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:0086c",
    "jp": "え…{esc:09}{esc:20}。{esc:09}{esc:02}本気で言ってるの？",
-   "en": "",
+   "en": "Huh..{esc:09}{esc:20}.{esc:09}{esc:02} Are you serious?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:008a4",
    "jp": "うん。だって、その方がいいでしょ？",
-   "en": "",
+   "en": "Yeah. That's the best way, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:008de",
    "jp": "それはそうだけど…。",
-   "en": "",
+   "en": "Well, sure, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:0090a",
    "jp": "ティオちゃん、もしかして怖い{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Tio-chan, are you maybe scar{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00944",
    "jp": "怖くないわ！{nl}さ、見張りましょう！",
-   "en": "",
+   "en": "I'm not scared!{nl}Now, let's keep watch!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:0099e",
    "jp": "それじゃ、頼んだよ。",
-   "en": "",
+   "en": "Alright, I'm countin' on ya.",
    "max": 255,
    "op": "msg"
   },
@@ -264,14 +264,14 @@
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00b0c",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ティオちゃん。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Tio-chan.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00b3c",
    "jp": "な、なぁに？",
-   "en": "",
+   "en": "Wh-what?",
    "max": 255,
    "op": "msg"
   },
@@ -285,84 +285,84 @@
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00bba",
    "jp": "ティ、ティオちゃん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}苦し{esc:09}{esc:20}…{esc:09}{esc:02}い{esc:09}{esc:20}…{esc:09}{esc:02}よ…！",
-   "en": "",
+   "en": "T-Tio-chan..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I can't{esc:09}{esc:20}...{esc:09}{esc:02} bre{esc:09}{esc:20}...{esc:09}{esc:02}athe...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00c13",
    "jp": "だ、だって、今{esc:09}{esc:20}…{esc:09}{esc:02}そこ{esc:09}{esc:20}…{esc:09}{esc:02}物音が…！",
-   "en": "",
+   "en": "B-but just now{esc:09}{esc:20}...{esc:09}{esc:02} over there{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I heard something...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00ca7",
    "jp": "マー！！",
-   "en": "",
+   "en": "Maa!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00ced",
    "jp": "へ…{esc:09}{esc:20}？{esc:09}{esc:02}　マー…？",
-   "en": "",
+   "en": "Huh...{esc:09}{esc:20}?{esc:09}{esc:02} Maa...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00d5c",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00d7a",
    "jp": "なぁんだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}マー…おどかさないでよー…。",
-   "en": "",
+   "en": "Oh, it's only you..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Maa... don't scare me like that...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00dc3",
    "jp": "マー！？",
-   "en": "",
+   "en": "Maa!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00e18",
    "jp": "マー！{esc:09}{esc:20}！{esc:09}{esc:02}　マー！！",
-   "en": "",
+   "en": "Maa!{esc:09}{esc:20}!{esc:09}{esc:02} Maa!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00e4a",
    "jp": "なぁに{esc:09}{esc:20}？{esc:09}{esc:02}　静かにしなさい、マー。",
-   "en": "",
+   "en": "What is it{esc:09}{esc:20}?{esc:09}{esc:02} Be quiet, Maa.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00e7d",
    "jp": "マー！！",
-   "en": "",
+   "en": "Maa!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00e90",
    "jp": "ティオちゃん{esc:09}{esc:20}！{esc:09}{esc:02}　後ろ！！",
-   "en": "",
+   "en": "Tio-chan{esc:09}{esc:20}!{esc:09}{esc:02} Behind you!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00ec8",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
@@ -376,35 +376,35 @@
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00f11",
    "jp": "い、いやー！！{nl}こないでぇぇぇーーー！",
-   "en": "",
+   "en": "N-nooo!!{nl}Stay awaaaaay!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:00f99",
    "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}はぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}や、やったかしら…？",
-   "en": "",
+   "en": "Huff{esc:09}{esc:20}...{esc:09}{esc:02} huff..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}D-did I get it...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:01053",
    "jp": "あ！！",
-   "en": "",
+   "en": "Ah!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:01073",
    "jp": "あれは{esc:09}{esc:20}…{esc:09}{esc:02}砂漠の方！{nl}ティオちゃん、追いかけるよ！",
-   "en": "",
+   "en": "It went{esc:09}{esc:20}...{esc:09}{esc:02} toward the desert!{nl}Tio-chan, let's go after it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_006/EventQuest.dat/Entry:010c4",
    "jp": "ええ！",
-   "en": "",
+   "en": "Right!",
    "max": 255,
    "op": "msg"
   }

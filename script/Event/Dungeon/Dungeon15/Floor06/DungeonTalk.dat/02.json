@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00044",
    "jp": "よぉし{esc:09}{esc:20}！{esc:09}{esc:02}　邪魔な魔物は倒したし、{nl}後は一気に進むだけ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さぁ、行くわよ！",
-   "en": "Alright{esc:09}{esc:20}!{esc:09}{esc:02} The monsters in our way{nl}are gone, so now we just charge on{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come on, let's go!",
+   "en": "Alright{esc:09}{esc:20}!{esc:09}{esc:02} With that monster gone,{nl}now we just charge on through{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come on, let's go!",
    "max": 255,
    "op": "msg"
   },
@@ -110,7 +110,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00578",
    "jp": "…{esc:09}{esc:20}…{esc:09}{esc:02}あのドラゴン{nl}…{esc:09}{esc:20}…{esc:09}{esc:02}さっき飛んでたやつ。",
-   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}That dragon{nl}...{esc:09}{esc:20}...{esc:09}{esc:02}was flying earlier.",
+   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}That dragon{nl}...{esc:09}{esc:20}...{esc:09}{esc:02}the one we saw flying earlier.",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00968",
    "jp": "でも{esc:09}{esc:20}…{esc:09}{esc:02}邪悪な気は感じない。{nl}やっぱり、{nl}悪いドラゴンじゃないみたいだね。",
-   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02} I don't sense anything evil.{nl}I knew it, it doesn't seem{nl}like a bad dragon.",
+   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02} I don't sense anything evil.{nl}I was right. It doesn't seem{nl}like a bad dragon.",
    "max": 255,
    "op": "msg"
   },
@@ -222,7 +222,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00b63",
    "jp": "この地に{esc:09}{esc:20}…{esc:09}{esc:02}なんの用だ？",
-   "en": "Here{esc:09}{esc:20}...{esc:09}{esc:02} what is your business?",
+   "en": "What business{esc:09}{esc:20}...{esc:09}{esc:02} have you here?",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00dc0",
    "jp": "従者の人は、やっぱりこの先にいるの？{nl}知ってるなら、教えてよ？",
-   "en": "Is the servant person up ahead?{nl}If you know, will you tell us?",
+   "en": "Is the servant really up ahead?{nl}If you know, will you tell us?",
    "max": 255,
    "op": "msg"
   },
@@ -334,7 +334,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:0102c",
    "jp": "だが、俺たちはあなたに{esc:0F}{esc:10}{nl}先代の従者に会えば{nl}星鍵を直せると聞いた。",
-   "en": "Yet we were told that you{esc:0F}{esc:10}{nl}that meeting the previous servant{nl}would let us repair the Star Key.",
+   "en": "Yet we were told if we met you{esc:0F}{esc:10}{nl}if we met the previous servant,{nl}we could have the Star Key repaired.",
    "max": 255,
    "op": "msg"
   },

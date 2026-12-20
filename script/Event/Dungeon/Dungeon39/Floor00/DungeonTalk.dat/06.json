@@ -12,49 +12,49 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/06:000a7",
    "jp": "グレイ。{nl}また会えたね。",
-   "en": "",
+   "en": "Gray.{nl}I got to see you again.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/06:000d6",
    "jp": "…{esc:09}{esc:20}…{esc:09}{esc:02}中に行くのか？",
-   "en": "",
+   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}You are going inside?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/06:000fb",
    "jp": "そのつもりだよ。",
-   "en": "",
+   "en": "That's the plan.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/06:00125",
    "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}ならば、行くぞ。",
-   "en": "",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02} Then let us go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/06:00185",
    "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　あ！　ま、待って！",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} Ah! W-wait!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/06:001e6",
    "jp": "グレイさんも勝手ねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さ、わたしたちも行きましょう。",
-   "en": "",
+   "en": "Gray-san does as he pleases too..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come on, let's go as well.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/06:00255",
    "jp": "グレイが{nl}仲間になった！",
-   "en": "",
+   "en": "Gray joined{nl}the party!",
    "max": 255,
    "op": "caption"
   }

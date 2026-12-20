@@ -82,7 +82,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/01:0035b",
    "jp": "は、はぅ…{esc:09}{esc:20}。{esc:09}{esc:02}で{esc:09}{esc:20}…{esc:09}{esc:02}でも、{nl}あたしがコケたのが原因ですっ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だ、だから、すいませんっ！！",
-   "en": "H-hauu..{esc:09}{esc:20}.{esc:09}{esc:02} B{esc:09}{esc:20}...{esc:09}{esc:02}but,{nl}I'm the one who tripped...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}S-so, I'm sorry!!",
+   "en": "H-hauu..{esc:09}{esc:20}.{esc:09}{esc:02} B{esc:09}{esc:20}...{esc:09}{esc:02}but{nl}I tripped and caused all this...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}S-so, I'm sorry!!",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/01:006f5",
    "jp": "で、でも…{esc:09}{esc:20}。{esc:09}{esc:02}多分、今、{nl}コケたのは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}おそらく僕が原因かと…。",
-   "en": "B-but..{esc:09}{esc:20}.{esc:09}{esc:02} I think, just now,{nl}the reason we tripped{esc:09}{esc:20}...{esc:09}{esc:02}{nl}was most likely me...",
+   "en": "B-but..{esc:09}{esc:20}.{esc:09}{esc:02} When she tripped{nl}just now{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I think that was my fault...",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/01:008c3",
    "jp": "というか、とんでもない依頼人ね！",
-   "en": "More like, what a nightmare client!",
+   "en": "I'd call that a nightmare client!",
    "max": 255,
    "op": "msg"
   },

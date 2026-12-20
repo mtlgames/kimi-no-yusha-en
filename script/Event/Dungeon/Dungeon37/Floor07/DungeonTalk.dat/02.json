@@ -5,42 +5,42 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00038",
    "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　揺れるわ、{nl}魔物は出るわで散々だわ！",
-   "en": "",
+   "en": "Ugh{esc:09}{esc:20}!{esc:09}{esc:02} First an earthquake,{nl}then monsters! This is awful!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:000ac",
    "jp": "大丈夫{esc:09}{esc:20}？{esc:09}{esc:02}　どこもケガしてない？",
-   "en": "",
+   "en": "Are you okay{esc:09}{esc:20}?{esc:09}{esc:02} Not hurt anywhere?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:000dd",
    "jp": "は、はい…{esc:09}{esc:20}。{esc:09}{esc:02}ですが…{esc:09}{esc:20}。",
-   "en": "",
+   "en": "Y-yes..{esc:09}{esc:20}.{esc:09}{esc:02} But..{esc:09}{esc:20}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:0013b",
    "jp": "やくそうが…。",
-   "en": "",
+   "en": "The herb...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00161",
    "jp": "あ…！",
-   "en": "",
+   "en": "Oh...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:001a3",
    "jp": "先ほどの揺れのせいで、{nl}運悪くやくそうの上に{nl}岩が落ちてしまい…。",
-   "en": "",
+   "en": "That quake just now{nl}sent a rock down right{nl}onto the herb, and...",
    "max": 255,
    "op": "msg"
   },
@@ -54,14 +54,14 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00222",
    "jp": "これでは、使い物には…。",
-   "en": "",
+   "en": "Like this, it's useless...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:0027e",
    "jp": "お父さん{esc:09}{esc:20}…{esc:09}{esc:02}それじゃ、お姉ちゃんが…。",
-   "en": "",
+   "en": "Dad{esc:09}{esc:20}...{esc:09}{esc:02}then Big Sis will...",
    "max": 255,
    "op": "msg"
   },
@@ -75,98 +75,98 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00320",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:02}おい。",
-   "en": "",
+   "en": "{esc:09}{esc:09}...{esc:09}{esc:02}Hey.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:0034a",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00359",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}さっきの石を貸せ。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Give me that stone from earlier.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:0038d",
    "jp": "これ？",
-   "en": "",
+   "en": "This?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:003a6",
    "jp": "{esc:03}癒しの石{esc:01}を{nl}手渡した！",
-   "en": "",
+   "en": "Handed over the{nl}{esc:03}Healing Stone{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00411",
    "jp": "…使え。",
-   "en": "",
+   "en": "...Use it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00431",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00473",
    "jp": "そうか！",
-   "en": "",
+   "en": "Of course!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00486",
    "jp": "その石は癒しの効果があると{nl}言われている石だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この石ならば助けられるはずだ。",
-   "en": "",
+   "en": "That stone is said to have{nl}healing properties{esc:09}{esc:20}.{esc:09}{esc:02}{nl}With this stone, she can be saved.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:004f2",
    "jp": "で、でも…そのようなもの{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いただくワケには…。",
-   "en": "",
+   "en": "B-but... something like that{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I couldn't possibly accept it...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00565",
    "jp": "これ、使ってよ。{nl}困ってるんでしょ？",
-   "en": "",
+   "en": "Please, use it.{nl}You need help, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:005a0",
    "jp": "今、この石が必要なのは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}キミたち…だよね？",
-   "en": "",
+   "en": "The ones who need this stone now{esc:09}{esc:20}...{esc:09}{esc:02}{nl}are you... right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:005eb",
    "jp": "あ、ありがとうございます…！",
-   "en": "",
+   "en": "Th-thank you so much...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00612",
    "jp": "じゃあ、{esc:05}ファルコン{esc:01}に戻ろう。",
-   "en": "",
+   "en": "Okay, let's head back to {esc:05}Falcon{esc:01}.",
    "max": 255,
    "op": "msg"
   }

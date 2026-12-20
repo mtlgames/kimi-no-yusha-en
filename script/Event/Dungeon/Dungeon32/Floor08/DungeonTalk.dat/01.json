@@ -75,7 +75,7 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:003aa",
    "jp": "追いかけよう。{nl}一人にしちゃ、危険だよ。",
-   "en": "Let's go after him.{nl}It's dangerous for him alone.",
+   "en": "Let's go after him.{nl}He could get hurt out here alone!",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:0050c",
    "jp": "おじいさん{esc:09}{esc:0C}！{esc:09}{esc:02}　さがって！！",
-   "en": "Grandpa{esc:09}{esc:0C}!{esc:09}{esc:02} Get back!!",
+   "en": "Sir{esc:09}{esc:0C}!{esc:09}{esc:02} Get back!!",
    "max": 255,
    "op": "msg"
   }

@@ -5,441 +5,441 @@
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0003c",
    "jp": "効果音のテスト開始",
-   "en": "",
+   "en": "Starting sound effect test.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00059",
    "jp": "効果音のテスト開始",
-   "en": "",
+   "en": "Starting sound effect test.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0007c",
    "jp": "効果音のテスト開始",
-   "en": "",
+   "en": "Starting sound effect test.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00099",
    "jp": "効果音のテスト開始",
-   "en": "",
+   "en": "Starting sound effect test.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:000ce",
    "jp": "効果音のテスト開始",
-   "en": "",
+   "en": "Starting sound effect test.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0010a",
    "jp": "ワンダ",
-   "en": "",
+   "en": "Wanda",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00112",
    "jp": "ティオ",
-   "en": "",
+   "en": "Tio",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0011a",
    "jp": "爺",
-   "en": "",
+   "en": "Gramps",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00134",
    "jp": "通常",
-   "en": "",
+   "en": "Normal",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00150",
    "jp": "笑顔",
-   "en": "",
+   "en": "Smile",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0016c",
    "jp": "怒り",
-   "en": "",
+   "en": "Angry",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00188",
    "jp": "悲しい",
-   "en": "",
+   "en": "Sad",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:001a6",
    "jp": "超笑顔",
-   "en": "",
+   "en": "Big smile",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:001c4",
    "jp": "超怒り",
-   "en": "",
+   "en": "Very angry",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:001e2",
    "jp": "超悲しい",
-   "en": "",
+   "en": "Very sad",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00202",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprised",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0021e",
    "jp": "照れ",
-   "en": "",
+   "en": "Embarrassed",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0023a",
    "jp": "不満",
-   "en": "",
+   "en": "Displeased",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00256",
    "jp": "不安",
-   "en": "",
+   "en": "Worried",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00272",
    "jp": "困る",
-   "en": "",
+   "en": "Troubled",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0028e",
    "jp": "ダメージ",
-   "en": "",
+   "en": "Damage",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:002ae",
    "jp": "ボロボロ",
-   "en": "",
+   "en": "Battered",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:002ce",
    "jp": "悲しく怒る",
-   "en": "",
+   "en": "Sad and angry",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:002f0",
    "jp": "戦闘余裕",
-   "en": "",
+   "en": "Battle-confident",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00310",
    "jp": "ジト目",
-   "en": "",
+   "en": "Deadpan stare",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0032e",
    "jp": "優しい",
-   "en": "",
+   "en": "Gentle",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0034e",
    "jp": "通常",
-   "en": "",
+   "en": "Normal",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0036a",
    "jp": "笑顔",
-   "en": "",
+   "en": "Smile",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00386",
    "jp": "怒り",
-   "en": "",
+   "en": "Angry",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:003a2",
    "jp": "悲しい",
-   "en": "",
+   "en": "Sad",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:003c0",
    "jp": "超笑顔",
-   "en": "",
+   "en": "Big smile",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:003de",
    "jp": "超怒り",
-   "en": "",
+   "en": "Very angry",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:003fc",
    "jp": "超悲しい",
-   "en": "",
+   "en": "Very sad",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0041c",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprised",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00438",
    "jp": "照れ",
-   "en": "",
+   "en": "Embarrassed",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00454",
    "jp": "不満",
-   "en": "",
+   "en": "Displeased",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00470",
    "jp": "不安",
-   "en": "",
+   "en": "Worried",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0048c",
    "jp": "困る",
-   "en": "",
+   "en": "Troubled",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:004a8",
    "jp": "ギャグ怒り",
-   "en": "",
+   "en": "Comic anger",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:004ca",
    "jp": "超超怒り",
-   "en": "",
+   "en": "Very, very angry",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:004ea",
    "jp": "優しい",
-   "en": "",
+   "en": "Gentle",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0050a",
    "jp": "通常",
-   "en": "",
+   "en": "Normal",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00526",
    "jp": "怒り",
-   "en": "",
+   "en": "Angry",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00542",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sadness",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00553",
    "jp": "選択肢のテストを行います。{nl}よろしいですか？",
-   "en": "",
+   "en": "Running a choice test.{nl}Is that all right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00584",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0058a",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0059b",
    "jp": "「いいえ」を選択しました。",
-   "en": "",
+   "en": "You selected \"No\".",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:005c0",
    "jp": "もう一度聞きます。",
-   "en": "",
+   "en": "I will ask once more.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:005dd",
    "jp": "選択肢のテストを行います。{nl}よろしいですか？",
-   "en": "",
+   "en": "Running a choice test.{nl}Is that all right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0060e",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00614",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00625",
    "jp": "「はい」を選択しました。",
-   "en": "",
+   "en": "You selected \"Yes\".",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00648",
    "jp": "どこへ移動しますか？",
-   "en": "",
+   "en": "Where would you like to go?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00662",
    "jp": "ダンジョン０へ",
-   "en": "",
+   "en": "To Dungeon 0",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00672",
    "jp": "ダンジョン１へ",
-   "en": "",
+   "en": "To Dungeon 1",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00682",
    "jp": "移動しない",
-   "en": "",
+   "en": "Don't move",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00697",
    "jp": "「ダンジョン０」が選択されました。",
-   "en": "",
+   "en": "\"Dungeon 0\" was selected.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:006c4",
    "jp": "では、移動します。",
-   "en": "",
+   "en": "Moving now, then.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:006f2",
    "jp": "「ダンジョン１」が選択されました。",
-   "en": "",
+   "en": "\"Dungeon 1\" was selected.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0071f",
    "jp": "では、移動します。",
-   "en": "",
+   "en": "Moving now, then.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:0074d",
    "jp": "「移動しない」が選択されました。",
-   "en": "",
+   "en": "\"Don't move\" was selected.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon98/Floor01/DungeonTalk.dat/01:00778",
    "jp": "では、ご機嫌よう。",
-   "en": "",
+   "en": "Well then, good day to you.",
    "max": 255,
    "op": "msg"
   }

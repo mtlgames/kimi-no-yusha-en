@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0004f",
    "jp": "一人でこんなところに来るなんて、{nl}どんな神経してるのかしら{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あぶないのに…。",
-   "en": "",
+   "en": "Coming all the way out here alone...{nl}What were they thinking{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's dangerous...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:000bb",
    "jp": "うん{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Yeah{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -26,42 +26,42 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:000f9",
    "jp": "どうかした？",
-   "en": "",
+   "en": "What's wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00121",
    "jp": "…なにかいる。",
-   "en": "",
+   "en": "...Something's there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00147",
    "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさか、魔物っ！？",
-   "en": "",
+   "en": "Huh...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Don't tell me, a monster!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:001a4",
    "jp": "マー…。",
-   "en": "",
+   "en": "Maa...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:001c4",
    "jp": "わかんないけど…。",
-   "en": "",
+   "en": "I don't know, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:001ee",
    "jp": "そこにいるのは誰{esc:09}{esc:20}！{esc:09}{esc:02}　出てきて！",
-   "en": "",
+   "en": "Who's there{esc:09}{esc:20}!{esc:09}{esc:02} Come out!",
    "max": 255,
    "op": "msg"
   },
@@ -75,56 +75,56 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0029a",
    "jp": "よかった{esc:09}{esc:20}…{esc:09}{esc:02}魔物じゃなかった…。",
-   "en": "",
+   "en": "Phew{esc:09}{esc:20}...{esc:09}{esc:02}it's not a monster...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:002ee",
    "jp": "それはこっちのセリフよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなた、こんなところでなにしてるの？{nl}あぶないわよ？",
-   "en": "",
+   "en": "That's my line{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What are you doing out here?{nl}It's dangerous, you know.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0035a",
    "jp": "ボク、花を採りに来たんだ。{nl}今日、友達の誕生日だから。",
-   "en": "",
+   "en": "I came to pick flowers.{nl}It's my friend's birthday today.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:003a7",
    "jp": "花{esc:09}{esc:20}？{esc:09}{esc:02}　そんなの店で買えるじゃない。{nl}なんでわざわざこんなところに…。",
-   "en": "",
+   "en": "Flowers{esc:09}{esc:20}?{esc:09}{esc:02} Just buy some at a shop.{nl}Why come all the way out here...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0040a",
    "jp": "ボ、ボク{esc:09}{esc:20}…{esc:09}{esc:02}お、お金がなくて…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから{esc:09}{esc:20}…{esc:09}{esc:02}花を採りに…。",
-   "en": "",
+   "en": "I-I{esc:09}{esc:20}...{esc:09}{esc:02}d-don't have any money..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So{esc:09}{esc:20}...{esc:09}{esc:02}I came to pick some...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0046f",
    "jp": "そうだったの…。",
-   "en": "",
+   "en": "I see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00497",
    "jp": "ボク、もう行くね。",
-   "en": "",
+   "en": "I'll be going now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:004e5",
    "jp": "ティオちゃん。",
-   "en": "",
+   "en": "Tio-chan.",
    "max": 255,
    "op": "msg"
   },
@@ -138,119 +138,119 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0055e",
    "jp": "じゃあ{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Well then{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00599",
    "jp": "ちょっと待ちなさい。",
-   "en": "",
+   "en": "Hold it right there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:005e1",
    "jp": "な、なに…？",
-   "en": "",
+   "en": "Wh-what...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00605",
    "jp": "あぶないの、わかってるわよね？",
-   "en": "",
+   "en": "You know it's dangerous, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0063b",
    "jp": "う、うん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}で、でも、ボク、{nl}花を見つけるまで帰らないから！",
-   "en": "",
+   "en": "Y-yeah..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}B-but I'm not going home{nl}till I find a flower!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00697",
    "jp": "それは構わないわ。",
-   "en": "",
+   "en": "That's fine by me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:006c1",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:006dd",
    "jp": "さ、行きましょう。",
-   "en": "",
+   "en": "Come on, let's go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00707",
    "jp": "お姉さん…。",
-   "en": "",
+   "en": "Miss...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0072b",
    "jp": "なにボサッとしてんのよ。{nl}行くわよ。",
-   "en": "",
+   "en": "What are you spacing out for?{nl}We're going.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00766",
    "jp": "うん！！",
-   "en": "",
+   "en": "Okay!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:007aa",
    "jp": "どんな花が欲しいのじゃ？",
-   "en": "",
+   "en": "What flower dost thou desire?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:007da",
    "jp": "え、えっと…。",
-   "en": "",
+   "en": "U-um...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00824",
    "jp": "キレイな花ですか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それともかわいい花ですか？",
-   "en": "",
+   "en": "Would you like a beautiful one{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Or perhaps a cute one?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00871",
    "jp": "うんっと…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どっちも！",
-   "en": "",
+   "en": "Ummm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Both!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:008cc",
    "jp": "それじゃ、一旦奥まで行きましょう。",
-   "en": "",
+   "en": "Then let's head deeper in for now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00906",
    "jp": "うん！",
-   "en": "",
+   "en": "Okay!",
    "max": 255,
    "op": "msg"
   }

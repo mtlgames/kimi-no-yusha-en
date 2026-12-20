@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/02:0009c",
    "jp": "調子に乗るなよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレが本気で戦っているとでも{nl}思っていたのか？",
-   "en": "Don't get cocky..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Did you really think{nl}I was fighting seriously?",
+   "en": "Do not get cocky..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Did you really think{nl}I was even trying?",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/02:002d7",
    "jp": "どうした？",
-   "en": "What's the matter?",
+   "en": "What is wrong?",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/02:00afd",
    "jp": "聞くなよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえには、わかっているんだろう？",
-   "en": "Don't ask..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You already know, do you not?",
+   "en": "Do not ask..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You already know.",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/02:00b77",
    "jp": "まがい物との力の差を…{esc:09}{esc:20}…{esc:09}{esc:02}見せてやる！",
-   "en": "The gap between real and fake...{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Let me show you!",
+   "en": "I will show you...{esc:09}{esc:20}...{esc:09}{esc:02}{nl}how weak your imitation is!",
    "max": 255,
    "op": "msg"
   },
@@ -208,7 +208,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/02:00e97",
    "jp": "さぁ、これでキサマの武器、{nl}希望の一つは消え失せた。{nl}どうするつもりだ{esc:09}{esc:20}…{esc:09}{esc:02}勇者様？",
-   "en": "Now your weapon, one of your{nl}hopes, has vanished.{nl}What will you do{esc:09}{esc:20}...{esc:09}{esc:02}Hero?",
+   "en": "There goes your weapon.{nl}One less thing to pin your hopes on.{nl}What now{esc:09}{esc:20}...{esc:09}{esc:02}Hero?",
    "max": 255,
    "op": "msg"
   },
@@ -313,7 +313,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/02:0163e",
    "jp": "そんな{esc:09}{esc:20}…{esc:09}{esc:09}アステ{esc:09}{esc:20}…{esc:09}{esc:02}ル……。",
-   "en": "No{esc:09}{esc:20}...{esc:09}{esc:09}Aste{esc:09}{esc:20}...{esc:09}{esc:02}l......",
+   "en": "No{esc:09}{esc:20}...{esc:09}{esc:09}As{esc:09}{esc:20}...{esc:09}{esc:02}tel......",
    "max": 255,
    "op": "msg"
   },
@@ -355,7 +355,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/02:01829",
    "jp": "まさか…キサマ！？",
-   "en": "You...you wouldn't!?",
+   "en": "You...you would dare!?",
    "max": 255,
    "op": "msg"
   },
@@ -383,7 +383,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/02:01969",
    "jp": "やはり……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}神め{esc:09}{esc:20}、{esc:09}{esc:02}こんな物まで{nl}持たせていたのか……！",
-   "en": "I knew it..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Damn you, God{esc:09}{esc:20},{esc:09}{esc:02} making him carry{nl}a thing like this......!",
+   "en": "I knew it..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Damn you, God{esc:09}{esc:20}!{esc:09}{esc:02} You even gave him{nl}something like this......!",
    "max": 255,
    "op": "msg"
   },
@@ -411,7 +411,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/02:01a80",
    "jp": "命をかけてまで、守ってなんになる{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そこまで価値のある世界だとでも{nl}言うつもりか！？",
-   "en": "What is the point of guarding it{nl}with your life{esc:09}{esc:20}!{esc:09}{esc:02} Are you saying{nl}this world is worth that much!?",
+   "en": "Why risk your life{nl}to save this world{esc:09}{esc:20}!{esc:09}{esc:02} Do you think{nl}it is worth that much!?",
    "max": 255,
    "op": "msg"
   },
@@ -467,7 +467,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/02:01cc0",
    "jp": "どうした{esc:09}{esc:20}…{esc:09}{esc:02}止めろよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}オレを{esc:09}{esc:20}…{esc:09}{esc:02}{nl}このオレを{esc:09}{esc:20}…{esc:09}{esc:02}止めてみせろーーっ！！",
-   "en": "Well{esc:09}{esc:20}...{esc:09}{esc:02}why don't you stop me{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Me{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Yes, me{esc:09}{esc:20}...{esc:09}{esc:02}try and stop meeee!!",
+   "en": "Well{esc:09}{esc:20}...{esc:09}{esc:02}go on, stop me{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Me{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Come on{esc:09}{esc:20}...{esc:09}{esc:02}STOP ME!!",
    "max": 255,
    "op": "msg"
   },

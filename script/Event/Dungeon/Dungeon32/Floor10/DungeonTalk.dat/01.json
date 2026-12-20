@@ -166,21 +166,21 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:005b9",
    "jp": "ごめんね。{nl}でも急がなきゃいけないんだ。",
-   "en": "",
+   "en": "I'm sorry.{nl}But I have to hurry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00632",
    "jp": "ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}　ワンダさん！！",
-   "en": "",
+   "en": "Hey{esc:09}{esc:20}!{esc:09}{esc:02} Wanda-san!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00696",
    "jp": "（どこにいるんだろう…！）",
-   "en": "",
+   "en": "(Where could you be...!?)",
    "max": 255,
    "op": "msg"
   },
@@ -194,42 +194,42 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:006e5",
    "jp": "あっち！？",
-   "en": "",
+   "en": "Over there!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00720",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}た{esc:09}{esc:20}…{esc:09}{esc:02}すけ…{esc:09}{esc:20}…{esc:09}{esc:02}て……。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}He{esc:09}{esc:20}...{esc:09}{esc:02}lp...{esc:09}{esc:20}...{esc:09}{esc:02}me......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:007a9",
    "jp": "あ…！！{nl}あぶないっ！",
-   "en": "",
+   "en": "Ah...!!{nl}Look out!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:007de",
    "jp": "てぇぇぇぇい！！",
-   "en": "",
+   "en": "Hyaaaaah!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:0089a",
    "jp": "えぇぇぇぇい！",
-   "en": "",
+   "en": "Yaaaaah!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00969",
    "jp": "しまったっ！",
-   "en": "",
+   "en": "Oh no!",
    "max": 255,
    "op": "msg"
   },
@@ -243,56 +243,56 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00aa4",
    "jp": "ちょっとワンダさんっ！{nl}一人で先走らないでよ！",
-   "en": "",
+   "en": "Hey, Wanda-san!{nl}Don't go charging off on your own!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00b07",
    "jp": "勇者様、俺たちは従者です。{nl}勇者様を助ける使命があります。",
-   "en": "",
+   "en": "Hero, we are your servants.{nl}It is our duty to help you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00b79",
    "jp": "そうよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたしたちを、もっと頼りなさいよ！{nl}一人でこんな無茶して！",
-   "en": "",
+   "en": "Exactly{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You should rely on us more!{nl}Being so reckless all by yourself!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00bce",
    "jp": "しかもケガしてるじゃない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こっち来て{esc:09}{esc:20}！{esc:09}{esc:02}　手当てするから！",
-   "en": "",
+   "en": "And look, you're hurt{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Come here{esc:09}{esc:20}!{esc:09}{esc:02} Let me patch you up!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00c2f",
    "jp": "うん。でもティオちゃん…。",
-   "en": "",
+   "en": "Okay. But, Tio-chan...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00cb4",
    "jp": "そんなこと言ってる場合じゃないよ！",
-   "en": "",
+   "en": "This is no time to be talking!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00ce1",
    "jp": "そ、そうねっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あの魔物…きっと{nl}おじさんが言ってたやつだわ！",
-   "en": "",
+   "en": "R-right{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That monster... it must be the one{nl}our client told us about!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00d5e",
    "jp": "……油断するな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}来るぞっ！",
-   "en": "",
+   "en": "......Stay sharp{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Here it comes!",
    "max": 255,
    "op": "msg"
   }

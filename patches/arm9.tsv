@@ -1,0 +1,2 @@
+# address	old hex	new hex	note (tools/arm9patch.py; build.py applies these after the text edits)
+020F78CC	8c007e00	a6009800	chapter-card digit sprite x {140,126} -> {166,152}: room for the baked "Chapter" (gfx/chapter-cards.tsv)

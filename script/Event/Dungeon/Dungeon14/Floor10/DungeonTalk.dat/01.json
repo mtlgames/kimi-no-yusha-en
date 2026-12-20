@@ -12,7 +12,7 @@
   {
    "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:00078",
    "jp": "な、なんで追いかけてくんだよ！{nl}来るな！　このやろう！",
-   "en": "Wh-why do you keep chasin' me!{nl}Stay back! Dammit!",
+   "en": "Wh-why do you keep chasin' me!?{nl}Back off, you jerks!",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:00289",
    "jp": "なら{esc:09}{esc:20}…{esc:09}{esc:02}数で勝負だ！！{nl}いけ、おまえら！！",
-   "en": "Then{esc:09}{esc:20}...{esc:09}{esc:02}we'll win with numbers!!{nl}Get 'em, boys!!",
+   "en": "So{esc:09}{esc:20}...{esc:09}{esc:02}let's see ya dodge us all!!{nl}Get 'em, boys!!",
    "max": 255,
    "op": "msg"
   },
@@ -96,7 +96,7 @@
   {
    "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:003e0",
    "jp": "錬銀術は学問のため、{nl}そして皆のためにあるものだ！{nl}それを対価と言って大金など…！！",
-   "en": "Silver alchemy exists for learning,{nl}and for the good of all! To demand{nl}fortunes for it as payment...!!",
+   "en": "Silver alchemy is for the pursuit{nl}of knowledge and the good of all!{nl}And you charge a fortune for it...!!",
    "max": 255,
    "op": "msg"
   },

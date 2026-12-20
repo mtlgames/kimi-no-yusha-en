@@ -5,28 +5,28 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:00053",
    "jp": "よう、おかえり。{nl}無事、盗賊を倒せたみてぇだな。{nl}感心感心。",
-   "en": "",
+   "en": "Hey, welcome back.{nl}Looks like you beat those bandits.{nl}Nice work, nice work.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:00098",
    "jp": "ほらよ、報酬だ。{nl}また、この次も頼むぜ。",
-   "en": "",
+   "en": "Here's your reward.{nl}Countin' on ya next time too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:000da",
    "jp": "{esc:03}盗賊のバンダナ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Thief's Bandana{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:0010a",
    "jp": "{esc:03}スキルストーン{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Skill Stone{esc:01}!",
    "max": 255,
    "op": "caption"
   },
@@ -40,42 +40,42 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:001a1",
    "jp": "あら？　セラ…{esc:09}{esc:20}？{esc:09}{esc:02}　どうしたの？",
-   "en": "",
+   "en": "Oh? Sera...{esc:09}{esc:20}?{esc:09}{esc:02} What is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:00213",
    "jp": "とりあえず、まあな。{nl}おまえがバカには違いないが{esc:09}{esc:20}！{esc:09}{esc:02}{nl}助けてくれたことには感謝だ！",
-   "en": "",
+   "en": "Well, for now, I guess.{nl}You're an idiot for sure{esc:09}{esc:20}!{esc:09}{esc:02}{nl}But thanks for savin' me!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:00281",
    "jp": "トムがそう言うのなら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…{esc:09}{esc:20}…{esc:09}{esc:02}一応……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオ{esc:09}{esc:20}…{esc:09}{esc:02}ちょっとだけありがとう…。",
-   "en": "",
+   "en": "If Tom says so..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...{esc:09}{esc:20}...{esc:09}{esc:02}I guess.....{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tio{esc:09}{esc:20}...{esc:09}{esc:02}thank you...a little...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:00303",
    "jp": "二人とも、ぜーんぜん{nl}心がこもってないじゃないの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もっと感謝しなさーい！！",
-   "en": "",
+   "en": "You two don't mean it one{nl}teeny bit{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Thank me properly!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:0036d",
    "jp": "うるせえ！　このトーヘンボク{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おまえなど、オレのローキックで{nl}痛めつけてやる{esc:09}{esc:20}！{esc:09}{esc:02}　ガハハハ！",
-   "en": "",
+   "en": "Shaddup, ya blockhead{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'll take ya down with my{nl}low kick{esc:09}{esc:20}!{esc:09}{esc:02} Gahahaha!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:003ef",
    "jp": "キー！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}セラさんは許しても{nl}アンタは許せなーーい！！",
-   "en": "",
+   "en": "Grrr{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'll forgive Sera-san,{nl}but not yooouuu!!",
    "max": 255,
    "op": "msg"
   },
@@ -89,7 +89,7 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:00491",
    "jp": "ふふっ。{nl}セラも素直じゃないのねえ…。",
-   "en": "",
+   "en": "Hee hee.{nl}Sera's not very honest either, hm...",
    "max": 255,
    "op": "msg"
   }

@@ -61,14 +61,14 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:00392",
    "jp": "プロキオン{esc:09}{esc:20}…{esc:09}{esc:02}{nl}キミの力は、{nl}ここで止めさせてもらうよ。",
-   "en": "Procyon{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'm going to stop{nl}your power here.",
+   "en": "Procyon{esc:09}{esc:20}...{esc:09}{esc:02}{nl}This is where I cut off{nl}your power.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:003e6",
    "jp": "星鍵により扉は開かれん{esc:09}{esc:20}…{esc:09}{esc:02}{nl}その魂の全て、{nl}星の輝きの中に還れ！！！",
-   "en": "By the Star Key, open the door{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Your soul, every part of it,{nl}return to the shining stars!!!",
+   "en": "Let the Star Key open the door{esc:09}{esc:20}...{esc:09}{esc:02}{nl}May every last part of your soul{nl}return to the light of the stars!!!",
    "max": 255,
    "op": "msg"
   },
@@ -285,14 +285,14 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:00f9f",
    "jp": "急に爆発するなんて…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あぶなかったね、ティオちゃん？",
-   "en": "Exploding all of a sudden..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That was close, huh, Tio-chan?",
+   "en": "It just blew up out of nowhere..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That was close, huh, Tio-chan?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:00fe7",
    "jp": "いたたた…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いつものことだけど、ワンダさんの{nl}助け方は乱暴すぎるのよ。",
-   "en": "Ow ow ow..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Wanda-san, I know it's the usual,{nl}but your rescues are way too rough.",
+   "en": "Ow, ow, ow..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Wanda-san, why do you have to be{nl}so rough every time you save me?",
    "max": 255,
    "op": "msg"
   },
@@ -488,7 +488,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:01815",
    "jp": "でも、ボクもティオちゃんも{nl}もう飛べないし{esc:09}{esc:20}…{esc:09}{esc:02}{nl}どうしたものかな？",
-   "en": "But Tio-chan and I both{nl}can't fly anymore{esc:09}{esc:20}...{esc:09}{esc:02}{nl}so what should we do?",
+   "en": "But neither of us can fly{nl}anymore, Tio-chan{esc:09}{esc:20}...{esc:09}{esc:02}{nl}What should we do?",
    "max": 255,
    "op": "msg"
   },
@@ -530,14 +530,14 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:019b7",
    "jp": "{esc:0F}{esc:10}なんだろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにか忘れてる気がする…。",
-   "en": "{esc:0F}{esc:10}What is it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I feel like I forgot something...",
+   "en": "{esc:0F}{esc:10}What was it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I think I'm forgetting something...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:01a07",
    "jp": "（{esc:09}{esc:0C}…え…を使え{esc:09}{esc:02}…）",
-   "en": "({esc:09}{esc:0C}...Key...use it{esc:09}{esc:02}...)",
+   "en": "({esc:09}{esc:0C}...se...use the{esc:09}{esc:02}...)",
    "max": 255,
    "op": "msg"
   },
@@ -635,7 +635,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:01dc5",
    "jp": "体重の話じゃないわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もう、ワンダさんったら{nl}…わざとでしょ？",
-   "en": "I don't mean body weight{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Honestly, Wanda-san...{nl}you're doing that on purpose, right?",
+   "en": "I'm not talking about your weight{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Honestly, Wanda-san...{nl}you're doing that on purpose, huh?",
    "max": 255,
    "op": "msg"
   },
@@ -663,21 +663,21 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:01f43",
    "jp": "わたしたちマジックドライバーは、{nl}一番速く飛べるようにするために、形や{nl}大きさを制限して魔法を作ってるの！",
-   "en": "We Magic Drivers limit the shape and{nl}size when we build our magic, so we{nl}can fly as fast as possible!",
+   "en": "We Magic Drivers design our spells{nl}for a set shape and size so we can{nl}fly as fast as possible!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:01fb6",
    "jp": "大きさが合っていれば、どんな重い物{nl}でも飛ばせるわ。反対に形や大きさが{nl}変わると軽い物でも浮かばないのね。",
-   "en": "If the size fits, we can fly things{nl}however heavy. But change the shape{nl}or size, and even light things sink.",
+   "en": "If it fits, weight doesn't matter!{nl}But change the shape or size and{nl}even a feather won't float.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:02029",
    "jp": "それが形が重さになる単位、{esc:05}形重{esc:01}。{nl}マジックドライバーの常識よ。",
-   "en": "Shape counted as weight--that unit{nl}is {esc:05}Formweight{esc:01}.{nl}Every Magic Driver knows that.",
+   "en": "We measure shape as weight.{nl}The unit is {esc:05}Formweight{esc:01}.{nl}Every Magic Driver knows that!",
    "max": 255,
    "op": "msg"
   },
@@ -761,7 +761,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:023d5",
    "jp": "ワンダさん一人くらいなら、{nl}少し形重を減らせば、きっと…！",
-   "en": "For just you, Wanda-san, if I cut{nl}a little Formweight, I'm sure...!",
+   "en": "To carry just you, Wanda-san,{nl}if I cut a little Formweight,{nl}I'm sure...!",
    "max": 255,
    "op": "msg"
   },
@@ -866,7 +866,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:029a6",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}勇者さまのソルシィエ{esc:09}{esc:20}、{esc:09}{esc:02}{nl}{esc:05}ティオ＝リッヂモンド{esc:01}{nl}初めて勇者さまのお役に立ちます！",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}The Hero's Sorciere{esc:09}{esc:20},{esc:09}{esc:02}{nl}{esc:05}Tio Ridgemond{esc:01}, at last{nl}does her Hero a real service!",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}The Hero's Sorciere{esc:09}{esc:20},{esc:09}{esc:02}{nl}{esc:05}Tio Ridgemond{esc:01}, now helps{nl}her Hero for the very first time!",
    "max": 255,
    "op": "msg"
   },
@@ -936,7 +936,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:02c91",
    "jp": "そうですね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一人一人の力は小さくとも{esc:09}{esc:20}…{esc:09}{esc:02}{nl}皆さんで力を合わせれば…。",
-   "en": "That's right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Alone, each of us may be small{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but if we all join forces...",
+   "en": "That's right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We may not be strong alone{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but if we all join forces...",
    "max": 255,
    "op": "msg"
   },
@@ -1034,7 +1034,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:030bd",
    "jp": "ふふっ{esc:09}{esc:20}…{esc:09}{esc:02}いい顔してる。{nl}ええ、理由なんかどうだっていいの。",
-   "en": "Hehe{esc:09}{esc:20}...{esc:09}{esc:02}look at that face.{nl}Yes, who cares how or why.",
+   "en": "Hehe{esc:09}{esc:20}...{esc:09}{esc:02}look at that happy face.{nl}Honestly, the reason doesn't matter.",
    "max": 255,
    "op": "msg"
   },
@@ -1055,7 +1055,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:03187",
    "jp": "マー{esc:09}{esc:20}…{esc:09}{esc:02}いろいろありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミもボクたちの、{nl}かけがえのない仲間だ！",
-   "en": "Maa{esc:09}{esc:20}...{esc:09}{esc:02}thanks for everything{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You're one of our irreplaceable{nl}friends too!",
+   "en": "Maa{esc:09}{esc:20}...{esc:09}{esc:02}thanks for everything{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You're our friend, too!{nl}No one could ever take your place!",
    "max": 255,
    "op": "msg"
   },
@@ -1090,7 +1090,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:03332",
    "jp": "なに{esc:09}{esc:20}？{esc:09}{esc:02}　トムさん。",
-   "en": "What{esc:09}{esc:20}?{esc:09}{esc:02} Tom-san.",
+   "en": "Hmm{esc:09}{esc:20}?{esc:09}{esc:02} What is it, Tom-san?",
    "max": 255,
    "op": "msg"
   },
@@ -1111,7 +1111,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:033ca",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}軽い{esc:09}{esc:20}…{esc:09}{esc:02}冗談。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Just{esc:09}{esc:20}...{esc:09}{esc:02}a joke.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Just{esc:09}{esc:20}...{esc:09}{esc:02}a light joke.",
    "max": 255,
    "op": "msg"
   },
@@ -1167,7 +1167,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:036f8",
    "jp": "あなた方の活躍。{nl}見せていただきました。",
-   "en": "Your exploits.{nl}I have watched them all.",
+   "en": "I have been watching{nl}your exploits.",
    "max": 255,
    "op": "msg"
   },
@@ -1244,7 +1244,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:03b3e",
    "jp": "この世界の神{esc:09}{esc:20}…{esc:09}{esc:02}管理者ですが{nl}彼には、自分の権利を越えた罪を{nl}犯した容疑がありました。",
-   "en": "The God of this world{esc:09}{esc:20}...{esc:09}{esc:02}or rather,{nl}its administrator--was suspected of{nl}crimes beyond his authority.",
+   "en": "The God of this world{esc:09}{esc:20}...{esc:09}{esc:02}or rather,{nl}its administrator--was suspected of{nl}overstepping his authority.",
    "max": 255,
    "op": "msg"
   },
@@ -1272,7 +1272,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:03caa",
    "jp": "神が{esc:05}世界を賭けて戦{esc:09}{esc:20}う{esc:09}{esc:02}{esc:01}という魔王の{nl}誘いにのり、世界のバランスが{nl}崩れ始めた{esc:09}{esc:20}。{esc:09}{esc:02}その頃でしょうか？",
-   "en": "Around when God took up the Demon{nl}King's dare to {esc:05}wager the world in{nl}battl{esc:09}{esc:20}e{esc:09}{esc:02}{esc:01} and its balance tipped{esc:09}{esc:20}?{esc:09}{esc:02}",
+   "en": "God accepted the Demon King's dare{nl}to {esc:05}stake the world on a battle{esc:09}{esc:20}...{esc:09}{esc:02}{esc:01}{nl}The balance began to shift then{esc:09}{esc:20}.{esc:09}{esc:02}",
    "max": 255,
    "op": "msg"
   },
@@ -1300,7 +1300,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:03e2c",
    "jp": "ただ{esc:09}{esc:20}…{esc:09}{esc:02}その時には神を追求するための{nl}証拠がなかったのです。",
-   "en": "However{esc:09}{esc:20}...{esc:09}{esc:02}at the time, we had no{nl}evidence with which to pursue God.",
+   "en": "However{esc:09}{esc:20}...{esc:09}{esc:02}at the time, we had no{nl}evidence to use against God.",
    "max": 255,
    "op": "msg"
   },
@@ -1377,14 +1377,14 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:041de",
    "jp": "そんなつまらない理由で…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いったい、どれだけの人が{nl}不幸になったと思ってるのよ！！",
-   "en": "For a stupid reason like that{esc:09}{esc:20}...{esc:09}{esc:02}{nl}do you have any idea how many{nl}people were made miserable!?",
+   "en": "For a stupid reason like that{esc:09}{esc:20}...{esc:09}{esc:02}{nl}do you have any idea how many{nl}people suffered because of you!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:0427f",
    "jp": "待つんだ、ティオ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}相手は、神の上に立つ者だ。{nl}これ以上、手を出しては！",
-   "en": "Wait, Tio{esc:09}{esc:20}!{esc:09}{esc:02}{nl}He stands above the gods.{nl}Lay one more hand on him and--!",
+   "en": "Wait, Tio{esc:09}{esc:20}!{esc:09}{esc:02}{nl}He stands above the gods.{nl}You mustn't strike him again!",
    "max": 255,
    "op": "msg"
   },
@@ -1503,7 +1503,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:0482c",
    "jp": "今は、我々の力で落下の速度を{nl}遅らせていますが{esc:09}{esc:20}、{esc:09}{esc:02}{nl}おそらく、もって数年……。",
-   "en": "For now, our power is slowing{nl}its descent{esc:09}{esc:20},{esc:09}{esc:02}{nl}but a few years at most, I fear...",
+   "en": "We can slow the fall for now{nl}with our power{esc:09}{esc:20},{esc:09}{esc:02}{nl}but only for a few years at most...",
    "max": 255,
    "op": "msg"
   },
@@ -1524,7 +1524,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:04955",
    "jp": "現在の地上{esc:0F}{esc:10}魔界には、{nl}魔王を超えるくらいの力を持った{nl}魔物も多いと言われています。",
-   "en": "The surface now{esc:0F}{esc:10}the Demon Realm{nl}--is said to hold many monsters{nl}more powerful than the Demon King.",
+   "en": "The surface{esc:0F}{esc:10}now the Demon Realm{nl}--is said to hold many monsters{nl}more powerful than the Demon King.",
    "max": 255,
    "op": "msg"
   },
@@ -1566,7 +1566,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:04af4",
    "jp": "ですが、せめて今回の功労者である{nl}あなたたち一部の人たちだけは{nl}別の世界に移り住んでいただきたい。",
-   "en": "But at the very least, you few who{nl}did so much here, we would ask{nl}to resettle in another world.",
+   "en": "But at least you few, who have{nl}done so much, we would ask to{nl}make a home in another world.",
    "max": 255,
    "op": "msg"
   },
@@ -1601,7 +1601,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:04cb6",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}姉さま{esc:09}{esc:20}が{esc:09}{esc:02}{nl}…そういうなら{esc:09}{esc:20}…{esc:09}{esc:02}私も。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}If Sister{esc:09}{esc:20},{esc:09}{esc:02}{nl}...says so{esc:09}{esc:20}...{esc:09}{esc:02}then me too.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}If Sister{esc:09}{esc:20}...{esc:09}{esc:02}{nl}says no{esc:09}{esc:20}...{esc:09}{esc:02}so do I.",
    "max": 255,
    "op": "msg"
   },
@@ -1622,7 +1622,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:04daa",
    "jp": "そ、それを言ったら、{nl}あたしたちエルフ族だって同じですっ！",
-   "en": "W-well, if you put it that way,{nl}it's the same for us elves!",
+   "en": "W-well, if you put it that way,{nl}it's the same for us Elves!",
    "max": 255,
    "op": "msg"
   },
@@ -1804,7 +1804,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:055b0",
    "jp": "今度の旅は、一人で行く。{nl}誰も連れていけないんだ。",
-   "en": "This journey, I go alone.{nl}I can't take anybody with me.",
+   "en": "This time, I'm going alone.{nl}I can't take anyone with me.",
    "max": 255,
    "op": "msg"
   },
@@ -1846,7 +1846,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:0576f",
    "jp": "でも{esc:09}{esc:20}…{esc:09}{esc:02}いつも一緒にいたいって思う{nl}大切な人だから、{nl}やっぱり、連れてはいけないよ。",
-   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}you're someone precious, who{nl}I always want to be with.{nl}That's why I can't take you along.",
+   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}you mean so much to me.{nl}I always want to be with you.{nl}That's why I can't take you along.",
    "max": 255,
    "op": "msg"
   },

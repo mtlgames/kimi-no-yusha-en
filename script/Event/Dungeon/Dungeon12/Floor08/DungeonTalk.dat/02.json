@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:000e3",
    "jp": "こ、これで解放される！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そして、{esc:05}妖精の森{esc:01}も平和になるぞ！",
-   "en": "W-we're free!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And the {esc:05}Fairy Forest{esc:01}'ll have peace!",
+   "en": "W-we're free!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Peace for the {esc:05}Fairy Forest{esc:01}, too!",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:0054b",
    "jp": "ティオちゃん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}またトムに人格があると{nl}思い込んじゃってる。",
-   "en": "Tio-chan..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}She's convinced Tom has a mind{nl}of his own again.",
+   "en": "Tio-chan..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}There she goes again, thinking{nl}Tom has a mind of his own.",
    "max": 255,
    "op": "msg"
   },

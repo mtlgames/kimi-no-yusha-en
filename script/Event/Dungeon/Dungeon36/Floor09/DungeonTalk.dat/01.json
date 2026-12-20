@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/01:00051",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　なにこれ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}風景がさっきと全然違うじゃない…。",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} What's this..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This looks nothing like before...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/01:000c6",
    "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}少し注意しないと{esc:09}{esc:20}…{esc:09}{esc:02}ね？",
-   "en": "",
+   "en": "Hehe..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We'd better watch our step{esc:09}{esc:20}...{esc:09}{esc:02}right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/01:0010d",
    "jp": "そうね。{nl}気をつけて進みましょう。",
-   "en": "",
+   "en": "Right.{nl}Let's go carefully.",
    "max": 255,
    "op": "msg"
   }

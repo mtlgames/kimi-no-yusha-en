@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:001eb",
    "jp": "オレが相手をするまでもない…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そいつらと遊んでやれ！",
-   "en": "I need not deal with you myself..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Go play with them!",
+   "en": "I need not fight them myself..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Go play with them!",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:00469",
    "jp": "ふふん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}次は…勇者、アンタの番よ！！",
-   "en": "Hmhmm{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Next up...is you, Hero!!",
+   "en": "Hmph{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You're next...Hero!!",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:00a10",
    "jp": "ティオノナカノ{esc:09}{esc:20}…{esc:09}{esc:02}チイサナ、ユーキ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}マモルタメ…。",
-   "en": "In Tio{esc:09}{esc:20}...{esc:09}{esc:02}small courage{esc:09}{esc:20}.{esc:09}{esc:02}{nl}To protect...",
+   "en": "Inside Tio{esc:09}{esc:20}...{esc:09}{esc:02}a spark of courage{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Me keep it safe...",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:00f42",
    "jp": "あ、あたし{esc:09}{esc:20}…{esc:09}{esc:02}初めて見ましたっ！{nl}噂以上でした。",
-   "en": "I-I've{esc:09}{esc:20}...{esc:09}{esc:02}never seen one before!{nl}It was even better than the rumors.",
+   "en": "I-I've{esc:09}{esc:20}...{esc:09}{esc:02}never seen one before!{nl}The stories don't do it justice!",
    "max": 255,
    "op": "msg"
   },
@@ -285,7 +285,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:0107d",
    "jp": "わ、わたしなんて、{nl}お母さん役にもなれなかったのに…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}マーは…。",
-   "en": "I-I couldn't even play mother{nl}properly..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And yet Maa...",
+   "en": "I-I couldn't even be{nl}a proper mom..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But Maa...",
    "max": 255,
    "op": "msg"
   },
@@ -642,7 +642,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:021df",
    "jp": "この光…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさか……！？",
-   "en": "This light..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It can't be......!?",
+   "en": "This light..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Impossible......!?",
    "max": 255,
    "op": "msg"
   },
@@ -691,7 +691,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:02469",
    "jp": "その通りじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なかなか思いつけることではなかろう？{nl}まして{esc:09}{esc:20}…{esc:09}{esc:02}自分で実行するとなればな。",
-   "en": "Precisely{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hardly an idea one hits upon, no?{nl}Let alone{esc:09}{esc:20}...{esc:09}{esc:02}doing it oneself.",
+   "en": "Precisely{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Few would conceive of such a plan.{nl}Fewer still{esc:09}{esc:20}...{esc:09}{esc:02}would dare try it.",
    "max": 255,
    "op": "msg"
   },
@@ -761,7 +761,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:027db",
    "jp": "フィジェの言うとおりだ。{nl}キミ一人に{nl}危険を押しつけるワケにはいかない。",
-   "en": "Fije is right.{nl}We can't push all the danger{nl}onto you alone.",
+   "en": "Fije is right.{nl}We cannot ask you to take{nl}all the risks yourself.",
    "max": 255,
    "op": "msg"
   },
@@ -824,7 +824,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:02b3e",
    "jp": "フン…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}星獣を倒した程度で、いい気になるな。",
-   "en": "Hmph..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Don't get cocky over beating{nl}a mere Star Beast.",
+   "en": "Hmph..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So you beat a Star Beast.{nl}Do not get cocky.",
    "max": 255,
    "op": "msg"
   },
@@ -859,7 +859,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:034d1",
    "jp": "この光…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさか……！？",
-   "en": "This light..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It can't be......!?",
+   "en": "This light..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Impossible......!?",
    "max": 255,
    "op": "msg"
   },
@@ -915,7 +915,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:0371f",
    "jp": "そしてあいつは、{nl}仲間が傷つくことを恐れずに{nl}冷静に役目を果たしてくれた。",
-   "en": "And she, unafraid to see her{nl}friends get hurt, carried out{nl}her role with a cool head.",
+   "en": "And she did her part calmly,{nl}without letting fear for her{nl}friends hold her back.",
    "max": 255,
    "op": "msg"
   },
@@ -971,7 +971,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:03994",
    "jp": "フン……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}また、くだらない説得を{nl}続けるつもりか？",
-   "en": "Hmph..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Still going on with your{nl}pointless persuasion?",
+   "en": "Hmph..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Still wasting your breath{nl}trying to talk me out of it?",
    "max": 255,
    "op": "msg"
   },
@@ -999,7 +999,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:03ab6",
    "jp": "ワンダさん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなた一人を傷つけさせやしない。{nl}それが、従者のわたしの役目だもの！",
-   "en": "Wanda-san{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I won't let you get hurt all alone.{nl}That's my job as your servant!",
+   "en": "Wanda-san{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I won't let you take all the hits!{nl}That's my job as your servant!",
    "max": 255,
    "op": "msg"
   },
@@ -1153,7 +1153,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:04167",
    "jp": "やっぱり{esc:09}{esc:20}…{esc:09}{esc:02}グレイだったのね？",
-   "en": "I knew it{esc:09}{esc:20}...{esc:09}{esc:02}it is you, Gray?",
+   "en": "So{esc:09}{esc:20}...{esc:09}{esc:02}it really is you, Gray?",
    "max": 255,
    "op": "msg"
   },
@@ -1216,7 +1216,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:04473",
    "jp": "勇者の使命は果たしているはずだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その程度のこと、神に頼めば{esc:0F}{esc:10}",
-   "en": "You surely did your duty as Hero{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If you had asked God, something{nl}that small{esc:0F}{esc:10}",
+   "en": "You did your duty as Hero{esc:09}{esc:20}.{esc:09}{esc:02}{nl}All you had to do was ask God{nl}for one small favor{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -1230,7 +1230,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:04538",
    "jp": "それならいっそ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そう思って、星鍵も手放して…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}姉さん、帰れなくなっちゃった。",
-   "en": "So I thought, I'd rather just..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}and I gave up the Star Key too..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So your big sister can't go home.",
+   "en": "I thought it might be best..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So I gave up the Star Key, too..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Now your big sister can't go home.",
    "max": 255,
    "op": "msg"
   },
@@ -1251,14 +1251,14 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:0466e",
    "jp": "私たちと、何も変わらない。{nl}みんな、一生懸命に生きてる。",
-   "en": "They're no different from us.{nl}They all live with all their might.",
+   "en": "They're no different from us.{nl}They're doing their best to get by.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:046bd",
    "jp": "そんなこと{esc:09}{esc:20}…{esc:09}{esc:02}{nl}オレには{esc:09}{esc:20}…{esc:09}{esc:02}オ…レには……。",
-   "en": "That{esc:09}{esc:20}...{esc:09}{esc:02}{nl}To me{esc:09}{esc:20}...{esc:09}{esc:02}t...to me......",
+   "en": "That has nothing{esc:09}{esc:20}...{esc:09}{esc:02}{nl}nothing to do with{esc:09}{esc:20}...{esc:09}{esc:02}m-me......",
    "max": 255,
    "op": "msg"
   },
@@ -1335,7 +1335,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:049ab",
    "jp": "あんなに泣き虫だったのにね？",
-   "en": "When you used to be such a crybaby?",
+   "en": "And you used to be such a crybaby!",
    "max": 255,
    "op": "msg"
   },
@@ -1356,7 +1356,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:04a31",
    "jp": "なんだか、あっと言う間だったわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そろそろ止めないとね…？",
-   "en": "Time flew by, didn't it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's about time we stopped it...?",
+   "en": "That went by so fast{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We should stop Procyon soon, hmm?",
    "max": 255,
    "op": "msg"
   },
@@ -1370,7 +1370,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:04ab4",
    "jp": "あれは天上に向けて発射される{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレが{esc:09}{esc:20}…{esc:09}{esc:02}そう仕掛けなおした。",
-   "en": "It will fire toward the heavens{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I{esc:09}{esc:20}...{esc:09}{esc:02}rigged it that way.",
+   "en": "It will fire toward the heavens{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I{esc:09}{esc:20}...{esc:09}{esc:02}changed its aim myself.",
    "max": 255,
    "op": "msg"
   },
@@ -1447,14 +1447,14 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:04dd7",
    "jp": "ううん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}時間ならあるわ。{nl}これからも…。",
-   "en": "No{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We have time.{nl}From now on, too...",
+   "en": "No{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We have time.{nl}And we will after this, too...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:04e40",
    "jp": "これから{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それじゃ、もしかして……。",
-   "en": "From now on{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Then, could it be......",
+   "en": "After this{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Then...does that mean......",
    "max": 255,
    "op": "msg"
   },
@@ -1573,7 +1573,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:053de",
    "jp": "バカなっ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}本物の星鍵の攻撃だぞ！{nl}なぜ、効かない！？",
-   "en": "Impossible...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That was a real Star Key's attack!{nl}Why didn't it work!?",
+   "en": "Impossible...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}He struck it with the real Star Key!{nl}Why did it have no effect!?",
    "max": 255,
    "op": "msg"
   },
@@ -1657,7 +1657,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:057ba",
    "jp": "どうやら魔力で、擬似的に{nl}オリハルコンに近い強度を{nl}作り出しているようだな。",
-   "en": "It appears to use magic to{nl}artificially create a strength{nl}close to Orichalcum's.",
+   "en": "It seems a spell gives the armor{nl}nearly the same strength{nl}as Orichalcum.",
    "max": 255,
    "op": "msg"
   },
@@ -1755,7 +1755,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:05cec",
    "jp": "自分のしたことには、責任を取れ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}男の子なら{esc:09}{esc:20}…{esc:09}{esc:02}か{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ずっと前に、姉さんが教えてくれた。",
-   "en": "Own up to what you've done{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Like a man{esc:09}{esc:20}...{esc:09}{esc:02}or so it went{esc:09}{esc:20}.{esc:09}{esc:02}{nl}My sister taught me that long ago.",
+   "en": "Take responsibility for what you do{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Like a man{esc:09}{esc:20}...{esc:09}{esc:02}or so it went{esc:09}{esc:20}.{esc:09}{esc:02}{nl}My sister taught me that long ago.",
    "max": 255,
    "op": "msg"
   },
@@ -1804,21 +1804,21 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:05ea9",
    "jp": "フッ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}相変わらず甘いやつだな。",
-   "en": "Heh{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Soft as ever, aren't you.",
+   "en": "Heh{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Soft as ever.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:05ee8",
    "jp": "だが、キサマらしい答えだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…ありがとう。",
-   "en": "But it is an answer worthy of you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Thank you.",
+   "en": "But that is just like you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Thank you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:05f31",
    "jp": "グレイだって、いつも最後には{nl}必ず助けてくれたよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そんなの、お互い様だよ！",
-   "en": "You always came through for us{nl}in the end too, Gray, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}So we're even!",
+   "en": "You always helped us out{nl}in the end too, right, Gray{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Same goes for you!",
    "max": 255,
    "op": "msg"
   },

@@ -12,49 +12,49 @@
   {
    "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:00076",
    "jp": "うー…。",
-   "en": "",
+   "en": "Ugh...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:0009a",
    "jp": "なんだ、ティオ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}最初からだから、{nl}別に気にしなくていいんだぞ？",
-   "en": "",
+   "en": "What is it, Tio{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That was only the first try.{nl}No need to let it bother you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:000f8",
    "jp": "これでハズレる確率が減った{nl}というわけだから、次は{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "This just lowers the odds of{nl}choosing wrong, so next time{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:00149",
    "jp": "なによ{esc:09}{esc:20}！{esc:09}{esc:02}　もう！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ちょーっと、間違ったくらいで{nl}グチグチ言わないでよ！！",
-   "en": "",
+   "en": "What{esc:09}{esc:20}!{esc:09}{esc:02} Ugh!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Quit nagging just because{nl}I got it a teeny bit wrong!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:001ac",
    "jp": "次は正解するわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ほら、行きま{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "I'll get it right next time{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Come on, let's g{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:0021a",
    "jp": "ま、魔物っ！？",
-   "en": "",
+   "en": "M-monsters!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:00240",
    "jp": "来るぞっ！！",
-   "en": "",
+   "en": "Here they come!!",
    "max": 255,
    "op": "msg"
   }

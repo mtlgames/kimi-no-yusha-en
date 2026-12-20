@@ -1,18 +1,169 @@
-EventSubBG_02.NCGR@head	Abilities	rect=24,3,38,19 find=1 size=8 wght=Black ink=#ffffff edge=#5a2a10 align=c
-EventSubBG_02.NCGR@s0	Strength	rect=118,40,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
-EventSubBG_02.NCGR@s1	Intellect	rect=118,56,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
-EventSubBG_02.NCGR@s2	Defense	rect=118,72,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
-EventSubBG_02.NCGR@s3	Spirit	rect=118,88,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
-EventSubBG_02.NCGR@s4	Speed	rect=118,104,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
-EventSubBG_02.NCGR@s5	Dexterity	rect=118,120,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
-EventSubBG_02.NCGR@s6	Luck	rect=118,136,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
+#style	title	size=22 wght=Black italic=1 ink=#5a30d8:#3fa8d8:#6a3cd8 edge=#ffffff ew=2 align=l
+#style	stat	find=1 size=12 align=l ink=#ffffff shadow=#000000
+#style	bubble	find=1 size=12 wght=Black ink=#7a5030 align=c
+#style	copy02	fill=img:EventSubBG_02.NCGR
+EventSubBG_02.NCGR@s0	Strength	rect=118,40,72,15 style=stat
+EventSubBG_02.NCGR@s1	Intellect	rect=118,56,72,15 style=stat
+EventSubBG_02.NCGR@s2	Defense	rect=118,72,72,15 style=stat
+EventSubBG_02.NCGR@s3	Spirit	rect=118,88,72,15 style=stat
+EventSubBG_02.NCGR@s4	Speed	rect=118,104,72,15 style=stat
+EventSubBG_02.NCGR@s5	Dexterity	rect=118,120,72,15 style=stat
+EventSubBG_02.NCGR@s6	Luck	rect=118,136,72,15 style=stat
+EventSubBG_02.NCGR@name	Tio	rect=8,30,50,16 find=1 size=11 align=l ink=#7a5028
 EventSubBG_01.NCGR@clr1		rect=0,0,162,9 fill=veil:EventSubBG_02.NCGR
 EventSubBG_01.NCGR@clr2		rect=0,9,10,30 fill=veil:EventSubBG_02.NCGR
-EventSubBG_01.NCGR@title	Status	rect=10,9,152,30 fill=img:EventSubBG_02.NCGR box=8,2,100,34 size=26 wght=Black italic=1 ink=#5a30d8:#3fa8d8:#6a3cd8 edge=#ffffff ew=2 align=l dx=4
-EventSubBG_01.NCGR@s0	Strength	rect=118,40,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
-EventSubBG_01.NCGR@s1	Intellect	rect=118,56,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
-EventSubBG_01.NCGR@s2	Defense	rect=118,72,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
-EventSubBG_01.NCGR@s3	Spirit	rect=118,88,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
-EventSubBG_01.NCGR@s4	Speed	rect=118,104,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
-EventSubBG_01.NCGR@s5	Dexterity	rect=118,120,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
-EventSubBG_01.NCGR@s6	Luck	rect=118,136,72,15 find=1 size=12 align=l ink=#ffffff shadow=#000000
+EventSubBG_01.NCGR@title	Status	rect=10,9,152,30 style=title fill=img:EventSubBG_02.NCGR box=8,2,110,34 size=26 dx=4
+EventSubBG_01.NCGR@name		rect=8,30,50,16 style=copy02
+EventSubBG_01.NCGR@s0		rect=118,40,72,15 style=copy02
+EventSubBG_01.NCGR@s1		rect=118,56,72,15 style=copy02
+EventSubBG_01.NCGR@s2		rect=118,72,72,15 style=copy02
+EventSubBG_01.NCGR@s3		rect=118,88,72,15 style=copy02
+EventSubBG_01.NCGR@s4		rect=118,104,72,15 style=copy02
+EventSubBG_01.NCGR@s5		rect=118,120,72,15 style=copy02
+EventSubBG_01.NCGR@s6		rect=118,136,72,15 style=copy02
+EventSubBG_03.NCGR@clr1		rect=0,0,134,9 fill=veil:EventSubBG_02.NCGR
+EventSubBG_03.NCGR@clr2		rect=0,9,10,30 fill=veil:EventSubBG_02.NCGR
+EventSubBG_03.NCGR@name		rect=8,30,50,16 style=copy02
+EventSubBG_03.NCGR@s0		rect=118,40,72,15 style=copy02 protect=warm
+EventSubBG_03.NCGR@s1		rect=118,56,72,15 style=copy02 protect=warm
+EventSubBG_03.NCGR@s2		rect=118,72,72,15 style=copy02 protect=warm
+EventSubBG_03.NCGR@s3		rect=118,88,72,15 style=copy02 protect=warm
+EventSubBG_03.NCGR@s4		rect=118,104,72,15 style=copy02 protect=warm
+EventSubBG_03.NCGR@s5		rect=118,120,72,15 style=copy02 protect=warm
+EventSubBG_03.NCGR@s6		rect=118,136,72,15 style=copy02 protect=warm
+EventSubBG_03.NCGR@title	Status Effects	rect=10,9,124,30 style=title fill=img:EventSubBG_02.NCGR box=8,2,118,34 size=16 dx=3
+EventSubBG_03.NCGR@pclr		rect=176,30,48,96 fill=lin
+EventSubBG_03.NCGR@p0	Poison	rect=176,32,48,16 box=168,32,64,16 size=12 wght=Black ink=#7a5030 align=c fill=lin
+EventSubBG_03.NCGR@p1	Paralysis	rect=176,49,48,17 box=168,49,64,17 size=12 wght=Black ink=#7a5030 align=c fill=lin
+EventSubBG_03.NCGR@p2	Blindness	rect=176,67,48,17 box=168,67,64,17 size=12 wght=Black ink=#7a5030 align=c fill=lin
+EventSubBG_03.NCGR@p3	Seal	rect=176,85,48,18 box=168,85,64,18 size=12 wght=Black ink=#7a5030 align=c fill=lin
+EventSubBG_03.NCGR@p4	Sleep	rect=176,104,48,19 box=168,104,64,19 size=12 wght=Black ink=#7a5030 align=c fill=lin
+#style	plate	find=1 size=13 wght=Black ink=#735220 align=c fill=flat:#ffe6ac
+EventSubBG_05.NCGR@a	Heal Only	rect=134,22,106,26 style=plate box=140,22,100,26
+EventSubBG_05.NCGR@b	Save & Return	rect=134,84,106,26 style=plate box=134,84,106,26
+EventSubBG_05.NCGR@c	All Functions	rect=134,146,106,26 style=plate box=140,146,100,26
+EventSubBG_06.NCGR@l1	Star Art: Fire Arrow	rect=114,6,100,20 style=stat size=11
+EventSubBG_06.NCGR@l2	Flare Arrow	rect=114,32,100,16 style=stat size=11
+EventSubBG_06.NCGR@l3	Light hit to one	rect=129,46,88,17 style=stat size=11 ink=#f8f000
+EventSubBG_06.NCGR@name	Tio	rect=8,33,50,13 find=1 size=11 align=l ink=#7a5028 fill=flat:#f6cd6a
+EventSubBG_06.NCGR@band		rect=4,26,76,10 style=copy02
+EventSubBG_07.NCGR@clr1		rect=0,0,130,9 fill=veil:EventSubBG_02.NCGR
+EventSubBG_07.NCGR@clr2		rect=0,9,10,30 fill=veil:EventSubBG_02.NCGR
+EventSubBG_07.NCGR@name		rect=8,30,50,16 style=copy02
+EventSubBG_07.NCGR@s0		rect=118,40,72,15 style=copy02
+EventSubBG_07.NCGR@s1		rect=118,56,72,15 style=copy02
+EventSubBG_07.NCGR@s2		rect=118,72,72,15 style=copy02
+EventSubBG_07.NCGR@s3		rect=118,88,72,15 style=copy02
+EventSubBG_07.NCGR@s4		rect=118,104,72,15 style=copy02
+EventSubBG_07.NCGR@s5		rect=118,120,72,15 style=copy02
+EventSubBG_07.NCGR@s6		rect=118,136,72,15 style=copy02
+EventSubBG_08.NCGR@head		rect=24,3,38,19 style=copy02
+EventSubBG_08.NCGR@name		rect=8,30,50,16 style=copy02
+#style	elem	size=12 wght=Black ink=#7a5030 align=l fill=flat:#f6de9c
+EventSubBG_08.NCGR@e0	Fire	rect=136,32,58,20 box=140,32,54,20 style=elem
+EventSubBG_08.NCGR@e1	Ice	rect=136,60,58,20 box=140,60,54,20 style=elem
+EventSubBG_08.NCGR@e2	Thunder	rect=136,88,58,22 box=140,88,54,22 style=elem
+EventSubBG_08.NCGR@e3	Wind	rect=136,118,58,22 box=140,118,54,22 style=elem
+EventSubBG_07.NCGR@title	Star Art{nl}Elements	rect=10,9,118,30 style=title fill=img:EventSubBG_02.NCGR box=8,2,120,34 size=15 lead=15 dx=3
+EventSubBG_08.NCGR@e4	All Elements	rect=136,146,70,22 box=138,146,56,22 style=elem size=10
+#style	btn	find=1 size=12 wght=Black align=c ink=#838383 edge=#5a2000
+#style	btns	find=1 size=12 wght=Black align=c ink=#ffffff edge=#ac3900
+EventSubBG_09.NCGR@b0	Rest	rect=52,48,56,14 box=44,47,72,16 style=btn
+EventSubBG_09.NCGR@b1	Quests	rect=52,79,56,19 box=44,79,72,19 style=btns
+EventSubBG_09.NCGR@b2	Leave Shop	rect=48,112,64,17 box=44,112,72,17 style=btn
+EventSubBG_09.NCGR@talk	I will introduce you to the Guild quests.{nl}If you want work, leave it to me.	rect=20,145,210,32 find=1 box=22,145,206,32 size=12 lead=16 align=l ink=#ffffff shadow=#412008
+EventSubBG_09.NCGR@title	Guild	rect=6,2,100,34 style=title fill=lin box=10,2,92,36 size=30 dx=2
+EventSubBG_10.NCGR@head	Quests	rect=16,3,44,20 find=1 size=12 wght=Black ink=#ffffff edge=#8b3908 align=c
+EventSubBG_10.NCGR@q1	May I Take Your Order?	rect=9,37,146,16 find=1 size=12 align=l ink=#ffffff shadow=#102030 box=10,37,146,16
+EventSubBG_10.NCGR@q2	Youth Potion	rect=9,59,146,18 find=1 size=12 align=l ink=#ffffff shadow=#201000 box=10,59,146,18
+EventSubBG_10.NCGR@lim	No Limit	rect=156,59,60,18 find=1 size=12 align=c ink=#ffffff shadow=#201000 box=158,59,56,18
+EventSubBG_11.NCGR@head	Quests	rect=16,3,44,20 find=1 size=12 wght=Black ink=#ffffff edge=#8b3908 align=c
+EventSubBG_11.NCGR@q1	May I Take Your Order?	rect=9,37,146,16 find=1 size=12 align=l ink=#ffffff shadow=#102030 box=10,37,146,16
+EventSubBG_11.NCGR@q2	Youth Potion	rect=9,59,146,18 find=1 size=12 align=l ink=#ffffff shadow=#201000 box=10,59,146,18
+EventSubBG_11.NCGR@lim	No Limit	rect=156,59,60,18 find=1 size=12 align=c ink=#ffffff shadow=#201000 box=158,59,56,18
+EventSubBG_12.NCGR@name	May I Take Your Order?	rect=6,9,140,18 find=1 size=12 align=l ink=#ffffff shadow=#201000 box=8,9,140,18
+EventSubBG_12.NCGR@h1	Quest Details	rect=14,37,80,17 find=1 size=11 wght=Black ink=#ffffff edge=#8b3908 align=c
+EventSubBG_12.NCGR@desc	Help a short-handed{nl}shop. In place of the{nl}staff, go take orders{nl}from the townsfolk of{nl}Riverhill.	rect=113,50,133,74 find=1 size=12 lead=15 align=l ink=#ffffff shadow=#201000 box=117,50,127,74
+EventSubBG_12.NCGR@h2	Reward	rect=14,135,56,17 find=1 size=11 wght=Black ink=#ffffff edge=#8b3908 align=c
+EventSubBG_12.NCGR@r1	Herb	rect=43,153,100,17 find=1 size=12 align=l ink=#ffffff shadow=#201000 box=44,153,100,17
+EventSubBG_12.NCGR@n1	x3	rect=180,153,40,17 find=1 size=12 align=r ink=#ffffff shadow=#201000 box=180,153,28,17
+EventSubBG_12.NCGR@r2	Saint's Cross	rect=43,171,100,17 find=1 size=12 align=l ink=#ffffff shadow=#201000 box=44,171,100,17
+EventSubBG_12.NCGR@n2	x1	rect=180,171,40,17 find=1 size=12 align=r ink=#ffffff shadow=#201000 box=180,171,28,17
+EventSubBG_14.NCGR@t1	May I Take Your Order?	rect=70,14,130,22 find=1 size=12 align=c ink=#ffffff shadow=#201000 box=64,14,140,22
+EventSubBG_14.NCGR@t2	May I Take Your Order?	rect=80,64,130,20 find=1 size=12 align=c ink=#ffffff shadow=#000000 box=74,64,140,20
+EventSubBG_15.NCGR@t1	May I Take Your Order?	rect=56,10,148,18 find=1 size=12 align=c ink=#201008 box=56,10,148,18
+EventSubBG_15.NCGR@desc	Help a short-handed{nl}shop. In place of the{nl}staff, go take orders{nl}from the townsfolk of{nl}Riverhill.	rect=58,32,150,70 find=1 size=12 lead=15 align=l ink=#201008 box=62,32,146,70
+EventSubBG_14.NCGR@badge	!	rect=46,67,11,11 size=9 wght=Black align=c ink=#ffffff fill=flat:#188b10
+EventSubBG_15.NCGR@blk		rect=83,132,100,33 fill=flat:#f6de94
+EventSubBG_15.NCGR@blk2		rect=190,132,36,33 fill=flat:#f6de94
+EventSubBG_15.NCGR@r1	Herb	rect=83,134,100,14 size=12 align=l ink=#201008 fill=flat:#f6de94
+EventSubBG_15.NCGR@r2	Saint's Cross	rect=83,149,100,14 size=12 align=l ink=#201008 fill=flat:#f6de94
+EventSubBG_15.NCGR@n1	x3	rect=194,134,25,14 size=12 align=r ink=#201008 fill=flat:#f6de94
+EventSubBG_15.NCGR@n2	x1	rect=194,149,25,14 size=12 align=r ink=#201008 fill=flat:#f6de94
+EventSubBG_16.NCGR@clr1		rect=0,0,164,9 fill=veil:EventSubBG_17.NCGR
+EventSubBG_16.NCGR@clr2		rect=0,9,10,32 fill=veil:EventSubBG_17.NCGR
+EventSubBG_16.NCGR@title	Party	rect=10,9,154,32 style=title fill=img:EventSubBG_17.NCGR box=8,3,150,34 size=28 dx=3
+EventSubBG_13.NCGR@b1	Help	rect=80,105,88,18 find=1 size=12 wght=Black italic=1 align=c ink=#837b83 edge=#522000
+EventSubBG_13.NCGR@title	Quest List	rect=6,2,124,34 style=title fill=lin box=8,3,120,34 size=26 dx=2
+EventSubBG_13.NCGR@b0	Quest List	rect=74,73,100,21 find=1 size=12 wght=Black italic=1 align=c ink=#ffffff edge=#944100 box=74,76,100,17
+EventSubBG_16.NCGR@msg	Choose a party.	rect=32,161,192,16 fill=flat:#5e4620 size=12 align=l ink=#ffffff shadow=#201000 dx=1
+EventSubBG_17.NCGR@msg	Choose a party.	rect=32,161,192,16 fill=flat:#5e4620 size=12 align=l ink=#ffffff shadow=#201000 dx=1
+EventSubBG_18.NCGR@title	Combo System	rect=3,1,204,36 style=title fill=lin box=6,2,200,34 size=28 dx=2
+#style	plate1	rect=5,150,44,12 find=1 size=10 wght=Black align=l ink=#52209c box=7,150,44,12 dy=0
+#style	plate2	rect=69,150,44,12 find=1 size=10 wght=Black align=l ink=#52209c box=71,150,44,12
+EventSubBG_19.NCGR@pl1	Tio	style=plate1
+EventSubBG_19.NCGR@pl2	Wanda	style=plate2
+EventSubBG_20.NCGR@pl1	Tio	style=plate1
+EventSubBG_20.NCGR@pl2	Wanda	style=plate2
+EventSubBG_21.NCGR@pl1	Tio	style=plate1
+EventSubBG_21.NCGR@pl2	Wanda	style=plate2
+EventSubBG_22.NCGR@pl1	Tio	style=plate1
+EventSubBG_22.NCGR@pl2	Wanda	style=plate2
+EventSubBG_25.NCGR@pl1	Tio	style=plate1
+EventSubBG_25.NCGR@pl2	Wanda	style=plate2
+EventSubBG_26.NCGR@pl1	Tio	style=plate1
+EventSubBG_26.NCGR@pl2	Wanda	style=plate2
+EventSubBG_27.NCGR@pl1	Tio	style=plate1
+EventSubBG_27.NCGR@pl2	Wanda	style=plate2
+EventSubBG_28.NCGR@pl1	Tio	style=plate1
+EventSubBG_28.NCGR@pl2	Wanda	style=plate2
+EventSubBG_33.NCGR@pl1	Tio	style=plate1
+EventSubBG_33.NCGR@pl2	Wanda	style=plate2
+EventSubBG_34.NCGR@pl1	Tio	style=plate1
+EventSubBG_34.NCGR@pl2	Wanda	style=plate2
+EventSubBG_35.NCGR@pl1	Tio	style=plate1
+EventSubBG_35.NCGR@pl2	Wanda	style=plate2
+EventSubBG_22.NCGR@lab	Order	rect=112,30,42,10 find=1 size=8 wght=Black align=c ink=#f6f6f6 edge=#521894 box=112,30,42,10
+EventSubBG_23.NCGR@tag	Order	rect=10,5,38,11 size=9 wght=Black align=c ink=#52209c fill=flat:#ffffff
+EventSubBG_23.NCGR@n1	Tio	rect=15,30,66,16 find=1 size=12 align=l ink=#f6f6f6 box=16,30,66,16
+EventSubBG_23.NCGR@n2	Wanda	rect=15,48,66,13 find=1 size=12 align=l ink=#f6f6f6 box=16,47,66,14
+EventSubBG_24.NCGR@tag	Order	rect=10,5,38,11 size=9 wght=Black align=c ink=#52209c fill=flat:#ffffff
+EventSubBG_24.NCGR@n1	Tio	rect=15,30,66,16 find=1 size=12 align=l ink=#181818 box=16,30,66,16
+EventSubBG_24.NCGR@n2	Wanda	rect=15,48,66,13 find=1 size=12 align=l ink=#181818 box=16,47,66,14
+EventSubBG_24.NCGR@pl1	Wanda	style=plate1
+EventSubBG_24.NCGR@pl2	Tio	rect=165,150,44,12 find=1 size=10 wght=Black align=l ink=#52209c box=167,150,44,12
+EventSubBG_22.NCGR@strip		rect=2,0,114,9 fill=lin
+EventSubBG_22.NCGR@title	Turn{nl}Order	rect=4,9,112,29 style=title fill=copy:0,30 box=4,1,110,36 size=18 lead=17 dx=2
+EventSubBG_15.NCGR@badge	Reward	rect=53,141,26,13 size=8 wght=Black track=-1 align=c ink=#ffffff fill=flat:#7b3100
+EventSubBG_02.NCGR@head	Stats	rect=24,3,38,19 find=1 size=10 wght=Black ink=#ffffff edge=#5a2a10 align=c
+EventSubBG_06.NCGR@title	Tome	rect=4,3,76,23 box=6,2,100,30 style=title size=24 fill=lin
+#style	pink	find=1 thr=150 pad=3 size=14 wght=Black italic=1 align=c ink=#ee394a:#c541b4 edge=#ffffff ew=1
+#style	violet	find=1 thr=150 pad=3 size=14 wght=Black italic=1 align=c ink=#6a31d5:#835ad5 edge=#ffffff ew=1
+EventSubBG_26.NCGR@t1	Fire	rect=22,42,60,26 style=pink
+EventSubBG_27.NCGR@t1	Fire	rect=78,32,60,24 style=pink
+EventSubBG_28.NCGR@bub	Flare Arrow+	rect=84,8,90,20 find=1 size=12 align=c ink=#f6f6f6 shadow=#202030
+EventSubBG_28.NCGR@ban	Advanced Star Skill!!	rect=126,122,128,26 find=1 thr=150 pad=3 size=13 wght=Black italic=1 align=c ink=#6a31d5:#835ad5 edge=#ffffff ew=1
+EventSubBG_26.NCGR@t2	Fire	rect=166,86,52,21 box=167,87,50,19 style=violet find= fill=col
+EventSubBG_25.NCGR@lab	Fight	rect=1,1,1,1 fill=lin box=90,31,28,8 size=8 wght=Black align=c ink=#f6f6f6 edge=#521894 dy=-1
+EventSubBG_25.NCGR@strip		rect=2,0,121,10 fill=lin
+EventSubBG_25.NCGR@title	Advanced{nl}Star Skill	rect=4,10,118,28 style=title fill=copy:0,30 box=4,1,84,36 size=15 lead=16 dx=2
+EventSubBG_04.NCGR@c1		rect=3,0,210,9 fill=lin
+EventSubBG_04.NCGR@c2		rect=3,9,8,30 fill=col
+EventSubBG_04.NCGR@title	Regenerator	rect=11,9,202,30 box=8,3,200,34 style=title size=28 dx=2 fill=copy:0,36
+EventSubBG_29.NCGR@c1		rect=3,0,240,9 fill=lin
+EventSubBG_29.NCGR@c2		rect=3,9,8,30 fill=col
+EventSubBG_29.NCGR@title	Story Pieces	rect=11,9,236,30 box=8,3,230,34 style=title size=30 dx=2 fill=copy:0,36
+EventSubBG_30.NCGR@sel	Wait for the Hero	rect=70,22,114,10 find=1 size=9 align=c ink=#f6f6f6
+EventSubBG_30.NCGR@row	Return to Town Once	rect=70,51,114,11 find=1 size=9 align=c ink=#f6f6f6
+EventSubBG_30.NCGR@name	Tio	rect=62,79,26,8 fill=inpaint size=8 align=l ink=#f6f6f6 shadow=#201000
+EventSubBG_30.NCGR@msg	Honestly, I am sick of{nl}this already... *grumble*	rect=62,91,100,20 fill=inpaint size=9 lead=11 align=l ink=#f6f6f6 shadow=#201000

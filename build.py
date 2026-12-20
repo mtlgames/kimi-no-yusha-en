@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
+import arm9patch  # noqa: E402
 import check_rom  # noqa: E402
 import extract_text  # noqa: E402
 import gfx  # noqa: E402
@@ -27,6 +28,10 @@ def main():
     romfs.unpack(orig, TREE)
     # Write English from script/**/*.json into the unpacked tree (0 edits in phase 4 -> identity).
     n = extract_text.apply_edits(TREE)
+    # Small arm9 data patches (patches/arm9.tsv), each checked against its original bytes.
+    p = arm9patch.apply(TREE)
+    if p:
+        print(f"applied {p} arm9 data patches")
     # Re-import redrawn graphics text (gfx/out/<group>/*.png); nothing happens while gfx/out/ is empty.
     g = gfx.apply(TREE)
     if g:

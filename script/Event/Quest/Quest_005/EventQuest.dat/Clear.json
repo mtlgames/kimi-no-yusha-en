@@ -5,35 +5,35 @@
   {
    "id": "Event/Quest/Quest_005/EventQuest.dat/Clear:0004d",
    "jp": "よう、おかえり。{nl}首尾はどうだ？",
-   "en": "",
+   "en": "Hey, welcome back.{nl}How'd it go?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_005/EventQuest.dat/Clear:00084",
    "jp": "ふふっ！{nl}魔物はちゃんと倒したわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}はい、これがキロク。",
-   "en": "",
+   "en": "Hehe!{nl}I took care of the monster{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Here's the record.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_005/EventQuest.dat/Clear:000da",
    "jp": "おう、よくやってくれた。{nl}ほら、報酬だ。{nl}おまえら、次も頼んだぜ？",
-   "en": "",
+   "en": "Good work.{nl}Here's your reward.{nl}You lot'll help next time too, yeah?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_005/EventQuest.dat/Clear:00135",
    "jp": "{esc:03}鍵技・焔凍刃{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Key: Fire & Frost{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_005/EventQuest.dat/Clear:00163",
    "jp": "{esc:03}蒼鉛石の剣{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Azure Lead Sword{esc:01}!",
    "max": 255,
    "op": "caption"
   }

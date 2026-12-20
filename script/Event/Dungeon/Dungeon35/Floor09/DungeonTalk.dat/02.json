@@ -5,35 +5,35 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor09/DungeonTalk.dat/02:0004b",
    "jp": "ビ、ビックリしたわぁ…。",
-   "en": "",
+   "en": "Wh-what a scare...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor09/DungeonTalk.dat/02:0007b",
    "jp": "大丈夫{esc:09}{esc:20}？{esc:09}{esc:02}　ケガはない？",
-   "en": "",
+   "en": "Are you okay{esc:09}{esc:20}?{esc:09}{esc:02} You're not hurt?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor09/DungeonTalk.dat/02:000e0",
    "jp": "ありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクは大丈夫…だけど…花が…。",
-   "en": "",
+   "en": "Thank you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm okay... but... the flowers...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor09/DungeonTalk.dat/02:0012b",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ごめん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちがここで戦ったから…。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Sorry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's because we fought here...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon35/Floor09/DungeonTalk.dat/02:0017c",
    "jp": "一つだけ残ってる！{nl}これで充分だよ。",
-   "en": "",
+   "en": "There's one left!{nl}This is plenty.",
    "max": 255,
    "op": "msg"
   }

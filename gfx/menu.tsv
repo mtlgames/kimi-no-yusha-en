@@ -1,0 +1,53 @@
+# name	English	class and options. Plain rows go through tools/gfx.py draw; `#H` rows (tools/gfx_menu.py, mode R/P/U/M, see its docstring) are for transparent lettering, coins, micro caps and multi-edit sheets.
+SysMenuPartsObject.NCBR.c0	Items	menu-button rect=41,4,70,13 ink=111 edge=101
+SysMenuPartsObject.NCBR.c1	Star Skills	menu-button rect=41,4,70,13 ink=127 edge=117
+SysMenuPartsObject.NCBR.c2	Settings	menu-button rect=41,4,70,13 ink=159 edge=148
+SysMenuPartsObject.NCBR.c3	Status	menu-button rect=41,4,70,13 ink=143 edge=132
+SysMenuPartsObject.NCBR.c4	Save/Load	menu-button rect=41,4,70,13 ink=175 edge=164
+SysMenuPartsObject.NCBR.c5	Hero's Diary	menu-button rect=41,4,70,13 ink=191 edge=180
+SysMenuPartsObject.NCBR.c6	Party	menu-button rect=41,4,70,13 ink=207 edge=195
+SysMenuPartsObject.NCBR.c7	Save	menu-button rect=41,4,70,13 ink=223 edge=212
+SysMenuPartsObject.NCBR.c8	Load	menu-button rect=41,4,70,13 ink=239 edge=228
+WindowObject.NCGR.c0	Stats	menu-button rect=27,5,29,15 ink=15 edge=2 fill=paper:2
+WindowObject.NCGR.c1	Tome	menu-button rect=27,5,29,15 ink=31 edge=18 fill=paper:18
+WindowObject.NCGR.c2	Skill	menu-button rect=27,5,29,15 ink=47 edge=33 fill=paper:33
+WindowObject.NCGR.c3	Equip	menu-button rect=27,5,29,15 ink=63 edge=50 fill=paper:50
+WindowObject.NCGR.c4	Growth	menu-button rect=27,5,29,15 ink=79 edge=66 fill=paper:66
+#H BackupBgDown.NCBR.c1	Save	R rect=0,0,40,16 ink=229 edge=4 radius=1 size=12
+#H BackupBgDown.NCBR.c2	Load	R rect=0,0,40,16 ink=229 edge=4 radius=1 size=12
+#H HeroDiaryTEX.NCBR.c11	Story Pieces	R rect=0,0,112,16 ink=47 edge=165 radius=1 size=12
+#H HeroDiaryTEX.NCBR.c12	Quest List	R rect=0,0,64,16 ink=47 edge=165 radius=1 size=12
+#H HeroDiaryTEX.NCBR.c13	Combo List	R rect=0,0,88,16 ink=47 edge=165 radius=1 size=12
+#H HeroDiaryTEX.NCBR.c14	Help	R rect=0,0,48,24 ink=47 edge=165 radius=1 size=12 dy=3
+#H QuestDoorObj.NCGR.c2	Reward	U rect=2,2,24,11 bg=4 ink=38 edge=4 align=centre
+#H QuestMainTex.NCBR.c8	OK	M centre=9,9 radius=6 body=18 ink=131 shadow=9
+#H QuestMainTex.NCBR.c9	X	M centre=9,9 radius=6 body=17 ink=140 shadow=5
+#H QuestMainTex.NCBR.c10	NEW	M centre=9,9 radius=7 body=21 ink=147 shadow=6
+#H SysMenuSprite.NCBR	Wanda	U rect=0,48,32,8 ink=15 edge=1
+#H SysMenuSprite.NCBR	Tio	U rect=0,56,32,8 ink=15 edge=1
+#H SysMenuSprite.NCBR	Tango	U rect=0,64,32,8 ink=15 edge=1
+#H SysMenuSprite.NCBR	Gray	U rect=0,72,32,8 ink=15 edge=1
+#H SysMenuSprite.NCBR	Dranco	U rect=0,80,32,8 ink=15 edge=1
+#H SysMenuSprite.NCBR	Aroma	U rect=0,88,32,8 ink=15 edge=1
+#H SysMenuSprite.NCBR	Fije	U rect=0,96,32,8 ink=15 edge=1
+#H SysMenuSprite.NCBR	Lunate	U rect=0,104,32,8 ink=15 edge=1
+#H SysMenuSprite.NCBR	Silk	U rect=0,112,32,8 ink=15 edge=1
+#H SysMenuSprite.NCBR	Heim	U rect=0,120,32,8 ink=15 edge=1
+#H SysMenuSprite.NCBR	Sell	R rect=64,48,32,16 ink=15 edge=3 radius=1 wght=Bold size=13
+#H SysMenuSprite.NCBR	Buy	R rect=64,64,32,16 ink=15 edge=3 radius=1 wght=Bold size=13
+#H SysMenuSprite.NCBR	Tome	R rect=64,80,32,16 ink=15 edge=3 radius=1 wght=Bold size=13
+#H SysMenuSprite.NCBR	Items	R rect=64,96,32,16 ink=15 edge=3 radius=1 wght=Bold size=13
+#H SysMenuSprite.NCBR	Skill	R rect=64,112,32,16 ink=15 edge=3 radius=1 wght=Bold size=13
+#H SysMenuSprite.NCBR	Equip	R rect=64,128,32,16 ink=15 edge=3 radius=1 wght=Bold size=13
+#H SysMenuSprite.NCBR	Quest	R rect=64,144,32,16 ink=15 edge=3 radius=1 wght=Bold size=13
+#H SysMenuBgStr.NCGR	HP	S rect=205,0,51,16 dx=4 ink=15 shadow=9
+#H SysMenuBgStr.NCGR	SP	S rect=205,16,51,16 dx=4 ink=15 shadow=9
+#H SysMenuBgStr.NCGR	Strength	S rect=205,32,51,16 dx=4 ink=15 shadow=9
+#H SysMenuBgStr.NCGR	Intellect	S rect=205,48,51,16 dx=4 ink=15 shadow=9
+#H SysMenuBgStr.NCGR	Defense	S rect=205,64,51,16 dx=4 ink=15 shadow=9
+#H SysMenuBgStr.NCGR	Spirit	S rect=205,80,51,16 dx=4 ink=15 shadow=9
+#H SysMenuBgStr.NCGR	Speed	S rect=205,96,51,16 dx=4 ink=15 shadow=9
+#H SysMenuBgStr.NCGR	Dexterity	S rect=205,112,51,16 dx=4 ink=15 shadow=9
+#H SysMenuBgStr.NCGR	Luck	S rect=205,128,51,16 dx=4 ink=15 shadow=9
+#H SysMenuBgStr.NCGR	EXP	S rect=205,144,51,16 dx=4 ink=15 shadow=9
+#H SysMenuBgStr.NCGR	NEXT	S rect=205,160,51,16 dx=4 ink=15 shadow=9

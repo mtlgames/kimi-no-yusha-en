@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0003c",
    "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　ねぇ！　これ！",
-   "en": "",
+   "en": "Ah{esc:09}{esc:20}!{esc:09}{esc:02} Hey! Look at this!",
    "max": 255,
    "op": "msg"
   },
@@ -19,77 +19,77 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:000bc",
    "jp": "ちょっと！　グレイさん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}先に見つけたのはわたしよ！{nl}横取りしないでちょうだい！",
-   "en": "",
+   "en": "Hey! Gray-san{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I found it first!{nl}Don't you dare snatch it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0012a",
    "jp": "…ちっ。",
-   "en": "",
+   "en": "...Tch.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0016e",
    "jp": "グレイ…？",
-   "en": "",
+   "en": "Gray...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0018f",
    "jp": "{esc:03}癒しの石{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained a{nl}{esc:03}Healing Stone{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:001d3",
    "jp": "これ{esc:09}{esc:20}…{esc:09}{esc:02}星の記憶じゃない…ね。",
-   "en": "",
+   "en": "This{esc:09}{esc:20}...{esc:09}{esc:02}isn't a Star Memory... is it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00230",
    "jp": "星の記憶だと思ったのですが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}残念です。",
-   "en": "",
+   "en": "I thought it was a Star Memory{esc:09}{esc:20}...{esc:09}{esc:02}{nl}How disappointing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00277",
    "jp": "気にしないで。{nl}誰にでも間違いはあるし。",
-   "en": "",
+   "en": "Don't worry about it.{nl}Everyone makes mistakes.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:002da",
    "jp": "さ、あとは、やくそうだけね。",
-   "en": "",
+   "en": "Now all that's left is the herb.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0030e",
    "jp": "うん。どこにあるのかな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}奥まできたけど、{nl}それっぽいの、ないよね？",
-   "en": "",
+   "en": "Yeah. Where could it be{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We're pretty deep in, but I don't{nl}see anything like it, do you?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0039f",
    "jp": "ええ…{esc:09}{esc:20}。{esc:09}{esc:02}今のところは…。",
-   "en": "",
+   "en": "No..{esc:09}{esc:20}.{esc:09}{esc:02} Not so far...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:003ca",
    "jp": "あそこ…。",
-   "en": "",
+   "en": "Over there...",
    "max": 255,
    "op": "msg"
   },
@@ -103,35 +103,35 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0045d",
    "jp": "あ、ありました{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やくそう{esc:09}{esc:20}…{esc:09}{esc:02}ここに！",
-   "en": "",
+   "en": "Th-there it is{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The herb{esc:09}{esc:20}...{esc:09}{esc:02}right here!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:004c7",
    "jp": "よかった{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それじゃ、それを{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Great{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Then let's take it{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00522",
    "jp": "わぁ！？",
-   "en": "",
+   "en": "Whoa!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0055e",
    "jp": "ちょ、ちょっと～～{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんなのよ、この揺れは～～！",
-   "en": "",
+   "en": "H-heyyy{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What's with all this shakiiing!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:005b3",
    "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　岩が！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あぶない！　逃げて！",
-   "en": "",
+   "en": "Ah{esc:09}{esc:20}!{esc:09}{esc:02} Rocks!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Look out! Run!",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00656",
    "jp": "あ…。",
-   "en": "",
+   "en": "Ah...",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:006c7",
    "jp": "来るぞッ！",
-   "en": "",
+   "en": "Here it comes!",
    "max": 255,
    "op": "msg"
   }

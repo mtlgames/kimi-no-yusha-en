@@ -5,28 +5,28 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00057",
    "jp": "ここよ！{nl}ここだわ！",
-   "en": "",
+   "en": "This is it!{nl}This is the place!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00095",
    "jp": "わあ！{nl}いいところねえ～。{nl}風が気持ちいいわー…！",
-   "en": "",
+   "en": "Wow!{nl}What a lovely spot!{nl}The breeze feels so nice...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:000fe",
    "jp": "ボクたち以外、誰もいないみたいだ。{nl}まだ、相手の人、来てないみたいだね。",
-   "en": "",
+   "en": "Looks like no one's here but us.{nl}The person you're meeting isn't{nl}here yet, I guess.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00181",
    "jp": "もうすぐ来ると思うけど…。",
-   "en": "",
+   "en": "I think he'll be here soon...",
    "max": 255,
    "op": "msg"
   },
@@ -47,49 +47,49 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:0021d",
    "jp": "ねぇ、せっかくだから聞かせて{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やっぱり、願いごとがあるから{nl}ここで約束をしているの？",
-   "en": "",
+   "en": "Hey, since we're here, tell me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Is it because you have a wish{nl}that you two meet here?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00291",
    "jp": "それも一つの理由だけど…。{nl}でも、それだけじゃないの。",
-   "en": "",
+   "en": "That's one reason, but...{nl}it isn't the only one.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:002d5",
    "jp": "彼{esc:09}{esc:20}…{esc:09}{esc:02}遠い村に住んでてね、{nl}年に一回しか会えないの。",
-   "en": "",
+   "en": "He{esc:09}{esc:20}...{esc:09}{esc:02}lives in a faraway village,{nl}so we can only meet once a year.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00319",
    "jp": "それに仕事もあるから、{nl}こっちまで来る時間がなかなか{nl}取れないのよ。",
-   "en": "",
+   "en": "And with his work, too,{nl}he can hardly ever find the time{nl}to come all the way here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00366",
    "jp": "それで、どうするか話した結果、{nl}会う場所をここに決めたの。",
-   "en": "",
+   "en": "So we talked it over, and{nl}decided to meet right here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:003b7",
    "jp": "二人が次もまた無事に{nl}会えますように{esc:09}{esc:20}。{esc:09}{esc:02}って{nl}星空の下で願いながら。",
-   "en": "",
+   "en": "\"Let us both meet safely again{nl}next time{esc:09}{esc:20}.{esc:09}{esc:02}\" That's what{nl}we wish for under the starry sky.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00417",
    "jp": "ロ、ロマンチックー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いいわぁー…。",
-   "en": "",
+   "en": "H-how romantic..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}How lovelyyy...",
    "max": 255,
    "op": "msg"
   },
@@ -103,112 +103,112 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:004d7",
    "jp": "どんな時でも{nl}愛想のないやつねぇー…。",
-   "en": "",
+   "en": "What a sourpuss,{nl}no matter the occasion...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00546",
    "jp": "着いてから随分経つけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}相手の人、無事かな。",
-   "en": "",
+   "en": "We've been here quite a while{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I hope he's all right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00593",
    "jp": "えっ？{nl}ど、どういうこと？",
-   "en": "",
+   "en": "Huh?{nl}Wh-what do you mean?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:005e8",
    "jp": "ここに来るまでの間に{nl}何度も魔物に遭遇したからな。",
-   "en": "",
+   "en": "We ran into monsters time and again{nl}on our way here, after all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00631",
    "jp": "でも、大丈夫よ、きっと！",
-   "en": "",
+   "en": "But I'm sure he's fine!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00661",
    "jp": "なぜ、そう思う？",
-   "en": "",
+   "en": "What makes you think so?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00689",
    "jp": "だって、願いが叶う場所でしょ？{nl}なら、平気よ！",
-   "en": "",
+   "en": "It's a place where wishes come true,{nl}isn't it? So he'll be okay!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:006ce",
    "jp": "これだからキミは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}物事を単純にとらえすぎだ。",
-   "en": "",
+   "en": "Honestly, you..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You see things far too simply.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:0071d",
    "jp": "キーッ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なによ！！{nl}夢くらい抱いたっていいじゃない！",
-   "en": "",
+   "en": "Grrr{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What!?{nl}Can't a girl have a dream or two!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00792",
    "jp": "まぁまぁ、タンゴ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオちゃんだって、一応女の子だし{nl}それくらいは{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Now, now, Tango{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tio-chan's a girl too, sort of,{nl}so a little of that is{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:0081b",
    "jp": "ちょ、ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}{nl}一応ってなによ、一応って！{nl}失礼しちゃうわ！",
-   "en": "",
+   "en": "H-hey{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What do you mean, \"sort of\"!?{nl}How rude!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00877",
    "jp": "あはは、ごめんごめん！",
-   "en": "",
+   "en": "Ahaha, sorry, sorry!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:008c9",
    "jp": "あなたたち、仲がいいのね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}せっかくだから、あなたたちも{nl}願いごと、してみたらどう？",
-   "en": "",
+   "en": "You're all such good friends{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Since you're here, why don't you{nl}make a wish too?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:0093b",
    "jp": "願いごと…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ステキ！！{nl}そうね、そうしましょう！",
-   "en": "",
+   "en": "A wish...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}How lovely!!{nl}Yes, let's do it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:009aa",
    "jp": "願い、か…。",
-   "en": "",
+   "en": "A wish, huh...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:009e4",
    "jp": "グレイも、なにか願いごとあるの？",
-   "en": "",
+   "en": "Gray, do you have a wish too?",
    "max": 255,
    "op": "msg"
   },
@@ -222,91 +222,91 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00a4a",
    "jp": "グレイ？",
-   "en": "",
+   "en": "Gray?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00a6a",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}くだらない。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Pointless.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00a98",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00ab6",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ふん。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Hmph.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00b04",
    "jp": "グレイ…？",
-   "en": "",
+   "en": "Gray...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00b4f",
    "jp": "ワンダさん{esc:09}{esc:20}！{esc:09}{esc:02}　ワンダさんは{nl}もうお願いごとした！？",
-   "en": "",
+   "en": "Wanda-san{esc:09}{esc:20}!{esc:09}{esc:02} Have you{nl}made your wish yet!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00ba0",
    "jp": "う、うん。",
-   "en": "",
+   "en": "Y-yeah.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00bb5",
    "jp": "なになに{esc:09}{esc:20}？{esc:09}{esc:02}　なにをお願いしたの？",
-   "en": "",
+   "en": "Ooh, what{esc:09}{esc:20}?{esc:09}{esc:02} What did you wish for?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00bf5",
    "jp": "秘密だよ。{nl}ティオちゃんは？",
-   "en": "",
+   "en": "It's a secret.{nl}What about you, Tio-chan?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00c28",
    "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}わ、わたしは{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Uh{esc:09}{esc:20}...{esc:09}{esc:02}w-well, I{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00c80",
    "jp": "どうせくだらないことだろう。",
-   "en": "",
+   "en": "Something silly, no doubt.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00cb4",
    "jp": "もう！{nl}何度も何度も失礼ね！",
-   "en": "",
+   "en": "Ugh!{nl}You're rude every single time!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00ce7",
    "jp": "いい{esc:09}{esc:20}？{esc:09}{esc:02}　よーく、聞いてなさい。{nl}わたしの願いはね{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Ready{esc:09}{esc:20}?{esc:09}{esc:02} Now listen closely.{nl}My wish is{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -320,42 +320,42 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00d8a",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00de0",
    "jp": "ねぇ、どうしたの？{nl}そんな暗い顔して…。",
-   "en": "",
+   "en": "Hey, what's wrong?{nl}You look so down...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00e12",
    "jp": "ちょっとね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここに着いてから結構経つし{esc:09}{esc:20}…{esc:09}{esc:02}{nl}来ないのかなぁって思っちゃって…。",
-   "en": "",
+   "en": "It's just..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We've been here quite a while{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I began to fear he isn't coming...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00eb6",
    "jp": "エミリア！",
-   "en": "",
+   "en": "Emilia!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00f01",
    "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　アンソニー！！",
-   "en": "",
+   "en": "Huh...{esc:09}{esc:20}?{esc:09}{esc:02} Anthony!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00f56",
    "jp": "エミリア、会いたか{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Emilia, I missed{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -369,84 +369,84 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01011",
    "jp": "ぐわあっ！！",
-   "en": "",
+   "en": "Gwaaah!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01061",
    "jp": "あ、あぶないっ！{nl}みんな、助けるわよ！！",
-   "en": "",
+   "en": "L-look out!{nl}Everyone, let's save him!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:010ec",
    "jp": "エミリアさん？",
-   "en": "",
+   "en": "Emilia-san?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01112",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01130",
    "jp": "あなたが、エミリアさんですよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}よかった…。{nl}本当にいたんだ。",
-   "en": "",
+   "en": "You're Emilia-san, aren't you{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Thank goodness...{nl}You really are here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:0118e",
    "jp": "あ、あなたは…？",
-   "en": "",
+   "en": "A-and you are...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:011b6",
    "jp": "ああ、すいません。{nl}ボクはセーガル{esc:09}{esc:20}。{esc:09}{esc:02}アンソニーの弟です。",
-   "en": "",
+   "en": "Oh, I'm sorry.{nl}I'm Segal{esc:09}{esc:20}.{esc:09}{esc:02} Anthony's little brother.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01200",
    "jp": "アンソニーの…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、どうしてあなたが？",
-   "en": "",
+   "en": "Anthony's..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But why are you here?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:0123c",
    "jp": "アンソニーは、アンソニーは{nl}どこにいるの！？",
-   "en": "",
+   "en": "Anthony... Where is Anthony!?{nl}Where is he!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:0127f",
    "jp": "{esc:09}{esc:09}………{esc:09}{esc:02}ごめん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それが、兄の残した最後の言葉でした。",
-   "en": "",
+   "en": "{esc:09}{esc:09}...{esc:09}{esc:02}\"I'm sorry{esc:09}{esc:20}.{esc:09}{esc:02}\"{nl}Those were my brother's last words.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:012de",
    "jp": "ウ、ウソ！！{nl}そんなの信じない。",
-   "en": "",
+   "en": "N-no!!{nl}I don't believe it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01315",
    "jp": "エミリアさん…。{nl}あそこを見てもらえますか？",
-   "en": "",
+   "en": "Emilia-san...{nl}Could you look over there?",
    "max": 255,
    "op": "msg"
   },
@@ -460,70 +460,70 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:013c6",
    "jp": "あ、あれって、もしかして…。",
-   "en": "",
+   "en": "Th-that's... don't tell me...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:013ed",
    "jp": "うん…{nl}誰かのお墓みたいだね。",
-   "en": "",
+   "en": "Yeah...{nl}Looks like someone's grave.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01443",
    "jp": "“最後の約束を果たすために。{nl}アンソニー、この丘に永眠す{esc:09}{esc:20}”{esc:09}{esc:02}か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これは、あなたが？",
-   "en": "",
+   "en": "\"To fulfill his final promise,{nl}Anthony sleeps on this hill{esc:09}{esc:20}\"{esc:09}{esc:02}..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Did you put this here?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:014e1",
    "jp": "はい。{nl}ボクたちの村からは{nl}随分遠いのですが。",
-   "en": "",
+   "en": "Yes.{nl}It's quite far from{nl}our village, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01525",
    "jp": "ここは、兄が一番来たかった場所で、{nl}一番会いたかった人が来る場所だって{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そう思ったから…。",
-   "en": "",
+   "en": "My brother longed to come here most,{nl}and the one he longed to see would{nl}come here too{esc:09}{esc:20}.{esc:09}{esc:02} Or so I thought...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:015c0",
    "jp": "そんな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんな形でしか、会えないなんて…。",
-   "en": "",
+   "en": "No..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We can only meet like this now...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01626",
    "jp": "エミリアさん、これを…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}生前、兄が育てていたラームの花です。",
-   "en": "",
+   "en": "Emilia-san, please take this..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's a Raam flower my brother grew{nl}while he was alive.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01683",
    "jp": "この花をあなたに贈って、この丘で{nl}願いをかなえるんだって{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いつも、そう言ってました。",
-   "en": "",
+   "en": "\"I'll give her this flower and make{nl}our wish come true on this hill{esc:09}{esc:20}...{esc:09}{esc:02}\"{nl}That's what he always said.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:016f9",
    "jp": "そう、キレイな花ね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でもアンソニーは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}あの人はもういない！",
-   "en": "",
+   "en": "I see. It's a beautiful flower..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But Anthony{esc:09}{esc:20}...{esc:09}{esc:02}{nl}he's gone now!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:0175f",
    "jp": "この丘があっても{esc:09}{esc:20}…{esc:09}{esc:02}花が残されても{esc:09}{esc:20}…{esc:09}{esc:02}{nl}あの人は、あの人はもう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}う…ううっ{esc:09}{esc:20}、{esc:09}{esc:02}ううう…。",
-   "en": "",
+   "en": "The hill{esc:09}{esc:20}...{esc:09}{esc:02}the flower he left{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but he... he's already..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Nn... *sob*{esc:09}{esc:20},{esc:09}{esc:02} *sob*...",
    "max": 255,
    "op": "msg"
   },
@@ -537,35 +537,35 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01890",
    "jp": "アンソニー…。",
-   "en": "",
+   "en": "Anthony...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:018a9",
    "jp": "に、兄さん…。",
-   "en": "",
+   "en": "B-brother...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:018f0",
    "jp": "ウソ…。{nl}タンゴさん、これって一体！？",
-   "en": "",
+   "en": "No way...{nl}Tango-san, what on earth is this!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01951",
    "jp": "落ち着いて。{nl}大丈夫、悪い力は感じないよ。",
-   "en": "",
+   "en": "Stay calm.{nl}It's okay. I don't sense any evil.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:019b3",
    "jp": "確かに魔法的な力は感じるが…{nl}邪悪な気配はなさそうだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（むしろ、温かささえ感じるようだ）",
-   "en": "",
+   "en": "There is magical power here, yes...{nl}but no hint of evil{esc:09}{esc:20}.{esc:09}{esc:02}{nl}(If anything, it feels almost warm.)",
    "max": 255,
    "op": "msg"
   },
@@ -579,182 +579,182 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01aaf",
    "jp": "アンソニー…アンソニー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}どうして死んだりしたのよ！",
-   "en": "",
+   "en": "Anthony... Anthony{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Why did you have to go and die!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01af5",
    "jp": "約束したじゃない。{nl}ここで会うって…。",
-   "en": "",
+   "en": "You promised, didn't you?{nl}That we'd meet here...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01b25",
    "jp": "約束したじゃない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}私たち…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}戻ってきてよ！　お願いだからっ！",
-   "en": "",
+   "en": "You promised{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come back! Please, I'm begging you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01b7e",
    "jp": "…勝手すぎるじゃない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんとか言いなさいよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ウソつき！{esc:09}{esc:20}！{esc:09}{esc:02}　ウソつき！！！",
-   "en": "",
+   "en": "...You're so selfish{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Say something{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Liar!{esc:09}{esc:20}!{esc:09}{esc:02} Liar!!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01beb",
    "jp": "約束{esc:09}{esc:20}…{esc:09}{esc:02}守れなくて、ごめんな。",
-   "en": "",
+   "en": "Our promise{esc:09}{esc:20}...{esc:09}{esc:02}sorry I broke it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01c27",
    "jp": "そのまま、憎んでくれて構わないよ。{nl}ひどい男だったって{esc:09}{esc:20}…{esc:09}{esc:02}忘れて欲しい。",
-   "en": "",
+   "en": "It's fine if you keep hating me.{nl}Think of me as a cruel man{esc:09}{esc:20}...{esc:09}{esc:02}{nl}and forget me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01c8c",
    "jp": "でも…{esc:09}{esc:20}…{esc:09}{esc:02}ありがとう。",
-   "en": "",
+   "en": "But...{esc:09}{esc:20}...{esc:09}{esc:02}thank you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01cc0",
    "jp": "こうして君に会いに来れたのは{nl}君がそれを望んでくれたから…。",
-   "en": "",
+   "en": "I could come see you like this{nl}because you wished for it...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01d06",
    "jp": "最後に僕にとって一番幸せな時間を{nl}もう一度だけ与えてくれた君{esc:09}{esc:20}…{esc:09}{esc:02}{nl}僕の大切なエミリア{esc:09}{esc:20}…{esc:09}{esc:02}さようなら。",
-   "en": "",
+   "en": "One last time, you gave me the{nl}happiest moments of my life{esc:09}{esc:20}...{esc:09}{esc:02}{nl}My dear Emilia{esc:09}{esc:20}...{esc:09}{esc:02}goodbye.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01db6",
    "jp": "アンソニー…アンソニー！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もう、行ってしまったのね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いつもそう…{esc:09}{esc:20}…{esc:09}{esc:02}勝手な人。",
-   "en": "",
+   "en": "Anthony... Anthony!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You've gone already, haven't you..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Always the same{esc:09}{esc:20}...{esc:09}{esc:02}you selfish man.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01e52",
    "jp": "エミリアさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたし、こんな時になんて言ったら{nl}いいのか、わからないけど…。",
-   "en": "",
+   "en": "Emilia-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I don't know what I should say{nl}at a time like this, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01eb1",
    "jp": "ううん…なにも言わないで？{nl}私は大丈夫。",
-   "en": "",
+   "en": "No... don't say anything, okay?{nl}I'm all right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01ef0",
    "jp": "（大丈夫って{esc:09}{esc:20}…{esc:09}{esc:02}{nl}　やっぱりアンソニーさんのこと、{nl}　忘れちゃうつもりなのかしら？）",
-   "en": "",
+   "en": "(All right{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Does she mean she's going to{nl}forget about Anthony-san after all?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01f60",
    "jp": "（確かにエミリアさんにとっては、{nl}　そのほうがいいはずだけど{esc:09}{esc:20}、{esc:09}{esc:02}{nl}　でも…でも！）",
-   "en": "",
+   "en": "(Sure, that's probably what's best{nl}for Emilia-san{esc:09}{esc:20},{esc:09}{esc:02}{nl}but... but still!)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01ffe",
    "jp": "セーガルさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}来年のお墓参り{esc:09}{esc:20}…{esc:09}{esc:02}{nl}一緒に来てもらえるかしら。",
-   "en": "",
+   "en": "Segal-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}When I visit his grave next year{esc:09}{esc:20}...{esc:09}{esc:02}{nl}would you come with me?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:02053",
    "jp": "エミリアさん{esc:09}{esc:20}…{esc:09}{esc:02}ありがとうございます。{nl}きっと、兄も喜んでくれると思います。",
-   "en": "",
+   "en": "Emilia-san{esc:09}{esc:20}...{esc:09}{esc:02}thank you so much.{nl}I'm sure Brother will be happy too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:020e0",
    "jp": "ボクもそう思う{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに、少しうれしそうだった。",
-   "en": "",
+   "en": "I think so too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And he looked a little happy, too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:02122",
    "jp": "そうね。昔からいつも、私のことばかり{nl}気にしてくれた人だから{esc:0F}{esc:0E}{esc:10}{nl}ううん{esc:09}{esc:20}…{esc:09}{esc:02}今もそうだったわね。",
-   "en": "",
+   "en": "Yes. Ever since we were young, he{nl}always worried only about me{esc:0F}{esc:0E}{esc:10}{nl}No{esc:09}{esc:20}...{esc:09}{esc:02}he still did, just now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:021bf",
    "jp": "（そう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　死んでなお、想いは残る{esc:09}{esc:20}…{esc:09}{esc:02}か）",
-   "en": "",
+   "en": "(So..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Even in death, feelings remain{esc:09}{esc:20}...{esc:09}{esc:02}{nl}is that it.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:0223d",
    "jp": "皆さん。{nl}そろそろ、帰りましょう。",
-   "en": "",
+   "en": "Everyone.{nl}Let's head back now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:02276",
    "jp": "も、もういいの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}別にわたしたちのことなら、{nl}気にしなくてもいいのよ！",
-   "en": "",
+   "en": "A-are you sure{esc:09}{esc:20}?{esc:09}{esc:02}{nl}If it's us you're worried about,{nl}you don't have to mind us at all!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:022da",
    "jp": "いいの…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さ、行きましょう。",
-   "en": "",
+   "en": "It's fine..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come, let's go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:02317",
    "jp": "でも…。",
-   "en": "",
+   "en": "But...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:0235b",
    "jp": "行こうよ、ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今は…ね。",
-   "en": "",
+   "en": "Let's go, Tio-chan{esc:09}{esc:20}.{esc:09}{esc:02}{nl}For now... okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:0239e",
    "jp": "え、ええ…。",
-   "en": "",
+   "en": "O-okay...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:023df",
    "jp": "ありがとう、最後まで優しかった人{esc:09}{esc:20}。{esc:09}{esc:02}{nl}１年後の今日まで、さようなら{esc:09}{esc:20}。{esc:09}{esc:02}{nl}またね…。",
-   "en": "",
+   "en": "Thank you for being kind to the end{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Goodbye, until this day next year{esc:09}{esc:20}.{esc:09}{esc:02}{nl}See you again...",
    "max": 255,
    "op": "msg"
   }

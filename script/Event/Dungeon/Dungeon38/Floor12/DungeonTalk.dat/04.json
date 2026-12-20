@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/04:0004b",
    "jp": "く…{esc:09}{esc:20}。{esc:09}{esc:02}また腕をあげたの…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なかなか楽しめたぞ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}次、会うときを楽しみにしている…。",
-   "en": "",
+   "en": "Ngh..{esc:09}{esc:20}.{esc:09}{esc:02} You have grown stronger..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That was quite enjoyable..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Until we meet again...",
    "max": 255,
    "op": "msg"
   },
@@ -19,49 +19,49 @@
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/04:0012f",
    "jp": "グレイ…。{nl}もう{esc:05}行く{esc:01}んだよね？",
-   "en": "",
+   "en": "Gray...{nl}You have to {esc:05}go{esc:01} now, don't you?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/04:00168",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ああ…。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Yes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/04:00192",
    "jp": "グレイ…ありがとう！",
-   "en": "",
+   "en": "Gray...thank you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/04:001f6",
    "jp": "オレは…{nl}{esc:09}{esc:09}…いつまでもおまえと{nl}ともにいる…。",
-   "en": "",
+   "en": "I...{nl}{esc:09}{esc:09}...will always be{nl}with you...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/04:00265",
    "jp": "グレイ…。",
-   "en": "",
+   "en": "Gray...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/04:0027a",
    "jp": "…ボクは信じてる。{nl}キミにまた会える事を。",
-   "en": "",
+   "en": "...I believe it.{nl}I believe I'll see you again.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/04:002ce",
    "jp": "グレイと別れた",
-   "en": "",
+   "en": "Parted ways{nl}with Gray.",
    "max": 255,
    "op": "caption"
   }

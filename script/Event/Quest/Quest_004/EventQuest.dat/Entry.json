@@ -5,119 +5,119 @@
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:00052",
    "jp": "お、感謝するぜ。この依頼は{nl}受けてくれるやつが、なかなか{nl}いなくて困ってたんだ。",
-   "en": "",
+   "en": "Oh, thanks a bunch. Nobody would{nl}take this job, and it had me{nl}in a real bind.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:000b8",
    "jp": "あら、そうなの？",
-   "en": "",
+   "en": "Oh, really?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:00104",
    "jp": "ねぇ、なんで？",
-   "en": "",
+   "en": "Hey, how come?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0012a",
    "jp": "この依頼はな、依頼人を連れて{nl}{esc:05}恵みの森{esc:01}で特殊なやくそうを{nl}探すことなんだ。",
-   "en": "",
+   "en": "This job means takin' the client{nl}into the {esc:05}Bountiful Forest{esc:01} to look{nl}for a special herb.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0018e",
    "jp": "で、そのやくそうなんだが、{nl}結構な高値で売れるらしい。",
-   "en": "",
+   "en": "And that herb, see, apparently{nl}sells for a pretty penny.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:001db",
    "jp": "だから、護衛よりも自分で探したい{nl}ってやつが多いんだよ。",
-   "en": "",
+   "en": "So most folks would rather look for{nl}it themselves than play bodyguard.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0022a",
    "jp": "そうなんだ。{nl}なんか悲しいね…。",
-   "en": "",
+   "en": "Oh, I see.{nl}That's kinda sad...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:00254",
    "jp": "そうだな…。",
-   "en": "",
+   "en": "Yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0026b",
    "jp": "とまあ、そういうわけだ。{nl}ギルドの信用もかかってるし、{nl}頼んだぜ、おまえら。",
-   "en": "",
+   "en": "Anyway, that's how it is.{nl}The Guild's good name is at stake,{nl}so I'm countin' on you lot.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:002cd",
    "jp": "うん。わかった。",
-   "en": "",
+   "en": "Okay. Got it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:00319",
    "jp": "話はまとまったみたいデスね。",
-   "en": "",
+   "en": "It seems the talk is all settled.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:00340",
    "jp": "ワタシは行商を営んでおります{nl}{esc:05}フィンレイ{esc:01}デス{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よろしくお願いしマス。",
-   "en": "",
+   "en": "I am the traveling merchant,{nl}{esc:05}Finlay{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Very pleased to be meeting you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0039b",
    "jp": "ボクはワンダ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}で、こっちがティオちゃん。{nl}よろしくね！",
-   "en": "",
+   "en": "I'm Wanda{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And this is Tio-chan.{nl}Nice to meet you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:00415",
    "jp": "よろしく、フィンレイさん。",
-   "en": "",
+   "en": "Nice to meet you, Finlay-san.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0043a",
    "jp": "ハイ！",
-   "en": "",
+   "en": "Yes!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0044b",
    "jp": "ワタシ、とてもうれしいデス！{nl}ずっと、森に行ってくれる人、{nl}待ってタ！",
-   "en": "",
+   "en": "I am so very happy!{nl}For long time, I wait for someone{nl}to go to the forest!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0049a",
    "jp": "では、{esc:05}恵みの森{esc:01}での護衛{nl}よろしくお願いしマス！{nl}さぁ、行きましょう！",
-   "en": "",
+   "en": "Then, please be guarding me in{nl}the {esc:05}Bountiful Forest{esc:01}!{nl}Come, let us go!",
    "max": 255,
    "op": "msg"
   }

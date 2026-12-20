@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:0003a",
    "jp": "…久しく見ぬ来客{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何者かと思ったが…人間とはな。",
-   "en": "...Visitors, long unseen{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I wondered who...but mere humans.",
+   "en": "My first guests in ages{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And who should come...but humans?",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:00172",
    "jp": "キサマが隠し持つ{esc:09}{esc:20}物{esc:09}{esc:02}{nl}…返してもらいに来た。",
-   "en": "You're hiding{esc:09}{esc:20} something{esc:09}{esc:02}.{nl}...I've come to take it back.",
+   "en": "That {esc:09}{esc:20}thing{esc:09}{esc:02} you keep hidden...{nl}I have come to take it back.",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:002c0",
    "jp": "キミに用があるのは、{nl}グレイだけじゃないよ。",
-   "en": "Gray isn't the only one{nl}with business with you.",
+   "en": "Gray isn't the only one{nl}who has business with you.",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/01:0059e",
    "jp": "ダゴンキングやフォイヴォスを{nl}倒した相手が、まさかこのような{nl}子供とは！",
-   "en": "To think the ones who defeated{nl}Dagon King and Foivos are mere{nl}children like these!",
+   "en": "To think the one who defeated{nl}Dagon King and Foivos{nl}is a mere child!",
    "max": 255,
    "op": "msg"
   },

@@ -5,56 +5,56 @@
   {
    "id": "Event/Dungeon/Dungeon36/Floor00/DungeonTalk.dat/01:00042",
    "jp": "ここねぇ。{nl}なんだか、普通の遺跡っぽいけど…。",
-   "en": "",
+   "en": "So this is the place.{nl}Looks like any old ruins, though...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor00/DungeonTalk.dat/01:0009a",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　こういう遺跡こそ、{nl}いいお宝があるものなのよ？",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} It's ruins like these that{nl}hide the best treasure, y'know?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor00/DungeonTalk.dat/01:000ef",
    "jp": "ふふ。どんな物が眠っているか{nl}楽しみだわ。",
-   "en": "",
+   "en": "Hehe. I can't wait to see what's{nl}sleeping in here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor00/DungeonTalk.dat/01:0014e",
    "jp": "金塊、魔法アイテム、{nl}アーティファクト…。",
-   "en": "",
+   "en": "Gold bars, magic items,{nl}artifacts...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor00/DungeonTalk.dat/01:0018f",
    "jp": "おまえらっ{esc:09}{esc:20}！{esc:09}{esc:02}　早く行こうぜっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}早くしねぇと、誰かに{nl}先を越されちまうぞっ！！",
-   "en": "",
+   "en": "You guys{esc:09}{esc:20}!{esc:09}{esc:02} Let's get movin'{esc:09}{esc:20}!{esc:09}{esc:02}{nl}If we don't hurry, somebody's{nl}gonna beat us to it!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor00/DungeonTalk.dat/01:00224",
    "jp": "でも、みんな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:03}時の石版{esc:01}を手に入れることを{nl}忘れちゃダメだよ？",
-   "en": "",
+   "en": "But, everyone{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Don't forget we're here to get{nl}the {esc:03}Tablet of Time{esc:01}, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor00/DungeonTalk.dat/01:002a2",
    "jp": "その通りです。",
-   "en": "",
+   "en": "Exactly so.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor00/DungeonTalk.dat/01:002bb",
    "jp": "ここには遊びに来たんじゃない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ギルドの依頼で来ているんだ。{nl}そこを忘れるなよ。",
-   "en": "",
+   "en": "We did not come here to play{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We are here on a Guild request.{nl}Do not forget that.",
    "max": 255,
    "op": "msg"
   }

@@ -5,21 +5,21 @@
   {
    "id": "Event/Help/Help.dat/06:0002e",
    "jp": "勇者日記内にある{nl}依頼一覧でギルドの依頼情報を{nl}確認することができます。",
-   "en": "",
+   "en": "You can review your Guild quests{nl}in the Quest List inside the{nl}Hero's Diary.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/06:00095",
    "jp": "現在どの依頼を受けているのか、{nl}報酬や依頼内容は何だったのかは、{nl}この画面で確認できます。",
-   "en": "",
+   "en": "This screen shows which quests{nl}you've taken, and what their{nl}rewards and details were.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/06:000f8",
    "jp": "ギルドの依頼を受けていて、{nl}依頼内容を忘れてしまったときは{nl}ここで確認するとよいでしょう。",
-   "en": "",
+   "en": "If you've taken a Guild quest but{nl}forgot what it involves, this is{nl}the place to check.",
    "max": 255,
    "op": "msg"
   }

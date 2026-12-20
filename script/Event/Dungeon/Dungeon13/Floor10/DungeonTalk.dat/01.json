@@ -117,7 +117,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00569",
    "jp": "依頼人さん、離れないで！",
-   "en": "Mr. Client, stay close!",
+   "en": "Stay close, sir!",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00807",
    "jp": "しまった！{esc:09}{esc:20}！{esc:09}{esc:02}　依頼人、逃げろっ！！",
-   "en": "Blast!{esc:09}{esc:20}!{esc:09}{esc:02} Client, run!!",
+   "en": "Blast!{esc:09}{esc:20}!{esc:09}{esc:02} You there, run!!",
    "max": 255,
    "op": "msg"
   },
@@ -264,7 +264,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor10/DungeonTalk.dat/01:00cc6",
    "jp": "まあ、いいじゃない？{nl}依頼人さん、はい、女神像。",
-   "en": "Well, who cares, right?{nl}Here, Mr. Client, your statue.",
+   "en": "It all worked out, right?{nl}Here's your Lady Luck Statue, sir.",
    "max": 255,
    "op": "msg"
   },

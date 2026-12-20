@@ -5,42 +5,42 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0004f",
    "jp": "さて、おまえらの受けた依頼の説明だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}場所は{esc:05}妖精の森{esc:01}{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこに住み着いた盗賊退治だ。",
-   "en": "",
+   "en": "Now, about the job you took{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's in the {esc:05}Fairy Forest{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Take out the bandits holed up there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:000c0",
    "jp": "相手が盗賊だからって、{nl}くれぐれも油断だけは{nl}するんじゃねーぞ？",
-   "en": "",
+   "en": "They may just be bandits,{nl}but don't you dare let your{nl}guard down, ya hear?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00116",
    "jp": "{esc:05}妖精の森{esc:01}に住み着くだなんて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}妖精たち、ひどい目にあってなければ{nl}いいんですが…。",
-   "en": "",
+   "en": "Settling in the {esc:05}Fairy Forest{esc:01}{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I hope they haven't hurt{nl}the fairies...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:001ae",
    "jp": "だーいじょうぶよ、フィジェさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしたちが行くんだもの。{nl}すぐに片付くわよ。",
-   "en": "",
+   "en": "It'll be fiiine, Fije-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We're the ones going, after all.{nl}We'll wrap it up in no time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00240",
    "jp": "本当かぁ？{nl}小さなお嬢ちゃんもいるんだし、{nl}気をつけろよ？",
-   "en": "",
+   "en": "Ya sure?{nl}You've got a little girl with ya,{nl}so be careful, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:002bf",
    "jp": "あらあら、セラ、{nl}言われちゃってるわよ？",
-   "en": "",
+   "en": "My, my, Sera,{nl}he's talking about you, you know?",
    "max": 255,
    "op": "msg"
   },
@@ -54,63 +54,63 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00351",
    "jp": "おう！　失礼だぜ、このモジャモジャ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}セラはこうみえてもベテラン冒険者だ！{nl}なめてもらっちゃあ困るなあ？",
-   "en": "",
+   "en": "Oi! That's rude, ya shaggy mop{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Sera may look small, but she's a{nl}veteran! Don't go sellin' her short!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:003db",
    "jp": "なんて言い草だよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレは心配して言ってるんだぜ？{nl}まったく…。",
-   "en": "",
+   "en": "What a thing to say{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm sayin' it 'cause I'm worried!{nl}Sheesh...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00468",
    "jp": "さ、さぁ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}とにかく、気持ちを入れ替えて{nl}さっさと盗賊退治に行くわよー！！",
-   "en": "",
+   "en": "W-well then{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Anyway, let's clear our heads and{nl}go take out those bandits already!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:004c3",
    "jp": "ほら、セラさんもトムも{nl}グズグズしてると置いてくわよ！",
-   "en": "",
+   "en": "Come on, Sera-san, Tom, if you{nl}dawdle, we'll leave you behind!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00510",
    "jp": "トム…{esc:09}{esc:20}…{esc:09}{esc:02}まだ怒ってる。",
-   "en": "",
+   "en": "Tom{esc:09}{esc:20}...{esc:09}{esc:02}is still mad.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00546",
    "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　いつまで怒ってんのよ！{nl}いいから、早くこっちに来なさいって！",
-   "en": "",
+   "en": "Geez{esc:09}{esc:20}!{esc:09}{esc:02} How long are you gonna sulk!?{nl}Just get over here already!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:005f2",
    "jp": "はー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}余計な騒ぎのせいで、疲れちゃったわ。",
-   "en": "",
+   "en": "Haaa..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}All that pointless fuss wore me out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0063f",
    "jp": "トム{esc:09}{esc:20}！{esc:09}{esc:02}　マスター相手にケンカなんか{nl}売ったらダメでしょ！",
-   "en": "",
+   "en": "Tom{esc:09}{esc:20}!{esc:09}{esc:02} You can't go picking fights{nl}with the Guild Master!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00689",
    "jp": "それと、{nl}セラさんも近くにいたんだから{nl}ちゃんと止めてよね！",
-   "en": "",
+   "en": "And Sera-san, you were right{nl}there, so you should've{nl}stopped him!",
    "max": 255,
    "op": "msg"
   },
@@ -124,49 +124,49 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:006ff",
    "jp": "何言ってやがる、このポンコツ魔術師。{nl}それと、セラへの侮辱も許さねー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}自慢のこの足で蹴り飛ばすぞ！",
-   "en": "",
+   "en": "Pipe down, ya busted-up mage!{nl}And no insultin' Sera, neither{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'll kick ya with my mighty legs!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00781",
    "jp": "なーに言ってるのよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんたに蹴る足なんてないでしょ！{nl}セラさんも何か言ってやってよ。",
-   "en": "",
+   "en": "What are you talking about{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You don't have any legs to kick!{nl}Sera-san, say something to him.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00819",
    "jp": "ティ{esc:09}{esc:20}…{esc:09}{esc:02}ティオさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}トムはセラさんの腹話術で動く{nl}人形で{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "T{esc:09}{esc:20}...{esc:09}{esc:02}Tio-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tom is just a doll that Sera-san{nl}moves by ventriloquism{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0090c",
    "jp": "うぉ！？",
-   "en": "",
+   "en": "Whoa!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00942",
    "jp": "あぅ…。",
-   "en": "",
+   "en": "Auu...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00962",
    "jp": "ご、ごめんよ、急いでたんだ！{nl}じゃあな！",
-   "en": "",
+   "en": "S-sorry, I'm in a hurry!{nl}See ya!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:009e7",
    "jp": "ひどい人ねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}セラさん、ケガはなかった？",
-   "en": "",
+   "en": "How rude..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Sera-san, are you hurt?",
    "max": 255,
    "op": "msg"
   },
@@ -180,28 +180,28 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00aaf",
    "jp": "セラさん…？",
-   "en": "",
+   "en": "Sera-san...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00af4",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　セラ、人形はどうしたの？",
-   "en": "",
+   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} Sera, where's your doll?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00b34",
    "jp": "姉さま…。",
-   "en": "",
+   "en": "Sister...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00b56",
    "jp": "もしかして、さっきの…！",
-   "en": "",
+   "en": "Don't tell me, that guy just now...!",
    "max": 255,
    "op": "msg"
   },
@@ -215,84 +215,84 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00ba1",
    "jp": "わかったわ。{nl}アタシが取り返してあげる。",
-   "en": "",
+   "en": "All right.{nl}I'll get it back for you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00c04",
    "jp": "ねぇ、どういうこと…？",
-   "en": "",
+   "en": "Hey, what's going on...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00c32",
    "jp": "セラの人形、さっきの人に{nl}盗られちゃったみたいなの。",
-   "en": "",
+   "en": "Looks like that guy just now{nl}stole Sera's doll.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00c7d",
    "jp": "えぇ！？",
-   "en": "",
+   "en": "Whaaat!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00cc1",
    "jp": "それじゃあ、早く捜さないと！",
-   "en": "",
+   "en": "Then we have to find him, fast!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00cf5",
    "jp": "ええ。あの男の足取りを追いましょう。",
-   "en": "",
+   "en": "Yes. Let's track that man down.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00d55",
    "jp": "姉さま…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…うぅ。",
-   "en": "",
+   "en": "Sister..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Uuu.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00d88",
    "jp": "心配はいらないわ。{nl}アタシが必ず見つけ出すわ。",
-   "en": "",
+   "en": "Don't you worry.{nl}I'll find it, I promise.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00dcd",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}うん。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Okay.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00e20",
    "jp": "どうだった？",
-   "en": "",
+   "en": "How'd it go?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00e57",
    "jp": "ええ、男の居場所{esc:09}{esc:20}…{esc:09}{esc:02}つかんだわ。{nl}大通りにある青い屋根の家だそうよ。",
-   "en": "",
+   "en": "Yep. I found out where{esc:09}{esc:20}...{esc:09}{esc:02}he is.{nl}It's the house with the blue roof{nl}on the main street, they say.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00ed6",
    "jp": "よーし。{nl}それじゃ、そこに行ってみよう。",
-   "en": "",
+   "en": "All right.{nl}Then let's go check it out.",
    "max": 255,
    "op": "msg"
   },
@@ -306,126 +306,126 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00f93",
    "jp": "セラ、あの男よね？",
-   "en": "",
+   "en": "Sera, that's the man, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00fb0",
    "jp": "…うん。",
-   "en": "",
+   "en": "...Yeah.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00fd0",
    "jp": "それじゃ…。",
-   "en": "",
+   "en": "Well then...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01032",
    "jp": "ねぇ、ちょっといいかしら？",
-   "en": "",
+   "en": "Hey there, got a sec?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01074",
    "jp": "な、なんだ{esc:09}{esc:20}？{esc:09}{esc:02}　オレになにか用か？",
-   "en": "",
+   "en": "Wh-what{esc:09}{esc:20}?{esc:09}{esc:02} You want somethin' with me?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:010b4",
    "jp": "ええ。あなたに大切な用があるの。{nl}さ、セラ。",
-   "en": "",
+   "en": "Yes. Some very important business.{nl}Go ahead, Sera.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01134",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}トム…返して？",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Give...Tom back?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0116c",
    "jp": "げほっ…がはっ……{nl}ト、トム…{esc:09}{esc:20}？{esc:09}{esc:02}　知らねぇな。",
-   "en": "",
+   "en": "*cough*...*hack*...{nl}T-Tom{esc:09}{esc:20}?{esc:09}{esc:02} Never heard of him.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:011e9",
    "jp": "ウソ………！",
-   "en": "",
+   "en": "Liar......!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0122e",
    "jp": "なに言ってんのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなたが盗ったんでしょ！？{nl}あの変な人形、返しなさいよ！！",
-   "en": "",
+   "en": "What are you talking about{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You stole it, didn't you!?{nl}Give back that weird doll!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:012bb",
    "jp": "トム…{esc:09}{esc:20}…{esc:09}{esc:02}返して！",
-   "en": "",
+   "en": "Tom{esc:09}{esc:20}...{esc:09}{esc:02}give him back!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:012eb",
    "jp": "だから、知らねぇって言ってんだよ！",
-   "en": "",
+   "en": "I told ya, I don't know nothin'!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01325",
    "jp": "…ウソ！！",
-   "en": "",
+   "en": "...Liar!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01347",
    "jp": "ウ、ウソじゃねぇって。{nl}ほ{esc:09}{esc:20}…{esc:09}{esc:02}本当に知らねぇんだからっ！",
-   "en": "",
+   "en": "I-I ain't lyin'.{nl}Hon{esc:09}{esc:20}...{esc:09}{esc:02}honest, I don't know!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0138f",
    "jp": "……ウソつき。",
-   "en": "",
+   "en": "......Liar.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:013b5",
    "jp": "し、知らねぇっての！！",
-   "en": "",
+   "en": "I-I said I don't know!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01412",
    "jp": "これじゃ、ラチがあかないわね…。",
-   "en": "",
+   "en": "We're getting nowhere like this...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0144a",
    "jp": "ちょっと、耳貸してくれる？",
-   "en": "",
+   "en": "Mind lending me your ear?",
    "max": 255,
    "op": "msg"
   },
@@ -439,140 +439,140 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01524",
    "jp": "…返して。",
-   "en": "",
+   "en": "...Give him back.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01539",
    "jp": "だーかーらー、しつこいってんだ！",
-   "en": "",
+   "en": "Like I said, quit pesterin' me!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:015a0",
    "jp": "あらぁ！{esc:09}{esc:20}？{esc:09}{esc:02}　こんなところに人形が！{nl}こ、これって、セラさんのじゃない！？",
-   "en": "",
+   "en": "Oh my{esc:09}{esc:20}!?{esc:09}{esc:02} There's a doll over here!{nl}W-wait, isn't this Sera-san's!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:015fe",
    "jp": "あら、それ、セラのだわ。{nl}どうしてこんなところに…？",
-   "en": "",
+   "en": "Oh, that's Sera's.{nl}How'd it end up here...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0166d",
    "jp": "なんだと！{esc:09}{esc:20}？{esc:09}{esc:02}　あ、あれは{nl}確かにやつらに渡したはず{esc:0F}{esc:10}",
-   "en": "",
+   "en": "What{esc:09}{esc:20}!?{esc:09}{esc:02} B-but I'm sure{nl}I handed that over to them{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:016c2",
    "jp": "やつらって誰{esc:09}{esc:20}…{esc:09}{esc:02}かしら？",
-   "en": "",
+   "en": "And who might \"them\"{esc:09}{esc:20}...{esc:09}{esc:02}be?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:016f8",
    "jp": "し、しまったああぁぁっ！",
-   "en": "",
+   "en": "D-dang iiit!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0171b",
    "jp": "さぁて…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}知ってることは全部、{nl}洗いざらい吐いてもらおうかしら？",
-   "en": "",
+   "en": "Now then..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Why don't you spill everything{nl}you know, hmm?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0176e",
    "jp": "は{esc:09}{esc:20}…{esc:09}{esc:02}はい…。",
-   "en": "",
+   "en": "Y{esc:09}{esc:20}...{esc:09}{esc:02}yes'm...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:017cf",
    "jp": "オ、オレたち{esc:09}{esc:20}…{esc:09}{esc:02}この街の人間は{nl}盗賊に脅されてて…それで{esc:09}{esc:20}…{esc:09}{esc:02}{nl}貢物を要求されて…。",
-   "en": "",
+   "en": "W-we{esc:09}{esc:20}...{esc:09}{esc:02}folks in this town are{nl}bein' threatened by bandits...and{esc:09}{esc:20}...{esc:09}{esc:02}{nl}they demand tribute...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01836",
    "jp": "お嬢ちゃんが大切そうにしてるから{esc:09}{esc:20}…{esc:09}{esc:02}{nl}つい、価値のあるもんだと思って{nl}やつらに…。",
-   "en": "",
+   "en": "The girl held it so dear{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I figured it must be worth somethin'{nl}so I gave it to 'em...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01897",
    "jp": "ふぅん。{nl}それで人形はその盗賊にねぇ…。",
-   "en": "",
+   "en": "Hmm.{nl}So the doll went to those bandits...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:018fa",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}姉さま。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Sister.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01924",
    "jp": "アタシたちは賞金稼ぎよ？{nl}盗られたら盗り返さなきゃ。",
-   "en": "",
+   "en": "We're bounty hunters, remember?{nl}What's stolen, we steal right back.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01993",
    "jp": "じゃ、じゃあ、オレはこれで…。",
-   "en": "",
+   "en": "W-well, I'll be goin' now...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:019fd",
    "jp": "待て。その盗賊はどこにいる？",
-   "en": "",
+   "en": "Hold it. Where are these bandits?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01a31",
    "jp": "よ、{esc:05}妖精の森{esc:01}です…。",
-   "en": "",
+   "en": "I-in the {esc:05}Fairy Forest{esc:01}...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01a85",
    "jp": "あら？{nl}どこかで聞いたような話ね。",
-   "en": "",
+   "en": "Oh?{nl}Now that sounds familiar.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01abe",
    "jp": "ああ。{nl}俺たちが退治する予定の盗賊だな。",
-   "en": "",
+   "en": "Indeed.{nl}The bandits we are set to subdue.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01b21",
    "jp": "あ、あんたらが退治…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ムリムリ{esc:09}{esc:20}！{esc:09}{esc:02}　あいつらは強いぜ？{nl}命がいくらあっても足りねぇ！",
-   "en": "",
+   "en": "Y-you lot, take 'em out{esc:09}{esc:20}?{esc:09}{esc:02}{nl}No way{esc:09}{esc:20}!{esc:09}{esc:02} Those guys are tough!{nl}Nine lives wouldn't be enough!",
    "max": 255,
    "op": "msg"
   },

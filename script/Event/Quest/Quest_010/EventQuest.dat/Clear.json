@@ -5,77 +5,77 @@
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00057",
    "jp": "おう、おかえり{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今ちょうど、おまえたちの{nl}依頼人が来てるぜ。",
-   "en": "",
+   "en": "Hey, welcome back{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Your client happens to be{nl}here right now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:000b3",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:000f3",
    "jp": "結論だけでいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっそく聞かせてもらえないか？{nl}それで{esc:09}{esc:20}…{esc:09}{esc:02}塔はあったのかね？",
-   "en": "",
+   "en": "Just the conclusion will do{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Might I hear it at once?{nl}So{esc:09}{esc:20}...{esc:09}{esc:02} was the tower there?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00165",
    "jp": "え、ええ。{nl}塔はあったわ。",
-   "en": "",
+   "en": "Y-yes.{nl}There was a tower.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00189",
    "jp": "塔の中も外も真っ白で{esc:09}{esc:20}…{esc:09}{esc:02}{nl}よくわからない場所だったけど、{nl}本当にあったのよ{esc:09}{esc:20}！{esc:09}{esc:02}　…{esc:09}{esc:20}…{esc:09}{esc:02}多分。",
-   "en": "",
+   "en": "It was pure white inside and out{esc:09}{esc:20}...{esc:09}{esc:02}{nl}a weird place, but it really was{nl}there{esc:09}{esc:20}!{esc:09}{esc:02} ...{esc:09}{esc:20}...{esc:09}{esc:02}probably.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:0020d",
    "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}マ、マスター。{nl}こいつらは信用できるのか？",
-   "en": "",
+   "en": "{esc:09}{esc:09}...............{esc:09}{esc:20}.{esc:09}{esc:02}{nl}M-Master.{nl}Can these people be trusted?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:0026f",
    "jp": "失礼ね{esc:09}{esc:20}！{esc:09}{esc:02}　信用できないなら、{nl}ギルドに依頼なんか{nl}しなけりゃいいでしょ！！",
-   "en": "",
+   "en": "How rude{esc:09}{esc:20}!{esc:09}{esc:02} If you don't trust us,{nl}then don't go hiring the{nl}Guild in the first place!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:002fb",
    "jp": "ティオちゃん。{nl}アレを見せてあげようよ。",
-   "en": "",
+   "en": "Tio-chan.{nl}Let's show him that thing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:0033a",
    "jp": "ああ、そうだったわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ホラ！　これを見なさい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これが塔の証拠品よ！！",
-   "en": "",
+   "en": "Oh, right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Here! Take a look at this{esc:09}{esc:20}!{esc:09}{esc:02}{nl}This is proof of the tower!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:003cc",
    "jp": "ふん、なんだこれは。{nl}ただのアクセサリーじゃないか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんなもんは何の証拠にも{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Hmph, what is this?{nl}It's just an accessory{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is no proof of anyth{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:0043e",
    "jp": "な、なんだ！{nl}これにくっついてる砂は！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ちょ、ちょっと見せてくれ！",
-   "en": "",
+   "en": "W-wait! What is this sand{nl}stuck to it!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}L-let me have a look!",
    "max": 255,
    "op": "msg"
   },
@@ -89,119 +89,119 @@
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:004d2",
    "jp": "こ、こんな砂は見たことがない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}光を吸収し、無限の色を持ち、{nl}一つ一つが環境によって変化する！",
-   "en": "",
+   "en": "I've never seen sand like this{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It soaks up light, has endless hues,{nl}each grain shifts with its setting!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00541",
    "jp": "これに魔法の力が加われば…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なるほど！　{esc:05}幻の塔{esc:01}の秘密に{nl}ほんの少し近づくことができたぞ！",
-   "en": "",
+   "en": "If magic were added to this..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I see! I'm one small step closer to{nl}the secret of the {esc:05}Phantom Tower{esc:01}!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:005bd",
    "jp": "ど、どうなっちゃってるの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}アクセサリーじゃなくて{nl}あんな砂に喜ぶなんて。",
-   "en": "",
+   "en": "Wh-what's going on{esc:09}{esc:20}?{esc:09}{esc:02}{nl}He's happy about that sand,{nl}not the accessory?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00649",
    "jp": "ま、どうやら依頼人も納得して{nl}くれたし、いいじゃねえか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そのアクセサリーはいらないのかい？",
-   "en": "",
+   "en": "Well, seems the client's happy,{nl}so all's well, ain't it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You don't need the accessory?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:006e7",
    "jp": "私にとってそんなものは{nl}この砂と比べたら何の価値もないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それはキミたちの物だ。",
-   "en": "",
+   "en": "To me, that's worthless compared{nl}to this sand{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's yours to keep.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:0074a",
    "jp": "色々と失礼したね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}では、これで依頼は終了だ。{nl}私は帰ってさっそく研究するよ！",
-   "en": "",
+   "en": "Pardon my rudeness earlier{esc:09}{esc:20}.{esc:09}{esc:02}{nl}With that, the job is complete.{nl}I'm off home to start my research!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:007f7",
    "jp": "な{esc:09}{esc:20}…{esc:09}{esc:02}なんなの、あの依頼人…？",
-   "en": "",
+   "en": "Wh{esc:09}{esc:20}...{esc:09}{esc:02}what's with that client...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00826",
    "jp": "あの人は魔道具の研究者なんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}古い魔道具を調べて学会に発表してる。{nl}今回は相当すごい発見みたいだな。",
-   "en": "",
+   "en": "He's a magic artifact researcher{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Publishes papers on old ones.{nl}Seems this was one huge discovery.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:008aa",
    "jp": "ふーん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}結果的に喜んでくれたみたいで{nl}良かったわ。",
-   "en": "",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Well, in the end, I'm glad{nl}he was happy.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00922",
    "jp": "ねぇ、ティオちゃん、{nl}これ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオちゃんの勇気の証だよ。",
-   "en": "",
+   "en": "Hey, Tio-chan,{nl}this..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's proof of how brave you were.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:0097c",
    "jp": "アクセサリー。{nl}も、もう！　ワンダさんったら！",
-   "en": "",
+   "en": "The accessory.{nl}G-geez! Oh, Wanda-san, honestly!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:009c1",
    "jp": "これのせいで{nl}死にかけたんじゃないの！",
-   "en": "",
+   "en": "I almost died because of{nl}this thing!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:009fe",
    "jp": "でも…{nl}ありがとう。",
-   "en": "",
+   "en": "But...{nl}thank you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00a28",
    "jp": "{esc:03}紅鏡の指輪{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Red Mirror Ring{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00a7a",
    "jp": "ほら、報酬だ。{nl}今回はよくやってくれたな。{nl}また次も頼むぜ、お嬢ちゃん。",
-   "en": "",
+   "en": "Here, your reward.{nl}You did real good this time.{nl}Count on ya again, little lady.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00ad9",
    "jp": "{esc:03}６００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}600 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00b07",
    "jp": "{esc:03}格闘書・気{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Melee: Spirit{esc:01}!",
    "max": 255,
    "op": "caption"
   }

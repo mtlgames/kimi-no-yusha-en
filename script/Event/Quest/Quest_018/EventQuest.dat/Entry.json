@@ -5,210 +5,210 @@
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:0004f",
    "jp": "今回の仕事はな、行方不明になっている{nl}子供の捜索だ。",
-   "en": "",
+   "en": "This job's a search for{nl}a missing child.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:0009a",
    "jp": "詳しい話は大通りにいる、{nl}母親から話を聞いてくれ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}名前は{esc:05}ローサ{esc:01}{esc:09}{esc:20}。{esc:09}{esc:02}話はつけてある。",
-   "en": "",
+   "en": "For details, talk to the mother{nl}on the main street{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Her name's {esc:05}Rosa{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02} She's expectin' ya.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:00151",
    "jp": "ああ{esc:09}{esc:20}…{esc:09}{esc:02}どうしましょう…。",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}...{esc:09}{esc:02}what should I do...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:001a4",
    "jp": "（どうやら、あの人みたいね）",
-   "en": "",
+   "en": "(Looks like that's her.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:0020c",
    "jp": "ローサさんですか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}わたし、ギルドの依頼を受けて来た{nl}者ですけど。",
-   "en": "",
+   "en": "Are you Rosa-san{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We've come about the job{nl}you posted at the Guild.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:0025f",
    "jp": "あ…あなたたちが…。",
-   "en": "",
+   "en": "Oh...so you're the ones...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:002ba",
    "jp": "子供が…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}子供がいなくなってしまって…！！",
-   "en": "",
+   "en": "My child...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}My child has gone missing...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:0032d",
    "jp": "落ち着いて話をしてください。{nl}きちんと話は聞きますから。",
-   "en": "",
+   "en": "Please, calm down and tell us.{nl}We will hear you out properly.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:003a0",
    "jp": "はい…。",
-   "en": "",
+   "en": "Yes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:003b3",
    "jp": "その{esc:09}{esc:20}…{esc:09}{esc:02}子供が{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いなくなってしまって…。",
-   "en": "",
+   "en": "Well{esc:09}{esc:20}...{esc:09}{esc:02}my child{esc:09}{esc:20}...{esc:09}{esc:02}{nl}has gone missing...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:003f5",
    "jp": "町中を捜してはいるんですが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}見つからなくて…。",
-   "en": "",
+   "en": "I've searched all over town{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but my little one is nowhere...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:00468",
    "jp": "どこか{esc:09}{esc:20}…{esc:09}{esc:02}思い当たる場所はある？",
-   "en": "",
+   "en": "Any place{esc:09}{esc:20}...{esc:09}{esc:02}you can think of?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:00499",
    "jp": "思い当たる場所…。",
-   "en": "",
+   "en": "Anywhere I can think of...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:004e7",
    "jp": "例えば遊び場とか、友達の家とか…。",
-   "en": "",
+   "en": "Like a place to play,{nl}or a friend's house...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:00514",
    "jp": "それは全部捜しましたが…。",
-   "en": "",
+   "en": "I've looked in all those places...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:00546",
    "jp": "そっか…。",
-   "en": "",
+   "en": "I see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:0058c",
    "jp": "立ち入り禁止区域とかはあるか？",
-   "en": "",
+   "en": "Is there some place that is{nl}forbidden to the child?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:005b5",
    "jp": "立ち入り禁止区域…？",
-   "en": "",
+   "en": "Forbidden...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:005e1",
    "jp": "うむ。{nl}普段、行ってはいけないなどと{nl}言っている場所じゃ。",
-   "en": "",
+   "en": "Mm.{nl}A place thou hast always told{nl}the child never to go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:00631",
    "jp": "そ、そういえば…！",
-   "en": "",
+   "en": "N-now that you mention it...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:0065b",
    "jp": "わ、わたし{esc:09}{esc:20}…{esc:09}{esc:02}いつも{esc:05}星の坑道{esc:01}には{nl}魔物が出るから行っては{nl}いけないと、言い聞かせてまして…。",
-   "en": "",
+   "en": "I-I{esc:09}{esc:20}...{esc:09}{esc:02}I always warn my child{nl}never to go to the {esc:05}Star Mine{esc:01},{nl}since monsters appear there...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:006ca",
    "jp": "あの子{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ドワーフのお友達がいて…。",
-   "en": "",
+   "en": "My little one{esc:09}{esc:20}...{esc:09}{esc:02}{nl}has a dwarf friend...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:0070d",
    "jp": "なるほど{esc:09}{esc:20}…{esc:09}{esc:02}それで{esc:05}星の坑道{esc:01}か…。",
-   "en": "",
+   "en": "I see{esc:09}{esc:20}...{esc:09}{esc:02}hence the {esc:05}Star Mine{esc:01}...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:00773",
    "jp": "おそらく…。{nl}そこにいる可能性が高いな。",
-   "en": "",
+   "en": "Most likely.{nl}The child is very probably there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:007a5",
    "jp": "確かに、{nl}行くなと言えば、つい行ってみたく{nl}なるのが子供の心理だからの。",
-   "en": "",
+   "en": "Indeed. Tell a child not to go,{nl}and they cannot help but want to.{nl}Such is a child's nature.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:00827",
    "jp": "そうだね。{nl}ボクだって見るなっていわれると{nl}つい見たくなっちゃうことはあるよ。",
-   "en": "",
+   "en": "Yeah.{nl}When someone tells me not to look,{nl}I kinda want to look, too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:0088b",
    "jp": "うむ。{nl}では、{esc:05}星の坑道{esc:01}に向かうとしよう。",
-   "en": "",
+   "en": "Mm.{nl}Then let us head for the {esc:05}Star Mine{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:008ce",
    "jp": "早く見つけねば、どんどん{nl}その子供の身に危険が迫る。",
-   "en": "",
+   "en": "The longer we take, the greater{nl}the danger that child faces.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:0094a",
    "jp": "ローサと言ったか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ここから先は危険じゃ。{nl}そなたはここで待つのじゃ。",
-   "en": "",
+   "en": "Rosa, was it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}The way ahead is dangerous.{nl}Thou must wait here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:009a1",
    "jp": "は、はい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}私の子供を…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よろしくお願いします…！",
-   "en": "",
+   "en": "Y-yes{esc:09}{esc:20}.{esc:09}{esc:02}{nl}My child..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Please, I'm begging you...!",
    "max": 255,
    "op": "msg"
   }

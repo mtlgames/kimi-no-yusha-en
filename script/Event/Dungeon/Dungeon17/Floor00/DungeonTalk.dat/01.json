@@ -26,14 +26,14 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor00/DungeonTalk.dat/01:00189",
    "jp": "でも、通ろうとすると{nl}カベみたいに弾かれちゃうんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにもないように見えるのにね。",
-   "en": "But when you try to walk through,{nl}it bounces you back like a wall{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Even though you can't see anything.",
+   "en": "But try to walk through them{nl}and you bounce right off{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's like hitting an invisible wall!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor00/DungeonTalk.dat/01:001fe",
    "jp": "はいはい。それを避けながら{nl}進まなくちゃならないんでしょ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いいわよ、やってやろうじゃないの！",
-   "en": "Yeah, yeah. So we have to go{nl}around them as we go, right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Fine, bring it on!",
+   "en": "Yeah, yeah. So we have to find{nl}a way around them, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Fine, bring it on!",
    "max": 255,
    "op": "msg"
   }

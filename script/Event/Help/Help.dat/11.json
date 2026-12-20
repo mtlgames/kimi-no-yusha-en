@@ -5,35 +5,35 @@
   {
    "id": "Event/Help/Help.dat/11:0002e",
    "jp": "勇者日記内のストーリーピースで{nl}今までの物語を{nl}振り返ることができます。",
-   "en": "",
+   "en": "Story Pieces in the Hero's Diary{nl}let you look back on the story{nl}so far.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/11:0007f",
    "jp": "イベント中に表示されたグラフィックは{nl}ここで確認することができます。",
-   "en": "",
+   "en": "Pictures shown during events can{nl}be viewed here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/11:000e3",
    "jp": "ストーリーピースは{nl}選択肢などの分岐により{nl}内容が変わるところが存在します。",
-   "en": "",
+   "en": "Some Story Pieces change{nl}depending on your choices and{nl}other branches.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/11:00138",
    "jp": "今まで歩んできた道すじ、{nl}過去にあった出来事、{nl}あの時に取った選択…。",
-   "en": "",
+   "en": "The road you've traveled, the events{nl}of the past, the choices you made{nl}back then...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/11:00187",
    "jp": "旅の合間に、{nl}それらを振り返ってみるのも{nl}いいでしょう。",
-   "en": "",
+   "en": "During a break in your travels, it{nl}might be nice to look back on them.",
    "max": 255,
    "op": "msg"
   }

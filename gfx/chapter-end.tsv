@@ -1,6 +1,6 @@
 # name	English (| = line break)	kind
 # Drawn by tools/gfx_chapter_end.py (NOT tools/gfx.py draw). Titles: Nunito ExtraBold 18, ink (98,57,0), white edge, centred, last baseline y=142, 26 px pitch.
-# Same English per chapter across all variants (_NN_MM = chapter NN); same wording as the chapter-start plates.
+# The file number is not the chapter: _23_xx and _24_00 are both STORY 24 (Your Hero). English matched to the chapter-start plate by the Japanese read off each background (work/gfx/chapter-end.txt).
 ChapterEndBgM.NCGR	ITEMS OBTAINED	end-items
 ChapterEndBgS_00_02.NCGR	Star Hero	end-title
 ChapterEndBgS_01_00.NCGR	Setting Out!|Windport Dink|and the Airship	end-title
@@ -40,4 +40,4 @@ ChapterEndBgS_21_01.NCGR	Hero vs. Hero!?	end-title
 ChapterEndBgS_22_00.NCGR	Wanda's Battle	end-title
 ChapterEndBgS_22_01.NCGR	Wanda's Battle	end-title
 ChapterEndBgS_23_04.NCGR	Your Hero	end-title
-ChapterEndBgS_24_00.NCGR	Afterward	end-title
+ChapterEndBgS_24_00.NCGR	Your Hero	end-title

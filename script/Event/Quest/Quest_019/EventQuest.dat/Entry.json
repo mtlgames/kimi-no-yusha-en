@@ -5,224 +5,224 @@
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:0004b",
    "jp": "よう。今回は簡単な仕事だぜ。",
-   "en": "",
+   "en": "Hey. Got an easy job this time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:0007f",
    "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　どんなの？",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} What kind?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:000af",
    "jp": "なぁんと、弁当配達だ！",
-   "en": "",
+   "en": "Wait for it...box lunch delivery!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:000dd",
    "jp": "……確かに簡単だけど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにか、地味でつまらない{nl}依頼ねえ。",
-   "en": "",
+   "en": "......Sure, it's easy{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But what a plain, boring{nl}job it is.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00137",
    "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}まだ、{nl}ゴブリン１００匹倒してきてくれー{nl}なんてよりはマシだろう？",
-   "en": "",
+   "en": "Hey now..{esc:09}{esc:20}.{esc:09}{esc:02} It still beats{nl}'Go slay a hundred goblins for me,'{nl}don't it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00196",
    "jp": "それはそうだけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ソルシィエがやる依頼じゃないわねえ。{nl}ブツブツ…。",
-   "en": "",
+   "en": "Well, that's true, but..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's no job for a Sorciere.{nl}*grumble grumble*...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00220",
    "jp": "ワガママ…うざい…。",
-   "en": "",
+   "en": "Spoiled...annoying...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:0024c",
    "jp": "弁当って聞くと、{nl}オレはなんだか腹が減ってきたぜ！",
-   "en": "",
+   "en": "Just hearin' \"lunch\" makes{nl}me hungry, ya hear!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00295",
    "jp": "さっさと依頼を終わらせて、{nl}満漢全席でも腹いっぱい食いたいぜ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ワインもつけてな！",
-   "en": "",
+   "en": "Let's wrap this job up quick so{nl}I can stuff myself at a royal feast{esc:09}{esc:20}!{esc:09}{esc:02}{nl}With wine, too!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00305",
    "jp": "なに言ってるのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}人形のアンタがお腹いっぱい{nl}食べられるわけないじゃないの！",
-   "en": "",
+   "en": "What are you talking about{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You're a doll! There's no way{nl}you can stuff yourself!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00392",
    "jp": "お弁当配達ですかー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とても楽しそうですわ～。",
-   "en": "",
+   "en": "Delivering box lunches{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What fun that sounds, my dear.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:003fd",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:0043d",
    "jp": "話はまとまったか？{nl}じゃあ、さっそく行って来てくれよな。",
-   "en": "",
+   "en": "All settled?{nl}Then get goin' right away.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:004ad",
    "jp": "え？　行くってどこに…？",
-   "en": "",
+   "en": "Huh? Going where...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:004dd",
    "jp": "ああ、まだ言ってなかったな。{nl}弁当屋オフクーロだ。",
-   "en": "",
+   "en": "Oh, right, didn't tell ya yet.{nl}Mumsy's Box Lunches.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00519",
    "jp": "そこに行って弁当受け取ってから、{nl}指定された場所に配達すればいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあ、よろしく頼んだぜ。",
-   "en": "",
+   "en": "Go there, pick up the lunches,{nl}and deliver 'em where you're told{esc:09}{esc:20}.{esc:09}{esc:02}{nl}All right, I'm countin' on ya.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:005f4",
    "jp": "すいませーん。{nl}店主さん、いらっしゃいますか？",
-   "en": "",
+   "en": "Excuse meee.{nl}Is the shopkeeper in?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:0066c",
    "jp": "ティオちゃん、{nl}お弁当、おいしそうだね。",
-   "en": "",
+   "en": "Tio-chan,{nl}these lunches look yummy.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:006ad",
    "jp": "もう、ワンダさんったら{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すいませーーん！！{nl}誰かいないのーー？",
-   "en": "",
+   "en": "Honestly, Wanda-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Excuuuse meee!!{nl}Isn't anyone heeere?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00742",
    "jp": "はいはい。いるよ。{nl}騒がしい娘さんだねぇ。",
-   "en": "",
+   "en": "Yes, yes, I'm here.{nl}Goodness, what a noisy girl.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00776",
    "jp": "マスターから話は聞いてるよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}アンタたちが手伝ってくれるんだね。{nl}じゃ、さっそくこれを頼んだよ！",
-   "en": "",
+   "en": "The Guild Master filled me in{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You're the ones helpin' out, right?{nl}Well then, take these for me!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00828",
    "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　重っ！！",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} Oof, heavy!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00856",
    "jp": "重いだろう？　アタシの愛情が{nl}たっぷりこもってるからね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それが商売繁盛のコツさ。",
-   "en": "",
+   "en": "Heavy, ain't it? They're packed{nl}full of my love{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That's the secret to good business.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:008c6",
    "jp": "さ、これを大通りにいるお客に{nl}配ってきてちょうだい。",
-   "en": "",
+   "en": "Now, take these to the customers{nl}on the main street.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00911",
    "jp": "え、ええ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ぐ、お…お…重い…わぁ…。{nl}ふんっ！{esc:09}{esc:20}！{esc:09}{esc:02}　はぁ…はぁ…。",
-   "en": "",
+   "en": "S-sure..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ngh, h-h...heavy...{nl}Hnngh!{esc:09}{esc:20}!{esc:09}{esc:02} Hah...hah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:009a4",
    "jp": "おいおい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それくらいで足腰フラフラだと？{nl}どんだけヤワなんだっ！？",
-   "en": "",
+   "en": "Hey, hey{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Wobblin' on your legs over that?{nl}How flimsy can ya get!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00a06",
    "jp": "オレのように普段からしっかり歩いて{nl}鍛えてねえからそうなるんだっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}見よ！　このフットワーク！",
-   "en": "",
+   "en": "That's what ya get for not trainin'{nl}by walkin' every day like me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Behold! This footwork!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00acd",
    "jp": "アンタのどこに足腰があるのよ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}黙ってなさいっ！{nl}これくらい持てるわよっ！",
-   "en": "",
+   "en": "Since when do you have legs!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Be quiet!{nl}I can carry this much just fine!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00b58",
    "jp": "その割にはよろけてるけど？",
-   "en": "",
+   "en": "Funny, you're wobbling for{nl}someone who's \"just fine.\"",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00ba8",
    "jp": "分担して運ぼう。{nl}一人では荷が少々重い{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人も申しておりますわ～。",
-   "en": "",
+   "en": "'Let us share the load. It is a bit{nl}heavy for one person{esc:09}{esc:20}.'{esc:09}{esc:02}{nl}So says my husband, dear.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00c2e",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00c6e",
    "jp": "そうだね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオちゃんもヘロヘロだし。{nl}みんなで手分けしよう。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tio-chan's all worn out, too.{nl}Let's all split it up.",
    "max": 255,
    "op": "msg"
   }

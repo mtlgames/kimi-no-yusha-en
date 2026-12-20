@@ -5,49 +5,49 @@
   {
    "id": "Event/Help/Help.dat/14:0002e",
    "jp": "上級星技とは違い、{nl}特定のルートで発動する{nl}特殊な星技が存在します。",
-   "en": "",
+   "en": "Unlike Advanced Star Skills, there{nl}are special Star Skills triggered by{nl}following a specific route.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/14:0007b",
    "jp": "それを覚醒星技と呼びます。",
-   "en": "",
+   "en": "These are called Awakened{nl}Star Skills.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/14:000a0",
    "jp": "覚醒星技を発動させるには、{nl}特定の技を特定の順番で{nl}コンボに組み込むことが必要です。",
-   "en": "",
+   "en": "To trigger an Awakened Star Skill,{nl}you must work specific skills into{nl}a combo in a specific order.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/14:00113",
    "jp": "発動ルートは、{nl}特殊なアイテムを使用することで{nl}一部がコンボリストに追加されます。",
-   "en": "",
+   "en": "Using certain special items adds{nl}some of these routes to the{nl}Combo List.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/14:0016e",
    "jp": "もちろん、自分で様々な技を試して、{nl}覚醒星技を発動させた場合にも、{nl}コンボリストに追加されます。",
-   "en": "",
+   "en": "Of course, triggering one yourself{nl}by experimenting with skills also{nl}adds it to the Combo List.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/14:001d7",
    "jp": "発動方法、発動条件共に{nl}難易度が高いですが、{nl}その分、効果は絶大です。",
-   "en": "",
+   "en": "Both the method and the conditions{nl}are demanding, but the payoff{nl}is enormous.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/14:00226",
    "jp": "自在に覚醒星技を{nl}発動させることができるようになれば、{nl}大きな戦力となるでしょう。",
-   "en": "",
+   "en": "Once you can trigger Awakened Star{nl}Skills at will, they'll become a{nl}major asset in battle.",
    "max": 255,
    "op": "msg"
   }

@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0005b",
    "jp": "予想通りだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そろそろ来るころだと思っていたぞ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}……ワンダ。",
-   "en": "Just as I expected{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I had a feeling you would come{esc:09}{esc:20}.{esc:09}{esc:02}{nl}......Wanda.",
+   "en": "Just as I expected{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Right on time{esc:09}{esc:20}.{esc:09}{esc:02}{nl}......Wanda.",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0029b",
    "jp": "そんなことより{esc:09}{esc:20}…{esc:09}{esc:02}{nl}オレに話があるんじゃなかったのか？",
-   "en": "Enough of that{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Weren't you here to talk to me?",
+   "en": "Enough of that{esc:09}{esc:20}...{esc:09}{esc:02}{nl}You came to talk, did you not?",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00789",
    "jp": "うむ。だが、それだけではなかろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}動けぬわらわたちの安全も考えての{nl}判断じゃろうな。",
-   "en": "Mm. Yet that is not all, surely{esc:09}{esc:20}.{esc:09}{esc:02}{nl}He also had in mind the safety{nl}of us who cannot move, I'd wager.",
+   "en": "Aye. Yet there is more to it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}As we cannot move, I daresay{nl}he sought to keep us safe.",
    "max": 255,
    "op": "msg"
   },
@@ -285,7 +285,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00e43",
    "jp": "そうじゃなくて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}もうこんなことはしないって{esc:09}{esc:20}…{esc:09}{esc:02}グレイ{esc:09}{esc:09}、{esc:09}{esc:02}{nl}キミにそう約束して欲しいんだ。",
-   "en": "No, I mean{esc:09}{esc:20}...{esc:09}{esc:02}{nl}that you'll stop all this{esc:09}{esc:20}...{esc:09}{esc:02}Gray{esc:09}{esc:09},{esc:09}{esc:02}{nl}I want you to promise me that.",
+   "en": "No, I mean{esc:09}{esc:20}...{esc:09}{esc:02}{nl}never doing this again{esc:09}{esc:20}...{esc:09}{esc:02}Gray{esc:09}{esc:09},{esc:09}{esc:02}{nl}I want you to promise me that.",
    "max": 255,
    "op": "msg"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00f04",
    "jp": "…どうしても約束できないなら、{nl}グレイが、そんなことをする理由{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それを教えて！",
-   "en": "...If you really can't promise,{nl}then your reason for doing this{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tell me that, Gray!",
+   "en": "...If you really can't promise,{nl}then tell me one thing{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Why are you doing this, Gray!?",
    "max": 255,
    "op": "msg"
   },
@@ -397,14 +397,14 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:012dd",
    "jp": "そして{esc:09}{esc:20}…{esc:09}{esc:02}少女という強力な兵士を失った{nl}神が、その弟の存在に目をつけたのも、{nl}ちょうど同じころだった。",
-   "en": "And{esc:09}{esc:20}...{esc:09}{esc:02}it was around that same time{nl}that God, who had lost the girl,{nl}his mighty soldier, set eyes on him.",
+   "en": "And{esc:09}{esc:20}...{esc:09}{esc:02}with his mighty soldier gone,{nl}God set his sights on her brother{nl}at about the same time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01352",
    "jp": "（双子{esc:09}{esc:09}……{esc:09}{esc:02}？{nl}{esc:09}{esc:20}　{esc:09}{esc:02}もう一つの{esc:09}{esc:20}……{esc:09}{esc:02}力…？）",
-   "en": "(Twins{esc:09}{esc:09}......{esc:09}{esc:02}?{nl}{esc:09}{esc:20} {esc:09}{esc:02}Another{esc:09}{esc:20}......{esc:09}{esc:02}power...?)",
+   "en": "(Twins{esc:09}{esc:09}......{esc:09}{esc:02}?{nl}{esc:09}{esc:20}{esc:09}{esc:02}Another{esc:09}{esc:20}......{esc:09}{esc:02}power...?)",
    "max": 255,
    "op": "msg"
   },
@@ -418,7 +418,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:013c7",
    "jp": "その中でも、とくに優れた者に{nl}双子の弟がいたというのなら{nl}当然の話だ。",
-   "en": "And if the most gifted among them{nl}had a twin brother, it stands{nl}to reason.",
+   "en": "And if one especially gifted{nl}among them had a twin brother,{nl}it stands to reason.",
    "max": 255,
    "op": "msg"
   },
@@ -432,7 +432,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0148a",
    "jp": "自分たちは都合のいい捨てゴマ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}姉の死も、身勝手な神のせいでは{nl}ないのかとな。",
-   "en": "That they were just throwaway pawns{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That his sister's death, too, was{nl}a selfish God's doing.",
+   "en": "Were they just disposable pawns{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Had God, in his selfishness,{nl}caused his sister's death, too?",
    "max": 255,
    "op": "msg"
   },
@@ -516,7 +516,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0185f",
    "jp": "姉さんのことを{nl}忘れようと思ったことさえある…。",
-   "en": "There were times I even tried{nl}to forget my sister...",
+   "en": "I even thought of trying{nl}to forget my sister...",
    "max": 255,
    "op": "msg"
   },
@@ -719,7 +719,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:020bf",
    "jp": "うまく言えないけど、{nl}そこには、グレイだっていたんだ。",
-   "en": "I can't say it well, but{nl}you were there too, Gray.",
+   "en": "It's hard to put into words, but{nl}you were there too, Gray.",
    "max": 255,
    "op": "msg"
   },
