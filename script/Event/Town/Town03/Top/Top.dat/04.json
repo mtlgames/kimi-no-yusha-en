@@ -264,14 +264,14 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:00cf9",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}報酬{esc:09}{esc:20}…{esc:09}{esc:02}ＴＩＭ{esc:09}{esc:20}…{esc:09}{esc:02}お金{esc:09}{esc:20}…{esc:09}{esc:02}通貨{esc:09}{esc:20}…{esc:09}{esc:02}{nl}{esc:09}{esc:20}…{esc:09}{esc:02}マネー{esc:09}{esc:20}…{esc:09}{esc:02}それと…{esc:09}{esc:20}…{esc:09}{esc:02}現生。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Pay{esc:09}{esc:20}...{esc:09}{esc:02}TIM{esc:09}{esc:20}...{esc:09}{esc:02}Money{esc:09}{esc:20}...{esc:09}{esc:02}Coin{esc:09}{esc:20}...{esc:09}{esc:02}{nl}{esc:09}{esc:20}...{esc:09}{esc:02}Moolah{esc:09}{esc:20}...{esc:09}{esc:02}And...{esc:09}{esc:20}...{esc:09}{esc:02}hard cash.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Pay{esc:09}{esc:20}...{esc:09}{esc:02}TIM{esc:09}{esc:20}...{esc:09}{esc:02}Money{esc:09}{esc:20}...{esc:09}{esc:02}Coin{esc:09}{esc:20}...{esc:09}{esc:02}{nl}{esc:09}{esc:20}...{esc:09}{esc:02}Cash{esc:09}{esc:20}...{esc:09}{esc:02}And...{esc:09}{esc:20}...{esc:09}{esc:02}moolah.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:00db4",
    "jp": "げんなま？",
-   "en": "Hard cash?",
+   "en": "Moolah?",
    "max": 255,
    "op": "msg"
   },
