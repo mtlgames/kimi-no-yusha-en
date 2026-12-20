@@ -2,26 +2,32 @@
 
     python -X utf8 build.py
 
-Phase 0: checks the dump and writes it through unchanged. Later phases unpack with ndspy, insert the
-English script and graphics, and repack with tools/ndsrom.py save(rom, orig).
+Unpacks the dump into work/build_fs (NitroFS files; pack containers expanded to directories),
+applies edits, then repacks packs and the ROM through tools/romfs.py / tools/ndsrom.py save(rom, orig).
+Phase 3 has no edits yet: the output is byte-identical to the dump.
 """
-import shutil
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import check_rom  # noqa: E402
+import romfs  # noqa: E402
 
 ORIGINAL = ROOT / "rom" / "Kimi no Yusha (Japan).nds"
 OUT = ROOT / "build" / "kimi_en.nds"
+TREE = ROOT / "work" / "build_fs"
 
 
 def main():
     check_rom.check()
+    orig = ORIGINAL.read_bytes()
+    romfs.unpack(orig, TREE)
+    # Later phases insert translated script and redrawn graphics into TREE here.
+    data = romfs.pack_tree(TREE, orig)
     OUT.parent.mkdir(exist_ok=True)
-    shutil.copyfile(ORIGINAL, OUT)
-    print(f"wrote {OUT.relative_to(ROOT)}")
+    OUT.write_bytes(data)
+    print(f"wrote {OUT.relative_to(ROOT)} ({len(data)} bytes)")
 
 
 if __name__ == "__main__":
