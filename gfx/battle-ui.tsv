@@ -1,0 +1,42 @@
+# Drawn by tools/gfx_ui.py (python -X utf8 tools/gfx_ui.py battle-ui), NOT by `gfx.py draw`.
+# name@label	English	class + options
+# class micro  = BattleSystemSprite word slots (rect = the slot from BattleSystemSprite.dat, x,y,w,h incl. the 1 px outline); hand-drawn 3x5 capitals,
+#                ink 13 / outline 5 like the Japanese words. Slots are 21-36 px wide, too narrow for any font in fonts/ (Silkscreen is 6 px a letter).
+# class result = BattleResultBgM labels: Pixelify Sans Bold 14, white idx 255, 1 px shadow down-right (idx per row), underline on the two headers.
+# class banner = BattleSkillEffect_249 cells c15-c20, the six kanji of the finishing-move banner, one syllable each: AM BER OR CHID DAN CE.
+#                Nunito Black caps, 30 px tall, all squeezed to 45% width (CHID fills the 46 px cell).
+# Names
+BattleSystemSprite.NCBR@wanda	Wanda	micro rect=0,0,23,9
+BattleSystemSprite.NCBR@tio	Tio	micro rect=23,0,21,9
+BattleSystemSprite.NCBR@tango	Tango	micro rect=44,0,23,9
+BattleSystemSprite.NCBR@gray	Gray	micro rect=67,0,21,9
+BattleSystemSprite.NCBR@dranco	Dranco	micro rect=88,0,26,9
+BattleSystemSprite.NCBR@aroma	Aroma	micro rect=114,0,22,9
+BattleSystemSprite.NCBR@fije	Fije	micro rect=136,0,28,9
+BattleSystemSprite.NCBR@lunate	Lunate	micro rect=164,0,29,9
+BattleSystemSprite.NCBR@silk	Silk	micro rect=193,0,23,9
+BattleSystemSprite.NCBR@heim	Heim	micro rect=0,9,23,9
+# Commands
+BattleSystemSprite.NCBR@release	Release	micro rect=75,9,29,9
+BattleSystemSprite.NCBR@attack	Attack	micro rect=0,19,31,9
+BattleSystemSprite.NCBR@skill	Skill	micro rect=31,18,27,10 dy=1
+BattleSystemSprite.NCBR@items	Items	micro rect=58,19,28,9
+BattleSystemSprite.NCBR@defend	Defend	micro rect=86,19,31,9
+BattleSystemSprite.NCBR@back	Back	micro rect=117,19,26,9
+BattleSystemSprite.NCBR@fight	Fight	micro rect=0,28,30,9
+BattleSystemSprite.NCBR@order	Order	micro rect=30,28,36,9
+BattleSystemSprite.NCBR@list	List	micro rect=66,28,23,9
+BattleSystemSprite.NCBR@auto	Auto	micro rect=89,28,24,9
+BattleSystemSprite.NCBR@run	Run	micro rect=113,28,28,10
+# Result screen
+BattleResultBgM.NCGR@gained	Gained	result rect=12,33,30,17 x=14 base=45 shadow=2 underline=47
+BattleResultBgM.NCGR@exp	Experience	result rect=60,47,40,16 x=70 base=59 shadow=2
+BattleResultBgM.NCGR@reward	Reward	result rect=60,63,40,14 x=70 base=75 shadow=1
+BattleResultBgM.NCGR@items	Items	result rect=11,98,42,17 x=13 base=110 shadow=1 underline=112
+# Finishing-move banner (Amber Orchid Dance)
+BattleSkillEffect_249.NCBR.c15	AM	banner h=30 wide=0.45
+BattleSkillEffect_249.NCBR.c16	BER	banner h=30 wide=0.45
+BattleSkillEffect_249.NCBR.c17	OR	banner h=30 wide=0.45
+BattleSkillEffect_249.NCBR.c18	CHID	banner h=30 wide=0.45
+BattleSkillEffect_249.NCBR.c19	DAN	banner h=30 wide=0.45
+BattleSkillEffect_249.NCBR.c20	CE	banner h=30 wide=0.45

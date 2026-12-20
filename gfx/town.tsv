@@ -1,0 +1,21 @@
+# name	English	class and options. NCGR and NCBR are pixel-identical twins (same indices), so both get the same rows. Shop scheme: Arms Shop / Item Shop / Star Tome Shop, Guild, Inn (same as the place plates).
+TownObjCommon.NCGR.c0	Guild	menu-button rect=37,7,71,19 ink=15 edge=3 fill=paper:13
+TownObjCommon.NCGR.c1	Talk	menu-button rect=37,7,71,19 ink=31 edge=20 fill=paper:28
+TownObjCommon.NCGR.c2	Shop	menu-button rect=37,7,71,19 ink=47 edge=35 fill=paper:44
+TownObjCommon.NCGR.c3	Go Out	menu-button rect=37,7,71,19 ink=63 edge=51 fill=paper:61
+TownObjCommon.NCGR.c5	Item Shop	menu-button rect=37,7,71,19 ink=95 edge=85 fill=paper:93
+TownObjCommon.NCGR.c6	Arms Shop	menu-button rect=37,7,71,19 ink=111 edge=102 fill=paper:110
+TownObjCommon.NCGR.c7	Leave Shop	menu-button rect=10,4,60,15 ink=143 edge=129
+TownObjCommon.NCGR.c8	Buy	menu-button rect=10,4,60,15 ink=143 edge=129
+TownObjCommon.NCGR.c9	Sell	menu-button rect=10,4,60,15 ink=143 edge=129
+TownObjCommon.NCGR.c10	Rest	menu-button rect=10,4,60,15 ink=143 edge=129
+TownObjCommon.NCGR.c11	Quests	menu-button rect=10,4,60,15 ink=143 edge=129
+TownObjCommon.NCGR.c27	Buy	menu-button rect=10,4,60,15 ink=143 edge=129
+TownObjCommon.NCGR.c28	Quests	menu-button rect=10,4,60,15 ink=143 edge=129
+#H TownBgWindowS_Guild.NCGR	Quest Details	P rect=15,37,71,13 space=2 ink=254 edge=33 fill=paper:243 radius=1 wght=Bold size=10 oneline
+#H TownBgWindowS_Guild.NCGR	Reward	P rect=14,135,54,13 ink=254 edge=33 fill=paper:243 radius=1 wght=Bold size=10 oneline
+TownObjM_Talk.NCBR.c0	Who will you talk to?	menu-button rect=29,5,120,15 ink=15 edge=3
+#H TownObjCommon.NCGR.c4	Star Tome|Shop	P rect=37,7,71,19 ink=79 edge=69 fill=paper:77 radius=1 size=10 size2=10 oneline_no
+#H TownObjCommon.NCGR.c22	x	R rect=0,0,16,16 ink=168 edge=162 radius=1 size=12
+#H TownObjCommon.NCGR.c23	Price	R rect=0,0,32,16 ink=168 edge=162 radius=1 size=10
+#H TownObjCommon.NCGR.c24	Qty	R rect=0,0,32,16 ink=168 edge=162 radius=1 size=10

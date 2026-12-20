@@ -1,11 +1,11 @@
-# name	English	options. Field graphics are drawn by tools/gfx_menu.py (`#H` rows; tools/gfx.py skips them): party names in Pixelify Sans 8, 1-bit, white ink 5 on black edge 1.
-#H FieldSymbol.NCGR.c14	Wanda	R rect=0,0,32,16 ink=5 edge=1 radius=1 font=PixelifySans-Variable.ttf wght=Regular size=8 aa=0
-#H FieldSymbol.NCGR.c15	Tio	R rect=0,0,32,16 ink=5 edge=1 radius=1 font=PixelifySans-Variable.ttf wght=Regular size=8 aa=0
-#H FieldSymbol.NCGR.c16	Tango	R rect=0,0,32,16 ink=5 edge=1 radius=1 font=PixelifySans-Variable.ttf wght=Regular size=8 aa=0
-#H FieldSymbol.NCGR.c17	Gray	R rect=0,0,32,16 ink=5 edge=1 radius=1 font=PixelifySans-Variable.ttf wght=Regular size=8 aa=0
-#H FieldSymbol.NCGR.c18	Dranco	R rect=0,0,32,16 ink=5 edge=1 radius=1 font=PixelifySans-Variable.ttf wght=Regular size=8 aa=0
-#H FieldSymbol.NCGR.c19	Aroma	R rect=0,0,32,16 ink=5 edge=1 radius=1 font=PixelifySans-Variable.ttf wght=Regular size=8 aa=0
-#H FieldSymbol.NCGR.c20	Fije	R rect=0,0,32,16 ink=5 edge=1 radius=1 font=PixelifySans-Variable.ttf wght=Regular size=8 aa=0
-#H FieldSymbol.NCGR.c21	Lunate	R rect=0,0,40,16 ink=5 edge=1 radius=1 font=PixelifySans-Variable.ttf wght=Regular size=8 aa=0
-#H FieldSymbol.NCGR.c22	Silk	R rect=0,0,32,16 ink=5 edge=1 radius=1 font=PixelifySans-Variable.ttf wght=Regular size=8 aa=0
-#H FieldSymbol.NCGR.c23	Heim	R rect=0,0,32,16 ink=5 edge=1 radius=1 font=PixelifySans-Variable.ttf wght=Regular size=8 aa=0
+# name	English	options. Field graphics are drawn by tools/gfx_menu.py (`#H` rows; tools/gfx.py skips them). Party names: 3x5 capitals (the kana slots are 32x16), white ink 5, black edge 1.
+#H FieldSymbol.NCGR.c14	Wanda	U rect=0,0,32,16 ink=5 edge=1
+#H FieldSymbol.NCGR.c15	Tio	U rect=0,0,32,16 ink=5 edge=1
+#H FieldSymbol.NCGR.c16	Tango	U rect=0,0,32,16 ink=5 edge=1
+#H FieldSymbol.NCGR.c17	Gray	U rect=0,0,32,16 ink=5 edge=1
+#H FieldSymbol.NCGR.c18	Dranco	U rect=0,0,32,16 ink=5 edge=1
+#H FieldSymbol.NCGR.c19	Aroma	U rect=0,0,32,16 ink=5 edge=1
+#H FieldSymbol.NCGR.c20	Fije	U rect=0,0,32,16 ink=5 edge=1
+#H FieldSymbol.NCGR.c21	Lunate	U rect=0,0,40,16 ink=5 edge=1
+#H FieldSymbol.NCGR.c22	Silk	U rect=0,0,32,16 ink=5 edge=1
+#H FieldSymbol.NCGR.c23	Heim	U rect=0,0,32,16 ink=5 edge=1
