@@ -5,196 +5,196 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00048",
    "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　お主{esc:09}{esc:20}…{esc:09}{esc:02}見ない顔じゃな。{nl}よし、ワシが直々に、この街について{nl}教えてやろう。",
-   "en": "",
+   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} You{esc:09}{esc:20}...{esc:09}{esc:02}a new face, eh?{nl}Right, then! I'll tell you all{nl}about this town myself, my boy.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:000b1",
    "jp": "なにが知りたいのじゃ？",
-   "en": "",
+   "en": "So, what would you like to know, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:000d5",
    "jp": "この街について",
-   "en": "",
+   "en": "About this town",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:000e5",
    "jp": "この辺について",
-   "en": "",
+   "en": "About this area",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:000f5",
    "jp": "あなたについて",
-   "en": "",
+   "en": "About you",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00114",
    "jp": "ふむ。そうじゃな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この街は、交易で繁栄しておってな、{nl}とても、人や店が多い。",
-   "en": "",
+   "en": "Hmm. Let's see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This town has prospered on trade,{nl}so it's full of folk and shops.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00180",
    "jp": "その反面、よからぬ人間もおるから、{nl}裏道などは充分注意するのじゃぞ。",
-   "en": "",
+   "en": "On the flip side, there are shady{nl}sorts about too, so mind yourself{nl}in the back alleys, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:001db",
    "jp": "話は戻るが…。",
-   "en": "",
+   "en": "But back to what I was saying...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00201",
    "jp": "この街ならば、ある程度の物は{nl}田舎に比べると楽に手に入る。",
-   "en": "",
+   "en": "In this town, you can get most{nl}things easier than in the sticks.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00252",
    "jp": "それと、ワシは興味ないんじゃが、{nl}お嬢ちゃんくらいの年なら、{nl}好きな子も多いと思うが、",
-   "en": "",
+   "en": "And, now, I've no taste for it{nl}myself, but plenty of girls your{nl}age are fond of it, I'd wager...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:002b1",
    "jp": "ディバコとかいう、{nl}チョコレート屋の{nl}本店がこの街にはある。",
-   "en": "",
+   "en": "A chocolate shop called{nl}Dibaco or some such has its{nl}main store right here in town.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:002f6",
    "jp": "お嬢ちゃんも興味があるならば、{nl}一度行ってみるといい。",
-   "en": "",
+   "en": "If you're interested, missy,{nl}give it a visit sometime.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:0034d",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}そうじゃな{esc:09}{esc:20}…{esc:09}{esc:02}{nl}お主たち、{esc:05}荒廃の遺跡{esc:01}にだけは{nl}行くでないぞ。",
-   "en": "",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02} Let me see{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Whatever you do, don't go to the{nl}{esc:05}Ruins of Desolation{esc:01}, you hear?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:003b9",
    "jp": "ここから近いんじゃが、{nl}あそこは魔物が出る{esc:09}{esc:20}。{esc:09}{esc:02}{nl}興味半分で、絶対に行ってはならぬ。",
-   "en": "",
+   "en": "They're close by, but{nl}monsters lurk there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Never go there on a whim, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00427",
    "jp": "ケガで済めばよいが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}万が一、ということもある。",
-   "en": "",
+   "en": "It's fine if you only get hurt{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but there's always the chance{nl}of something worse.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00476",
    "jp": "あまり親御さんに{nl}心配かけるでないぞ。",
-   "en": "",
+   "en": "Don't go giving your folks{nl}too much to worry about, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:004bd",
    "jp": "ワシ{esc:09}{esc:20}？{esc:09}{esc:02}　ワシのことか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんなジジイの話を聞いても、{nl}なぁんにも面白くはないと思うが…。",
-   "en": "",
+   "en": "Me{esc:09}{esc:20}?{esc:09}{esc:02} You mean me..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}An old codger's tale like mine{nl}won't be the least bit fun, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:0053d",
    "jp": "聞きたいと言うのならば、{nl}教えてやろうぞ。",
-   "en": "",
+   "en": "If you insist on hearing it,{nl}I'll tell you, then.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00571",
    "jp": "ワシはつい、数日前までは、{nl}とある店で働いておったのじゃが、{nl}もう歳でなぁ…。",
-   "en": "",
+   "en": "Until just a few days ago,{nl}I worked at a certain shop,{nl}but I'm getting on in years...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:005c8",
    "jp": "店を息子に任せて、{nl}引退したのじゃ。",
-   "en": "",
+   "en": "So I left the shop to my son{nl}and retired.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00603",
    "jp": "今じゃ、退屈すぎて{nl}こうして知らない顔があれば、{nl}この街について語っておるのじゃ。",
-   "en": "",
+   "en": "Now I'm so bored that whenever{nl}I see a face I don't know, I go{nl}on about this town, like so.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:0066e",
    "jp": "なるほどねー。",
-   "en": "",
+   "en": "I seeee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00696",
    "jp": "と、大体こんなもんかねぇ。",
-   "en": "",
+   "en": "And that's about the size of it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:006c8",
    "jp": "わかったわ。",
-   "en": "",
+   "en": "Got it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:006df",
    "jp": "ほかに聞きたいことはないのか？",
-   "en": "",
+   "en": "Anything else you'd like to ask, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00709",
    "jp": "ある",
-   "en": "",
+   "en": "Yes",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:0070f",
    "jp": "特にない",
-   "en": "",
+   "en": "Not really",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara03No00:00725",
    "jp": "また、なにか聞きたくなったら{nl}来るのじゃぞ。",
-   "en": "",
+   "en": "If you think of something else,{nl}come and ask, eh?",
    "max": 255,
    "op": "msg"
   }

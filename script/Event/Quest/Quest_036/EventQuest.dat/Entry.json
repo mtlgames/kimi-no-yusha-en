@@ -5,35 +5,35 @@
   {
    "id": "Event/Quest/Quest_036/EventQuest.dat/Entry:0004f",
    "jp": "おまえたちの中で、空を飛ぶのが得意な{nl}やつはいないか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ちょっと頼みてえことがあるんだ。",
-   "en": "",
+   "en": "Any of you folks good at flyin'{esc:09}{esc:20}?{esc:09}{esc:02}{nl}There's somethin' I'd like ya to do.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_036/EventQuest.dat/Entry:000b8",
    "jp": "空を飛びたくて飛びたくて仕方のない、{nl}魔法使いの子供がいるんだけどよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやっても上手くいかないんだと。",
-   "en": "",
+   "en": "There's this little mage kid who's{nl}just dyin' to fly..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But he can't get the hang of it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_036/EventQuest.dat/Entry:00142",
    "jp": "なーるほど。{nl}その子に飛び方を教えればいいのね！",
-   "en": "",
+   "en": "I seeee.{nl}So we just teach the kid how to fly!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_036/EventQuest.dat/Entry:00189",
    "jp": "ご名答だ{esc:09}{esc:20}。{esc:09}{esc:02}その子は、{nl}{esc:05}静穏の平原{esc:01}にいると思うから{nl}行ってみてくれ。",
-   "en": "",
+   "en": "Bingo{esc:09}{esc:20}.{esc:09}{esc:02} I figure the kid's{nl}out on the {esc:05}Serene Plains{esc:01}, so{nl}go have a look.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_036/EventQuest.dat/Entry:001e0",
    "jp": "そういうことなら、{nl}このわたしにお任せよ。{nl}ちゃちゃっと片付けてくるわ！",
-   "en": "",
+   "en": "If that's the job,{nl}leave it to yours truly.{nl}I'll wrap it up in a jiffy!",
    "max": 255,
    "op": "msg"
   }

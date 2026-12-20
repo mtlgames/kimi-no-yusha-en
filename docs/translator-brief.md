@@ -97,7 +97,14 @@ Never edit `glossary.md`. For a recurring name or term not in it, pick a form, u
 - 大陸 = "the mainland" in dialogue (Riverhill and Dink are on an island), "the continent" in prologue narration.
 
 ## Mistakes reviewers caught in earlier batches
-- (none yet)
+- Romanized laughs and sighs ("Ufufu", "Haah", "Kukuku"): use English ("Hee hee", "*sigh*", "Heh heh").
+- Sound effects as plain words: write them `*huff*`, `*sigh*`, `*jingle jingle*`.
+- Adding what the JP doesn't say (extra jokes, motives, a reveal the scene withholds), or dropping a clause
+  (かどうか "whether", 構わないなら "if you don't mind", a second hedge).
+- ALL CAPS for emphasis: only real shouting. Gray speaks without contractions.
+- Race names are capitalised: Dwarves, Elves, Merfolk, Beastkin. No "and co."
+- A tied pair of lines (the same event on two floors, a twin route) must read the same: grep for the JP twin.
+- Item and place names in captions exactly as the data tables have them (grep script/System, script/Town).
 
 ## Review fixes (when the controller sends you a review report)
 Your batches are already merged into `script/`. Read the report `work/review/<name>.md`. For every Critical and

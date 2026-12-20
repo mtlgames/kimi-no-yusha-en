@@ -54,35 +54,35 @@
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:00237",
    "jp": "こんないい武器をもらってもいいのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}と、この人も申しておりますわ～。",
-   "en": "",
+   "en": "Is it truly all right for me to{nl}accept such a fine weapon{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...Or so my husband asks, dears!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:0029c",
    "jp": "はい{esc:09}{esc:20}！{esc:09}{esc:02}　族長のために作ったんです！",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} I made it for you, Chief!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:002de",
    "jp": "わかった。{nl}では、ありがたくちょうだいする{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人も言っておりますわ～。",
-   "en": "",
+   "en": "Very well.{nl}Then I gratefully accept it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Or so my dear husband says!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:0034a",
    "jp": "では、族長…。",
-   "en": "",
+   "en": "Well then, Chief...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:0038c",
    "jp": "{esc:03}ダリルアクス{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained the{nl}{esc:03}Daryl Axe{esc:01}!",
    "max": 255,
    "op": "caption"
   },
@@ -96,21 +96,21 @@
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:00410",
    "jp": "ドランコ、よかったね。",
-   "en": "",
+   "en": "That's great, Dranco.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:00431",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:00477",
    "jp": "では、ボクはこの辺で…。",
-   "en": "",
+   "en": "Well, I'll be going now...",
    "max": 255,
    "op": "msg"
   }

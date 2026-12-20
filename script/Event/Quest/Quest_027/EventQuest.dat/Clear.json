@@ -5,70 +5,70 @@
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0004f",
    "jp": "お、おかえり。",
-   "en": "",
+   "en": "Oh, welcome back.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00068",
    "jp": "花束{esc:09}{esc:20}…{esc:09}{esc:02}墓標の前においてきたわ…。",
-   "en": "",
+   "en": "The bouquet{esc:09}{esc:20}...{esc:09}{esc:02}we left it{nl}in front of the grave marker...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:000a8",
    "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}ありがとな。",
-   "en": "",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02} Thanks.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:000d1",
    "jp": "あのお墓のこと{esc:09}{esc:20}…{esc:09}{esc:02}話してもらえる？",
-   "en": "",
+   "en": "That grave{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Will you tell us about it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00111",
    "jp": "ああ…。",
-   "en": "",
+   "en": "Yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00128",
    "jp": "昔、な…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレと一緒に旅してた{nl}ダチがいたんだ…。",
-   "en": "",
+   "en": "Long ago..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I had a buddy who{nl}traveled with me...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0017a",
    "jp": "お互い、最高の相棒じゃないかって{nl}いうくらいに気があうやつでなぁ…。",
-   "en": "",
+   "en": "We got along so well, we figured{nl}we were the best partners around...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:001d5",
    "jp": "それで…？",
-   "en": "",
+   "en": "And then...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:001f7",
    "jp": "あの海岸で魔物に襲われてな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレをかばって{nl}命を落としてしまったんだ。",
-   "en": "",
+   "en": "Monsters jumped us on that coast..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}He took the blow for me,{nl}and lost his life.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0025f",
    "jp": "そんな…。",
-   "en": "",
+   "en": "No...",
    "max": 255,
    "op": "msg"
   },
@@ -82,14 +82,14 @@
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00298",
    "jp": "黙祷を捧げる",
-   "en": "",
+   "en": "Offer a silent prayer",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:002a6",
    "jp": "会いに行かないの？",
-   "en": "",
+   "en": "Won't you go see him?",
    "max": 255,
    "op": "choice"
   },
@@ -103,105 +103,105 @@
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00307",
    "jp": "{esc:09}{esc:09}………{esc:09}{esc:20}…{esc:09}{esc:02}おまえ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレの相棒の為に、祈ってくれるのか。{nl}うれしいぜ…。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}You..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You'd pray for my partner?{nl}That means a lot...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00373",
    "jp": "会いに行かないの？",
-   "en": "",
+   "en": "Won't you go see him?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:003be",
    "jp": "後悔はしないのか？",
-   "en": "",
+   "en": "Wilt thou not regret it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:003e8",
    "jp": "ああ。行きたいが、仕事があるからな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに、おまえらが届けてくれた花に{nl}オレの想いをこめたから、大丈夫さ。",
-   "en": "",
+   "en": "Yeah. I want to, but there's work{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Besides, I put my heart into the{nl}flowers you brought, so I'm good.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00496",
    "jp": "でも…！",
-   "en": "",
+   "en": "But...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:004b6",
    "jp": "オレの想いも、おまえらの想いも{nl}きっと伝わってるはずさ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だからいいんだ。",
-   "en": "",
+   "en": "My feelings, and yours too...{nl}I'm sure they reached him{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So it's all right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0051e",
    "jp": "って、なに恥ずかしいこと{nl}言ってんだ、オレは…。",
-   "en": "",
+   "en": "Geez, what kinda sappy stuff{nl}am I spoutin' here...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00589",
    "jp": "恥ずかしくないよ。",
-   "en": "",
+   "en": "It's not embarrassing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:005b3",
    "jp": "おいおい。",
-   "en": "",
+   "en": "Hey, now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:005d5",
    "jp": "恥ずかしくないよ。{nl}笑ったりしない。",
-   "en": "",
+   "en": "It's not embarrassing.{nl}We won't laugh.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00634",
    "jp": "そうね、きっと、{nl}そのお友達もわかってくれるわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんたって、親友同士なんでしょ？",
-   "en": "",
+   "en": "That's right. I'm sure your{nl}friend understands{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You two were best friends, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00697",
    "jp": "ああ…{esc:09}{esc:20}！{esc:09}{esc:02}　ちっ{esc:09}{esc:20}…{esc:09}{esc:02}ガラにもなく、{nl}ジーンと来ちまったじゃねぇか…。",
-   "en": "",
+   "en": "Yeah..{esc:09}{esc:20}!{esc:09}{esc:02} Tch{esc:09}{esc:20}...{esc:09}{esc:02}look what you did.{nl}I'm all choked up. Not like me...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0072d",
    "jp": "ちょっとあっち向いてろ！",
-   "en": "",
+   "en": "Look the other way for a sec!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0078d",
    "jp": "ふぅ…。",
-   "en": "",
+   "en": "Whew...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:007af",
    "jp": "ほら、報酬だ。",
-   "en": "",
+   "en": "Here, your reward.",
    "max": 255,
    "op": "msg"
   },

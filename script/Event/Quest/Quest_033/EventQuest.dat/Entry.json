@@ -5,91 +5,91 @@
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:0005b",
    "jp": "今回はな、美食家で名高い貴族{nl}{esc:05}イーター家{esc:01}からの依頼で、{nl}珍味を取ってきて欲しいとのことだ。",
-   "en": "",
+   "en": "This one's from a noble house famed{nl}for its gourmets: the {esc:05}Eater family{esc:01}.{nl}They want ya to fetch delicacies.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:000cf",
    "jp": "イーター…？",
-   "en": "",
+   "en": "Eater...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:000e6",
    "jp": "なんだ？{nl}お嬢ちゃん知ってるのか？",
-   "en": "",
+   "en": "What's that?{nl}You know 'em, little lady?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:0011f",
    "jp": "い、いえ…{esc:09}{esc:20}。{esc:09}{esc:02}どこかで{nl}聞いたことがあるなって思って…。",
-   "en": "",
+   "en": "N-no..{esc:09}{esc:20}.{esc:09}{esc:02} I just thought I'd{nl}heard the name somewhere...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00198",
    "jp": "ねぇ、おじさん。{nl}珍味ってなにを取ってくるの？",
-   "en": "",
+   "en": "Hey, mister.{nl}What delicacies do we have to get?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:001d0",
    "jp": "ああ。",
-   "en": "",
+   "en": "Right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:001e1",
    "jp": "{esc:03}コウモリの心臓{esc:01}と、{esc:03}スライムの雫{esc:01}、{nl}{esc:03}ゴブリンの肉{esc:01}をそれぞれ３個ずつだ。",
-   "en": "",
+   "en": "Three each of {esc:03}Bat Heart{esc:01},{nl}{esc:03}Slime Drop{esc:01}, and {esc:03}Goblin Meat{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00248",
    "jp": "それが珍味なの？{nl}なんだか、まずそうだね。",
-   "en": "",
+   "en": "Those are delicacies?{nl}They sound kind of gross.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:002aa",
    "jp": "ちょっと{esc:09}{esc:20}…{esc:09}{esc:02}変わってますね…。",
-   "en": "",
+   "en": "They're a bit{esc:09}{esc:20}...{esc:09}{esc:02}odd, aren't they...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00304",
    "jp": "ですが、こういうものほど{nl}おいしいというお話もありますし…。",
-   "en": "",
+   "en": "Oh, but they do say that things{nl}like these are often the tastiest...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00357",
    "jp": "実際に食べてみないと{nl}わかりませんわ～。",
-   "en": "",
+   "en": "You can't tell until you've{nl}tried them, my dear~",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:003b4",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:003f7",
    "jp": "アタシは遠慮したいわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}セラ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…は聞くまでもないか。",
-   "en": "",
+   "en": "I think I'll pass{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Sera{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...No need to even ask, huh.",
    "max": 255,
    "op": "msg"
   },
@@ -103,98 +103,98 @@
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:004a6",
    "jp": "おうおうおう{esc:09}{esc:20}！{esc:09}{esc:02}　そんなもん食ったら{nl}体がおかしくなっちまうんじゃねえか？{nl}オレは成長期なんだぜ！",
-   "en": "",
+   "en": "Whoa whoa whoa{esc:09}{esc:20}!{esc:09}{esc:02} Eat that junk and{nl}it'll mess you up, won't it?{nl}I'm a growin' boy, ya hear!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00542",
    "jp": "あんたは物も食べれないし{nl}成長もしないじゃないの！",
-   "en": "",
+   "en": "You can't even eat,{nl}and you don't grow either!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:005b7",
    "jp": "とりあえず、おまえら…甘くみるなよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}これはな、今、美食家の間では{nl}大人気の希少食材なんだよ。",
-   "en": "",
+   "en": "Anyway, don't sell this short, hear{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Among gourmets, these rare goods{nl}are all the rage right now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00626",
    "jp": "市場からも、なくなってるらしい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから金持ちは、{nl}人を雇って探させてる。",
-   "en": "",
+   "en": "Word is they're gone from markets{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So rich folks are hirin' people{nl}to go find 'em.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00681",
    "jp": "この依頼も、その一つってわけだ。",
-   "en": "",
+   "en": "This job's one of those.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:006b9",
    "jp": "へぇ、そうなんだ。",
-   "en": "",
+   "en": "Huh, I see.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:0071f",
    "jp": "おら、どけ。{nl}小便くさいガキだな…。",
-   "en": "",
+   "en": "Move it.{nl}What a snot-nosed brat...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:0075c",
    "jp": "わぁ！？",
-   "en": "",
+   "en": "Whoa!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:007b8",
    "jp": "ワンダさん！",
-   "en": "",
+   "en": "Wanda-san!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:007f5",
    "jp": "マスターはいるか？",
-   "en": "",
+   "en": "Is the Master here?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00835",
    "jp": "お、イーターさん、どうしたんだ？",
-   "en": "",
+   "en": "Oh, Eater-san, what brings ya here?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00860",
    "jp": "どうしたもこうしたもない。",
-   "en": "",
+   "en": "What do you think brings me here?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00885",
    "jp": "私の食材を探す連中はもう{nl}決まったかどうか、{nl}聞きにきたんだよ。",
-   "en": "",
+   "en": "I came to ask whether you've found{nl}people to hunt down my{nl}ingredients yet.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:008db",
    "jp": "お、なら、ちょうどいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここにいるだろ？{nl}頼りになる、冒険者たちだ。",
-   "en": "",
+   "en": "Oh, then your timing's perfect{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Right here, see?{nl}Some real reliable adventurers.",
    "max": 255,
    "op": "msg"
   },
@@ -208,98 +208,98 @@
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00982",
    "jp": "さっきの小便臭いガキか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんだ？　まさか、こいつらが{nl}今回の珍味探索隊だって？",
-   "en": "",
+   "en": "The snot-nosed brat from before{esc:09}{esc:20}?{esc:09}{esc:02}{nl}What? Don't tell me these are{nl}your delicacy search party?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00a14",
    "jp": "そのまさかだ。",
-   "en": "",
+   "en": "Yep, they sure are.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00a3a",
    "jp": "おいおい、マスター、{nl}冗談も休み休み言ってくれよな。",
-   "en": "",
+   "en": "Oh, come now, Master,{nl}give the jokes a rest, would you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00a78",
    "jp": "こんなガキが{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Brats like these{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00aca",
    "jp": "ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}　さっきっから{nl}黙って聞いてれば、なんなの！？",
-   "en": "",
+   "en": "Excuse me{esc:09}{esc:20}!{esc:09}{esc:02} I've kept quiet so far,{nl}but what is your problem!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00b14",
    "jp": "小便臭いガキって{esc:09}{esc:20}！{esc:09}{esc:02}{nl}人をバカにするのも{nl}大概にしなさいよね！",
-   "en": "",
+   "en": "\"Snot-nosed brat\"{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You've got some nerve,{nl}insulting people like that!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00b6e",
    "jp": "それに、文句を言うなら{nl}腕を見てから言いなさいよ！",
-   "en": "",
+   "en": "And if you're going to complain, do{nl}it after you've seen what we can do!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00baa",
    "jp": "ふん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}キサマらみたいな小僧や小娘に{nl}なにができるというんだ！",
-   "en": "",
+   "en": "Hmph{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What could a punk kid and a little{nl}girl like you possibly do!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00bf9",
    "jp": "よーしっ！{nl}言ったわね！",
-   "en": "",
+   "en": "Right!{nl}Those are fighting words!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00c1b",
    "jp": "わたしたちが依頼を完了できたら{nl}小便臭いガキとか小僧、小娘とか{nl}一切取り消してもらうわ！",
-   "en": "",
+   "en": "If we finish the job, you take back{nl}\"snot-nosed brat,\" \"punk kid,\"{nl}\"little girl\"--every last word!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00c7c",
    "jp": "ふん。いいだろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうせ、おまえみたいなガキは{nl}泣いて帰ってくるのが関の山さ。",
-   "en": "",
+   "en": "Hmph. Very well{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The most a brat like you will do{nl}is come home crying.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00d09",
    "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ケンカなら外でやってくれよな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}客が逃げちまうだろうが…。",
-   "en": "",
+   "en": "Whoa, whoa..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Take the fightin' outside..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You'll scare off my customers...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00d9f",
    "jp": "ワンダさん{esc:09}{esc:20}！{esc:09}{esc:02}　行くわよ！！",
-   "en": "",
+   "en": "Wanda-san{esc:09}{esc:20}!{esc:09}{esc:02} Let's go!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00e01",
    "jp": "わぁ！！",
-   "en": "",
+   "en": "Whoa!!",
    "max": 255,
    "op": "msg"
   }

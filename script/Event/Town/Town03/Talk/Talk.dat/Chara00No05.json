@@ -26,49 +26,49 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:00166",
    "jp": "いいわよ",
-   "en": "",
+   "en": "Sure, why not.",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:00170",
    "jp": "遠慮するわ",
-   "en": "",
+   "en": "We'll pass.",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:00195",
    "jp": "よかったぁ！{nl}それじゃ、行こう！！",
-   "en": "",
+   "en": "Yaaay!{nl}C'mon, let's go!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:00219",
    "jp": "とっても楽しかったぁ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}また今度、泊まりに来てね！{nl}じゃあね！",
-   "en": "",
+   "en": "That was sooo much fun{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Come stay over again sometime!{nl}Bye-bye!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:0027c",
    "jp": "そっかぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ママが帰ってくるまで待とう…。",
-   "en": "",
+   "en": "Oh, okay..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll wait till Mommy gets home...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:002ff",
    "jp": "あの黒い雲{esc:09}{esc:20}…{esc:09}{esc:02}{nl}どっかに行ってくれないかなぁ…。",
-   "en": "",
+   "en": "That black cloud{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I wish it would go awaaay...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:0033f",
    "jp": "あの雲、消えないなら{esc:09}{esc:20}…{esc:09}{esc:02}{nl}お外に出るのやめようかなぁ…。",
-   "en": "",
+   "en": "If that cloud won't go away{esc:09}{esc:20}...{esc:09}{esc:02}{nl}maybe I just won't go outside...",
    "max": 255,
    "op": "msg"
   }

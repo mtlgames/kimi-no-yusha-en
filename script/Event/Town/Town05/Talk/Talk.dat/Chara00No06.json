@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No06:00048",
    "jp": "魔王が倒されたみたいだな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もう、魔王とか、魔物とかに{nl}怯えて暮らさなくていいんだなっ！",
-   "en": "",
+   "en": "Looks like the Demon King got beat{esc:09}{esc:20}!{esc:09}{esc:02}{nl}No more livin' in fear of the{nl}Demon King and monsters!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No06:000b1",
    "jp": "これから平和になるのか…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}うん、いいぞ、いいぞ！！",
-   "en": "",
+   "en": "We're finally gonna have peace...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Yeah, that's great, that's great!!",
    "max": 255,
    "op": "msg"
   }

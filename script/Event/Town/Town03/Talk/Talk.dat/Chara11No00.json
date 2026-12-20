@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara11No00:00048",
    "jp": "あんたたち、{nl}{esc:05}漆黒の森{esc:01}に行くなら気をつけろよ。",
-   "en": "",
+   "en": "Hey, you lot. If you're heading to{nl}the {esc:05}Pitch-Black Forest{esc:01}, be careful.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara11No00:00084",
    "jp": "あそこは迷いやすいところがあって、{nl}順路を間違えると、{nl}なかなか出てこられなくなる。",
-   "en": "",
+   "en": "There are spots where it's easy to{nl}get lost. Take a wrong turn, and{nl}you'll have a hard time getting out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara11No00:000e1",
    "jp": "もし行くなら、{nl}用心することだ。",
-   "en": "",
+   "en": "If you do go,{nl}watch yourselves.",
    "max": 255,
    "op": "msg"
   }

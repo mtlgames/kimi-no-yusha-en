@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No00:00049",
    "jp": "タンゴおにいちゃん、{nl}来ないかなぁ～！",
-   "en": "",
+   "en": "I wonder if Big Brother Tango{nl}will come by todaaay!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No00:00086",
    "jp": "一人で遊ぶの退屈だなぁ…。",
-   "en": "",
+   "en": "Playing by myself is sooo boring...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No00:000ab",
    "jp": "うー{esc:09}{esc:20}…{esc:09}{esc:02}誰か来ないかなぁ…。",
-   "en": "",
+   "en": "Mmm{esc:09}{esc:20}...{esc:09}{esc:02}I wish somebody would come...",
    "max": 255,
    "op": "msg"
   }

@@ -5,70 +5,70 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:0005a",
    "jp": "フィジェ、よかったら{nl}これを持って行きなよ。",
-   "en": "",
+   "en": "Fije, if you'd like,{nl}take this with you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:0009d",
    "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　でも…。",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} But...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:000cd",
    "jp": "いいからいいから{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ、きっとキミの旅に{nl}役立つと思うんだ。",
-   "en": "",
+   "en": "Go on, go on{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm sure it'll come in{nl}handy on your journey.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:0011c",
    "jp": "だから、受け取ってくれるかな？",
-   "en": "",
+   "en": "So, will you take it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:00152",
    "jp": "あ、ありがとうございます。{nl}大切に{esc:09}{esc:20}…{esc:09}{esc:02}使わせてもらいます…！",
-   "en": "",
+   "en": "Th-thank you very much.{nl}I'll use it{esc:09}{esc:20}...{esc:09}{esc:02}with great care...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:001aa",
    "jp": "{esc:03}妖精のペンダント{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained a{nl}{esc:03}Fairy Pendant{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:001e8",
    "jp": "キミが喜んでくれてなによりだよ。{nl}それじゃ、失礼するね。",
-   "en": "",
+   "en": "I'm just glad you like it.{nl}Well, I'll be going.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:0022a",
    "jp": "は、はい！{nl}その{esc:09}{esc:20}…{esc:09}{esc:02}ありがとうございますっ…！",
-   "en": "",
+   "en": "Y-yes!{nl}Um{esc:09}{esc:20}...{esc:09}{esc:02}thank you so much...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:002bf",
    "jp": "フィジェ、ケガしないようにな。{nl}気をつけるんだぞ？",
-   "en": "",
+   "en": "Fije, don't get hurt.{nl}Be careful, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:002fb",
    "jp": "はい。気をつけます。",
-   "en": "",
+   "en": "Yes. I'll be careful.",
    "max": 255,
    "op": "msg"
   }

@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No03:00048",
    "jp": "フィジェ、気をつけなよ。{nl}なんか{esc:09}{esc:20}…{esc:09}{esc:02}嫌な感じがするからさ。",
-   "en": "",
+   "en": "Fije, be careful.{nl}Something{esc:09}{esc:20}...{esc:09}{esc:02}feels off, y'know.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No03:00092",
    "jp": "勇者様たちも、{nl}フィジェのこと、頼んだよ。",
-   "en": "",
+   "en": "Hero, all of you,{nl}please look after Fije.",
    "max": 255,
    "op": "msg"
   }

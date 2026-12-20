@@ -5,77 +5,77 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:0005a",
    "jp": "あ、シルク様。",
-   "en": "",
+   "en": "Ah, Silk-sama.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:00073",
    "jp": "なんじゃ？",
-   "en": "",
+   "en": "What is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:00095",
    "jp": "このようなものを{nl}手に入れたのですが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よければお使いください。",
-   "en": "",
+   "en": "I happened to come{nl}across this..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Please use it, if you'd like.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:000f4",
    "jp": "{esc:03}まじかる草{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained a{nl}{esc:03}Magic Herb{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:0012c",
    "jp": "すまないのぅ。",
-   "en": "",
+   "en": "I am in your debt.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:00145",
    "jp": "いえ、シルク様のためなら{nl}このようなこと、{nl}苦ではありませんわ。",
-   "en": "",
+   "en": "Not at all. For you, Silk-sama,{nl}something like this is{nl}no trouble at all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:0019b",
    "jp": "感謝する。",
-   "en": "",
+   "en": "I thank you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:001bd",
    "jp": "さて、では、{nl}わらわたちは行くとしよう。",
-   "en": "",
+   "en": "Well, then.{nl}We shall be on our way.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:001ef",
    "jp": "ご武運を。",
-   "en": "",
+   "en": "Good fortune in battle.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:00258",
    "jp": "シルク様、わたしたちは、{nl}いつでもシルク様の味方です。",
-   "en": "",
+   "en": "Silk-sama, we will always{nl}be on your side.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:00298",
    "jp": "わたしたちの力が必要になったら{nl}お声をおかけくださいね。",
-   "en": "",
+   "en": "If you ever need our strength,{nl}please just call on us.",
    "max": 255,
    "op": "msg"
   }

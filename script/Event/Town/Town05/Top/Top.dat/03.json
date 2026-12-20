@@ -5,154 +5,154 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:00056",
    "jp": "これで半分、配り終えたわね。",
-   "en": "",
+   "en": "That's half of them delivered.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:0008a",
    "jp": "そうだね、それにしても…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}このお弁当は、{nl}みんなに愛されてるんだね。",
-   "en": "",
+   "en": "Yeah. You know..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}everybody really loves{nl}these box lunches.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:000ee",
    "jp": "そうね。あんな風にお弁当１個で{nl}笑顔になれるなんていいわね。",
-   "en": "",
+   "en": "Yeah. It's nice how one box lunch{nl}can make people smile like that.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:00141",
    "jp": "うん。ステキなことだよね。",
-   "en": "",
+   "en": "Yeah. It's a wonderful thing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:00173",
    "jp": "はぁー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしも、なんだか{nl}おなかすいてきたわねー…。",
-   "en": "",
+   "en": "Haaah..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}All this is making me{nl}kinda hungry too...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:001cb",
    "jp": "そうだね。もうお昼だし、このお弁当を{nl}待っている人たちのためにも早く{nl}配り終えちゃおうよ。",
-   "en": "",
+   "en": "Yeah. It's lunchtime already. Let's{nl}hurry and finish delivering these{nl}for the folks waiting on them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:0023b",
    "jp": "ええ。それじゃ行きま{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Right. Then let's g{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:002d9",
    "jp": "きゃあっ！？",
-   "en": "",
+   "en": "Eeek!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:00328",
    "jp": "ティオちゃん。{nl}大丈夫！？",
-   "en": "",
+   "en": "Tio-chan.{nl}Are you okay!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:0037a",
    "jp": "え、ええ{esc:09}{esc:20}…{esc:09}{esc:02}だけど{esc:09}{esc:20}…{esc:09}{esc:02}お弁当が…。",
-   "en": "",
+   "en": "Y-yeah{esc:09}{esc:20}...{esc:09}{esc:02}but{esc:09}{esc:20}...{esc:09}{esc:02}the lunches...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:003c0",
    "jp": "あ…。",
-   "en": "",
+   "en": "Ah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:003d1",
    "jp": "ど、どうしましょう…。",
-   "en": "",
+   "en": "Wh-what do we do...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:003ff",
    "jp": "ギルドマスターに{nl}正直に話して、あやまろう。",
-   "en": "",
+   "en": "Let's tell the Guild Master{nl}the truth and apologize.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:00436",
    "jp": "正直に話しに行く",
-   "en": "",
+   "en": "Go and tell the truth",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:00448",
    "jp": "適当にごまかす",
-   "en": "",
+   "en": "Cover it up somehow",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:00478",
    "jp": "正直に話しに行きましょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}事情を話せば{nl}わかってくれると思うもの。",
-   "en": "",
+   "en": "Let's go tell the truth{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If we explain what happened,{nl}I'm sure he'll understand.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:004da",
    "jp": "うん。そうだね。{nl}ボクもそれがいいと思う。",
-   "en": "",
+   "en": "Yeah, you're right.{nl}I think that's best too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:0053c",
    "jp": "さすがに…怒られるのは嫌よ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、ここは適当に{nl}ごまかしましょう。",
-   "en": "",
+   "en": "I just...don't wanna get scolded..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So let's just cover{nl}this up somehow.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:005a2",
    "jp": "え…？{nl}それでいいの？",
-   "en": "",
+   "en": "Huh...?{nl}Is that really okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:005cf",
    "jp": "し、仕方ないじゃない。{nl}その辺でお弁当を調達して{nl}届けに行きましょう！",
-   "en": "",
+   "en": "W-well, it can't be helped!{nl}Let's grab some lunches somewhere{nl}and deliver those!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:0062b",
    "jp": "でも！{nl}ボ…ボクは…。",
-   "en": "",
+   "en": "But!{nl}I...I...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:00675",
    "jp": "なんとか配り終えたし、{nl}ギルドに戻りましょうか。",
-   "en": "",
+   "en": "We managed to deliver them all,{nl}so let's head back to the Guild.",
    "max": 255,
    "op": "msg"
   },
@@ -166,21 +166,21 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:00708",
    "jp": "勇者様…。{nl}これで良かったのでしょうか…。",
-   "en": "",
+   "en": "Hero...{nl}Was this really all right...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:0076a",
    "jp": "そ、そんなさみしそうな顔しないでよ。{nl}わたしだって気にしてるんだから。",
-   "en": "",
+   "en": "D-don't make such a sad face.{nl}I feel bad about it too, you know.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Top/Top.dat/03:007c7",
    "jp": "…も、戻りましょう。",
-   "en": "",
+   "en": "...L-let's go back.",
    "max": 255,
    "op": "msg"
   }

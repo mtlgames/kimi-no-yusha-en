@@ -5,112 +5,112 @@
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:0004f",
    "jp": "かつて、どこからともなく、{nl}白銀のティアラを身につけた女戦士が{nl}現れ…",
-   "en": "",
+   "en": "Long ago, out of nowhere,{nl}a woman warrior wearing a silver{nl}tiara appeared...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:0009e",
    "jp": "そのすさまじい力で、{nl}魔物たちから街を救ったという。",
-   "en": "",
+   "en": "With her fearsome power, they say{nl}she saved the town from monsters.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:000dc",
    "jp": "それが{esc:05}ファルコン{esc:01}に伝わる{nl}戦乙女の伝説だ。",
-   "en": "",
+   "en": "That's the legend of the Valkyrie{nl}passed down in {esc:05}Falcon{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:00114",
    "jp": "その伝説をなぞらえて{nl}執り行われるのが、{nl}今度の祭りのミスコンってわけだな。",
-   "en": "",
+   "en": "And the beauty pageant at the{nl}festival comin' up is based on{nl}that very legend.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:00176",
    "jp": "唐突な話じゃが…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}戦乙女か{esc:09}{esc:20}…{esc:09}{esc:02}興味深いものじゃな。",
-   "en": "",
+   "en": "A rather sudden tale...{esc:09}{esc:20}...{esc:09}{esc:02}{nl}A Valkyrie{esc:09}{esc:20}...{esc:09}{esc:02}how intriguing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:001c2",
    "jp": "して、依頼となんの関係があるのじゃ？",
-   "en": "",
+   "en": "And how does this concern the job?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:001fe",
    "jp": "ここからが本題だ。",
-   "en": "",
+   "en": "Here's where it gets to the point.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:00228",
    "jp": "そのミスコンの優勝者に与えられる、{nl}強い力を秘めると言われる{nl}ティアラがあってな…。",
-   "en": "",
+   "en": "There's a tiara they give to the{nl}pageant winner, said to hold great{nl}power...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:00285",
    "jp": "それを狙って魔物が街に{nl}潜伏しているらしい。",
-   "en": "",
+   "en": "Seems some monsters are lurkin' in{nl}town, eyein' it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:002c8",
    "jp": "中止にはできないのか？",
-   "en": "",
+   "en": "Can the festival not be called off?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:002f6",
    "jp": "それはムリだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}貴族も来訪する祭りのため{nl}中止にはできない。",
-   "en": "",
+   "en": "No can do{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Nobles are comin' to this festival,{nl}so it can't be called off.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:00350",
    "jp": "巧妙に隠れた魔物は{nl}いつ襲ってくるかもわからない。",
-   "en": "",
+   "en": "The monsters are well hidden, and{nl}there's no tellin' when they'll hit.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:0038c",
    "jp": "そこで今回の依頼は、{nl}由緒正しいティアラを守って欲しい{nl}とのことだ。",
-   "en": "",
+   "en": "So the request is for you to guard{nl}that time-honored tiara.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:003e6",
    "jp": "うむ。{esc:05}ファルコン{esc:01}だったな。",
-   "en": "",
+   "en": "Mm. It was {esc:05}Falcon{esc:01}, yes?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:0040f",
    "jp": "ああ。気をつけろ。{nl}いつ襲ってくるかわからないからな。",
-   "en": "",
+   "en": "Yeah. Be careful.{nl}No tellin' when they'll attack.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:0047d",
    "jp": "わかったわ。{nl}みんな、とにかく行ってみましょう。",
-   "en": "",
+   "en": "Got it.{nl}Everyone, let's go check it out.",
    "max": 255,
    "op": "msg"
   }

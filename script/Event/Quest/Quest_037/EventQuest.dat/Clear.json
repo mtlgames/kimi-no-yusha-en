@@ -5,119 +5,119 @@
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:0005a",
    "jp": "お、おかえり{esc:09}{esc:20}！{esc:09}{esc:02}　どうだ？{nl}み、見つかったか！？",
-   "en": "",
+   "en": "Oh, welcome back{esc:09}{esc:20}!{esc:09}{esc:02} Well?{nl}D-did ya find it!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:000a7",
    "jp": "ふふっ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほら！　これを見て{esc:09}{esc:20}！{esc:09}{esc:02}{nl}この石に間違いないわよね？",
-   "en": "",
+   "en": "Hehe{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Look! Check this out{esc:09}{esc:20}!{esc:09}{esc:02}{nl}This is the stone, isn't it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00106",
    "jp": "{esc:03}キラキラ石{esc:01}を{nl}手渡した！",
-   "en": "",
+   "en": "Handed over{nl}{esc:03}Sparkly Stone{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:0013c",
    "jp": "おぉ！　これこれ、これだ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これで、凄い武器が作れるぜ！",
-   "en": "",
+   "en": "Oh! This is it, this is the one{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Now I can make an amazin' weapon!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00186",
    "jp": "おまえたちには本当に感謝してるぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}礼ならあとでギルドに届けておく。{nl}楽しみにしててくれ！",
-   "en": "",
+   "en": "I'm real grateful to you all{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll send a thank-you to the Guild{nl}later. Look forward to it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00243",
    "jp": "お、帰ったか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやら無事に鉱石、{nl}見つけたみてぇだな。",
-   "en": "",
+   "en": "Oh, you're back{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Looks like you found that ore{nl}safe and sound.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:0029b",
    "jp": "ええ。{nl}武器屋のおじさんにも{nl}喜んでもらえたわ。",
-   "en": "",
+   "en": "Yes.{nl}And the man at the weapon shop{nl}was thrilled, too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:002e1",
    "jp": "ほらよ、報酬だ。{nl}また次も頼んだぜ。",
-   "en": "",
+   "en": "Here ya go, your reward.{nl}Count on ya next time too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00324",
    "jp": "{esc:03}５５００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}5500 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00354",
    "jp": "{esc:03}天使の羽衣{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Angel's Raiment{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:003a9",
    "jp": "お、おまえら！{nl}まだここにいたか。{nl}良かったぜ。",
-   "en": "",
+   "en": "H-hey, you lot!{nl}You're still here.{nl}Good.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:003ef",
    "jp": "あら。{nl}噂をすれば…。",
-   "en": "",
+   "en": "Oh my.{nl}Speak of the devil...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:0040f",
    "jp": "ほらよ、これがあの石の成果だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}傑作だぜ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}大事に使ってくれよな。",
-   "en": "",
+   "en": "Here, made from that stone of yours{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's a masterpiece{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Take good care of it, y'hear.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00476",
    "jp": "{esc:03}閃光の戦斧{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Flash Battleaxe{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:004bb",
    "jp": "ありがとう。",
-   "en": "",
+   "en": "Thank you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:004d2",
    "jp": "じゃあ、またなんかあったら{nl}よろしく頼むぜ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}おまえたちは頼りになるやつらだ。",
-   "en": "",
+   "en": "Well, if anythin' else comes up,{nl}I'll call on ya again, 'kay{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You're a real dependable bunch.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00531",
    "jp": "もちろんよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おじさんこそ、これからも{nl}いい武器を作ってね。",
-   "en": "",
+   "en": "Of course{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And you keep making{nl}great weapons too, mister.",
    "max": 255,
    "op": "msg"
   }

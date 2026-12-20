@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara01No00:00048",
    "jp": "魔王が復活とはねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まだまだ長生きするつもりだったけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}あきらめたほうがいいのかねぇ…。",
-   "en": "",
+   "en": "The Demon King's back, my my..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I meant to live a good while yet{esc:09}{esc:20}...{esc:09}{esc:02}{nl}maybe I'd best give up on that...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara01No00:000bf",
    "jp": "聞いた話じゃ、大昔にあった大災害は{nl}みんな魔王の仕業だって話だよ。",
-   "en": "",
+   "en": "From what I've heard, the great{nl}disasters of long ago were all{nl}the Demon King's doing, you know.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara01No00:0010b",
    "jp": "嫌だねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんで私が生きてる間に{nl}復活するのかねぇ…。",
-   "en": "",
+   "en": "What a dreadful thing..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Why did it have to come back{nl}while I'm still alive, I ask you...",
    "max": 255,
    "op": "msg"
   }

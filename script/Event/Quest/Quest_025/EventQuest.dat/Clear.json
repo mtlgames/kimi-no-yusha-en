@@ -5,231 +5,231 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00051",
    "jp": "よう、おかえり。どうだ？{nl}見つかったか？",
-   "en": "",
+   "en": "Hey, welcome back. Well?{nl}Find it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00090",
    "jp": "はいっ{esc:09}{esc:20}！{esc:09}{esc:02}　これですっ！",
-   "en": "",
+   "en": "Y-yes{esc:09}{esc:20}!{esc:09}{esc:02} Here it is!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:000c6",
    "jp": "へぇ、この本が…。",
-   "en": "",
+   "en": "Huh, so this is the book...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00114",
    "jp": "きゃあ！{esc:09}{esc:20}！{esc:09}{esc:02}　やっと来たのね！！",
-   "en": "",
+   "en": "Kyaaa!{esc:09}{esc:20}!{esc:09}{esc:02} It's finally here!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00152",
    "jp": "ああ。ほらよ。",
-   "en": "",
+   "en": "Yep. Here ya go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00177",
    "jp": "{esc:03}勇者伝説の本{esc:01}を{nl}３冊手渡した！",
-   "en": "",
+   "en": "Gave 3 copies of{nl}{esc:03}Legend of the Hero{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:001b3",
    "jp": "うふふふふふふふふふふふ！！",
-   "en": "",
+   "en": "Ufufufufufufufufufufufu!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:0020b",
    "jp": "あ、あの…。",
-   "en": "",
+   "en": "U-um...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:0022f",
    "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　なんだ？",
-   "en": "",
+   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} What is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00250",
    "jp": "あの人は依頼人さんですか？",
-   "en": "",
+   "en": "Is that lady the client?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00275",
    "jp": "ああ、そうだが…。",
-   "en": "",
+   "en": "Yeah, she is, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:002d9",
    "jp": "あの！！",
-   "en": "",
+   "en": "Excuse me!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:002f9",
    "jp": "はい？",
-   "en": "",
+   "en": "Yes?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00317",
    "jp": "あ、あなたもバスターズ！{nl}す…好きなんですか！？",
-   "en": "",
+   "en": "Y-you're a Busters! fan{nl}t...too, aren't you!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:0035e",
    "jp": "ええ。もしかしてあなたも？",
-   "en": "",
+   "en": "I am. Don't tell me you are too?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00390",
    "jp": "は、はいっ！",
-   "en": "",
+   "en": "Y-yes!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:003ab",
    "jp": "じゃあ、この本はもう読んだ？",
-   "en": "",
+   "en": "Then have you read this book yet?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:003df",
    "jp": "もちろんですっ！",
-   "en": "",
+   "en": "Of course I have!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00407",
    "jp": "その反応…。{nl}やっぱり噂通りの内容なのね！",
-   "en": "",
+   "en": "That reaction...{nl}So the rumors about it are true!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:0043b",
    "jp": "じゃあ、あれは{esc:09}{esc:20}？{esc:09}{esc:02}{nl}バスターズ！　ふぁんたすてぃっく！{nl}～最後の決戦～湯煙旅情編・序章は？",
-   "en": "",
+   "en": "And what about that one{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Busters! Fantastic! Final Battle:{nl}Hot Springs Getaway, Prologue?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:004b1",
    "jp": "見ました～{esc:09}{esc:20}！{esc:09}{esc:02}　その次の新シリーズ{nl}～新しい戦い・満員乗合馬車編～{nl}は見ましたか！？",
-   "en": "",
+   "en": "Seen it{esc:09}{esc:20}!{esc:09}{esc:02} What about the new series{nl}after it, The New Fight: Packed{nl}Stagecoach Arc? Have you seen it!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00521",
    "jp": "もちろんよ！{nl}あなた{esc:09}{esc:20}…{esc:09}{esc:02}なかなかやるわね。",
-   "en": "",
+   "en": "Of course!{nl}You{esc:09}{esc:20}...{esc:09}{esc:02}you really know your stuff.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:0055b",
    "jp": "あなたもっ！",
-   "en": "",
+   "en": "S-so do you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:005ae",
    "jp": "わぁ{esc:09}{esc:20}！{esc:09}{esc:02}　友情が芽生えたね！",
-   "en": "",
+   "en": "Wow{esc:09}{esc:20}!{esc:09}{esc:02} A friendship is blooming!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:005db",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}すごい会話。{nl}入っていけないわ。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}What a conversation.{nl}There's no way I can butt in.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00640",
    "jp": "あ、ああ…。",
-   "en": "",
+   "en": "Uh, yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00664",
    "jp": "さて{esc:09}{esc:20}…{esc:09}{esc:02}あれは放っておいて、{nl}ほらよ、報酬だ。{nl}また次もよろしく頼むぜ。",
-   "en": "",
+   "en": "Now then{esc:09}{esc:20}...{esc:09}{esc:02}let's leave them be.{nl}Here's your reward.{nl}Countin' on ya next time too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:006c7",
    "jp": "{esc:03}弓術・疾風矢{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Bow: Gale Arrow{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00729",
    "jp": "ええ{esc:09}{esc:20}！{esc:09}{esc:02}　あのシーンがとっても{nl}熱いんですよねっ！",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} That scene is just{nl}soooo passionate, isn't it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:0076b",
    "jp": "そうそう{esc:09}{esc:20}！{esc:09}{esc:02}　でも、熱いと言えば、{nl}あの８５ページのシーン{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ネルとナルドの友情が最高よね？",
-   "en": "",
+   "en": "Right{esc:09}{esc:20}!{esc:09}{esc:02} But speaking of passionate,{nl}that scene on page 85{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Nel and Nald's friendship is divine!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:007de",
    "jp": "はいっ{esc:09}{esc:20}！{esc:09}{esc:02}　ほかにも{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} And there's also{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00847",
    "jp": "とても楽しそうだから{nl}しばらくは放っておいてあげよう。",
-   "en": "",
+   "en": "They look like they're having fun,{nl}so let's leave them be for a while.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Clear:00887",
    "jp": "そうね。あの会話を{nl}止めることはできないわ…。",
-   "en": "",
+   "en": "Yeah. There's no stopping{nl}that conversation...",
    "max": 255,
    "op": "msg"
   }

@@ -5,56 +5,56 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:0004b",
    "jp": "あなたたちも{nl}{esc:05}幻の塔{esc:01}を探しているの？",
-   "en": "",
+   "en": "Are you looking for the{nl}{esc:05}Phantom Tower{esc:01} too?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:0007d",
    "jp": "うん。そうだよ。",
-   "en": "",
+   "en": "Yep. That's right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:000a5",
    "jp": "じゃあ、いいこと教えてあげる。{nl}{esc:05}幻の塔{esc:01}にはね、こういう話があるの。",
-   "en": "",
+   "en": "Then I'll tell you something good.{nl}There's a story they tell about{nl}the {esc:05}Phantom Tower{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:00102",
    "jp": "あそこにはね、{nl}お宝が眠っているらしいんだけど、{nl}それは特別な扉で塞がれているの。",
-   "en": "",
+   "en": "They say there's treasure{nl}sleeping there, but it's sealed{nl}behind a special door.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:0015d",
    "jp": "でも、その扉を開くには、世界の{nl}どこかにあるどんな扉も開くことの{nl}できる{esc:05}不思議な鍵{esc:01}が必要みたいね。",
-   "en": "",
+   "en": "But it seems opening that door{nl}takes a {esc:05}Wonder Key{esc:01}, one somewhere{nl}in the world that opens any door.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:001cc",
    "jp": "もし、お宝を探してみたくなったら{nl}参考にしてね。",
-   "en": "",
+   "en": "If you ever feel like hunting{nl}for the treasure, keep it in mind.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:00213",
    "jp": "わかった。ありがとう。",
-   "en": "",
+   "en": "Got it. Thanks.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:00241",
    "jp": "どういたしまして。{nl}それじゃあね。",
-   "en": "",
+   "en": "You're welcome.{nl}See you around.",
    "max": 255,
    "op": "msg"
   }

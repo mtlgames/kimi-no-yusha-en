@@ -579,14 +579,14 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01bbf",
    "jp": "ボクたちは大丈夫だよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ以上、被害を出さないためにも、{nl}みんな、{esc:05}妖精の森{esc:01}に行こう。",
-   "en": "",
+   "en": "We'll be okay{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So nobody else gets hurt, everyone,{nl}let's go to the {esc:05}Fairy Forest{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01c5d",
    "jp": "おい{esc:09}{esc:20}！{esc:09}{esc:02}　って…。行っちまったか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレ、知らねぇぞ…。",
-   "en": "",
+   "en": "Hey{esc:09}{esc:20}!{esc:09}{esc:02} Huh... They already left..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Don't say I didn't warn ya...",
    "max": 255,
    "op": "msg"
   }

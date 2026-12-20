@@ -5,217 +5,217 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00066",
    "jp": "おぉ、全員無事か！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…その様子じゃ、依頼の方も{nl}片付いたみたいだな。",
-   "en": "",
+   "en": "Hey, everybody made it back!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...And from the look of you,{nl}the job's taken care of too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:000dd",
    "jp": "…フン{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレ一人でも充分、そう言ったはずだ。",
-   "en": "",
+   "en": "...Hmph{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I told you I could handle it alone.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:0014b",
    "jp": "そんなことはどうでもいいの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}報酬{esc:09}{esc:20}、{esc:09}{esc:02}お金{esc:09}{esc:20}、{esc:09}{esc:02}ＴＩＭ{esc:09}{esc:20}、{esc:09}{esc:02}約束の物を、{nl}早く渡してちょうだい！！",
-   "en": "",
+   "en": "Who cares about that{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The reward{esc:09}{esc:20},{esc:09}{esc:02} money{esc:09}{esc:20},{esc:09}{esc:02} TIM{esc:09}{esc:20},{esc:09}{esc:02} what's ours!{nl}Hand it over, and quick!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:001d9",
    "jp": "おぅおぅ、わかった。わかった。{nl}それで{esc:09}{esc:20}…{esc:09}{esc:02}疑うわけじゃねぇんだが…。",
-   "en": "",
+   "en": "Whoa, whoa, okay, okay.{nl}So{esc:09}{esc:20}...{esc:09}{esc:02}not that I doubt ya, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:0025e",
    "jp": "ああ。魔物退治のキロクだな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}わかっている、確認していただこう。",
-   "en": "",
+   "en": "Yes. You want the record of{nl}the monster hunt{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I am aware. Please, verify it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:002bd",
    "jp": "おお、あるのか！？{nl}キロクがあるんだな？",
-   "en": "",
+   "en": "Oh, you've got one!?{nl}You've got a record?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:002fc",
    "jp": "キロク用の装置を渡し忘れたときは{nl}どうしようかと思ったんだが、{nl}ホッとしたぜ。",
-   "en": "",
+   "en": "When I realized I forgot to give{nl}you the recording device, I didn't{nl}know what to do. What a relief!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00353",
    "jp": "それにしても…勇者日記か。{nl}また、随分と古い物を{nl}引っ張り出してきたもんだな。",
-   "en": "",
+   "en": "Still...a Hero's Diary, huh?{nl}That's a real old relic{nl}you've dragged out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:003e3",
    "jp": "それ、わたしのじゃない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}でも{esc:09}{esc:20}…{esc:09}{esc:02}日記が魔物退治のキロクって、{nl}一体どういうこと？",
-   "en": "",
+   "en": "Hey, that's mine{esc:09}{esc:20}!{esc:09}{esc:02}{nl}But{esc:09}{esc:20}...{esc:09}{esc:02}how can a diary be a record{nl}of a monster hunt, anyway?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:0045f",
    "jp": "そんなことも知らないのか。{nl}キミは…。",
-   "en": "",
+   "en": "You didn't even know that?{nl}Honestly, you...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:0049c",
    "jp": "勇者日記には、旅や戦いのキロクを{nl}保管する機能がある{esc:09}{esc:20}。{esc:09}{esc:02}{nl}つまり{esc:0F}{esc:10}",
-   "en": "",
+   "en": "The Hero's Diary can store records{nl}of travels and battles{esc:09}{esc:20}.{esc:09}{esc:02}{nl}In other words{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:0051d",
    "jp": "ギルド公認の魔法装置と同じ機能を{nl}持っている、立派な冒険の{nl}証拠品になるってわけだ。",
-   "en": "",
+   "en": "It does the same job as a{nl}Guild-approved magic device, so{nl}it's solid proof of your adventures.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00587",
    "jp": "知らなかった{esc:09}{esc:20}…{esc:09}{esc:02}{nl}結構便利な物だったのね。",
-   "en": "",
+   "en": "I had no idea{esc:09}{esc:20}...{esc:09}{esc:02}{nl}It's actually pretty handy, huh.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:005f2",
    "jp": "でも、それを日記としてまとめるのは{nl}ティオちゃんの仕事なんだよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}がんばって！",
-   "en": "",
+   "en": "But writing it all up as a diary{nl}is your job, right, Tio-chan{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Do your best!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00660",
    "jp": "そ、それくらいわかってるわよ！",
-   "en": "",
+   "en": "I-I know that already!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:006b7",
    "jp": "なるほど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、あんたが{esc:05}リバーヒル{esc:01}の{nl}従者様だったってわけか。",
-   "en": "",
+   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So that makes you the Servant{nl}from {esc:05}Riverhill{esc:01}, huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00710",
    "jp": "どれ{esc:09}{esc:20}…{esc:09}{esc:02}ん～……………{esc:09}{esc:20}…{esc:09}{esc:02}ふむふむ……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:09}{esc:09}……………{esc:09}{esc:20}……{esc:09}{esc:02}おおっ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}大丈夫だ。問題ないぜ。",
-   "en": "",
+   "en": "Let's see{esc:09}{esc:20}...{esc:09}{esc:02}Hmm......{esc:09}{esc:20}.{esc:09}{esc:02}uh-huh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:09}{esc:09}.........{esc:09}{esc:20}......{esc:09}{esc:02}Oho!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}All good. No problem here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:007a8",
    "jp": "さて、これがお待ちかねの報酬だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんたらのこと信じて、{nl}ちゃんと用意しておいたんだぜ？",
-   "en": "",
+   "en": "Now, here's the reward you've been{nl}waiting for{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I trusted ya and had it all ready!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00825",
    "jp": "{esc:03}１０００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}1000 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:0085e",
    "jp": "{esc:03}５００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}500 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:008b0",
    "jp": "それじゃ、さっそく報酬を分けるわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}グレイさんと{nl}わたしたちとで半分ずつ{esc:09}{esc:09}……。",
-   "en": "",
+   "en": "Now then, let's split the reward{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Half for Gray-san and{nl}half for us{esc:09}{esc:09}......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00922",
    "jp": "ま、これは仕方ないわね。",
-   "en": "",
+   "en": "Well, I guess that's only fair.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00973",
    "jp": "オレには必要ない。{nl}キサマらの好きにしろ。",
-   "en": "",
+   "en": "I have no use for it.{nl}Do as you like with it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:009b4",
    "jp": "ええっ！？{nl}なんで、どうして{esc:09}{esc:20}？{esc:09}{esc:02}　わけわかんない。",
-   "en": "",
+   "en": "Whaaat!?{nl}Why? How come{esc:09}{esc:20}?{esc:09}{esc:02} I don't get it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00a27",
    "jp": "なるほど。{nl}報酬以外が目的だということか。{nl}しかし、一体何を？",
-   "en": "",
+   "en": "I see.{nl}So you're after something other{nl}than the reward. But what?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00a7b",
    "jp": "教える義理はない。",
-   "en": "",
+   "en": "I owe you no answer.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00aa5",
    "jp": "ぐっ………。",
-   "en": "",
+   "en": "Ngh.........",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00aed",
    "jp": "別にいいよ。{nl}それより、少しは力になれたのかな？",
-   "en": "",
+   "en": "It's fine.{nl}Anyway, were we any help at all?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00b34",
    "jp": "フッ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえにはこれをやろう。{nl}あの遺跡で見つけた物だ。",
-   "en": "",
+   "en": "Heh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You can have this.{nl}I found it in those ruins.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00baf",
    "jp": "なにこれ？{nl}薄汚いガラス珠ねー。",
-   "en": "",
+   "en": "What's this?{nl}What a grubby glass orb.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00c07",
    "jp": "ありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ねぇ、グレイが探してた物って{nl}この珠のこと？",
-   "en": "",
+   "en": "Thank you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hey, Gray, is this orb the thing{nl}you were looking for?",
    "max": 255,
    "op": "msg"
   },
@@ -229,42 +229,42 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00c87",
    "jp": "いや{esc:09}{esc:09}……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレには関係のない物だ。",
-   "en": "",
+   "en": "No{esc:09}{esc:09}......{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It has nothing to do with me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00cd7",
    "jp": "{esc:03}白魔術師の記憶{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}White Mage Memory{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00d3b",
    "jp": "ちょっと待ちなさいよ。",
-   "en": "",
+   "en": "Hey, wait just a minute!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00d69",
    "jp": "もー！{nl}いけすかないわねー。{nl}一体、何なのよ！！",
-   "en": "",
+   "en": "Ugh!{nl}What an obnoxious guy.{nl}What is his deal!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00daf",
    "jp": "そう怒るな。{nl}さっきの珠も、彼なりの{nl}礼のつもりなのだろう。",
-   "en": "",
+   "en": "Don't be so angry.{nl}That orb was probably his{nl}own way of saying thanks.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00e22",
    "jp": "うん…。",
-   "en": "",
+   "en": "Yeah...",
    "max": 255,
    "op": "msg"
   },
@@ -278,14 +278,14 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00ed2",
    "jp": "{esc:09}{esc:08}こんな…こんなところで…{esc:09}{esc:20}。{esc:09}{esc:08}{nl}あと少しなのに…。",
-   "en": "",
+   "en": "{esc:09}{esc:08}To end...in a place like this..{esc:09}{esc:20}.{esc:09}{esc:08}{nl}When I was so close...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:00f16",
    "jp": "{esc:09}{esc:08}勇者として……責務を{esc:09}{esc:20}…{esc:09}{esc:08}{nl}全う…できない…とは…{esc:09}{esc:20}。{esc:09}{esc:08}{nl}これも…………。",
-   "en": "",
+   "en": "{esc:09}{esc:08}My duty......as a Hero{esc:09}{esc:20}...{esc:09}{esc:08}{nl}to leave it...unfulfilled..{esc:09}{esc:20}.{esc:09}{esc:08}{nl}Is this, too............",
    "max": 255,
    "op": "msg"
   },
@@ -299,42 +299,42 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:01004",
    "jp": "な、何これ！{nl}今{esc:09}{esc:20}…{esc:09}{esc:02}勇者って言ったわよね！？",
-   "en": "",
+   "en": "Wh-what was that!?{nl}Just now{esc:09}{esc:20}...{esc:09}{esc:02}it said \"Hero,\" right!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:0106e",
    "jp": "ああ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何かのキロク用の{nl}魔法装置のようだな…。",
-   "en": "",
+   "en": "Yes..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It seems to be some sort of{nl}magic recording device...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:010be",
    "jp": "おそらく{esc:05}勇者{esc:01}に関係しているもの{nl}だとは思うが。",
-   "en": "",
+   "en": "I suspect it has something to do{nl}with the {esc:05}Hero{esc:01}, though.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:01107",
    "jp": "でも、そんな物があるなんて{nl}聞いたことないわよ？",
-   "en": "",
+   "en": "But I've never heard of{nl}anything like that, you know?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:0114e",
    "jp": "だが今ここに、確かに存在している{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そしてそれは、同様の物が存在する{nl}可能性を示すものでもあるはずだ。",
-   "en": "",
+   "en": "Yet here it is, right before us{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And that suggests similar objects{nl}may very well exist, too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:011f3",
    "jp": "勇者の記憶かぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もしかして、魔王の居場所を{nl}教えてくれる記憶もあるのかな？",
-   "en": "",
+   "en": "Memories of a Hero, huh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Maybe there's even a memory that{nl}tells us where the Demon King is?",
    "max": 255,
    "op": "msg"
   },
@@ -348,49 +348,49 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:012be",
    "jp": "可能性はあるでしょう。街で情報が{nl}得られなかった以上、それに頼る{nl}必要があるかもしれません。",
-   "en": "",
+   "en": "It is possible. As the town gave{nl}us no information, we may well{nl}need to rely on them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:01334",
    "jp": "そ、そんなこと、わたしだって{nl}とっくに気づいていたわ。",
-   "en": "",
+   "en": "I-I'd already figured that out{nl}ages ago myself.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:01374",
    "jp": "さぁ、そうと決まったら、{nl}星の記憶探しの旅に出発よ！",
-   "en": "",
+   "en": "Well, it's settled, then! We're{nl}off on a hunt for Star Memories!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:013e3",
    "jp": "星の記憶？",
-   "en": "",
+   "en": "Star Memories?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:01405",
    "jp": "もしかしたら、星の勇者さまの記憶かも{nl}しれないんでしょう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}だから、星の記憶よ！",
-   "en": "",
+   "en": "They might be memories of the{nl}Star Hero, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}So, Star Memories!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:01497",
    "jp": "それはいいが、手がかりもなしに{nl}どこに行くつもりだ？",
-   "en": "",
+   "en": "That's fine, but where do you{nl}intend to go without any leads?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:014e2",
    "jp": "そ、それは…。",
-   "en": "",
+   "en": "W-well, that's...",
    "max": 255,
    "op": "msg"
   },

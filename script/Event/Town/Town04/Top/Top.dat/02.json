@@ -5,49 +5,49 @@
   {
    "id": "Event/Town/Town04/Top/Top.dat/02:0004c",
    "jp": "やはり、{nl}目ぼしい情報は得られなかったか…。",
-   "en": "",
+   "en": "So nothing worthwhile{nl}turned up after all...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Top/Top.dat/02:000a2",
    "jp": "そうすると、{nl}あとは、ドランコさんが言ってた{nl}その鍛冶師さんだけが頼りね。",
-   "en": "",
+   "en": "Then all that's left is{nl}that smith Dranco-san mentioned.{nl}He's our only hope.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Top/Top.dat/02:00120",
    "jp": "その人って、この前行ったところよりも{nl}ずっと奥に住んでるんでしょ。",
-   "en": "",
+   "en": "He lives way deeper than the{nl}place we went last time, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Top/Top.dat/02:0016c",
    "jp": "ちゃんと準備していったほうが{nl}いいのかな？",
-   "en": "",
+   "en": "Maybe we should get{nl}properly ready first?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Top/Top.dat/02:001cb",
    "jp": "おっしゃる通りですわ～。",
-   "en": "",
+   "en": "Just as you say, dear!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Top/Top.dat/02:001fb",
    "jp": "主人も入ったことのない、{nl}{esc:05}坑道{esc:01}の一番奥ですもの、{nl}気をつけておいて損はありませんわ。",
-   "en": "",
+   "en": "It's the very deepest part of the{nl}{esc:05}mine{esc:01}, where even my husband has{nl}never been. Caution never hurts.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Top/Top.dat/02:00287",
    "jp": "それなら決まりね。{nl}準備ができ次第、街を出発よ！",
-   "en": "",
+   "en": "Then it's settled.{nl}We leave as soon as we're ready!",
    "max": 255,
    "op": "msg"
   }

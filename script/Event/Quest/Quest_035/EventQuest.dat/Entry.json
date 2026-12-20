@@ -5,133 +5,133 @@
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0004b",
    "jp": "今回はな、{esc:05}アルシス{esc:01}での{nl}悪徳錬銀術師の取り締まりだ。",
-   "en": "",
+   "en": "This time it's a crackdown on{nl}crooked Silver Alchemists in {esc:05}Arsis{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0009a",
    "jp": "錬銀術師の取り締まり…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どういうことだ？",
-   "en": "",
+   "en": "A crackdown on Silver Alchemists...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}What do you mean?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:000e3",
    "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}実はな、一部の錬銀術師が{nl}力を使う対価ということで{nl}住人から大金をまきあげているんだ。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} See, some Silver Alchemists{nl}have been squeezin' folks for big{nl}money as payment for their powers.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0015d",
    "jp": "それで、錬銀術協会が困って{nl}直々に依頼してきたってワケだ。",
-   "en": "",
+   "en": "So the Silver Alchemy Society's in{nl}a bind and came to us direct.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:001a1",
    "jp": "で、そいつらをとっ捕まえて{nl}協会に出頭させるのが目的だ。",
-   "en": "",
+   "en": "The job's to nab those crooks and{nl}hand 'em over to the Society.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:001f0",
    "jp": "叩きのめして連れてくるか、{nl}説得して連れてくるかは任せるぜ。",
-   "en": "",
+   "en": "Beat 'em up and drag 'em in, or{nl}talk 'em into comin'--your call.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:00247",
    "jp": "大衆のため、そして{nl}深遠の探求のためにある{nl}錬銀術を悪用するなど…",
-   "en": "",
+   "en": "To misuse silver alchemy, which{nl}serves the people and the pursuit{nl}of profound truths...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:002a3",
    "jp": "…言語道断だ。",
-   "en": "",
+   "en": "...is beyond outrageous.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:002c9",
    "jp": "錬銀術師と言うのもおこがましい！",
-   "en": "",
+   "en": "Such men don't deserve to be{nl}called Silver Alchemists!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:00301",
    "jp": "ま、まぁ、その調子でがんばってくれ。{nl}悪徳錬銀術師退治は任せたぞ。",
-   "en": "",
+   "en": "W-well, keep up that spirit.{nl}I'll leave bustin' those crooked{nl}Silver Alchemists to you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0035a",
    "jp": "言われるまでもない。{nl}それで、そいつらはどこにいる？",
-   "en": "",
+   "en": "That goes without saying.{nl}So, where are they?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:003a5",
    "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}そいつらだがな、{nl}詳しい居場所はわからん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すまんが、自力で捜してくれ。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} About that...{nl}I don't know where exactly..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Sorry, but you'll have to find 'em.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0041b",
    "jp": "…ふむ{esc:09}{esc:20}。{esc:09}{esc:02}わかった。{nl}では、聞き込みをしながら捜す。",
-   "en": "",
+   "en": "...Hm{esc:09}{esc:20}.{esc:09}{esc:02} Very well.{nl}Then we'll ask around as we search.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0045f",
    "jp": "ああ。そうしてくれ。",
-   "en": "",
+   "en": "Yeah. Do that.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:004b5",
    "jp": "タンゴさん、普段は冷静なのに、{nl}今、すごい熱いわね…。",
-   "en": "",
+   "en": "Tango-san's usually so calm,{nl}but he's all fired up right now...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:00515",
    "jp": "同じ錬銀術師として{nl}許せない行為なんだろうな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人も申しておりますわ。",
-   "en": "",
+   "en": "As a fellow Silver Alchemist, he{nl}must find it unforgivable{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Or so my husband says!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0059f",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:005df",
    "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}意外な一面ってやつかしら？",
-   "en": "",
+   "en": "Hehe..{esc:09}{esc:20}.{esc:09}{esc:02} Who knew he had it in him?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:00655",
    "jp": "では、勇者様。{nl}街に行って、聞き込みをしましょう。",
-   "en": "",
+   "en": "Now then, Hero.{nl}Let us go into town and ask around.",
    "max": 255,
    "op": "msg"
   }

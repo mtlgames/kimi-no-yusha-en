@@ -5,28 +5,28 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:0005a",
    "jp": "勇者様、従者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}フィジェのこと、{nl}ありがとうございます。",
-   "en": "",
+   "en": "Hero, honored Servant{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thank you for{nl}looking after Fije.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:000a5",
    "jp": "こうして無事、戻って来れたのも{nl}勇者様たちのおかげ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}感謝してもしたりません。",
-   "en": "",
+   "en": "She made it back safely{nl}all thanks to you, Hero..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I can't thank you enough.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00113",
    "jp": "ボクたちは、なにもしてないよ。{nl}フィジェが、がんばったからだよ。",
-   "en": "",
+   "en": "We didn't do anything.{nl}It's because Fije worked hard.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00199",
    "jp": "ねぇ、フィジェ？",
-   "en": "",
+   "en": "Right, Fije?",
    "max": 255,
    "op": "msg"
   },

@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No01:00048",
    "jp": "魔王が倒されたみたいね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっぱり勇者様は勇者様なのね。{nl}すごいわ…！",
-   "en": "",
+   "en": "So the Demon King's been beaten..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The Hero sure lives up to the name.{nl}Amazing...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No01:000a1",
    "jp": "私たちにまだ生きる道を{nl}与えてくれた勇者様に感謝しなきゃ！",
-   "en": "",
+   "en": "We owe the Hero our thanks for{nl}letting us go on living!",
    "max": 255,
    "op": "msg"
   }

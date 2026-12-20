@@ -5,63 +5,63 @@
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Clear:00055",
    "jp": "よう、おかえり。",
-   "en": "",
+   "en": "Hey, welcome back.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Clear:00070",
    "jp": "ギルドマスター、実は{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Guild Master, the truth is{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Clear:00093",
    "jp": "おまえら、すごいな。{nl}あの悪徳錬銀術師を出頭させるなんて。",
-   "en": "",
+   "en": "You folks are amazin'. That crooked{nl}Silver Alchemist turned himself in!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Clear:000e8",
    "jp": "…え？",
-   "en": "",
+   "en": "...Huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Clear:00106",
    "jp": "おまえら、どんな説得をしたんだ？",
-   "en": "",
+   "en": "How'd you talk him into it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Clear:00166",
    "jp": "…それは…秘密だ。",
-   "en": "",
+   "en": "...That... is a secret.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Clear:00190",
    "jp": "そ、そうか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすが勇者一行と言っておくよ。{nl}ほら、報酬だ。この次も頼むぜ。",
-   "en": "",
+   "en": "O-oh, I see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That's the Hero's party for ya.{nl}Here's your reward. Keep it up, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Clear:001ed",
    "jp": "ああ、勿論だ。",
-   "en": "",
+   "en": "Yes, of course.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Clear:00212",
    "jp": "{esc:03}錬銀・轟撃砲{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Silvercraft Cannon{esc:01}!",
    "max": 255,
    "op": "caption"
   }

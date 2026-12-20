@@ -5,98 +5,98 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00072",
    "jp": "あなたが{esc:09}{esc:20}…{esc:09}{esc:02}タンゴさん？",
-   "en": "",
+   "en": "Are you{esc:09}{esc:20}...{esc:09}{esc:02}Tango-san?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:000a8",
    "jp": "確かにそうだが、{nl}俺に一体なんの用だ？",
-   "en": "",
+   "en": "I am, but what exactly{nl}do you want with me?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:000e5",
    "jp": "（な、なによコイツ{esc:09}{esc:20}…{esc:09}{esc:02}愛想がないわね）",
-   "en": "",
+   "en": "(Wh-what's with this guy{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Not very friendly, is he?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00129",
    "jp": "おかしな事件や被害、魔物の情報を{nl}知っているなら教えて欲しいの。",
-   "en": "",
+   "en": "If you know about any strange{nl}incidents, damage or monsters,{nl}I'd like you to tell me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00180",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}それを知ってどうする気だ？",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}And what do you intend to do{nl}with that information?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:001bc",
    "jp": "ええと、そのぅ…。",
-   "en": "",
+   "en": "Well, um, you see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0020a",
    "jp": "あのね。{nl}ボクたち、旅をしてるんだ。",
-   "en": "",
+   "en": "Um, see,{nl}we're traveling.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00245",
    "jp": "旅を…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}魔物が増えた今、どれほど危険か{nl}知らないわけではないだろう？",
-   "en": "",
+   "en": "Traveling...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}With monsters on the rise, surely{nl}you know how dangerous that is?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:002a9",
    "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}あちこちで、おかしなことが{nl}起きてるみたいだからね。{nl}だから、それを調べてるんだ。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} Strange things seem to be{nl}happening all over the place.{nl}So we're looking into them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00343",
    "jp": "その通り{esc:09}{esc:20}！{esc:09}{esc:02}　自慢じゃないけど、{nl}勇者さまに仕えるソルシィエとして{nl}当然の行いだわ。",
-   "en": "",
+   "en": "Exactly{esc:09}{esc:20}!{esc:09}{esc:02} Not to brag, but{nl}as a Sorciere serving the Hero,{nl}it's only natural.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:003b3",
    "jp": "勇者！？",
-   "en": "",
+   "en": "The Hero!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:003d3",
    "jp": "ええ{esc:09}{esc:20}！{esc:09}{esc:02}　聞いて驚きなさい。{nl}なにを隠そうこのワンダさんはね{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} Prepare to be amazed.{nl}Truth is, this Wanda-san here{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00430",
    "jp": "{esc:05}星の勇者さま{esc:01}なのよ！",
-   "en": "",
+   "en": "is {esc:05}the Star Hero{esc:01}!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:004a4",
    "jp": "…あれ？　いない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダさんーー！？{nl}どこに行ったのよーー！",
-   "en": "",
+   "en": "...Huh? He's gone{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Wanda-san--!?{nl}Where did you go--!",
    "max": 255,
    "op": "msg"
   },
@@ -110,329 +110,329 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0052c",
    "jp": "くだらん自慢話は大概にするんだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それと、人を騙すつもりなら、もう少し{nl}マシな内容にしてもらいたい…。",
-   "en": "",
+   "en": "Enough of your ridiculous boasting{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And if you mean to deceive people,{nl}try something more believable...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:005b2",
    "jp": "勇者の名をウソで汚すな！",
-   "en": "",
+   "en": "Do not defile the Hero's name{nl}with your lies!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:005f9",
    "jp": "なっ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ワンダさんは本物の勇者よ！",
-   "en": "",
+   "en": "Wha--!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Wanda-san is the real Hero!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0063c",
    "jp": "やめろ{esc:09}{esc:20}！{esc:09}{esc:02}　それ以上続けるなら、{nl}従者の名にかけて{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Stop{esc:09}{esc:20}!{esc:09}{esc:02} If you continue,{nl}then on my honor as a servant{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00693",
    "jp": "キミを討つ！！",
-   "en": "",
+   "en": "I will strike you down!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:006b9",
    "jp": "なっ！{esc:09}{esc:20}？{esc:09}{esc:02}　じゅ、従者ー！？{nl}あなたが！？",
-   "en": "",
+   "en": "Wha--!{esc:09}{esc:20}?{esc:09}{esc:02} A s-servant!?{nl}You are!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00700",
    "jp": "ああ…{esc:09}{esc:20}。{esc:09}{esc:02}いかにも。{nl}俺は錬銀術師であり、星の従者だ。",
-   "en": "",
+   "en": "Yes..{esc:09}{esc:20}.{esc:09}{esc:02} Indeed.{nl}I am a Silver Alchemist,{nl}and a Star Servant.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00753",
    "jp": "幼い頃から、従者になる…{nl}ただそのためだけに{nl}厳しい修行に耐えてきた。",
-   "en": "",
+   "en": "Since childhood, to become a{nl}servant...for that alone, I have{nl}endured rigorous training.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:007af",
    "jp": "軽々しく勇者の名をかたる{nl}キミたちのような人間に{nl}勇者の名を汚して欲しくはない。",
-   "en": "",
+   "en": "I will not let people like you,{nl}who lightly claim the Hero's name,{nl}drag that name through the mud.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00815",
    "jp": "キー！{esc:09}{esc:20}！{esc:09}{esc:02}　失礼ね！！{nl}ワンダさんは本当に勇者なのよ！",
-   "en": "",
+   "en": "Grrr!{esc:09}{esc:20}!{esc:09}{esc:02} How rude!!{nl}Wanda-san really is the Hero!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0085b",
    "jp": "それにわたしだって、厳しい試験に{nl}耐えたソルシィエなんだから！{nl}少しは信用しなさいよ！",
-   "en": "",
+   "en": "Besides, I'm a Sorciere who passed{nl}a grueling exam myself!{nl}Show a little trust, will you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:008c7",
    "jp": "ふっ、ならば聞かせてもらおうか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}キミが一体、{nl}どのような試験を受けたのかを。",
-   "en": "",
+   "en": "Heh. Then shall I hear it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Tell me, just what kind of{nl}exam did you take?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00933",
    "jp": "それは{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Well{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00989",
    "jp": "…と{esc:09}{esc:20}、{esc:09}{esc:02}そんな感じで{nl}厳しい試験を突破したわけね。{nl}どう{esc:09}{esc:20}？{esc:09}{esc:02}　これでわかった？",
-   "en": "",
+   "en": "...So{esc:09}{esc:20},{esc:09}{esc:02} that's how I made it{nl}through the grueling exam.{nl}See{esc:09}{esc:20}?{esc:09}{esc:02} Satisfied now?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:009ec",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}頭が痛くなってきた。{nl}そこまで簡単な試験だとは。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}I'm getting a headache.{nl}To think the exam was that easy.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00a3d",
    "jp": "なるほど、レベルの低さもうなずける{nl}というものだ。",
-   "en": "",
+   "en": "I see. That would explain{nl}your low level.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00a86",
    "jp": "な、なんですってー！！",
-   "en": "",
+   "en": "Wh-what did you saaay!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00aa7",
    "jp": "人のことをバカにして{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなたみたいな人が{nl}ソルシィエだなんて、最悪よ！",
-   "en": "",
+   "en": "How dare you make fun of me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Someone like you, a Sorciere?{nl}That's the worst!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00b0d",
    "jp": "それはこちらのセリフだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダと言ったか…。仮に、{nl}彼が本物の勇者だったとしよう。",
-   "en": "",
+   "en": "I might say the same{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Wanda, was it...? Let us suppose{nl}he truly is the Hero.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00b72",
    "jp": "その勇者に対するキミの態度はなんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}とても従者と呼べるものではない。{nl}最低最悪なものじゃないか。",
-   "en": "",
+   "en": "Then why do you treat the Hero so{esc:09}{esc:20}?{esc:09}{esc:02}{nl}It is hardly that of a servant.{nl}It is the worst of the worst.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00bf2",
    "jp": "従者がそんなザマでは、{nl}自慢の{esc:05}ユウシャサマ{esc:01}とやらも、{nl}さぞお困りだろうな。",
-   "en": "",
+   "en": "With a servant like that,{nl}your precious {esc:05}Mister Hero{esc:01}{nl}must be at his wits' end.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00c56",
    "jp": "もし、本当に勇者だというなら{nl}証拠を見せてもらいたいものだ…。",
-   "en": "",
+   "en": "If he truly is the Hero, I should{nl}like to see some proof...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00cab",
    "jp": "くっ…！！",
-   "en": "",
+   "en": "Ngh...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00cd1",
    "jp": "これ以上、話す必要もないな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そろそろ失礼させてもらうとしよう。",
-   "en": "",
+   "en": "We have nothing more to discuss{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I shall take my leave.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00d62",
    "jp": "キー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なによ、あいつ！！{nl}本っ当に頭にくるわっ！！",
-   "en": "",
+   "en": "Grrr{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What is with that guy!!{nl}He makes me sooo mad!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00dca",
    "jp": "ねぇ、ティオちゃん。{nl}長話は終わったの？",
-   "en": "",
+   "en": "Hey, Tio-chan.{nl}Is the long talk over?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00e09",
    "jp": "ワンダさん！？{nl}一体、今までどこにいたのよ！？",
-   "en": "",
+   "en": "Wanda-san!?{nl}Where on earth have you been!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00e4e",
    "jp": "ちょっとね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それより、ティオちゃんのほうは{nl}怒ってるみたいだけど、どうしたの？",
-   "en": "",
+   "en": "Just around{esc:09}{esc:20}.{esc:09}{esc:02}{nl}More importantly, you look mad,{nl}Tio-chan. What happened?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00ebc",
    "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}まったく！{nl}誰のせいだと思ってるのよ？",
-   "en": "",
+   "en": "Haah{esc:09}{esc:20}...{esc:09}{esc:02}honestly!{nl}Whose fault do you think it is?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00f07",
    "jp": "二人がかりだったら、{nl}あのエセ錬銀術師ソルシィエをギャフン{nl}と言わせられたのにぃ～！",
-   "en": "",
+   "en": "With two of us, we could've made{nl}that phony Silver Alchemist{nl}Sorciere cry uncleee!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00f71",
    "jp": "錬銀術師ソルシィエ？",
-   "en": "",
+   "en": "Silver Alchemist Sorciere?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00f9d",
    "jp": "ティオちゃん。{nl}錬銀術ってなに？",
-   "en": "",
+   "en": "Tio-chan,{nl}what's silver alchemy?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00fd4",
    "jp": "そんなことも知らないの！？",
-   "en": "",
+   "en": "You don't even know that!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01006",
    "jp": "仕方ないわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}説明してあげるわよ。{nl}わたしも詳しくは知らないけど…。",
-   "en": "",
+   "en": "Oh, fine{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll explain it to you.{nl}Not that I know much about it...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0106a",
    "jp": "その割には偉そうだね？",
-   "en": "",
+   "en": "You're acting pretty important{nl}for that, though?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01098",
    "jp": "うっるさいわねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いい{esc:09}{esc:20}？{esc:09}{esc:02}　錬銀術っていうのは、銀から{nl}いろんな物を生み出す魔術のことよ。",
-   "en": "",
+   "en": "Oh, hush{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Listen{esc:09}{esc:20}?{esc:09}{esc:02} Silver alchemy is the{nl}magic of making things from silver.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0111a",
    "jp": "へぇ～{esc:09}{esc:20}。{esc:09}{esc:02}なんだかすごそうだね！{nl}せっかくだから、{nl}見せてもらいに行こうよ。",
-   "en": "",
+   "en": "Ooh{esc:09}{esc:20}.{esc:09}{esc:02} Sounds amazing!{nl}Since we're here, let's go{nl}ask him to show us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01182",
    "jp": "お断り{esc:09}{esc:20}！{esc:09}{esc:02}　冗談じゃないわ。{nl}わたしたちをバカにした相手になんて{nl}二度と会う気はないわよ！",
-   "en": "",
+   "en": "No way{esc:09}{esc:20}!{esc:09}{esc:02} Don't be ridiculous.{nl}I'm never seeing someone who{nl}mocked us ever again!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:011f8",
    "jp": "同じソルシィエじゃない{esc:09}{esc:20}。{esc:09}{esc:02}わたしだって{nl}みんなのためにがんばってるのに、{nl}どうして信じてくれないのよ…。",
-   "en": "",
+   "en": "We're both Sorcieres{esc:09}{esc:20}.{esc:09}{esc:02} I'm working{nl}hard for everyone's sake too, so{nl}why won't he believe me...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0127c",
    "jp": "うーん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あのね、ティオちゃん。",
-   "en": "",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You know, Tio-chan.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:012bd",
    "jp": "なにかを信じること、信じないこと{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクはね、そういう気持ちは{nl}一人一人の自由な物だって思うんだ。",
-   "en": "",
+   "en": "Believing in something, or not{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I think those feelings are up{nl}to each person to choose freely.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0133d",
    "jp": "思い出してみて。{nl}ティオちゃんが、旅に出た理由を{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それは、誰かに認めてもらうため？",
-   "en": "",
+   "en": "Think back to why you set out on{nl}your journey, Tio-chan{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Was it to get someone's approval?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:013af",
    "jp": "わたし{esc:09}{esc:20}…{esc:09}{esc:02}わたしは{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "I{esc:09}{esc:20}...{esc:09}{esc:02}I{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01415",
    "jp": "そう、最初は{esc:09}{esc:20}…{esc:09}{esc:02}{nl}おとうさまが読んでくださった{nl}一冊の絵本がキッカケ。",
-   "en": "",
+   "en": "Yes, in the beginning{esc:09}{esc:20}...{esc:09}{esc:02}{nl}it was a picture book Father{nl}read to me that started it all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0146a",
    "jp": "絵本の中の勇者さまみたいに、{nl}わたしも世界を救って、{nl}みんなが平和に暮らせるように！",
-   "en": "",
+   "en": "Like the Hero in the picture book,{nl}I would save the world too, so{nl}everyone could live in peace!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:014c7",
    "jp": "そう思って、勇者さまをお助けする{nl}ソルシィエになるって{nl}決めたんだっけ…。",
-   "en": "",
+   "en": "With that in mind, I decided to{nl}become a Sorciere who would{nl}help the Hero, didn't I...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0151a",
    "jp": "最初、おとうさまには反対されたけど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それでも、わたしは{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "At first, Father was against it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But even so, I{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -446,84 +446,84 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:015eb",
    "jp": "{esc:0F}{esc:0E}{esc:10}もし、そうじゃないなら、{nl}人の目ばかり気にしちゃダメだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}人の心を縛ったりしちゃいけないよ。",
-   "en": "",
+   "en": "{esc:0F}{esc:0E}{esc:10}If it wasn't for that,{nl}don't worry so much about others{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You can't force how others feel.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0166d",
    "jp": "…わかったわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしは、あの時の想いを信じてる。{nl}もう、人の目ばかり気にしないわ！",
-   "en": "",
+   "en": "...Fine, I get it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I believe in how I felt back then.{nl}No more worrying what others think!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:016e1",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}多分。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Probably.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01709",
    "jp": "えへへへ。",
-   "en": "",
+   "en": "Ehehehe.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0172b",
    "jp": "ところでティオちゃん。{nl}{esc:05}おかしなこと{esc:01}の話とか、{nl}情報集めは終わったの？",
-   "en": "",
+   "en": "By the way, Tio-chan.{nl}Did you finish gathering info{nl}about {esc:05}strange happenings{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0178b",
    "jp": "あああああああああっ！{nl}そうだったわ！！",
-   "en": "",
+   "en": "Aaaaaaaaaaah!{nl}I totally forgot!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:017ca",
    "jp": "どうしよう。あんなやつとは{nl}二度と顔を合わせたくないし…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もう！　思い出すだけで腹が立つわ！",
-   "en": "",
+   "en": "What do I do? I never want to see{nl}that guy's face again..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ugh! Just remembering makes me mad!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01839",
    "jp": "うん、そうよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}街は平和そのもの。",
-   "en": "",
+   "en": "Yes, that's it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}This town is perfectly peaceful.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0187a",
    "jp": "パッと見た限り、魔王や魔物なんて{nl}影も形も見えないし、{nl}きっと、大した情報なんてないわ！",
-   "en": "",
+   "en": "At a glance, there's no sign of the{nl}Demon King or monsters anywhere,{nl}so there can't be any big news!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:018e8",
    "jp": "平和な街に用はないもの。{nl}さ、早く出発しましょう！",
-   "en": "",
+   "en": "We've got no business in a peaceful{nl}town. Come on, let's get going!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01931",
    "jp": "でも{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "But{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01955",
    "jp": "ほらほら、さっさと砂漠を抜けて{nl}次の街へ向かうわよ！",
-   "en": "",
+   "en": "Come on, come on! Let's hurry across{nl}the desert to the next town!",
    "max": 255,
    "op": "msg"
   }

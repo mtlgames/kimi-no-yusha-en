@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No03:00048",
    "jp": "タンゴおにいちゃん。{nl}すごいね{esc:09}{esc:20}！{esc:09}{esc:02}　魔王倒すなんて！",
-   "en": "",
+   "en": "Big Brother Tango, you're{nl}amazing{esc:09}{esc:20}!{esc:09}{esc:02} You beat the Demon King!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No03:0008c",
    "jp": "今度、旅のお話聞かせてね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたし、楽しみにしてるから！{nl}待ってるからね！",
-   "en": "",
+   "en": "Next time, tell me about your trip{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'm really looking forward to it!{nl}I'll be waiting!",
    "max": 255,
    "op": "msg"
   }

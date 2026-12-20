@@ -348,119 +348,119 @@
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:00f0c",
    "jp": "…大げさかもしれねぇがな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今日まで、飛べなかった間のオレたちは{nl}半分死んでたようなもんだ。",
-   "en": "",
+   "en": "...Maybe I'm exaggeratin'{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But till today, all the time we{nl}couldn't fly, we were half dead.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:00f86",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:00fa2",
    "jp": "あんたらには、本当に世話になった。{nl}改めて礼を言わせてもらうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…{esc:02}ありがとな{esc:01}。",
-   "en": "",
+   "en": "You folks really helped us out.{nl}Let me thank you properly{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...{esc:02}Thanks{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:01041",
    "jp": "船長さん…。",
-   "en": "",
+   "en": "Captain...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:0106c",
    "jp": "うーん{esc:09}{esc:20}…{esc:09}{esc:02}どうかしら？{nl}船が飛んだだけなんだし、{nl}そんなに変わらない気がするけど。",
-   "en": "",
+   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02}I wonder?{nl}All that happened is a ship flew.{nl}I don't feel like much has changed.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:010fb",
    "jp": "なんだ、まるで実感がわかないって{nl}顔をしてやがるな？",
-   "en": "",
+   "en": "What, ya look like it hasn't{nl}sunk in at all, huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:01139",
    "jp": "それじゃ、そんなゲンキンなやつらに{esc:09}{esc:20}。{esc:09}{esc:02}{nl}形あるお礼ってやつを{nl}贈らせてもらうとするか。",
-   "en": "",
+   "en": "Then for a greedy lot like you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'd better give ya some thanks{nl}ya can actually hold.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:011a7",
    "jp": "{esc:03}聖者の十字架{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Saint's Cross{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:011fe",
    "jp": "もらえないよ。{nl}別にお礼が欲しくて、{nl}魔物退治をしたわけじゃないし。",
-   "en": "",
+   "en": "I can't take this.{nl}We didn't fight the monsters{nl}because we wanted a reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:01258",
    "jp": "気にするなって。{nl}せめてもの気持ちなんだ。",
-   "en": "",
+   "en": "Don't worry about it.{nl}It's the least I can do.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:0128c",
    "jp": "受け取ってもらえねぇと、{nl}オレが困っちまう。",
-   "en": "",
+   "en": "If ya won't take it,{nl}you'll leave me in a real bind.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:012f0",
    "jp": "ほら、ワンダさん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}船長さんがそこまで言うんだから、{nl}もらっておきなさいよ！",
-   "en": "",
+   "en": "Come on, Wanda-san{esc:09}{esc:20}!{esc:09}{esc:02}{nl}If the captain insists that much,{nl}just take it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:01378",
    "jp": "うん、それじゃあ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ありがとう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}大切に使わせてもらうね。",
-   "en": "",
+   "en": "Okay, then..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thank you{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'll take good care of it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:01419",
    "jp": "おっと、風向きが変わってきやがった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おい、野郎ども。追い風だ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}一気に進め、気合を入れなおせ！！",
-   "en": "",
+   "en": "Whoa, the wind's shiftin'{esc:09}{esc:20}.{esc:09}{esc:02}{nl}All hands! We've got a tailwind{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Full speed ahead! Look alive!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:01497",
    "jp": "おおおおおおぉぉぉぉぉぉ！",
-   "en": "",
+   "en": "Ooooooohhhhhhh!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:014de",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:0151a",
    "jp": "新しい大陸{esc:09}{esc:20}。{esc:09}{esc:02}{nl}新しい冒険{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふふっ{esc:09}{esc:20}…{esc:09}{esc:02}なにが起きるか楽しみだわ！",
-   "en": "",
+   "en": "A new land{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A new adventure{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hehe{esc:09}{esc:20}...{esc:09}{esc:02}what'll happen? I can't wait!",
    "max": 255,
    "op": "msg"
   },
@@ -474,14 +474,14 @@
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:015e8",
    "jp": "あん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まだ準備が済んでなかったのか。{nl}まぁ、そういうことなら仕方ねぇ。",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You lot still ain't ready?{nl}Well, if that's so, can't be helped.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:0164e",
    "jp": "こっちは、いつでも出られるように{nl}しておくからよ。{nl}準備が出来たら声をかけてくれ！",
-   "en": "",
+   "en": "We'll keep her ready to fly{nl}at a moment's notice.{nl}Gimme a shout when you're set!",
    "max": 255,
    "op": "msg"
   }

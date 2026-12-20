@@ -5,70 +5,70 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:0005a",
    "jp": "よう、観光客かなにかか？",
-   "en": "",
+   "en": "Hey, you tourists or somethin'?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:0008a",
    "jp": "違うわ。{nl}あの黒い雲を払いたいから{nl}来たんだけど…。",
-   "en": "",
+   "en": "No. We came here to get rid{nl}of that black cloud, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:000d4",
    "jp": "そ、そうか…{esc:09}{esc:20}。{esc:09}{esc:02}わ{esc:09}{esc:20}…{esc:09}{esc:02}悪いけど、{nl}協力はできないからな。{nl}じゃあなっ！！",
-   "en": "",
+   "en": "O-oh yeah..{esc:09}{esc:20}.{esc:09}{esc:02} S{esc:09}{esc:20}...{esc:09}{esc:02}sorry, but{nl}I can't help you.{nl}See ya!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:00172",
    "jp": "避けられてるな。",
-   "en": "",
+   "en": "We're being avoided.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:0019d",
    "jp": "そうねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだか、嫌な感じねー…。",
-   "en": "",
+   "en": "Seems so..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Something feels kinda nasty here...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:001e4",
    "jp": "そろそろ行こう。{nl}立ち止まっていても{nl}何も解決しない。",
-   "en": "",
+   "en": "Let's get moving.{nl}Standing around won't{nl}solve anything.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:00223",
    "jp": "ええ。",
-   "en": "",
+   "en": "Right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:0028b",
    "jp": "わ、悪いけど協力はできないからな。{nl}そこんとこ、理解してくれよな。",
-   "en": "",
+   "en": "S-sorry, but I can't help you.{nl}Try and understand that, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:002e4",
    "jp": "むー…。",
-   "en": "",
+   "en": "Hmmph...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:00304",
    "jp": "わかったわよ。{nl}みんな、行きましょう。",
-   "en": "",
+   "en": "Fine, fine.{nl}Come on, everyone, let's go.",
    "max": 255,
    "op": "msg"
   }

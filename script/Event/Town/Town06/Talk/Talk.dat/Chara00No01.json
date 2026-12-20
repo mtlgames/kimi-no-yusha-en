@@ -5,91 +5,91 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:0005a",
    "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　フィジェ？{nl}なんでよそ者と一緒に…？",
-   "en": "",
+   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} Fije?{nl}What're you doing with outsiders...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:000a3",
    "jp": "あ、あの…。",
-   "en": "",
+   "en": "U-um...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:000c7",
    "jp": "ああ、そうか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}街までの道案内か。{nl}この辺は迷いやすいからな。",
-   "en": "",
+   "en": "Ah, I get it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You're showing them the way to town.{nl}It's easy to get lost around here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:00123",
    "jp": "は、はい…！",
-   "en": "",
+   "en": "Y-yes...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:00147",
    "jp": "そうだ、これ、持ってけよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}街まで行く間に、{nl}魔物だって出るだろ？",
-   "en": "",
+   "en": "Oh, right, take this with you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}There'll be monsters{nl}on the way to town, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:001a7",
    "jp": "だから、ほら。",
-   "en": "",
+   "en": "So here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:001cc",
    "jp": "{esc:03}解毒薬{esc:01}を{nl}３個手に入れた！",
-   "en": "",
+   "en": "Obtained 3{nl}{esc:03}Antidotes{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:00211",
    "jp": "あ、ありがとうございます…！",
-   "en": "",
+   "en": "Th-thank you so much...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:00238",
    "jp": "いいって、いいって{esc:09}{esc:20}。{esc:09}{esc:02}{nl}んじゃ、無事にこいつらを{nl}街まで送り届けろよな。",
-   "en": "",
+   "en": "Don't mention it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Now, get these folks to{nl}town safe and sound, y'hear?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:0029c",
    "jp": "は、はい…。",
-   "en": "",
+   "en": "Y-yes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:002b3",
    "jp": "じゃあな！",
-   "en": "",
+   "en": "See ya!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:0031c",
    "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　まだ準備できてなかったのか。{nl}まぁ、街まで行くなら魔物も出るし{nl}気をつけて行けよな。",
-   "en": "",
+   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} Still not ready?{nl}Well, there'll be monsters on the{nl}way to town, so watch yourselves.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:00394",
    "jp": "早めに送り届けてやれよー。{nl}じゃあな。",
-   "en": "",
+   "en": "Get 'em there quick, now.{nl}See ya.",
    "max": 255,
    "op": "msg"
   }

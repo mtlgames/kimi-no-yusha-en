@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara01No01:00048",
    "jp": "魔王が倒されたらしいよ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いやぁ、これで、安心して{nl}生きることができるってもんだよ。",
-   "en": "",
+   "en": "The Demon King's been beaten...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}My, my, now a body can finally{nl}live with some peace of mind.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara01No01:000af",
    "jp": "こんな年だし、いつ、{nl}明日が来なくなるか{nl}わからないけど…。",
-   "en": "",
+   "en": "At my age, I never know{nl}which day might turn out{nl}to be my last, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara01No01:000f4",
    "jp": "今日だけは、明日が{nl}早く来ないか待ち遠しいねぇ。",
-   "en": "",
+   "en": "Just for today, I can hardly{nl}wait for tomorrow to come, dear.",
    "max": 255,
    "op": "msg"
   }

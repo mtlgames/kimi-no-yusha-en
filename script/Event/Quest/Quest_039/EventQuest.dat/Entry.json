@@ -5,28 +5,28 @@
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00055",
    "jp": "よう、こんな話知ってるか？",
-   "en": "",
+   "en": "Hey, ever heard this one?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00087",
    "jp": "{esc:05}コナ{esc:01}地方にある、{esc:05}謎の迷宮{esc:01}には、{nl}どんな病気もケガも治してしまうという{nl}石がある{esc:09}{esc:20}…{esc:09}{esc:02}って話なんだが…。",
-   "en": "",
+   "en": "In {esc:05}Kona{esc:01}'s {esc:05}Mystery Labyrinth{esc:01}, there's{nl}a stone that heals any sickness or{nl}wound{esc:09}{esc:20}...{esc:09}{esc:02}or so the story goes...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:0010f",
    "jp": "聞いたことないわね。",
-   "en": "",
+   "en": "Never heard of it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:0015c",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}初耳だな。",
-   "en": "",
+   "en": "Hm..{esc:09}{esc:20}.{esc:09}{esc:02} That's news to me.",
    "max": 255,
    "op": "msg"
   },
@@ -40,98 +40,98 @@
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:001ff",
    "jp": "ねぇ、今回の依頼ってもしかして、{nl}その石を探して来いってお話？",
-   "en": "",
+   "en": "Hey, could this job be about{nl}going to find that stone?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00254",
    "jp": "ああ。察しがよくて助かるぜ。",
-   "en": "",
+   "en": "Yep. Glad you catch on quick.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:002ac",
    "jp": "ねぇ、それって、もしかして、{nl}誰か病気で{esc:09}{esc:20}…{esc:09}{esc:02}それで必要なの？",
-   "en": "",
+   "en": "Hey, is it maybe because{nl}someone's sick{esc:09}{esc:20}...{esc:09}{esc:02}and they need it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00305",
    "jp": "いや…{esc:09}{esc:20}。{esc:09}{esc:02}わりぃがそんな話じゃねぇな。{nl}もっときたねぇ話さ。",
-   "en": "",
+   "en": "Nah..{esc:09}{esc:20}.{esc:09}{esc:02} Sorry, it ain't like that.{nl}It's a lot dirtier.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:0035e",
    "jp": "どんな？",
-   "en": "",
+   "en": "Like what?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00371",
    "jp": "お偉い貴族様が私腹を{nl}肥やすために手に入れたいんだと。",
-   "en": "",
+   "en": "Some high-and-mighty noble wants it{nl}to line his own pockets.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:003be",
    "jp": "ただの言い伝えだってのに{nl}ご大層なことだよな。",
-   "en": "",
+   "en": "It's just an old legend, but he's{nl}makin' a real big deal of it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00403",
    "jp": "そっか…。",
-   "en": "",
+   "en": "I see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00449",
    "jp": "ねぇ、その謎の遺跡とやらに{nl}行きましょうよ。",
-   "en": "",
+   "en": "Hey, let's head to this{nl}Mystery Ruins place.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:0048c",
    "jp": "遺跡じゃねぇ、迷宮だ。",
-   "en": "",
+   "en": "Not ruins. Labyrinth.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:004ba",
    "jp": "そ、そうだったわね。",
-   "en": "",
+   "en": "R-right, that's what I meant.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:004d9",
    "jp": "おいおい、大丈夫か…？",
-   "en": "",
+   "en": "Whoa, you sure you're okay...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00507",
    "jp": "だ、大丈夫よ！{nl}さ、行きましょう！",
-   "en": "",
+   "en": "I-I'm fine!{nl}Come on, let's go!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00540",
    "jp": "強力な魔物がウヨウヨいるそうだ。{nl}気をつけろよ？",
-   "en": "",
+   "en": "Word is it's crawlin' with nasty{nl}monsters. Be careful, ya hear?",
    "max": 255,
    "op": "msg"
   }

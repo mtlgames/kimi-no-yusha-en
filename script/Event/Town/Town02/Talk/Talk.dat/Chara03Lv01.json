@@ -5,77 +5,77 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:00054",
    "jp": "ああ、あなたがたハ！！",
-   "en": "",
+   "en": "Ahh, if it is not you!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:00075",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　あなた前に…。",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} Aren't you the one from...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:000ab",
    "jp": "ハイ{esc:09}{esc:20}！{esc:09}{esc:02}　その節はお世話になりまシタ。",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} Thank you very much for{nl}the help of that time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:000ef",
    "jp": "（あ、相変わらず丁寧な人ね）",
-   "en": "",
+   "en": "(H-he's as polite as ever.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:00116",
    "jp": "そうだ。よかったら、これ、{nl}持っていってください。",
-   "en": "",
+   "en": "Oh, yes. If you like,{nl}please take this with you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:00152",
    "jp": "きっと、旅の役に立つと思いマス。{nl}どうぞ。",
-   "en": "",
+   "en": "Surely it will be of use on your{nl}travels, I am thinking. Please.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:00192",
    "jp": "{esc:03}ディフェンストーン{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Defense Stone{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:001df",
    "jp": "え、あ…{esc:09}{esc:20}。{esc:09}{esc:02}ええ。感謝するわ。",
-   "en": "",
+   "en": "Oh, um..{esc:09}{esc:20}.{esc:09}{esc:02} Yes. Thank you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:0020e",
    "jp": "いいえ。あなたがたに{nl}助けていただイタ、そのお礼デス。",
-   "en": "",
+   "en": "Not at all. It is my thanks{nl}for the helping you gave me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:0025b",
    "jp": "では、これで失礼しマス{esc:09}{esc:20}。{esc:09}{esc:02}{nl}またどこかでお会いできることを{nl}祈ってマス。",
-   "en": "",
+   "en": "Then I will be taking my leave{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I am praying that we meet{nl}again somewhere.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara03Lv01:002b2",
    "jp": "え、ええ…。",
-   "en": "",
+   "en": "Y-yes...",
    "max": 255,
    "op": "msg"
   }

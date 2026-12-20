@@ -47,28 +47,28 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:0027a",
    "jp": "そんな、どーでもいいアドバイスなんて{nl}しなくていいわよ。{nl}次に行くわよ。",
-   "en": "",
+   "en": "Don't bother giving such pointless{nl}advice. On to the next one.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:00321",
    "jp": "ああ{esc:09}{esc:20}…{esc:09}{esc:02}もう１個{nl}頼んでおけばよかったわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ねぇ{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Ahh{esc:09}{esc:20}...{esc:09}{esc:02}I should've ordered{nl}one more{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hey{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:003b3",
    "jp": "って、あら{esc:09}{esc:20}？{esc:09}{esc:02}　いないわね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}せっかく追加で頼もうと思ったのに…。",
-   "en": "",
+   "en": "Wait, huh{esc:09}{esc:20}?{esc:09}{esc:02} He's gone..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just when I wanted to order extra...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:0041c",
    "jp": "まぁいいわ。{nl}明日も届くんだし{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ、明日が楽しみだわー！",
-   "en": "",
+   "en": "Oh well.{nl}More will come tomorrow{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ahh, I can't wait for tomorrow!",
    "max": 255,
    "op": "msg"
   }

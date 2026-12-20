@@ -5,91 +5,91 @@
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Clear:0004f",
    "jp": "お{esc:09}{esc:20}？{esc:09}{esc:02}　おかえり。どうだった？{nl}鏡はあったのか？",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} Welcome back. How'd it go?{nl}Was the mirror there?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Clear:0008f",
    "jp": "なにもなかったわ。",
-   "en": "",
+   "en": "There was nothing there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Clear:000b9",
    "jp": "デマか…。{nl}残念だったなあ。{nl}未来が見れなくて。",
-   "en": "",
+   "en": "Just a rumor, huh...{nl}Too bad.{nl}No seein' the future for you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Clear:000ff",
    "jp": "ふふっ。{nl}そうでもないわ。",
-   "en": "",
+   "en": "Hehe.{nl}I wouldn't say that.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Clear:00130",
    "jp": "あん{esc:09}{esc:20}？{esc:09}{esc:02}　見たかったんじゃねぇのか？",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} Didn't ya want to see it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Clear:00172",
    "jp": "未来を知らないからこそ、{nl}今、がんばることができるのよ？",
-   "en": "",
+   "en": "Not knowing the future is exactly{nl}what lets us give our all now, no?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Clear:001e5",
    "jp": "アンリさん…。",
-   "en": "",
+   "en": "Henri-san...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Clear:0020b",
    "jp": "あなたたちにも、{nl}世話になったわね。",
-   "en": "",
+   "en": "I owe you all{nl}a lot, too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Clear:00262",
    "jp": "アンリさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたの未来を祈ってます。{nl}どうか、お幸せになってください。",
-   "en": "",
+   "en": "Henri-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll pray for your future.{nl}Please, be happy.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Clear:002ca",
    "jp": "ありがとう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃあね！{nl}かわいい勇者さんたち！",
-   "en": "",
+   "en": "Thank you..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Bye now!{nl}My sweet little Heroes!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Clear:00360",
    "jp": "な、なんだかよくわからねえが、{nl}仕事には変わりねえや。{nl}ほら、報酬だ。",
-   "en": "",
+   "en": "I-I don't really get it, but{nl}a job's a job.{nl}Here, your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Clear:003bc",
    "jp": "{esc:03}雪魔法・癒しの白{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Snow: White Balm{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Clear:003ee",
    "jp": "{esc:03}予言の書{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Book of Prophecy{esc:01}!",
    "max": 255,
    "op": "caption"
   }

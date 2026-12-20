@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara05No00:0004b",
    "jp": "この街の近くに、{esc:05}安らぎの草原{esc:01}といって{nl}丘からの景色がとても綺麗な{nl}場所があるんだ。",
-   "en": "",
+   "en": "Near this town there's a place{nl}called the {esc:05}Restful Meadow{esc:01}, with{nl}a really lovely view from its hill.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara05No00:000aa",
    "jp": "その丘は、願いの丘と言われていて、{nl}そこで願いごとをすると叶うという{nl}ロマンチックな噂もあるんだ。",
-   "en": "",
+   "en": "They call that hill the Hill of{nl}Wishes. There's a romantic rumor{nl}that wishes made there come true.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara05No00:00115",
    "jp": "良かったら、行ってみてよ。",
-   "en": "",
+   "en": "Go check it out if you like.",
    "max": 255,
    "op": "msg"
   }

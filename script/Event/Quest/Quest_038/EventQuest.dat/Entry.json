@@ -5,63 +5,63 @@
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:0004f",
    "jp": "おまえら、{esc:05}未来の鏡{esc:01}って知ってるか？",
-   "en": "",
+   "en": "You folks ever heard of the{nl}{esc:05}Mirror of the Future{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:0008d",
    "jp": "{esc:05}未来の鏡{esc:01}？{nl}うーん、聞いたことないわね。",
-   "en": "",
+   "en": "The {esc:05}Mirror of the Future{esc:01}?{nl}Hmm, never heard of it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:000c3",
    "jp": "ああ、実はな、{esc:05}慟哭の塔{esc:01}に{nl}未来を映し出す鏡が現れたって{nl}噂があるんだ。",
-   "en": "",
+   "en": "Yeah, see, word is a mirror that{nl}shows the future has turned up in{nl}the {esc:05}Tower of Lament{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:00147",
    "jp": "未来を映し出す鏡…。",
-   "en": "",
+   "en": "A mirror that shows the future...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:00166",
    "jp": "今回の仕事は{nl}そいつを見たがっている{nl}依頼人の護衛だ。",
-   "en": "",
+   "en": "The job is to escort a client{nl}who wants to see it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:001b2",
    "jp": "わかりました。{nl}それでその依頼人はどこに…？",
-   "en": "",
+   "en": "I understand.{nl}So where is this client...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:001e8",
    "jp": "ここよ。",
-   "en": "",
+   "en": "Right here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:00237",
    "jp": "あなたたちが、{nl}私を護衛してくれる人たちね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…アンリよ。よろしくね。",
-   "en": "",
+   "en": "So you're the ones{nl}who'll be escorting me{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...I'm Henri. Nice to meet you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:0029b",
    "jp": "は、はい。僕はフィジェです。{nl}よろしくお願いします。",
-   "en": "",
+   "en": "Y-yes. I'm Fije.{nl}It's a pleasure to meet you.",
    "max": 255,
    "op": "msg"
   }

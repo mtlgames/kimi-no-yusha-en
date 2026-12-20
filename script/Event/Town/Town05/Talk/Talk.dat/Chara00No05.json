@@ -5,63 +5,63 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:0005a",
    "jp": "なぁ、あんたらのおかげで{nl}色々と解決したんだって？",
-   "en": "",
+   "en": "Hey, I hear you folks sorted{nl}out a whole lotta stuff?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:000a3",
    "jp": "よかったら、これ、{nl}持ってってくれよ。",
-   "en": "",
+   "en": "If ya don't mind,{nl}take this with ya.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:000d3",
    "jp": "礼だ。",
-   "en": "",
+   "en": "As thanks.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:000f1",
    "jp": "あら、いただくわ。",
-   "en": "",
+   "en": "Oh, I'll gladly take it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:0011a",
    "jp": "{esc:03}上やくそう{esc:01}を{nl}３個手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Fine Herb{esc:01} x3!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:00160",
    "jp": "それじゃ、オレはこれで…。",
-   "en": "",
+   "en": "Well, I'll be off...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:001d6",
    "jp": "よう、今日はどうしたんだ？{nl}観光か{esc:09}{esc:20}？{esc:09}{esc:02}　ってそんなわけねぇか。",
-   "en": "",
+   "en": "Yo, what brings ya here today?{nl}Sightseein'{esc:09}{esc:20}?{esc:09}{esc:02} Nah, couldn't be.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:00231",
    "jp": "魔物退治だろうが、{nl}なんだろうが気をつけろよ？",
-   "en": "",
+   "en": "Monster huntin' or whatever,{nl}just be careful, all right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:00269",
    "jp": "いくらあの一件を解決した{nl}連中だって言っても{nl}まだ子供なんだからな。",
-   "en": "",
+   "en": "Even if you're the bunch that{nl}settled that whole mess,{nl}you're still just kids.",
    "max": 255,
    "op": "msg"
   }

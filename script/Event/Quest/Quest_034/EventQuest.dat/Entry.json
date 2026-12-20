@@ -5,385 +5,385 @@
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:0004f",
    "jp": "よう…{esc:09}{esc:20}。{esc:09}{esc:02}これを受けてくれるのは{nl}とてもありがてぇんだが…。",
-   "en": "",
+   "en": "Hey..{esc:09}{esc:20}.{esc:09}{esc:02} I'm real grateful you're{nl}takin' this one, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:000a8",
    "jp": "なぁに{esc:09}{esc:20}？{esc:09}{esc:02}　どうかしたの？",
-   "en": "",
+   "en": "What{esc:09}{esc:20}?{esc:09}{esc:02} Is something wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:000e0",
    "jp": "ああ、実は依頼人に{nl}ちょっと問題があってな…。",
-   "en": "",
+   "en": "Yeah, see, the client's got{nl}a bit of a problem...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00149",
    "jp": "問題{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ねぇ、依頼人がどうかしたの？",
-   "en": "",
+   "en": "A problem{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Hey, what's wrong with the client?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:0017f",
    "jp": "ああ。今回の依頼人はな{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Yeah. Our client this time is{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:001bd",
    "jp": "すいません{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Excuse me{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00208",
    "jp": "うぎゃあ！！",
-   "en": "",
+   "en": "Waaaugh!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00263",
    "jp": "は{esc:09}{esc:20}…{esc:09}{esc:02}激しく転んだわね…。",
-   "en": "",
+   "en": "Th{esc:09}{esc:20}...{esc:09}{esc:02}that was some tumble...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:002bf",
    "jp": "ねえ…。{nl}大丈夫？",
-   "en": "",
+   "en": "Um...{nl}Are you okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:002e1",
    "jp": "は{esc:09}{esc:20}…{esc:09}{esc:02}はい{esc:09}{esc:20}…{esc:09}{esc:02}なんとか…。",
-   "en": "",
+   "en": "Y{esc:09}{esc:20}...{esc:09}{esc:02}yes{esc:09}{esc:20}...{esc:09}{esc:02}more or less...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:0033e",
    "jp": "うぅ！！",
-   "en": "",
+   "en": "Ugh!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00357",
    "jp": "だ{esc:09}{esc:20}…{esc:09}{esc:02}大丈夫…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}痛く…ない…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}上からタライが落ちてきたよ。",
-   "en": "",
+   "en": "A{esc:09}{esc:20}...{esc:09}{esc:02}are you okay{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Doesn't... that... hurt{esc:09}{esc:20}?{esc:09}{esc:02}{nl}A washtub fell on you from above.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:003e5",
    "jp": "まさかとは思うけど{esc:09}{esc:20}…{esc:09}{esc:02}マスター…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この人が{esc:09}{esc:20}…{esc:09}{esc:02}依頼人…？",
-   "en": "",
+   "en": "I hope I'm wrong{esc:09}{esc:20}...{esc:09}{esc:02}but, Master..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}is this man{esc:09}{esc:20}...{esc:09}{esc:02}the client...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:0044a",
    "jp": "ああ、そうだ。この依頼人は{nl}ありえないくらいに運が悪い。",
-   "en": "",
+   "en": "Yep, that's him. This client{nl}has ridiculously bad luck.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00499",
    "jp": "やっぱり…。",
-   "en": "",
+   "en": "I knew it...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:004c1",
    "jp": "で、今回の依頼の内容だがな…。",
-   "en": "",
+   "en": "Now, about the job itself...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:004ea",
    "jp": "おまえら、{nl}{esc:03}幸運の女神像{esc:01}って知ってるか？",
-   "en": "",
+   "en": "You folks ever heard of the{nl}{esc:03}Lady Luck Statue{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00551",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}聞いたことないな。{nl}だが、名前から察するに{nl}幸運を与える像かなにかか？",
-   "en": "",
+   "en": "Hm..{esc:09}{esc:20}.{esc:09}{esc:02} I've never heard of it.{nl}But judging by the name, is it{nl}some statue that grants good luck?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:005bd",
    "jp": "おう。その通りだ。",
-   "en": "",
+   "en": "Yep. You got it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:005e7",
    "jp": "この運の悪い依頼人に{nl}誰にでも強運を与える{esc:03}幸運の女神像{esc:01}を{nl}取ってきて欲しいんだ。",
-   "en": "",
+   "en": "I want ya to get this jinxed client{nl}the {esc:03}Lady Luck Statue{esc:01}. It brings{nl}great luck to anybody who has it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00644",
    "jp": "悪運を幸運で相殺か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}悪くはないが…。",
-   "en": "",
+   "en": "Cancel out bad luck with good..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Not a bad idea, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:006c2",
    "jp": "うわぁ！！",
-   "en": "",
+   "en": "Whoaaa!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00768",
    "jp": "おいおい…。せっかく、{nl}キレイに並べておいた椅子を…。",
-   "en": "",
+   "en": "Aw, c'mon... Those chairs I went{nl}and lined up all nice and neat...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:007cb",
    "jp": "は{esc:09}{esc:20}…{esc:09}{esc:02}はい{esc:09}{esc:20}…{esc:09}{esc:02}すいません…。",
-   "en": "",
+   "en": "Y{esc:09}{esc:20}...{esc:09}{esc:02}yes{esc:09}{esc:20}...{esc:09}{esc:02}I'm sorry...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:0083a",
    "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}あいつを見てると{nl}不憫でならねえ。哀れに思うのなら、{nl}なんとかしてやってくれ…。",
-   "en": "",
+   "en": "*sigh*{esc:09}{esc:20}...{esc:09}{esc:02}Watchin' him, I can't help{nl}but feel sorry for the guy. If you{nl}pity him too, help him out...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:008a1",
    "jp": "そ、そうね…。",
-   "en": "",
+   "en": "Y-yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:008ba",
    "jp": "あいつ{esc:09}{esc:20}…{esc:09}{esc:02}結構、{nl}嫌な目にあってきてるからな…。",
-   "en": "",
+   "en": "That guy{esc:09}{esc:20}...{esc:09}{esc:02}he's been through{nl}a whole lotta misery...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00907",
    "jp": "どんな？",
-   "en": "",
+   "en": "Like what?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:0091a",
    "jp": "そうだなぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレがこの前聞いたときは…",
-   "en": "",
+   "en": "Let's see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Last time I heard, it was...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00963",
    "jp": "突然、恋人に逃げられ、{nl}それを追いかけようとすると{nl}犬に追いかけられ{esc:09}{esc:20}…{esc:09}{esc:02}逃げていると、",
-   "en": "",
+   "en": "His sweetheart up and left him,{nl}and when he chased after her, a dog{nl}chased him{esc:09}{esc:20}...{esc:09}{esc:02}and while he ran,",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:009c8",
    "jp": "その途中で魔物と遭遇{esc:09}{esc:20}。{esc:09}{esc:02}{nl}命からがら逃げ出したはいいが、{nl}大雨でできた底なし沼に落ちる。",
-   "en": "",
+   "en": "he ran into a monster{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Escaped with his life, only to fall{nl}in a bottomless bog from the rains.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00a2f",
    "jp": "目撃者は、死んだか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}と思ったそうだが、{nl}奇跡的に無傷で生きていたそうだ。",
-   "en": "",
+   "en": "Witnesses thought, \"Is he dead{esc:09}{esc:20}?{esc:09}{esc:02}\"{nl}But by some miracle, he turned up{nl}alive without a scratch.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00a97",
    "jp": "すご…。",
-   "en": "",
+   "en": "Incredible...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00ab7",
    "jp": "あ、ほかにも確か{esc:09}{esc:20}…{esc:09}{esc:02}タンスの角に{nl}小指を思いっきりぶつけたり、{nl}ネコに顔を引っかかれたり、",
-   "en": "",
+   "en": "Oh, and I think he also{esc:09}{esc:20}...{esc:09}{esc:02}stubbed{nl}his little toe on a dresser corner,{nl}got his face clawed by a cat,",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00b20",
    "jp": "金庫の全財産をネズミに食われて{nl}しまったり、水虫が手にできたり{nl}家を買うと偽装欠陥住宅で…",
-   "en": "",
+   "en": "had rats eat his life savings in{nl}the safe, got athlete's foot on his{nl}hands, his new house was a lemon...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00b83",
    "jp": "まだほかにも聞きたけりゃ、{nl}本人から聞くといい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}枚挙に暇がないぞ。",
-   "en": "",
+   "en": "If ya wanna hear more, ask{nl}the man himself{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The list goes on and on.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00be5",
    "jp": "もう、いいわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだか、悲しくなってきちゃった…。",
-   "en": "",
+   "en": "That's enough..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm starting to feel kind of sad...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00c3a",
    "jp": "だろ？{nl}だからどうにかしてやってくれ…。",
-   "en": "",
+   "en": "Right?{nl}So please, help the guy out...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00ca8",
    "jp": "俺も運のいい方ではないが{nl}そこまでいくと哀れだな…。",
-   "en": "",
+   "en": "I'm not the luckiest sort myself,{nl}but that's downright pitiful...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00ce6",
    "jp": "不幸の連続ですわね～。",
-   "en": "",
+   "en": "What a string of misfortunes~",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00d38",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00d7e",
    "jp": "たまたま不運なことが{nl}重なっただけじゃないのかな？",
-   "en": "",
+   "en": "Couldn't it just be some bad luck{nl}that happened to pile up?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00deb",
    "jp": "それにしても、この男の不運は{nl}たまたまでは済まされる{nl}レベルではなかろう…。",
-   "en": "",
+   "en": "Even so, this man's ill fortune{nl}is surely far beyond what mere{nl}chance could explain...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00e7c",
    "jp": "さて{esc:09}{esc:20}…{esc:09}{esc:02}依頼人さんよ、{nl}こいつらが今回の請負人だ。",
-   "en": "",
+   "en": "Alright{esc:09}{esc:20}...{esc:09}{esc:02}here ya go, client.{nl}These folks are takin' your job.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00ecb",
    "jp": "はい、よろしくお願いします{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなた方が、僕の不運を{nl}祓ってくれるんですね！",
-   "en": "",
+   "en": "Yes, pleased to meet you{esc:09}{esc:20}!{esc:09}{esc:02}{nl}So you're the ones who'll{nl}drive away my bad luck!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00f59",
    "jp": "え{esc:09}{esc:20}…{esc:09}{esc:02}ええ、よろしく…。",
-   "en": "",
+   "en": "Y{esc:09}{esc:20}...{esc:09}{esc:02}yes, nice to meet you...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:00f82",
    "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}僕、どうしても{esc:03}幸運の女神像{esc:01}が{nl}欲しくて依頼したんです{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だから、絶対見つけましょうね！",
-   "en": "",
+   "en": "Um{esc:09}{esc:20}...{esc:09}{esc:02}I want the {esc:03}Lady Luck Statue{esc:01}{nl}so badly, that's why I asked{esc:09}{esc:20}!{esc:09}{esc:02}{nl}So let's be sure to find it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:0102c",
    "jp": "出来る限りは協力します。",
-   "en": "",
+   "en": "We will help as best we can.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:0104f",
    "jp": "お、お願いします！",
-   "en": "",
+   "en": "Th-thank you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:01079",
    "jp": "では、行くとするか。{nl}だが、その前に…。",
-   "en": "",
+   "en": "Well, shall we go, then?{nl}But first...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:010dc",
    "jp": "おう、女神像のありかはな、{nl}{esc:05}ボスティック火山{esc:01}だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}頼んだぜ！　おまえら！",
-   "en": "",
+   "en": "Right, the statue's somewhere in{nl}{esc:05}Bostic Volcano{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm countin' on ya, folks!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:01139",
    "jp": "了解した。{nl}必ず、女神像を見つけてみせる。",
-   "en": "",
+   "en": "Understood.{nl}I swear we'll find that statue.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:0119e",
    "jp": "あの依頼人さん{esc:09}{esc:20}…{esc:09}{esc:02}{nl}幸せにしてあげたいね。",
-   "en": "",
+   "en": "That client{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I hope we can make him happy.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:01209",
    "jp": "よーし！　さっさと行って、{nl}その{esc:03}幸運の女神像{esc:01}ってのを{nl}取りに行きましょう！",
-   "en": "",
+   "en": "Alright! Let's hurry and fetch{nl}this {esc:03}Lady Luck Statue{esc:01} thing!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_034/EventQuest.dat/Entry:0128c",
    "jp": "頼むから、ソイツと一緒に{nl}マグマに落ちたりすんなよ…。",
-   "en": "",
+   "en": "Just do me a favor and don't fall{nl}into the magma with that guy...",
    "max": 255,
    "op": "msg"
   }

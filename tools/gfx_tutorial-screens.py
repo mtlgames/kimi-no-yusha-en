@@ -146,7 +146,10 @@ def clear(cv, box, fill, others):
         # text over busy art: the pale text pixels (min channel >= level, default 190; "inpaint:dark" = max channel <= 60)
         # plus a 1 px fringe are rebuilt from the surrounding art, nearest known neighbours first
         dark = fill == "inpaint:dark"
+        yellow = fill == "inpaint:yellow"
         def isText(c):
+            if yellow:
+                return c[0] >= 200 and c[1] >= 200 and c[2] <= 110
             return max(c) <= 60 if dark else min(c) >= 190
         todo = set()
         for y in range(y0, y0 + h):

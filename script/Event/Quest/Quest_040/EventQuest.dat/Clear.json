@@ -5,364 +5,364 @@
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0004f",
    "jp": "よう、おまえら。{nl}外、出歩いて大丈夫だったか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}とくにそこの人魚のネーちゃんは。",
-   "en": "",
+   "en": "Hey, you lot.{nl}You alright walkin' around outside{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Especially the mermaid gal there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:000bd",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:000ff",
    "jp": "どういうことじゃ？",
-   "en": "",
+   "en": "Whatever do you mean?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0011c",
    "jp": "戦乙女が決まったって、{nl}街中、その噂で持ちきりだぜ？",
-   "en": "",
+   "en": "The whole town's buzzin' about how{nl}the Valkyrie's been chosen, y'know?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0015a",
    "jp": "しかも、人魚族の子だっていう話が{esc:0F}{esc:10}",
-   "en": "",
+   "en": "And word is she's Merfolk{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00196",
    "jp": "ど、どういうことじゃ！",
-   "en": "",
+   "en": "Wh-what is the meaning of this!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:001c4",
    "jp": "おいおい、落ち着けって。{nl}ほら、こんなのが配られてるんだ。",
-   "en": "",
+   "en": "Whoa, calm down.{nl}Look, they're handin' these out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00215",
    "jp": "っ！！",
-   "en": "",
+   "en": "...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00254",
    "jp": "えーと、なになに…。",
-   "en": "",
+   "en": "Let's see, what's it say...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0029e",
    "jp": "ねぇ、なにが書いてあるの！？",
-   "en": "",
+   "en": "Hey, what does it say!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:002d5",
    "jp": "人魚の戦乙女現る！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}美人で勇敢なその少女は{nl}魔物をいとも簡単に倒すっ！",
-   "en": "",
+   "en": "A Mermaid Valkyrie Appears!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}This beautiful, brave maiden{nl}defeats monsters with ease!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0032e",
    "jp": "その可憐な姿はまさに戦乙女の再来！",
-   "en": "",
+   "en": "Her lovely form is truly{nl}the Valkyrie reborn!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0036b",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}すごいね！",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Wow, amazing!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:003b5",
    "jp": "な、なんなのじゃ、これは！",
-   "en": "",
+   "en": "Wh-what in heaven's name is this!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00405",
    "jp": "はは、おまえらすっかり有名人だぜ。{nl}お、そうだ、忘れてた。{nl}ほれ、報酬を受け取ってくれ。",
-   "en": "",
+   "en": "Haha, you're famous now, all of ya.{nl}Oh, right, I almost forgot.{nl}Here, take your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0046f",
    "jp": "{esc:03}放撃・大波{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Throw: Great Wave{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:004a7",
    "jp": "おまえら、しばらくはまともに{nl}外も歩けないだろうが{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まぁ、がんばれよ{esc:09}{esc:20}！{esc:09}{esc:02}　ははっ！",
-   "en": "",
+   "en": "Guess you won't be able to walk the{nl}streets in peace for a while{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Well, hang in there{esc:09}{esc:20}!{esc:09}{esc:02} Haha!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0051f",
    "jp": "…はぁ。",
-   "en": "",
+   "en": "...*sigh*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00538",
    "jp": "あ、いた！　キミっ！！",
-   "en": "",
+   "en": "Ah, there you are! You!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00591",
    "jp": "そなたはあのときの…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わらわになにか用か？",
-   "en": "",
+   "en": "You are the one from that day{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What business have you with me?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:005cf",
    "jp": "ああ！　これ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}このティアラを{nl}キミに受け取ってもらいたいんだ！",
-   "en": "",
+   "en": "Yes! This...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I want you to accept{nl}this tiara!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0062f",
    "jp": "なっ！？",
-   "en": "",
+   "en": "What!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00670",
    "jp": "あらあら{esc:09}{esc:20}…{esc:09}{esc:02}どういうことかしら？",
-   "en": "",
+   "en": "Oh my{esc:09}{esc:20}...{esc:09}{esc:02}what's all this about?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:006cf",
    "jp": "説明してくれる？",
-   "en": "",
+   "en": "Care to explain?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:006ea",
    "jp": "ああ。{nl}彼女の戦う姿を見て思ったんだ！",
-   "en": "",
+   "en": "Sure.{nl}When I saw her fight, I realized!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0071a",
    "jp": "彼女こそ、{nl}戦乙女に最も相応しい者だって！",
-   "en": "",
+   "en": "She's the one most{nl}worthy of being the Valkyrie!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0074e",
    "jp": "シルクさんが{esc:09}{esc:20}…{esc:09}{esc:02}戦乙女…。",
-   "en": "",
+   "en": "Silk-san{esc:09}{esc:20}...{esc:09}{esc:02}the Valkyrie...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00779",
    "jp": "だから、これをキミに！{nl}忙しくて渡しそびれてしまってね…。",
-   "en": "",
+   "en": "So this is for you!{nl}I was so busy I missed my chance{nl}to hand it over...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:007eb",
    "jp": "…そ{esc:09}{esc:20}、{esc:09}{esc:02}そのようなもの{esc:09}{esc:20}…{esc:09}{esc:02}もらえん。",
-   "en": "",
+   "en": "...S{esc:09}{esc:20},{esc:09}{esc:02}such a thing{esc:09}{esc:20}...{esc:09}{esc:02}I cannot accept.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00851",
    "jp": "ねぇ、ちょうどいいんじゃない？{nl}人魚族の{esc:09}{esc:20}…{esc:09}{esc:02}戦士長だし…？",
-   "en": "",
+   "en": "Hey, isn't it perfect?{nl}You're the Merfolk's{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Warrior Chief, after all...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:008c9",
    "jp": "そうだね。そのティアラ、{nl}シルクにとっても似合いそうだし！",
-   "en": "",
+   "en": "Yeah. And that tiara would look{nl}really good on you, Silk!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0091a",
    "jp": "た、戯れはよすのじゃ…！",
-   "en": "",
+   "en": "C-cease this jesting...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0096e",
    "jp": "キミ以上に{nl}戦乙女に相応しい者がいない。",
-   "en": "",
+   "en": "No one is more worthy of{nl}being the Valkyrie than you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:009a0",
    "jp": "だから、これを{nl}キミに受け取ってもらいたい。",
-   "en": "",
+   "en": "So I want you{nl}to accept this.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:009e3",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}わ、わかったのじゃ。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}V-very well.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00a1c",
    "jp": "{esc:03}戦乙女のティアラ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Valkyrie Tiara{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00a5b",
    "jp": "それじゃ、失礼するよ。",
-   "en": "",
+   "en": "Well, I'll be going.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00ad2",
    "jp": "いーなー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしもあれ欲しかったなぁ…。",
-   "en": "",
+   "en": "No fair..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I wanted one of those too...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00b21",
    "jp": "あんなのなくても、{nl}ティオちゃんはそのままで充分だよ？",
-   "en": "",
+   "en": "Even without something like that,{nl}you're fine as you are, Tio-chan.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00b72",
    "jp": "ちょっと、それ、どういう意味{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさか、わたしにはあんなキレイなもの{nl}相応しくないって言ってるの？",
-   "en": "",
+   "en": "Hey, what's that supposed to mean{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You mean something so pretty{nl}doesn't suit someone like me!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00bf2",
    "jp": "ち、違うよ！{nl}ティオちゃんは普通でも{nl}見れる感じだって{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "N-no!{nl}I mean, Tio-chan, even plain,{nl}you're kinda okay to look at{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00c44",
    "jp": "わたしが普通、平凡な娘だから{nl}そんなもんつけたら{nl}見れたもんじゃないですって？",
-   "en": "",
+   "en": "So I'm a plain, ordinary girl, and{nl}if I wore something like that, I'd{nl}be unbearable to look at!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00cd4",
    "jp": "わ、わあっ！{nl}タ、タンゴ…{esc:09}{esc:20}！{esc:09}{esc:02}　逃げるよ！",
-   "en": "",
+   "en": "Wh-whoa!{nl}T-Tango{esc:09}{esc:20}!{esc:09}{esc:02} Run!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00d34",
    "jp": "お、俺もですかっ！？",
-   "en": "",
+   "en": "M-me too!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00d85",
    "jp": "こーらー、待ちなさーい！！",
-   "en": "",
+   "en": "Heyyy! Get back heeere!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00ded",
    "jp": "さて、わらわたちも追いかけるのじゃ。",
-   "en": "",
+   "en": "Well, let us give chase as well.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00e1c",
    "jp": "ふふ、そうね。{nl}本当に面白い人たちね。",
-   "en": "",
+   "en": "Hehe, sure.{nl}They really are a fun bunch.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00e99",
    "jp": "くぅ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今回は負けたけど{esc:09}{esc:20}…{esc:09}{esc:02}次こそはぁ…！！",
-   "en": "",
+   "en": "Ngh...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I lost this time, but{esc:09}{esc:20}...{esc:09}{esc:02}{nl}next time for sure...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00f15",
    "jp": "ハ、ハイム様～…。",
-   "en": "",
+   "en": "H-Heim-samaaa...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00f32",
    "jp": "セバス、ハイム様をしばらく{nl}一人にさせてあげるキー。{nl}邪魔だキー。",
-   "en": "",
+   "en": "Sebas, leave Heim-sama alone{nl}for a while, kee.{nl}You're in the way, kee.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00fe8",
    "jp": "ベ、ベージュコウモリ、{nl}痛いでげす～…。",
-   "en": "",
+   "en": "B-Beige Bats, that smarts,{nl}yessir...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:01043",
    "jp": "ふふふ…！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}次{esc:09}{esc:20}…{esc:09}{esc:02}次こそはぁ…！！",
-   "en": "",
+   "en": "Hehehe...!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Next{esc:09}{esc:20}...{esc:09}{esc:02}next time for sure...!!",
    "max": 255,
    "op": "msg"
   }

@@ -5,98 +5,98 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:00054",
    "jp": "あなたがた…！",
-   "en": "",
+   "en": "It is you...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:0007a",
    "jp": "奇遇デスね！{nl}こんなところで会うなんて！",
-   "en": "",
+   "en": "What a coincidence!{nl}To meet you in such a place!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:000b9",
    "jp": "ええ。今日はなに？{nl}ここで物を売ってるの？",
-   "en": "",
+   "en": "Yeah. What's up today?{nl}Are you selling stuff here?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:000fa",
    "jp": "ハイ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}でも、もう終わりまシタ。{nl}今日でこの街とオサラバデス。",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02}{nl}But I am already finished.{nl}Today I say farewell to this town.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:0017a",
    "jp": "次の街に行くの、早いんだね。",
-   "en": "",
+   "en": "You're moving on to the next{nl}town already? That's fast.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:001a1",
    "jp": "ハイ。早くしないと、{nl}値が下がるものもありますカラ。",
-   "en": "",
+   "en": "Yes. If I am not quick, there{nl}are goods that drop in price.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:001ec",
    "jp": "商売は時間との勝負デス。",
-   "en": "",
+   "en": "Business is a race against time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:00240",
    "jp": "なるほどな。一理あるな。",
-   "en": "",
+   "en": "I see. That stands to reason.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:00270",
    "jp": "あ、これ、あまり物なので{nl}よかったら、ドウゾ。",
-   "en": "",
+   "en": "Ah, these are leftover goods, so{nl}if you like, please, take.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:002b5",
    "jp": "いいのか？{nl}この前も色々、いただいたそうだが？",
-   "en": "",
+   "en": "Are you certain? I understand{nl}you gave us a number of things{nl}last time as well.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:002ed",
    "jp": "ハイ{esc:09}{esc:20}！{esc:09}{esc:02}　荷物になるだけですし、{nl}あなたがたに使っていただけるなら{nl}うれしいデス！",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} For me it is only baggage,{nl}and if you can make use of it,{nl}I am very happy!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:0035b",
    "jp": "ふむ。ありがたく使わせてもらおう。",
-   "en": "",
+   "en": "Hm. Then we shall put it to{nl}good use, with our thanks.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:00394",
    "jp": "{esc:03}聖者の十字架{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Saint's Cross{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:003cb",
    "jp": "では、失礼しマス。",
-   "en": "",
+   "en": "Then I am taking my leave.",
    "max": 255,
    "op": "msg"
   }

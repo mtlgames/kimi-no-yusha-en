@@ -5,105 +5,105 @@
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:00053",
    "jp": "おう、おかえり。聞いたぜ、{nl}大盛況だったみたいだな。",
-   "en": "",
+   "en": "Hey, welcome back. I heard{nl}the place was a smash hit.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:00091",
    "jp": "ええ。なんかバカ売れしてたわ。",
-   "en": "",
+   "en": "Yeah. They were selling like crazy.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:000c7",
    "jp": "ほうほう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}で、そのカレーまんじゅう{nl}とやらはうまいのか？",
-   "en": "",
+   "en": "Ho ho..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So, are these curry buns{nl}or whatever any good?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:00121",
    "jp": "ええ{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Yeah{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:00167",
    "jp": "おいしいよ{esc:09}{esc:20}！{esc:09}{esc:02}　とっても！",
-   "en": "",
+   "en": "They're delicious{esc:09}{esc:20}!{esc:09}{esc:02} Really!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:0019f",
    "jp": "そうかそうか。{nl}なら、あとで行ってみるとするよ。{nl}ほら、これ報酬だ。",
-   "en": "",
+   "en": "I see, I see.{nl}Guess I'll stop by later, then.{nl}Here, your reward.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:001fd",
    "jp": "{esc:03}２２００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}2200 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:0022d",
    "jp": "{esc:03}パワーベルト{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained a{nl}{esc:03}Power Belt{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:00267",
    "jp": "ティオちゃん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これでカレーまんじゅうを{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Tio-chan..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Can we use this on curry buns{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:002d8",
    "jp": "ダ{esc:09}{esc:0C}・メ・{esc:09}{esc:02}よ{esc:09}{esc:20}。{esc:09}{esc:02}カレーまんじゅうなら{nl}タンゴさんが作ってくれるから。",
-   "en": "",
+   "en": "N{esc:09}{esc:0C}-o-{esc:09}{esc:02}pe{esc:09}{esc:20}.{esc:09}{esc:02} If it's curry buns you{nl}want, Tango-san will make some.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:0033f",
    "jp": "タンゴが！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ねぇ、作ってくれるの！？",
-   "en": "",
+   "en": "Tango will!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Hey, will you make some!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:003a8",
    "jp": "え、ええ。ご希望とあれば。",
-   "en": "",
+   "en": "Y-yes. If that is your wish.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:003da",
    "jp": "あのお店と同じ味で{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それなら、もっとうれしいなあ。",
-   "en": "",
+   "en": "Just like the shop's{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That'd make me even happier!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:0042d",
    "jp": "ええ？{nl}…ど、努力します…。",
-   "en": "",
+   "en": "What?{nl}...I-I'll do my best...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_026/EventQuest.dat/Clear:00484",
    "jp": "タンゴさんも大変ねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さ、行きましょう。{nl}グズグズしてるヒマはないわよー。",
-   "en": "",
+   "en": "Poor Tango-san, you've got it rough{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come on, let's go.{nl}We've got no time to dawdle!",
    "max": 255,
    "op": "msg"
   }

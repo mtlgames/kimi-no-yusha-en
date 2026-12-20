@@ -5,63 +5,63 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:00057",
    "jp": "シルク様もがんばってらっしゃるから{nl}わたしたちも人ともう一度、{nl}仲良くなれるようにがんばります。",
-   "en": "",
+   "en": "Silk-sama is doing her best, so we{nl}will do our best to be friends{nl}with humans once more, too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:000cd",
    "jp": "シルク様、{nl}よければこれをお持ちください{esc:09}{esc:20}。{esc:09}{esc:02}{nl}旅には必需品かと思いますわ？",
-   "en": "",
+   "en": "Silk-sama,{nl}please take this, if you would{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I believe it's a must for travel.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:0012f",
    "jp": "{esc:03}精霊の粉{esc:01}を{nl}３個手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Spirit Dust{esc:01} x3!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:00176",
    "jp": "うむ。感謝するぞ。",
-   "en": "",
+   "en": "Mm. You have my thanks.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:00193",
    "jp": "勿体無いお言葉ですわ。",
-   "en": "",
+   "en": "You are far too kind, my lady.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:001c1",
    "jp": "さて、皆、行くぞ。",
-   "en": "",
+   "en": "Now then, all, let us be off.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:001de",
    "jp": "お気をつけて。",
-   "en": "",
+   "en": "Take care.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:00237",
    "jp": "シルク様、お疲れになったら{nl}おやすみくださいね。",
-   "en": "",
+   "en": "Silk-sama, please rest{nl}if you grow tired.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:00271",
    "jp": "なにかと旅は大変だと思いますが、{nl}応援しておりますわ。",
-   "en": "",
+   "en": "Traveling must be hard in many ways,{nl}but I'm cheering for you.",
    "max": 255,
    "op": "msg"
   }

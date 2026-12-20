@@ -5,28 +5,28 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara08No00:00064",
    "jp": "３匹の変な魔物たちが、{esc:05}暗紫の森{esc:01}で{nl}怪しいことをしていたそうだけど、{nl}いなくなったみたいね。",
-   "en": "",
+   "en": "Three weird monsters were up to{nl}no good in the {esc:05}Dark Violet Forest{esc:01},{nl}I hear, but they seem to be gone.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara08No00:000d8",
    "jp": "私も聞いた話だから、よく知らないけど{nl}とてもユニークな魔物みたいよ？",
-   "en": "",
+   "en": "I only heard it secondhand, so I{nl}don't know much, but they sound{nl}like quite the unique monsters.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara08No00:00142",
    "jp": "その魔物たちがいなくなったおかげで、{nl}{esc:05}暗紫の森{esc:01}で、通れなかったところが{nl}通れるようになったそうよ。",
-   "en": "",
+   "en": "Since those monsters left, spots{nl}in the {esc:05}Dark Violet Forest{esc:01} that were{nl}blocked can be passed now, I hear.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara08No00:001be",
    "jp": "腕に自信があるのなら、お宝探しに{nl}行ってみてはどうかしら？",
-   "en": "",
+   "en": "If you're confident in your skills,{nl}why not go treasure hunting there?",
    "max": 255,
    "op": "msg"
   }

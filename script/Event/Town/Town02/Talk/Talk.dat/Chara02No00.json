@@ -5,98 +5,98 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:00048",
    "jp": "ねぇ、こんな話、知ってる？",
-   "en": "",
+   "en": "Hey, have you heard this story?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:0006b",
    "jp": "知ってる",
-   "en": "",
+   "en": "I have",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:00075",
    "jp": "知らない",
-   "en": "",
+   "en": "I haven't",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:0008b",
    "jp": "あら、そう…。",
-   "en": "",
+   "en": "Oh, I see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:000b1",
    "jp": "魔王が復活だなんて…言われてるけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}復活したらどうなっちゃうのかな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}みんな、滅ぼされちゃうのかな…？",
-   "en": "",
+   "en": "They say...the Demon King'll rise{esc:09}{esc:20}...{esc:09}{esc:02}{nl}But what happens if he does..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Will he wipe out everyone...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:00134",
    "jp": "まぁ、でも、勇者様がいるし、{nl}万が一ダメでも、後悔しないように{nl}生きなきゃね。",
-   "en": "",
+   "en": "Well, still, we've got the Hero,{nl}and even if the worst happens,{nl}we have to live with no regrets.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:0018b",
    "jp": "あなたたちも、この世界が終わるまで{esc:09}{esc:20}…{esc:09}{esc:02}{nl}精一杯生きてね…。",
-   "en": "",
+   "en": "You too, until this world ends{esc:09}{esc:20}...{esc:09}{esc:02}{nl}live life to the fullest...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:001dc",
    "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}じゃあ、話させてもらうね。",
-   "en": "",
+   "en": "I see{esc:09}{esc:20}...{esc:09}{esc:02}then I'll tell you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:0020f",
    "jp": "この前、魔王が復活するとかって{nl}聞いたのよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}で、調べてみたんだけど…。",
-   "en": "",
+   "en": "Not long ago, I heard rumors{nl}the Demon King would return{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So I looked into it, and...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:00275",
    "jp": "超強いみたいじゃない{esc:09}{esc:20}？{esc:09}{esc:02}{nl}だからさ{esc:09}{esc:20}…{esc:09}{esc:02}これから{nl}どうなっちゃうのかなぁって…。",
-   "en": "",
+   "en": "Seems he's super strong, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}So{esc:09}{esc:20}...{esc:09}{esc:02}I've been wondering{nl}what's gonna happen now...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:002e5",
    "jp": "でもね、なんと、そんなとき、{nl}勇者様が現れたの！！",
-   "en": "",
+   "en": "But guess what? Just then,{nl}the Hero showed up!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:00321",
    "jp": "あ、この話は確かな情報よ。{nl}誰が勇者だかはわからないけどね。",
-   "en": "",
+   "en": "Oh, this is reliable info.{nl}No idea who the Hero is, though.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:00374",
    "jp": "だから、私、期待してるの{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者様がこの世界を悪の魔の手から{nl}救ってくれるって！",
-   "en": "",
+   "en": "So I've got high hopes{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The Hero is gonna save this world{nl}from the clutches of evil!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:003e2",
    "jp": "あ、話は以上よ。{nl}それじゃあね。",
-   "en": "",
+   "en": "Oh, that's all I've got.{nl}See you.",
    "max": 255,
    "op": "msg"
   }

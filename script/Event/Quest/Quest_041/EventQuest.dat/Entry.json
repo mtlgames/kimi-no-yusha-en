@@ -5,42 +5,42 @@
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:0004f",
    "jp": "{esc:05}暗紫の森{esc:01}の奥にある{nl}小さな村を魔物の手から{nl}守って欲しいんだ。",
-   "en": "",
+   "en": "There's a small village deep in{nl}the {esc:05}Dark Violet Forest{esc:01}. I need ya to{nl}guard it from monsters.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:000a7",
    "jp": "森の奥に小さな村…？{nl}噂にも聞いたことがないな。",
-   "en": "",
+   "en": "A small village in the forest...?{nl}I've never heard so much as a rumor.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:000ee",
    "jp": "ああ。オレも聞いたことがねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ただ、依頼書も正規のものだったし。{nl}調査がてら、頼めねえかな？",
-   "en": "",
+   "en": "Yeah. Me neither{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But the request form was legit.{nl}Mind checkin' it out for me?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:0016a",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}妙だな…。",
-   "en": "",
+   "en": "Hm..{esc:09}{esc:20}.{esc:09}{esc:02} Strange...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:001cb",
    "jp": "そう{esc:09}{esc:20}？{esc:09}{esc:02}　村って言っても、{nl}新しくできた村とかじゃないかしら？",
-   "en": "",
+   "en": "Is it{esc:09}{esc:20}?{esc:09}{esc:02} Maybe it's just{nl}a newly built village or something?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:00226",
    "jp": "そうねぇ、その可能性はあるわね？",
-   "en": "",
+   "en": "Hmm, that's possible, isn't it?",
    "max": 255,
    "op": "msg"
   },

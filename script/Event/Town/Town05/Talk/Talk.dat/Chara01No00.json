@@ -5,21 +5,21 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara01No00:0004b",
    "jp": "ダメだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔王が復活するなら{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なにやってもダメだ…。",
-   "en": "",
+   "en": "It's no use..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If the Demon King revives{esc:09}{esc:20}...{esc:09}{esc:02}{nl}nothing we do will matter...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara01No00:0009c",
    "jp": "全て無駄になるんだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}復活したら、みんな死ぬんだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}はは{esc:09}{esc:20}…{esc:09}{esc:02}はは{esc:09}{esc:09}…{esc:09}{esc:02}はは…………。",
-   "en": "",
+   "en": "It'll all be for nothing..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Once he's back, we all die..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Haha{esc:09}{esc:20}...{esc:09}{esc:02}haha{esc:09}{esc:09}...{esc:09}{esc:02}haha......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara01No00:00124",
    "jp": "（あ{esc:09}{esc:20}…{esc:09}{esc:02}あぶない人ね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　近づかないほうが身のためね…）",
-   "en": "",
+   "en": "(Wh{esc:09}{esc:20}...{esc:09}{esc:02}what a nutcase..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'd better keep my distance...)",
    "max": 255,
    "op": "msg"
   }

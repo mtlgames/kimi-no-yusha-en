@@ -5,161 +5,161 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:00048",
    "jp": "ようこそ、{esc:05}アルシス{esc:01}へ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今、ヒマなんだけどさ、{nl}なにか聞きたいことがあるのかい？",
-   "en": "",
+   "en": "Welcome to {esc:05}Arsis{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I've got time on my hands, so{nl}is there somethin' you wanna know?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:000ad",
    "jp": "この街のこと",
-   "en": "",
+   "en": "About this town",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:000bb",
    "jp": "この辺りのこと",
-   "en": "",
+   "en": "About this area",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:000cb",
    "jp": "タンゴについて",
-   "en": "",
+   "en": "About Tango",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:000ea",
    "jp": "そうだなぁ{esc:09}{esc:20}。{esc:09}{esc:02}この街は砂漠に近く、{nl}砂漠越えをする人たちからは、{nl}憩いの街、なんて呼ばれてるんだ。",
-   "en": "",
+   "en": "Let's see{esc:09}{esc:20}.{esc:09}{esc:02} This town's near the{nl}desert, so folks crossing it call{nl}it the \"town of respite.\"",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:00168",
    "jp": "あの暑い砂漠地帯と、{nl}この街とを比べたら、{nl}はるかに涼しいからね。",
-   "en": "",
+   "en": "'Cause compared to that scorching{nl}desert out there, this town's{nl}a whole lot cooler.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:001c0",
    "jp": "それに、まぁ、この街自体が{nl}暑いと言えば暑いが、こんなの{nl}しばらくいたらなれるよ。",
-   "en": "",
+   "en": "Then again, this town's pretty hot{nl}itself, I guess, but you'll get{nl}used to it after a while.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:0021b",
    "jp": "砂漠越えをするなら、この街である程度{nl}暑さになれてから行くといい。",
-   "en": "",
+   "en": "If you're gonna cross the desert,{nl}get used to the heat here first.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:00271",
    "jp": "そうだなぁ。{nl}この辺りと言えば、やっぱり砂漠だな。",
-   "en": "",
+   "en": "Let's see.{nl}Around here, that means the desert.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:002ba",
    "jp": "お、そうそう、おまえら、{nl}砂漠を甘くみるなよ？",
-   "en": "",
+   "en": "Oh, right, listen up, you lot.{nl}Don't go takin' the desert lightly.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:002f2",
    "jp": "砂漠は広いし、暑いし、{nl}なにより、水場がねぇ。",
-   "en": "",
+   "en": "The desert's huge, it's hot,{nl}and worst of all, there's no water.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:00337",
    "jp": "気をつけなきゃ、{nl}あっと言う間に干上がってお陀仏だ。",
-   "en": "",
+   "en": "If you ain't careful, you'll dry{nl}up and kick the bucket in no time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:00382",
    "jp": "そうなりたくなかったら、{nl}気をつけるんだな。",
-   "en": "",
+   "en": "So if you don't want that,{nl}watch yourselves.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:003c2",
    "jp": "タンゴ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ああ、あの変な錬銀術師か…。",
-   "en": "",
+   "en": "Tango{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Oh, that weird Silver Alchemist...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:00407",
    "jp": "あいつは{esc:09}{esc:20}…{esc:09}{esc:02}そうだなぁ。{nl}デキルやつなんだが、なんて言うか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}お堅いんだよなぁ。",
-   "en": "",
+   "en": "That guy{esc:09}{esc:20}...{esc:09}{esc:02}let's see.{nl}He's sharp, but how do I put it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}he's just real uptight.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:0046e",
    "jp": "もっと、ユーモラス溢れていれば{nl}きっと、女の子にもモテてるんだと{nl}思うんだがなぁ…。",
-   "en": "",
+   "en": "If he had more of a sense of humor,{nl}I bet he'd be real popular{nl}with the girls...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:004d8",
    "jp": "そ、そう…。",
-   "en": "",
+   "en": "I-I see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:004fe",
    "jp": "と、まぁ、ざっとこんなもんかな。",
-   "en": "",
+   "en": "Well, that's about the size of it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:00536",
    "jp": "わかったわ。感謝するわ。",
-   "en": "",
+   "en": "Got it. I appreciate it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:00566",
    "jp": "ほかに聞きたいことはあるかい？",
-   "en": "",
+   "en": "Anything else you wanna know?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:00590",
    "jp": "ある",
-   "en": "",
+   "en": "Yes",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:00596",
    "jp": "特にない",
-   "en": "",
+   "en": "Not really",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No00:005b9",
    "jp": "またなにか、聞きたいことがあれば{nl}聞いてくれよな。",
-   "en": "",
+   "en": "If there's anything else you{nl}wanna know, just ask, okay?",
    "max": 255,
    "op": "msg"
   }

@@ -167,3 +167,45 @@ EventSubBG_30.NCGR@sel	Wait for the Hero	rect=70,22,114,10 find=1 size=9 align=c
 EventSubBG_30.NCGR@row	Return to Town Once	rect=70,51,114,11 find=1 size=9 align=c ink=#f6f6f6
 EventSubBG_30.NCGR@name	Tio	rect=62,79,26,8 fill=inpaint size=8 align=l ink=#f6f6f6 shadow=#201000
 EventSubBG_30.NCGR@msg	Honestly, I am sick of{nl}this already... *grumble*	rect=62,91,100,20 fill=inpaint size=9 lead=11 align=l ink=#f6f6f6 shadow=#201000
+#style	stats	fill=copy:0,0 size=10 align=l ink=#f6f6f6 dx=2
+EventSubBG_32.NCGR@clr		rect=56,38,52,128 fill=inpaint
+EventSubBG_32.NCGR@h1	Growth	rect=108,26,44,13 fill=inpaint:yellow size=10 align=c ink=#f6f618
+EventSubBG_32.NCGR@h2	Modifier	rect=154,26,46,13 fill=inpaint:yellow size=10 align=c ink=#f6f618
+EventSubBG_32.NCGR@hd	Items	rect=17,3,29,13 fill=flat:#625a39 size=10 wght=Black align=c ink=#8a8a8a edge=#391808 ew=1
+EventSubBG_32.NCGR@rHP	HP	rect=56,40,52,13 style=stats
+EventSubBG_32.NCGR@rSP	SP	rect=56,54,52,13 style=stats
+EventSubBG_32.NCGR@rStrength	Strength	rect=56,68,52,13 style=stats
+EventSubBG_32.NCGR@rIntellect	Intellect	rect=56,82,52,13 style=stats
+EventSubBG_32.NCGR@rDefense	Defense	rect=56,96,52,13 style=stats
+EventSubBG_32.NCGR@rSpirit	Spirit	rect=56,110,52,13 style=stats
+EventSubBG_32.NCGR@rSpeed	Speed	rect=56,124,52,13 style=stats
+EventSubBG_32.NCGR@rDexterity	Dexterity	rect=56,138,52,13 style=stats
+EventSubBG_32.NCGR@rLuck	Luck	rect=56,152,52,13 style=stats
+EventSubBG_31.NCGR@v1		rect=0,0,130,9 fill=veil:EventSubBG_32.NCGR
+EventSubBG_31.NCGR@v2		rect=0,9,10,30 fill=veil:EventSubBG_32.NCGR
+EventSubBG_31.NCGR@v3		rect=10,9,120,29 fill=img:EventSubBG_32.NCGR
+EventSubBG_31.NCGR@v4		rect=17,3,29,13 fill=flat:#625a39
+EventSubBG_31.NCGR@h1	Growth	rect=108,26,44,13 fill=inpaint:yellow size=10 align=c ink=#f6f618
+EventSubBG_31.NCGR@h2	Modifier	rect=154,26,46,13 fill=inpaint:yellow size=10 align=c ink=#f6f618
+EventSubBG_31.NCGR@clr		rect=56,38,52,128 fill=inpaint
+EventSubBG_31.NCGR@rHP	HP	rect=56,40,52,13 style=stats
+EventSubBG_31.NCGR@rSP	SP	rect=56,54,52,13 style=stats
+EventSubBG_31.NCGR@rStrength	Strength	rect=56,68,52,13 style=stats
+EventSubBG_31.NCGR@rIntellect	Intellect	rect=56,82,52,13 style=stats
+EventSubBG_31.NCGR@rDefense	Defense	rect=56,96,52,13 style=stats
+EventSubBG_31.NCGR@rSpirit	Spirit	rect=56,110,52,13 style=stats
+EventSubBG_31.NCGR@rSpeed	Speed	rect=56,124,52,13 style=stats
+EventSubBG_31.NCGR@rDexterity	Dexterity	rect=56,138,52,13 style=stats
+EventSubBG_31.NCGR@rLuck	Luck	rect=56,152,52,13 style=stats
+EventSubBG_31.NCGR@title	Star Memory	rect=10,9,118,22 style=title size=17 box=8,3,108,28 fill=img:EventSubBG_32.NCGR dx=2
+EventSubBG_33.NCGR@strip		rect=2,0,121,10 fill=lin
+EventSubBG_33.NCGR@title	Awakened{nl}Star Skill	rect=4,10,118,28 style=title fill=copy:0,30 box=4,1,84,36 size=15 lead=16 dx=2
+EventSubBG_33.NCGR@lab	List	rect=152,30,26,9 find=1 pad=1 size=8 wght=Black align=c ink=#f6f6f6 edge=#521894
+EventSubBG_34.NCGR@tag	List	rect=10,5,38,11 size=9 wght=Black align=c ink=#52209c fill=flat:#ffffff
+EventSubBG_34.NCGR@s0	Astral Venom	rect=16,30,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,30,118,13
+EventSubBG_34.NCGR@s1	Astral Slumber	rect=16,44,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,44,118,13
+EventSubBG_34.NCGR@s2	Astral Seal	rect=16,58,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,58,118,13
+EventSubBG_34.NCGR@s3	Astral Dark Mist	rect=16,72,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,72,118,13
+EventSubBG_34.NCGR@s4	Astral Paralysis	rect=16,86,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,86,118,13
+EventSubBG_34.NCGR@s5	Awakened Star Skill 06	rect=16,100,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,100,118,13
+EventSubBG_34.NCGR@s6	Awakened Star Skill 07	rect=16,114,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,114,118,13

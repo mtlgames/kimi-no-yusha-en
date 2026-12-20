@@ -5,98 +5,98 @@
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:0004f",
    "jp": "よう、おかえり{esc:09}{esc:20}。{esc:09}{esc:02}どうした？{nl}なんだか疲れた顔してんな。{nl}今回はそんなに大変だったのか？",
-   "en": "",
+   "en": "Hey, welcome back{esc:09}{esc:20}.{esc:09}{esc:02} What's up?{nl}You look worn out.{nl}Was this one that rough?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:000c3",
    "jp": "ええ…{esc:09}{esc:20}。{esc:09}{esc:02}大変も大変。{nl}大変だったわよー！！",
-   "en": "",
+   "en": "Yes..{esc:09}{esc:20}.{esc:09}{esc:02} Rough? Beyond rough!{nl}It was sooo rough!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:0010c",
    "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}それじゃ{nl}なにを言いたいかわからねぇぞ…。",
-   "en": "",
+   "en": "Whoa, whoa..{esc:09}{esc:20}.{esc:09}{esc:02} That doesn't tell{nl}me a thing...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:00185",
    "jp": "実は{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "The truth is{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:001ca",
    "jp": "なるほど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そりゃあ、災難だったな…。",
-   "en": "",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Well, that was rotten luck...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:00211",
    "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}次からはこのようなことが{nl}ないようにギルドのほうでも{nl}確認してもらいたい。",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02} In future, I'd like the{nl}Guild to verify jobs so this sort{nl}of thing doesn't happen again.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:0027f",
    "jp": "そうだな{esc:09}{esc:20}。{esc:09}{esc:02}信用問題に発展するからな。{nl}オレのほうでもきちんと、{nl}チェックするようにするぜ。",
-   "en": "",
+   "en": "Right{esc:09}{esc:20}.{esc:09}{esc:02} Our reputation's on the line.{nl}I'll make sure to check things{nl}properly on my end too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:002f7",
    "jp": "依頼書もよくできてるニセモノか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんなミスがあったとは…{nl}今回はすまなかったな。",
-   "en": "",
+   "en": "So the request form was a good fake{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Can't believe we slipped up...{nl}Sorry about this one.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:0038b",
    "jp": "はー、何とか終わったわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}変なやつらに付き合わされて、{nl}もうクタクタよー…。",
-   "en": "",
+   "en": "Phew, it's finally over{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Getting dragged around by weirdos,{nl}I'm completely worn out...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:003f7",
    "jp": "キミはなにもしていないだろう。",
-   "en": "",
+   "en": "You didn't do a thing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:0042d",
    "jp": "もう！{nl}精神的な問題よ！",
-   "en": "",
+   "en": "Ugh!{nl}It's mental exhaustion!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:00480",
    "jp": "おいおい、ケンカはよせって{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほら、報酬だ。これでパーっと{nl}気分転換でもしてこいよ。",
-   "en": "",
+   "en": "Hey, hey, no fightin'{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Here's your reward. Go have some{nl}fun and blow off steam.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:004f6",
    "jp": "{esc:03}３０００ＴＩＭ{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}3000 TIM{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:00526",
    "jp": "{esc:03}トワイライトメイル{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Twilight Mail{esc:01}!",
    "max": 255,
    "op": "caption"
   }
