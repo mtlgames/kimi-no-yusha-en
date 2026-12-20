@@ -12,7 +12,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00087",
    "jp": "おそらくあれが、{nl}なぞなぞ博士だろう。",
-   "en": "That must be{nl}Dr. Riddle.",
+   "en": "That must be{nl}Doctor Riddle.",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:004f4",
    "jp": "ハゲ",
-   "en": "Bald spot",
+   "en": "Shaved head",
    "max": 255,
    "op": "choice"
   },

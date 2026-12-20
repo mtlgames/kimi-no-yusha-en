@@ -1,5 +1,5 @@
 review	id	disposition	reason
-r_b011-012	System/ComboData/ComboData:015	ruled D15	"Astral Sword Emperor" is 20 cells; combo list row holds 18 before the Route badge. Restore if phase 7 widens it.
+r_b001-023-024	Town/Dat/DataQuest:39.title	kept	24-cell quest_title box (docs/reviews.tsv:8): reviewer's "Mystery Labyrinth: Healing Stone" is 32 cells; "Mystery Labyrinth Stone" fits at 23 (shorter polish option tracked in docs/polish.md).
 r_b013-015	System/ItemData/ArmorParam:033	ruled D15	"Sleipnir Light Armor" is 20 cells; 18-cell item/skill list (battle list, docs/boxes.tsv); full form is over 18 and waits for the phase-7 list widening.
 r_b016-019	System/ItemData/ItemParam:062	ruled D15	Awakening tome family (review covers 062-078): "<X> Awakening Tome" is 19-28 cells; 18-cell item/skill list (battle list, docs/boxes.tsv); full form is over 18 and waits for the phase-7 list widening.
 r_b016-019	System/ItemData/ItemParam:068	ruled D15	Awakening tome family (review covers 062-078): "<X> Awakening Tome" is 19-28 cells; 18-cell item/skill list (battle list, docs/boxes.tsv); full form is over 18 and waits for the phase-7 list widening.
@@ -8,7 +8,6 @@ r_b016-019	System/ItemData/ItemParam:072	ruled D15	Awakening tome family (review
 r_b016-019	System/ItemData/ItemParam:074	ruled D15	Awakening tome family (review covers 062-078): "<X> Awakening Tome" is 19-28 cells; 18-cell item/skill list (battle list, docs/boxes.tsv); full form is over 18 and waits for the phase-7 list widening.
 r_b016-019	System/ItemData/ItemParam:077	ruled D15	Awakening tome family (review covers 062-078): "<X> Awakening Tome" is 19-28 cells; 18-cell item/skill list (battle list, docs/boxes.tsv); full form is over 18 and waits for the phase-7 list widening.
 r_b016-019	System/ItemData/SkillBookParam:021	ruled D15	Skill-book name with category prefix: the reviewer's full form is 21-23 cells; 18-cell item/skill list (battle list, docs/boxes.tsv); full form is over 18 and waits for the phase-7 list widening.
-r_b016-019	System/ItemData/SkillBookParam:025	ruled D15	Skill-book name with category prefix: the reviewer's full form is 21-23 cells; 18-cell item/skill list (battle list, docs/boxes.tsv); full form is over 18 and waits for the phase-7 list widening.
 r_b016-019	System/ItemData/SkillBookParam:028	ruled D15	Skill-book name with category prefix: the reviewer's full form is 21-23 cells; 18-cell item/skill list (battle list, docs/boxes.tsv); full form is over 18 and waits for the phase-7 list widening.
 r_b016-019	System/ItemData/SkillBookParam:041	ruled D15	Skill-book name with category prefix: the reviewer's full form is 21-23 cells; 18-cell item/skill list (battle list, docs/boxes.tsv); full form is over 18 and waits for the phase-7 list widening.
 r_b016-019	System/ItemData/SkillBookParam:058	ruled D15	Skill-book name with category prefix: the reviewer's full form is 21-23 cells; 18-cell item/skill list (battle list, docs/boxes.tsv); full form is over 18 and waits for the phase-7 list widening.
@@ -22,4 +21,6 @@ r_b093-095	Event/Quest/Quest_025/EventQuest.dat/Entry:01f1d	ruled D16	Lowercase 
 r_b093-095	Event/Quest/Quest_026/EventQuest.dat/Entry:0008d	ruled D16	Lowercase common noun "client", as in the other 67 script lines.
 r_b097-099	Event/Quest/Quest_035/EventQuest.dat/Clear:00212	ruled D15	Quotes the skill-book name verbatim ("Silvercraft Cannon"); "Silvercraft Thunder Cannon!" is 27 cells in a 20-cell caption.
 r_b097-099	Event/Quest/Quest_038/EventQuest.dat/Clear:003bc	ruled D15	Quotes the magic-book name verbatim ("Snow: White Balm"); "Snow Magic: White Balm!" is 23 cells in a 20-cell caption.
+r_b131-132	Event/Town/Town12/Top/Top.dat/01:0166e	ruled D13	Announcer 氏 = Mr./Ms. per D13 (not -shi); keep "Mr. Wanda".
+r_b131-132	Event/Town/Town12/Top/Top.dat/01:01a8f	ruled D13	Announcer 氏 = Mr./Ms. per D13 (not -shi); keep "Ms. Tio".
 r_b133-135	Event/Town/Town12/Top/Top.dat/03:027fa	kept	"the city" restored: story pass round 13 (whole chapter) shows Aria's arc is her refusal to leave for "the city" (four lines); "town" at 025e0 is the party heading back to the nearby town, a different place.

@@ -33,6 +33,9 @@ ORIG = GFX / "orig"
 OCR_CACHE = GFX / "ocr_cache.tsv"
 OCR_WAIVE = GFX / "ocr_waivers.tsv"
 RECT_WAIVE = GFX / "rect_waivers.tsv"
+SURVEY = ROOT / "docs" / "re" / "graphics_survey.tsv"
+META_TSV = {"kept_jp.tsv", "ocr_cache.tsv", "ocr_waivers.tsv", "rect_waivers.tsv"}
+CASE_SENSITIVE_AVOIDS = {"Brave", "Wonder", "Faith", "Ma"}
 PAD = 2
 RECT_GROUPS = ("tutorial-screens", "title-menu", "town", "menu", "battle-ui", "credits")
 CJK = re.compile(r"[぀-ヿ㐀-鿿]")
@@ -173,11 +176,56 @@ def coverage():
     return rc == 0
 
 
+def glossary_check():
+    """Check every graphics TSV text column against glossary.md's Avoid column."""
+    sys.path.insert(1, str(ROOT / "tools"))
+    import batches
+
+    terms = batches.glossary()
+    survey_jp = {}
+    if SURVEY.exists():
+        for line in SURVEY.read_text(encoding="utf-8").splitlines()[1:]:
+            cols = line.split("\t")
+            if len(cols) >= 3:
+                stem = Path(cols[1]).name
+                survey_jp[(cols[0].strip(), stem)] = cols[2]
+
+    bad, checked = [], 0
+    for tsv in sorted(GFX.glob("*.tsv")):
+        if tsv.name in META_TSV:
+            continue
+        group = tsv.stem
+        for lineno, line in enumerate(tsv.read_text(encoding="utf-8").splitlines(), 1):
+            if not line.strip() or line.startswith("#"):
+                continue
+            cols = line.split("\t")
+            if len(cols) < 2 or not cols[1].strip() or cols[1].strip() == "=":
+                continue
+            checked += 1
+            raw_name = cols[0].split("@")[0]
+            stem = re.sub(r"\.c\d+$", "", raw_name)
+            jp = survey_jp.get((group, stem), "")
+            text = cols[1].replace("{nl}", " ").replace("\\n", " ")
+            for jps, ens, avoids in terms:
+                for av in avoids:
+                    # Star Art is the glossary's own English for 星術; only forbidden when the JP is 星技.
+                    if av == "Star Art" and "星技" not in jp:
+                        continue
+                    flags = 0 if av in CASE_SENSITIVE_AVOIDS else re.I
+                    if re.search(rf"(?<![A-Za-z]){re.escape(av)}(?![A-Za-z])", text, flags):
+                        bad.append(f"{tsv.name}:{lineno} ({cols[0]}): Avoid {av!r} (prefer {ens[0] if ens else ''!r})")
+    for b in bad:
+        print("  GLOSSARY", b)
+    print(f"[{'ok' if not bad else 'FAIL'}] glossary: {checked} graphics text rows checked, {len(bad)} Avoid hits")
+    return not bad
+
+
 def main(argv):
-    parts = [a for a in argv if not a.startswith("--")] or ["coverage", "ocr", "rects"]
+    parts = [a for a in argv if not a.startswith("--")] or ["coverage", "ocr", "rects", "glossary"]
     ok = True
     for part in parts:
-        ok &= {"coverage": coverage, "ocr": ocr, "rects": lambda: rects("--list" in argv)}[part]()
+        ok &= {"coverage": coverage, "ocr": ocr, "rects": lambda: rects("--list" in argv),
+               "glossary": glossary_check}[part]()
     return 0 if ok else 1
 
 

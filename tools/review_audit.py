@@ -47,15 +47,22 @@ def reviewed_english(pairs):
     return out
 
 
+NONE = re.compile(r"^(?:[-*]\s*)?none(?:\s+(?:found|noted))?\.?$", re.I)
+
+
 def findings(report):
-    """[(severity, bullet text)] under the Critical and Important headings."""
+    """[(severity, text)] under the Critical and Important headings.
+    Accepts both `- <finding>` bullets and bare lines starting directly with a string id; ignores explicit
+    'None' / 'None found.' lines and yields any other non-empty text so unrecognized lines fail audit()."""
     out, sev = [], None
-    for line in report.read_text(encoding="utf-8").splitlines():
+    for raw in report.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
         if line.startswith("#"):
             h = line.lstrip("#").strip().lower()
             sev = h if h in ("critical", "important") else None
-        elif sev and line.startswith("- ") and not line[2:].strip().lower().startswith("none"):
-            out.append((sev, line[2:].strip()))
+        elif sev and line and not NONE.match(line):
+            text = line[2:].strip() if line.startswith("- ") else line
+            out.append((sev, text))
     return out
 
 

@@ -71,7 +71,7 @@ EventSubBG_08.NCGR@e4	All Elements	rect=136,146,70,22 box=136,146,68,22 style=el
 EventSubBG_09.NCGR@b0	Rest	rect=52,48,56,14 box=44,47,72,16 style=btn
 EventSubBG_09.NCGR@b1	Quests	rect=52,79,56,19 box=44,79,72,19 style=btns
 EventSubBG_09.NCGR@b2	Leave Shop	rect=48,112,64,17 box=44,112,72,17 style=btn
-EventSubBG_09.NCGR@talk	I will introduce you to the Guild quests.{nl}If you want work, leave it to me.	rect=20,145,210,32 find=1 box=22,145,206,32 size=12 lead=16 align=l ink=#ffffff shadow=#412008
+EventSubBG_09.NCGR@talk	I'll hook you up with Guild quests.{nl}Want work? Leave it to me.	rect=20,145,210,32 find=1 box=22,145,206,32 size=12 lead=16 align=l ink=#ffffff shadow=#412008
 EventSubBG_09.NCGR@title	Guild	rect=6,2,100,34 style=title fill=lin box=10,2,92,36 size=30 dx=2
 EventSubBG_10.NCGR@head	Quests	rect=16,3,44,20 find=1 size=12 wght=Black ink=#ffffff edge=#8b3908 align=c
 EventSubBG_10.NCGR@q1	May I Take Your Order?	rect=9,37,146,16 find=1 size=12 align=l ink=#ffffff shadow=#102030 box=10,37,146,16
@@ -166,7 +166,7 @@ EventSubBG_29.NCGR@c1		rect=3,0,240,9 fill=lin
 EventSubBG_29.NCGR@c2		rect=3,9,8,30 fill=col
 EventSubBG_29.NCGR@title	Story Pieces	rect=11,9,236,30 box=8,3,230,34 style=title size=30 dx=2 fill=copy:0,36
 EventSubBG_30.NCGR@sel	Wait for the Hero	rect=70,22,114,10 find=1 size=9 align=c ink=#f6f6f6
-EventSubBG_30.NCGR@row	Return to Town Once	rect=70,51,114,11 find=1 size=9 align=c ink=#f6f6f6
+EventSubBG_30.NCGR@row	Go back to town for now	rect=70,51,114,11 find=1 size=9 align=c ink=#f6f6f6
 EventSubBG_30.NCGR@name	Tio	rect=62,79,26,8 fill=inpaint size=8 align=l ink=#f6f6f6 shadow=#201000
 EventSubBG_30.NCGR@msg	Honestly, I am sick of{nl}this already... *grumble*	rect=62,91,100,20 fill=inpaint size=9 lead=11 align=l ink=#f6f6f6 shadow=#201000
 #style	stats	fill=copy:0,0 size=10 align=l ink=#f6f6f6 dx=2
