@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:00044",
    "jp": "それにしても、随分長い洞窟ね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どこまで続いているのかしら？",
-   "en": "This cave sure is long{esc:09}{esc:20}...{esc:09}{esc:02}{nl}How far does it go on?",
+   "en": "This cave sure is long..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}How far does it go on?",
    "max": 255,
    "op": "msg"
   },
@@ -19,14 +19,14 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:0011e",
    "jp": "海の近くだからね。{nl}ジメジメは仕方ないよ。",
-   "en": "We're right by the sea.{nl}It can't help being damp.",
+   "en": "We're right by the sea.{nl}Of course it's damp in here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:0017d",
    "jp": "帰りたければ、好きにするがいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}外から来た魔物と、挟み撃ちに{nl}されても構わないならな。",
-   "en": "If you want to go back, be my guest{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Provided you don't mind getting{nl}pinned by monsters from outside.",
+   "en": "Go back if you like{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If you don't mind monsters from{nl}outside hitting you from both sides.",
    "max": 255,
    "op": "msg"
   },
@@ -61,14 +61,14 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:0035c",
    "jp": "それって、出口の話！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ほらほら、タンゴさん。{nl}さっさと奥に進むわよ！！",
-   "en": "You mean an exit!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Come on, come on, Tango-san.{nl}Let's hurry on in!!",
+   "en": "You mean an exit!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Come on, come on, Tango-san!{nl}Let's get moving already!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:003c2",
    "jp": "まったく、ゲンキンなやつだ…。",
-   "en": "Honestly, what an opportunist...",
+   "en": "Talk about a quick change of tune...",
    "max": 255,
    "op": "msg"
   }

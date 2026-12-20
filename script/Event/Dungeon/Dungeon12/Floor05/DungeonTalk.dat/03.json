@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00169",
    "jp": "まさか、ここまで来て{nl}実はカギはありませんでしたー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんてオチじゃないでしょうね？",
-   "en": "Don't tell me we came all this way{nl}just for \"Surprise, there's no key{esc:09}{esc:20}!\"{esc:09}{esc:02}{nl}as the punchline?",
+   "en": "All this way just to hear,{nl}\"Surprise! There's no key{esc:09}{esc:20}!{esc:09}{esc:02}\"{nl}You're kidding, right?",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:002e6",
    "jp": "はい。急いで準備をすれば、{nl}明日の朝には完了すると思います。",
-   "en": "Okay. If I hurry with the prep,{nl}it'll be done by tomorrow morning.",
+   "en": "Yes. If I start preparing now,{nl}I think I'll be done by morning.",
    "max": 255,
    "op": "msg"
   },

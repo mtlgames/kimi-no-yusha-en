@@ -26,7 +26,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0014a",
    "jp": "うるさいわねー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}自分で歩かない人形なんかに{nl}そんなこと言われる覚えはないわよ。",
-   "en": "Oh, shut up{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I don't need to hear that from a{nl}doll who can't even walk by itself.",
+   "en": "Oh, shut up{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Big talk from a doll who gets{nl}carried everywhere!",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0041d",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}バカみたい{esc:09}{esc:20}。{nl}{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}ううん。完全なバカね。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}How dumb{esc:09}{esc:20}.{nl}{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}No. Totally dumb.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}She acts like an idiot{esc:09}{esc:20}.{nl}{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}No. She is one.",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00890",
    "jp": "うん。それじゃフィジェも急ごう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}遅れると、またティオちゃんが{nl}ウルサイからね。",
-   "en": "Okay. Let's hurry too, Fije{esc:09}{esc:20}!{esc:09}{esc:02}{nl}If we fall behind, Tio-chan{nl}will get all naggy again.",
+   "en": "Okay. Let's hurry too, Fije{esc:09}{esc:20}!{esc:09}{esc:02}{nl}If we fall behind, Tio-chan{nl}will start nagging us again.",
    "max": 255,
    "op": "msg"
   },

@@ -110,7 +110,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:006d3",
    "jp": "でも変ね{esc:09}{esc:20}。{esc:09}{esc:02}凶暴化した魔物って{nl}言うわりに、さっきの魔物は{nl}星の記憶なんて持ってなかったわよ？",
-   "en": "But it's weird{esc:09}{esc:20}.{esc:09}{esc:02} They say they've{nl}gone wild, but that monster just now{nl}didn't have any Star Memory, right?",
+   "en": "That's weird{esc:09}{esc:20}.{esc:09}{esc:02} You said the monsters{nl}went wild, but that one didn't{nl}even have a Star Memory!",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00efd",
    "jp": "いや…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確かにほめられたものではないが…。",
-   "en": "No{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Nothing to brag about, indeed...",
+   "en": "No..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Nothing to brag about, indeed...",
    "max": 255,
    "op": "msg"
   },

@@ -103,7 +103,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:004e4",
    "jp": "族長様、お久しぶりですわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ですが、今は魔物が来ないうちに早く！{nl}お話は、後回しですわ～。",
-   "en": "Long time no see, Chief{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But hurry, before the monsters come!{nl}We'll chat later, dear!",
+   "en": "Chief, it's been far too long{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Do hurry, before the monsters come!{nl}We can catch up later, my dear.",
    "max": 255,
    "op": "msg"
   },

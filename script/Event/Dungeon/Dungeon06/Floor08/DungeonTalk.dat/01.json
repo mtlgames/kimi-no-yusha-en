@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor08/DungeonTalk.dat/01:001be",
    "jp": "ハイム様、設置完了だキー。",
-   "en": "Heim-sama, setup complete, kee.",
+   "en": "Heim-sama, all set, kee!",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor08/DungeonTalk.dat/01:002e3",
    "jp": "おバカな勇者ども！{nl}ノコノコやられに来たわね～！",
-   "en": "You foolish Hero and company!{nl}Waltzing right in to get trounced!",
+   "en": "Hero! You and your band of fools!{nl}You walked right into a beating!",
    "max": 255,
    "op": "msg"
   },
@@ -96,7 +96,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor08/DungeonTalk.dat/01:004cd",
    "jp": "勇者ぁ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ここで会ったが１００年目！{nl}覚悟しろーーーーっ！！",
-   "en": "Heroooo{esc:09}{esc:20}!{esc:09}{esc:02}{nl}At long last, I've got you!{nl}Prepare yourselfffff!!",
+   "en": "Heroooo{esc:09}{esc:20}!{esc:09}{esc:02}{nl}At long last, I've got you!{nl}Prepare yourseeelf!!",
    "max": 255,
    "op": "msg"
   },
@@ -250,7 +250,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor08/DungeonTalk.dat/01:00c23",
    "jp": "ハ、ハイム様～…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここは撤退を{esc:0F}{esc:0E}{esc:10}",
-   "en": "H-Heim-samaaa{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Maybe we oughta fall back{esc:0F}{esc:0E}{esc:10}",
+   "en": "H-Heim-samaaa..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Maybe we oughta fall back{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -299,7 +299,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor08/DungeonTalk.dat/01:00e8b",
    "jp": "うう…ふらふらするぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お…覚えてろ…！{nl}この次は必ず～。",
-   "en": "Ugh... so dizzyyy{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Y-you'll pay for this...!{nl}Next time for sure...",
+   "en": "Ugh... so dizzyyy..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Y-you'll pay for this...!{nl}Next time for sure...",
    "max": 255,
    "op": "msg"
   },
@@ -313,7 +313,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor08/DungeonTalk.dat/01:00f81",
    "jp": "な、何なのよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしたち、なんにもしてないわよね。{nl}勝手に自爆しちゃったわ。",
-   "en": "Wh-what was THAT{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We didn't do a single thing, right?{nl}She just blew herself up.",
+   "en": "Wh-what was THAT..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We didn't do a single thing, right?{nl}She just blew herself up.",
    "max": 255,
    "op": "msg"
   },

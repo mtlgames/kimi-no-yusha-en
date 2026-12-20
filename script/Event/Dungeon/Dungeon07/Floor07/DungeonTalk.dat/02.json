@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/02:00044",
    "jp": "ええと…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}星の記憶{esc:09}{esc:20}…{esc:09}{esc:02}星の記憶{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}と。",
-   "en": "Let's see{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Star Memory{esc:09}{esc:20}...{esc:09}{esc:02}Star Memory{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}hmm.",
+   "en": "Let's see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Star Memory{esc:09}{esc:20}...{esc:09}{esc:02}Star Memory{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}hmm.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/02:000fb",
    "jp": "やっぱり、ないわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あれだけ凶暴化した魔物がいたのに{nl}一つも落ちてないわよ！",
-   "en": "Nope, nothing{esc:09}{esc:20}.{esc:09}{esc:02}{nl}All those berserk monsters, and{nl}not a single Memory dropped!",
+   "en": "Nope, nothing{esc:09}{esc:20}.{esc:09}{esc:02}{nl}All those monsters went berserk,{nl}and not one Star Memory in sight!",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/02:00221",
    "jp": "やったー、救援だ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}しかも、魔物を追い払って…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おれたち助かったんだ！！",
-   "en": "Yahoo, the rescue's here{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And they drove off the monsters{esc:09}{esc:20}...{esc:09}{esc:02}{nl}We're saved!!",
+   "en": "Woohoo! Help's here{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And they drove off the monsters..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We're saved!!",
    "max": 255,
    "op": "msg"
   },
@@ -89,7 +89,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/02:005b0",
    "jp": "砦の連中に代わって、{nl}礼を言わせてもらうぜ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}オレも助けてもらった側だし…な。",
-   "en": "Lemme thank you on behalf of the{nl}fort folks, okay{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Seein' as I got rescued too...heh.",
+   "en": "Mind if I say thanks for all{nl}the guys at the fort{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You saved my hide too...heh.",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/02:008ed",
    "jp": "お！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}かわいらしい美人さんが、{nl}言ってくれるねぇ。",
-   "en": "Oh!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Hearin' that from a cute beauty{nl}like you? I'm flattered.",
+   "en": "Oh!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Comin' from a knockout like you?{nl}Now I'm flattered.",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/02:00b27",
    "jp": "やっぱり…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにかおかしいわね。",
-   "en": "I knew it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Something's off.",
+   "en": "I knew it..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Something's off.",
    "max": 255,
    "op": "msg"
   },
@@ -229,7 +229,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/02:00d74",
    "jp": "真っ黒い雲が見えるだろ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}アレが森を覆うようになってからだ。{nl}森がおかしくなり始めたのは。",
-   "en": "See that pitch-black cloud{esc:09}{esc:20}?{esc:09}{esc:02}{nl}The forest started goin' screwy{nl}ever since that thing covered it.",
+   "en": "See that pitch-black cloud{esc:09}{esc:20}?{esc:09}{esc:02}{nl}The forest started goin' screwy{nl}when that thing covered it.",
    "max": 255,
    "op": "msg"
   },

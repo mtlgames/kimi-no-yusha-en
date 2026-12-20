@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:00215",
    "jp": "ふぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これで終わりかな？",
-   "en": "Phew{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Is that the last of them?",
+   "en": "Phew..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Is that the last of them?",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:0028d",
    "jp": "指揮官がいなければ、こんな物だろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もっとも、本隊と呼べるのは、{nl}神殿の魔物なのだろうがな。",
-   "en": "Leaderless, this is all they are{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Though the true main force is{nl}likely the temple's monsters.",
+   "en": "As expected, with no one in command{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Their main force, however, is{nl}likely at the temple.",
    "max": 255,
    "op": "msg"
   },

@@ -89,7 +89,7 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:0043e",
    "jp": "言いがかりだって関係ないわ。{nl}文句の一言も言ってやらなくっちゃ！",
-   "en": "I don't care if it's unfair blame.{nl}I'm giving him a piece of my mind!",
+   "en": "So what if it's not his fault?{nl}I'm giving him a piece of my mind!",
    "max": 255,
    "op": "msg"
   },
@@ -103,14 +103,14 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:00542",
    "jp": "{esc:09}{esc:08}…王の配下…これ……の強さとは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:09}{esc:08}魔王……にたどり…くこ…さえ……{nl}{esc:09}{esc:08}…とは…。",
-   "en": "{esc:09}{esc:08}...King's minions...so...strong...{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:09}{esc:08}Demon King......reach...even......{nl}{esc:09}{esc:08}...to think...",
+   "en": "{esc:09}{esc:08}...King's minions...so strong..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:09}{esc:08}To think...I couldn't even...{nl}{esc:09}{esc:08}reach...the Demon King...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:005af",
    "jp": "{esc:09}{esc:08}…近い…いうのに…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:09}{esc:08}頼む誰か…に力を………。",
-   "en": "{esc:09}{esc:08}...so close...and yet...{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:09}{esc:08}Please, someone...power to......",
+   "en": "{esc:09}{esc:08}...so close...and yet..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:09}{esc:08}Someone...please...lend me power...",
    "max": 255,
    "op": "msg"
   },
@@ -215,14 +215,14 @@
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:00b2a",
    "jp": "疑り深い兄ちゃんだなー…疑心暗鬼か{esc:09}{esc:20}？{esc:09}{esc:02}{nl}人間不信か{esc:09}{esc:20}？{esc:09}{esc:02}　自分探しでも{nl}して来いよ{esc:09}{esc:20}。{esc:09}{esc:02}な、予備軍兄ちゃん？",
-   "en": "Suspicious much, bro? Paranoid{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Trust issues{esc:09}{esc:20}?{esc:09}{esc:02} Go find yourself{nl}or somethin'{esc:09}{esc:20}.{esc:09}{esc:02} Right, drifter-to-be?",
+   "en": "Suspicious much, bro? Paranoid{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Trust issues{esc:09}{esc:20}?{esc:09}{esc:02} Go find yourself{nl}or somethin'{esc:09}{esc:20}.{esc:09}{esc:02} Eh, cynic in training?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/02:00bde",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}女を疑うなんて{esc:09}{esc:20}、{esc:09}{esc:02}サイテー。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Doubting women{esc:09}{esc:20},{esc:09}{esc:02} the worst.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}You doubt her{esc:09}{esc:20}?{esc:09}{esc:02} Pathetic.",
    "max": 255,
    "op": "msg"
   },

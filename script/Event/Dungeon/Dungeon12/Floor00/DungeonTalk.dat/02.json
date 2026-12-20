@@ -180,7 +180,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/02:00709",
    "jp": "なんじゃ{esc:09}{esc:20}…{esc:09}{esc:02}一体…？",
-   "en": "What{esc:09}{esc:20}...{esc:09}{esc:02}in the world...?",
+   "en": "What{esc:09}{esc:20}...{esc:09}{esc:02} in heaven's name...?",
    "max": 255,
    "op": "msg"
   },
@@ -481,7 +481,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/02:01373",
    "jp": "二人とも落ち着こうよ。{nl}ケンカしても魔法は戻らないし、{nl}状況が悪化するだけだよ？",
-   "en": "Let's both calm down.{nl}Fighting won't get your magic back,{nl}it'll only make things worse, okay?",
+   "en": "Calm down, you two.{nl}Fighting won't get your magic back.{nl}It'll just make things worse.",
    "max": 255,
    "op": "msg"
   },
@@ -565,14 +565,14 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/02:01686",
    "jp": "学校で魔法の宿題でも出たの？",
-   "en": "Did school give you magic homework?",
+   "en": "Did you get magic homework?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/02:016ba",
    "jp": "違う。私{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}だか…{esc:09}{esc:20}…{esc:09}{esc:02}ら。",
-   "en": "No. I{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}just...{esc:09}{esc:20}...{esc:09}{esc:02}'cause.",
+   "en": "No. I{esc:09}{esc:09}...{esc:09}{esc:20}..{esc:09}{esc:02}only did it be..{esc:09}{esc:20}.{esc:09}{esc:02}cause.",
    "max": 255,
    "op": "msg"
   },
@@ -649,7 +649,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/02:019bf",
    "jp": "タンゴ……さん？",
-   "en": "Tango......-san?",
+   "en": "...Tango-san?",
    "max": 255,
    "op": "msg"
   },
@@ -677,7 +677,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/02:01b33",
    "jp": "仲間だから{esc:09}{esc:20}…{esc:09}{esc:02}と考えれば{nl}当然のことじゃ。",
-   "en": "If one thinks{esc:09}{esc:20}...{esc:09}{esc:02}\"because she is a{nl}friend,\" 'tis only natural.",
+   "en": "It is because she is our friend{esc:09}{esc:20}...{esc:09}{esc:02}{nl}that he would send her home.",
    "max": 255,
    "op": "msg"
   },
@@ -810,7 +810,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/02:021b8",
    "jp": "ワンダさん{esc:09}{esc:20}…{esc:09}{esc:02}わたしのこと{esc:0F}{esc:10}",
-   "en": "Wanda-san{esc:09}{esc:20}...{esc:09}{esc:02}what about me{esc:0F}{esc:10}",
+   "en": "Wanda-san{esc:09}{esc:20}...{esc:09}{esc:02} do you think I'm{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -985,7 +985,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/02:029b6",
    "jp": "う…！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やっぱりボクたちだけじゃ…。",
-   "en": "Ngh...!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Just the two of us isn't enough...",
+   "en": "Ngh...!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We can't do this on our own...",
    "max": 255,
    "op": "msg"
   },

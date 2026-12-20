@@ -12,7 +12,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor08/DungeonTalk.dat/01:00085",
    "jp": "巨大なダイヤ{esc:09}{esc:20}。{esc:09}{esc:02}古代文明の遺産{esc:09}{esc:20}。{esc:09}{esc:02}{nl}古書{esc:09}{esc:09}。{esc:09}{esc:02}武器{esc:09}{esc:09}。{esc:09}{esc:02}アーティファクト{esc:09}{esc:20}。{esc:09}{esc:02}{nl}期待が…膨らむ…。",
-   "en": "A giant diamond{esc:09}{esc:20}.{esc:09}{esc:02} Lost-age relics{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Old tomes{esc:09}{esc:09}.{esc:09}{esc:02} Weapons{esc:09}{esc:09}.{esc:09}{esc:02} Artifacts{esc:09}{esc:20}.{esc:09}{esc:02}{nl}My hopes...are...swelling...",
+   "en": "A giant diamond{esc:09}{esc:20}.{esc:09}{esc:02} Ancient relics{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Old tomes{esc:09}{esc:09}.{esc:09}{esc:02} Weapons{esc:09}{esc:09}.{esc:09}{esc:02} Artifacts{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I can hardly...wait...",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor08/DungeonTalk.dat/01:003e1",
    "jp": "そんな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}アロマさん、大人げないわね。",
-   "en": "Come on{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Aroma-san, you're being so petty.",
+   "en": "Oh, come on..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Who's the kid here, Aroma-san?",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor08/DungeonTalk.dat/01:007a9",
    "jp": "姉さまが{esc:09}{esc:20}、{esc:09}{esc:02}燃えてる…。",
-   "en": "Sister{esc:09}{esc:20},{esc:09}{esc:02} she's burning...",
+   "en": "Sister's{esc:09}{esc:20}...{esc:09}{esc:02}all fired up...",
    "max": 255,
    "op": "msg"
   }

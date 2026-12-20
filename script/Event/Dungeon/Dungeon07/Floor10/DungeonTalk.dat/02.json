@@ -12,7 +12,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/02:0006c",
    "jp": "アタシたちの獲物を狙うから{nl}こうなるのよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もう二度と邪魔{esc:09}{esc:20}…{esc:09}{esc:02}しないでね？",
-   "en": "That's what you get for going{nl}after our prey, see{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Never{esc:09}{esc:20}...{esc:09}{esc:02}get in our way again, 'kay?",
+   "en": "That's what you get for going{nl}after our score, boys{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Stay{esc:09}{esc:20}...{esc:09}{esc:02}out of our way, 'kay?",
    "max": 255,
    "op": "msg"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/02:00307",
    "jp": "ふふ、素直じゃないわね。",
-   "en": "Hehe, not very honest, is he?",
+   "en": "Hehe, hard to say thanks, huh?",
    "max": 255,
    "op": "msg"
   },
@@ -96,7 +96,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/02:003b9",
    "jp": "ああ、さっきの言葉は心に効いたわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お姉さん{esc:09}{esc:20}…{esc:09}{esc:02}涙が出ちゃう…。",
-   "en": "Ahh, those words earlier cut deep{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Big sis{esc:09}{esc:20}...{esc:09}{esc:02}might just cry...",
+   "en": "Ooh, that 'old lady' crack hurt..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This young lady{esc:09}{esc:20}...{esc:09}{esc:02}might just cry...",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/02:0046b",
    "jp": "わ、わかった…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほ、ほんとにちょこっとだけだからな！",
-   "en": "F-fine{esc:09}{esc:20}...{esc:09}{esc:02}{nl}B-but only a teeny bit!",
+   "en": "F-fine..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}B-but only a teeny bit!",
    "max": 255,
    "op": "msg"
   },
@@ -222,14 +222,14 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/02:00894",
    "jp": "ずっと前に、お姉ちゃんと{nl}遊んだときに、一緒に埋めたんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大人になったら開けようって…。",
-   "en": "Long ago, my sister and I buried{nl}it together while playing{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We'd dig it up once we were grown...",
+   "en": "My sister and I buried it ages ago{nl}when we were playing{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We'd open it when we grew up...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/02:008ff",
    "jp": "でも、そのあとお姉ちゃん{nl}どっかに行っちゃったみたいで…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ずっと、会ってないんだ…。",
-   "en": "But after that, my sister{nl}went away somewhere, I guess{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I haven't seen her since...",
+   "en": "But after that, my sister{nl}went away somewhere, I guess..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I haven't seen her since...",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/02:00a22",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}ここ最近、魔物の動きが{nl}活発になってきているから、{nl}もしかしたら{esc:0F}{esc:10}",
-   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02} Monsters have grown{nl}more active lately, so{nl}perhaps{esc:0F}{esc:10}",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02} Monsters have grown{nl}more active lately, so{nl}perhaps{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -299,7 +299,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/02:00bd0",
    "jp": "はー…{esc:09}{esc:20}。{esc:09}{esc:02}お宝は{nl}星の記憶じゃなかったなんてぇー…。",
-   "en": "Haaah{esc:09}{esc:20}...{esc:09}{esc:02}The treasure{nl}wasn't a Star Memory after aaall...",
+   "en": "Haaah..{esc:09}{esc:20}.{esc:09}{esc:02}The treasure{nl}wasn't a Star Memory after aaall...",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/02:00cbc",
    "jp": "わたしに幸せになってほしければ、{nl}もっと{esc:09}{esc:20}…{esc:09}{esc:02}もっと、こう{esc:09}{esc:20}…{esc:09}{esc:02}サクッと{esc:0F}{esc:10}",
-   "en": "If you want me to be happy, then{nl}let's find them faster{esc:09}{esc:20}...{esc:09}{esc:02}way faster,{nl}like{esc:09}{esc:20}...{esc:09}{esc:02}zip, zip{esc:0F}{esc:10}",
+   "en": "If you want me to be happy, then{nl}hurry{esc:09}{esc:20}...{esc:09}{esc:02}hurry up and, you know{esc:09}{esc:20}...{esc:09}{esc:02}{nl}make it snappy{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },

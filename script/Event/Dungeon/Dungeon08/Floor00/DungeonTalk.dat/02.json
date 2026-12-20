@@ -26,14 +26,14 @@
   {
    "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/02:0010d",
    "jp": "おうおう！　お嬢ちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}バカとなんとかは、{nl}広いところが好きっていうよな！",
-   "en": "Oh yeah! Little missy{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ya know what they say, idiots and{nl}whatchamacallit love wide spaces!",
+   "en": "Hey, missy{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Fools rush in where, uh...{nl}where there's lots of open space!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/02:00177",
    "jp": "お嬢ちゃんは広いところが{nl}好きだから{esc:0F}{esc:0E}{esc:10}",
-   "en": "And you love wide spaces,{nl}missy, so{esc:0F}{esc:0E}{esc:10}",
+   "en": "And you sure love open space,{nl}missy, so{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },

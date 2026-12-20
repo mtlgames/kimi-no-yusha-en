@@ -12,7 +12,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00091",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}数にもよるが、これなら残りの魔物も{nl}倒しきれるかもしれない！",
-   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Depending on numbers, we may yet{nl}wipe out the remaining monsters!",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Depending on numbers, we may yet{nl}wipe out the remaining monsters!",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00243",
    "jp": "う～ん。とは言ったものの、{nl}どっちも正しい気がするのよね。",
-   "en": "Hmmm. That said,{nl}I feel like you're both right.",
+   "en": "Hmm... You've got a point, though.{nl}I guess either plan could work.",
    "max": 255,
    "op": "msg"
   },
@@ -96,7 +96,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00504",
    "jp": "ですが、このまま洞窟を引き返せば{nl}結局、魔物と戦うことになるでしょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}村への救援も間に合うかどうか…。",
-   "en": "But if we go back through the cave,{nl}we shall have to fight them anyway{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Help might not reach the village...",
+   "en": "But if we go back through the cave,{nl}we shall have to fight them anyway{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We may reach the village too late...",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:006bc",
    "jp": "ここは元々、ワシらの土地の洞窟だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物たちより詳しいのは当然だろう？",
-   "en": "This cave has always been our land{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Naturally I know it better than{nl}the monsters, eh?",
+   "en": "Why, this cave is on our land{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Of course I know it better than{nl}the monsters do, eh?",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00983",
    "jp": "すごい。魔物を次々と…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}シルクさん{esc:09}{esc:0C}…{esc:09}{esc:02}さすがだわ…。",
-   "en": "Wow. One monster after another{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Silk-san{esc:09}{esc:0C}...{esc:09}{esc:02}is something else...",
+   "en": "Wow. One monster after another..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Silk-san{esc:09}{esc:0C}...{esc:09}{esc:02}is something else...",
    "max": 255,
    "op": "msg"
   },
@@ -194,7 +194,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00a76",
    "jp": "ふむ。戦士長か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大したものだ。",
-   "en": "Hmm. Warrior Chief{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Impressive.",
+   "en": "Hmm. Warrior Chief..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Impressive.",
    "max": 255,
    "op": "msg"
   }

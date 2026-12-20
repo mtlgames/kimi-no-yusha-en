@@ -26,14 +26,14 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/01:00140",
    "jp": "ねぇ、ワンダさん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}止めなくていいの…？",
-   "en": "Hey, Wanda-san{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Shouldn't we stop her...?",
+   "en": "Hey, Wanda-san..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Shouldn't we stop her...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/01:00189",
    "jp": "うーん…{esc:09}{esc:20}。{esc:09}{esc:02}少し様子をみよう。",
-   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02}let's watch for a bit.",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}let's watch for a bit.",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/01:0026a",
    "jp": "よかった…{esc:09}{esc:20}。{esc:09}{esc:02}あった…！",
-   "en": "Phew{esc:09}{esc:20}...{esc:09}{esc:02}it's still here...!",
+   "en": "Phew..{esc:09}{esc:20}.{esc:09}{esc:02}it's still here...!",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/01:003ed",
    "jp": "ティオちゃん…三人じゃないよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}トムは人形なんだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…聞いてないか。",
-   "en": "Tio-chan...it's not three{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Tom is a doll{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...She's not listening.",
+   "en": "Tio-chan...it's only two of them..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tom's a doll{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...She's not listening.",
    "max": 255,
    "op": "msg"
   },
@@ -222,7 +222,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor10/DungeonTalk.dat/01:0095f",
    "jp": "人の獲物に手を出すなんて、{nl}オシオキしてあげなくちゃ。",
-   "en": "Swiping someone else's prey?{nl}Time for a little punishment.",
+   "en": "Trying to steal our score?{nl}Time for a little punishment.",
    "max": 255,
    "op": "msg"
   },

@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00090",
    "jp": "ええ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}本当によかったぁー…！！",
-   "en": "Yeah..{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Thank goodness, really...!!",
+   "en": "Yeah...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'm soooo relieved...!!",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00365",
    "jp": "お、お姉さん！",
-   "en": "B-big sis!",
+   "en": "M-Miss!",
    "max": 255,
    "op": "msg"
   },
@@ -96,7 +96,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:003af",
    "jp": "わたし、お姉さんみたいな{nl}魔法使いを目指すわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だから、色々と教えて！",
-   "en": "I'm gonna be a mage{nl}just like you, big sis{esc:09}{esc:20}!{esc:09}{esc:02}{nl}So teach me all kinds of stuff!",
+   "en": "I'm gonna be a mage{nl}just like you, miss{esc:09}{esc:20}!{esc:09}{esc:02}{nl}So teach me all kinds of stuff!",
    "max": 255,
    "op": "msg"
   },
@@ -166,7 +166,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:006f0",
    "jp": "そ、それは…{esc:09}{esc:20}。{esc:09}{esc:02}そうね{esc:09}{esc:20}…{esc:09}{esc:02}{nl}あそこにいるメガネの目つきの悪い{nl}お兄さんに聞いてみなさい。",
-   "en": "Th-that's..{esc:09}{esc:20}.{esc:09}{esc:02} Let's see{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Go ask the glasses guy with the{nl}nasty glare over there.",
+   "en": "Th-that's..{esc:09}{esc:20}.{esc:09}{esc:02} Let's see{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Go ask that guy in glasses{nl}over there with the nasty glare.",
    "max": 255,
    "op": "msg"
   },
@@ -271,7 +271,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00b65",
    "jp": "（口うるさくて堅いやつだけど、{nl}　意外といいやつじゃない）",
-   "en": "(He's a nagging stiff, but{nl} he's actually a pretty good guy.)",
+   "en": "(He's uptight and always nagging,{nl} but he's actually a good guy.)",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00d24",
    "jp": "（やはり、打ち所が悪かったのか…？）",
-   "en": "(She really did hit her head...?)",
+   "en": "(Did she hit her head that hard...?)",
    "max": 255,
    "op": "msg"
   }

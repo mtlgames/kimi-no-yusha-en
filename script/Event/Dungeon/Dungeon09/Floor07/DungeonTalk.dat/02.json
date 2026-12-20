@@ -117,7 +117,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00456",
    "jp": "す、すいません…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わ、わたくし、{nl}つい{esc:09}{esc:20}…{esc:09}{esc:02}あの香りに誘われてしまい…。",
-   "en": "I-I'm so sorry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I-I simply{esc:09}{esc:20}...{esc:09}{esc:02}couldn't resist{nl}following that fragrance...",
+   "en": "I-I'm so sorry..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I-I simply{esc:09}{esc:20}...{esc:09}{esc:02}couldn't resist{nl}following that fragrance...",
    "max": 255,
    "op": "msg"
   },
@@ -131,7 +131,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:004fd",
    "jp": "わたくし、我慢できずについ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}魔物のワナだとつゆ知らず…。",
-   "en": "I just couldn't help myself{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Unaware it was a monster's trap...",
+   "en": "I just couldn't help myself{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I had no idea it was a trap{nl}set by the monsters...",
    "max": 255,
    "op": "msg"
   },
@@ -159,14 +159,14 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00652",
    "jp": "そ、そうね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（一体、なんの香りなのかしら？）",
-   "en": "R-right{esc:09}{esc:20}...{esc:09}{esc:02}{nl}(What kind of fragrance, I wonder?)",
+   "en": "R-right..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}(What kind of fragrance, I wonder?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:006bf",
    "jp": "あ、ああ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}助けた人たちを街まで{nl}送り届けないとな…。",
-   "en": "R-right{esc:09}{esc:20}...{esc:09}{esc:02}{nl}We must escort the people we{nl}rescued back to town...",
+   "en": "R-right..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We must escort the people we{nl}rescued back to town...",
    "max": 255,
    "op": "msg"
   },

@@ -26,7 +26,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:001b1",
    "jp": "最初に聞いておくよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミには、あの黒雲を{nl}止めるつもりなんて、ないんだよね？",
-   "en": "Let me ask you first{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You don't have any intention of{nl}stopping that black cloud, do you?",
+   "en": "Let me ask you first{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You aren't going to stop{nl}that black cloud, are you?",
    "max": 255,
    "op": "msg"
   },
@@ -54,28 +54,28 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:002ff",
    "jp": "これ以上、悪くならないなら{nl}それは、無意味なことじゃないよ。",
-   "en": "If things don't get any worse, then{nl}it isn't meaningless at all.",
+   "en": "If it keeps things from getting{nl}any worse, that means something.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:00352",
    "jp": "だからボクは、{nl}キミたちを止めるために{nl}ここに来たんだ！",
-   "en": "That's why{nl}I came here{nl}to stop you and your kind!",
+   "en": "That's why{nl}I came here{nl}to stop all of you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:00393",
    "jp": "キミたち、だと？",
-   "en": "\"My kind,\" you say?",
+   "en": "\"All of us,\" you say?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:003ae",
    "jp": "その物言い{esc:09}{esc:20}…{esc:09}{esc:02}なるほど、{nl}ダゴンキングを倒したのは{nl}キサマらということか。",
-   "en": "That way of speaking{esc:09}{esc:20}...{esc:09}{esc:02}I see.{nl}So it was you wretches who{nl}defeated the Dagon King.",
+   "en": "Your choice of words{esc:09}{esc:20}...{esc:09}{esc:02} I see.{nl}So it was you wretches who{nl}defeated the Dagon King.",
    "max": 255,
    "op": "msg"
   },
@@ -89,14 +89,14 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:00472",
    "jp": "そうだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}我と等しく、魔王軍の中核に名を連ねる{nl}四天王の一角。",
-   "en": "Indeed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}One of the Four Heavenly Kings who,{nl}like me, lead the Demon King's army.",
+   "en": "Indeed{esc:09}{esc:20}.{esc:09}{esc:02} Like me, he is one of{nl}the Four Heavenly Kings at the heart{nl}of the Demon King's army.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:004c1",
    "jp": "とはいえ、やつは裏切り者{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すでに四天を冠する資格など{nl}失っておるがな。",
-   "en": "Though he is a traitor{esc:09}{esc:20}.{esc:09}{esc:02}{nl}He long ago lost any right to{nl}call himself one of the Four.",
+   "en": "But he is a traitor{esc:09}{esc:20}.{esc:09}{esc:02}{nl}He has forfeited his place among{nl}the Four Heavenly Kings.",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:00ab4",
    "jp": "やった、やったわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}原因の魔族も倒したし{nl}これで、全部解決よ！",
-   "en": "We did it, we did it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We beat the demon behind it all,{nl}so that's everything solved!",
+   "en": "We did it, we did it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We beat the demon behind it all,{nl}so our problems are over!",
    "max": 255,
    "op": "msg"
   },
@@ -222,7 +222,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:00ceb",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}原因が違うからでしょ。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}The cause is different.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Must be something else.",
    "max": 255,
    "op": "msg"
   },
@@ -376,7 +376,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:014d4",
    "jp": "ティオちゃんとタンゴは、{nl}魔法装置ってやつをお願い！",
-   "en": "Tio-chan, Tango, can you take{nl}those magic device thingies?",
+   "en": "Tio-chan, Tango, can you check{nl}those magic device thingies?",
    "max": 255,
    "op": "msg"
   },
@@ -446,21 +446,21 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:01868",
    "jp": "少しだけ止まったみたい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、あまり変わらないかな？",
-   "en": "Looks like it stopped a little{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But not much has changed, I think?",
+   "en": "Looks like it let up a bit{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But it hasn't changed much, has it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:018bd",
    "jp": "はぁ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっぱり無駄だったみたいね…。",
-   "en": "Sigh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So it was useless after all...",
+   "en": "*sigh*..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Guess that didn't help after all...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:01923",
    "jp": "そんなことありませんわ～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにごとも、一つ一つのつみ重ねが{nl}大切なのですわ！",
-   "en": "Not at all, my dear~{esc:09}{esc:20}.{esc:09}{esc:02}{nl}In all things, it's piling up one{nl}step at a time that matters!",
+   "en": "Not so at all, my dear{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Every little step counts,{nl}and they all add up!",
    "max": 255,
    "op": "msg"
   },
@@ -509,7 +509,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:01bdd",
    "jp": "はぁ……はぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっと、追いついたわ。",
-   "en": "Huff......huff..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Finally caught up.",
+   "en": "*huff*......*huff*..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Finally caught up.",
    "max": 255,
    "op": "msg"
   },
@@ -544,7 +544,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:01e22",
    "jp": "…どうだっていいだろう。",
-   "en": "...What does it matter.",
+   "en": "...What does it matter?",
    "max": 255,
    "op": "msg"
   },
@@ -586,7 +586,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:0201e",
    "jp": "気にするな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物退治はことのついでだ。",
-   "en": "Forget it..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The monsters were just on my way.",
+   "en": "Forget it..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I dealt with them in passing.",
    "max": 255,
    "op": "msg"
   },
@@ -642,21 +642,21 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:02266",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}いらなければ、捨てろ。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}If you don't want it, toss it.",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}No use for it? Toss it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:0229e",
    "jp": "な、捨てるなんてとんでもないわ！",
-   "en": "Wh-toss it? Are you kidding me!?",
+   "en": "T-toss it? Are you kidding me!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:022fa",
    "jp": "グレイ。もう、行ってしまうのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}今回もまた、{nl}色々と世話になったようだな。",
-   "en": "Gray. Leaving already{esc:09}{esc:20}?{esc:09}{esc:02}{nl}It seems we are in your debt{nl}yet again this time.",
+   "en": "Gray. Leaving already{esc:09}{esc:20}?{esc:09}{esc:02}{nl}It seems we owe you a great deal{nl}once again.",
    "max": 255,
    "op": "msg"
   },
@@ -670,7 +670,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:023f5",
    "jp": "まったく{esc:09}{esc:20}…{esc:09}{esc:02}おまえらを相手にすると、{nl}自分のしていることが、{nl}バカらしくなってくる。",
-   "en": "Honestly{esc:09}{esc:20}...{esc:09}{esc:02}dealing with you lot{nl}makes what I'm doing{nl}start to feel ridiculous.",
+   "en": "Honestly{esc:09}{esc:20}...{esc:09}{esc:02}dealing with you lot{nl}makes what I am doing{nl}seem more and more absurd.",
    "max": 255,
    "op": "msg"
   },
@@ -691,7 +691,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:0252e",
    "jp": "はぁ………{esc:09}{esc:20}…{esc:09}{esc:02}もう！",
-   "en": "Sigh.........{esc:09}{esc:20}...{esc:09}{esc:02}Ugh!",
+   "en": "*sigh*.........{esc:09}{esc:20}...{esc:09}{esc:02}Ugh!",
    "max": 255,
    "op": "msg"
   },
@@ -719,7 +719,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:02665",
    "jp": "{esc:09}{esc:08}どうして…が{esc:09}{esc:20}、{esc:09}{esc:08}こんな戦いに{nl}…き込まれなくちゃ……ないんだ…{esc:09}{esc:20}。",
-   "en": "{esc:09}{esc:08}Why...must I{esc:09}{esc:20},{esc:09}{esc:08} into a fight{nl}like this...be dragged......why...{esc:09}{esc:20}.",
+   "en": "{esc:09}{esc:08}Why...do I{esc:09}{esc:20}...{esc:09}{esc:08}have to get{nl}dragged into...a fight like this...{esc:09}{esc:20}?",
    "max": 255,
    "op": "msg"
   },
@@ -796,14 +796,14 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:02a62",
    "jp": "そーそー。そういうところだけは、{nl}ティオちゃんを見習わなくちゃね。",
-   "en": "Yeah, yeah. That's the one thing{nl}you should learn from Tio-chan.",
+   "en": "Yeah! If there's one thing{nl}Tio-chan can teach you, it's that!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon10/Floor06/DungeonTalk.dat/01:02abb",
    "jp": "そういうワンダさんは{nl}その一言多いクセ、早く直しなさい！",
-   "en": "And you, Wanda-san, quit that habit{nl}of saying one word too many!",
+   "en": "And you, Wanda-san, need to learn{nl}when to stop talking!",
    "max": 255,
    "op": "msg"
   },

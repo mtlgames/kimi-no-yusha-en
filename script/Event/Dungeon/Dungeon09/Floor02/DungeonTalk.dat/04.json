@@ -12,7 +12,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:00081",
    "jp": "おお、そなたたちか！",
-   "en": "Oh, 'tis you lot!",
+   "en": "Ah, 'tis you, my friends!",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:001c2",
    "jp": "そうか……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お主たちには本当に世話になったの。",
-   "en": "I see......{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Truly, you have all done me{nl}a great kindness.",
+   "en": "I see.....{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Truly, you have all done me{nl}a great kindness.",
    "max": 255,
    "op": "msg"
   },
@@ -75,14 +75,14 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:00380",
    "jp": "同族たちも、神殿から引き上げておるし{nl}海の道に邪魔は入らぬじゃろう。",
-   "en": "My kin have left the temple, too,{nl}so none shall hinder the sea road.",
+   "en": "My kin have left the temple, too,{nl}so none shall bar your way by sea.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:003ff",
    "jp": "これで、港町の人たちとも{nl}また仲良くできるね！",
-   "en": "Now we can be friends with{nl}the port town people again!",
+   "en": "Now you can be friends again{nl}with the folks in the port town!",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:004fe",
    "jp": "そんなことよりも{esc:09}{esc:20}…{esc:09}{esc:02}じゃ！{nl}そもそもの原因の解決が先決じゃろう？",
-   "en": "Never mind that{esc:09}{esc:20}...{esc:09}{esc:02}I say!{nl}Surely the root cause comes first?",
+   "en": "More pressing matters{esc:09}{esc:20}...{esc:09}{esc:02}await!{nl}We must first strike at the root{nl}of our troubles, must we not?",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:006d2",
    "jp": "ホントしまらないわね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とにかく出発、さっさと行くわよー！！",
-   "en": "Ugh, this totally ruins the mood{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Anyway, let's go, and step on it!!",
+   "en": "Ugh, this totally ruins the mood..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Anyway, let's go, and step on it!!",
    "max": 255,
    "op": "msg"
   }

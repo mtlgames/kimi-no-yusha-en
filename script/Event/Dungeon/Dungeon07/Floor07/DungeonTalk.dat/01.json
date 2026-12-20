@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:00365",
    "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　結局、ザコも一緒に{nl}倒さなくちゃいけないんでしょう。{nl}なにかいい作戦はないのかしら？",
-   "en": "Ugh{esc:09}{esc:20}!{esc:09}{esc:02} So we have to beat the{nl}small fry too in the end, right?{nl}Isn't there some good plan?",
+   "en": "Ugh{esc:09}{esc:20}!{esc:09}{esc:02} So we have to beat the{nl}small fry too, huh?{nl}Anyone got a bright idea?",
    "max": 255,
    "op": "msg"
   },
@@ -103,14 +103,14 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:004f0",
    "jp": "その後の魔物の混乱も見込める。{nl}悪くはない作戦だとは思うが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}囮役はどうする？",
-   "en": "We can count on chaos afterward too.{nl}Not a bad plan, I'll admit{esc:09}{esc:20}...{esc:09}{esc:02}{nl}But who plays the decoy?",
+   "en": "We can count on chaos afterward too.{nl}Not a bad plan, I'll admit..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But who plays the decoy?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:0055e",
    "jp": "言い出したのは、わたしだもの。{nl}いいわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やってやろうじゃないの！",
-   "en": "I'm the one who suggested it.{nl}Fine{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'll do it, just watch me!",
+   "en": "I'm the one who suggested it.{nl}Fine..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll do it, just watch me!",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:00872",
    "jp": "久々の腕の見せどころ。{nl}腕が鳴る{esc:09}{esc:20}！{esc:09}{esc:02}{nl}と、この人も申しておりますわ～。",
-   "en": "At last, a chance to show his skill.{nl}'I'm itching to fight{esc:09}{esc:20}!{esc:09}{esc:02}'{nl}Or so my dear husband says!",
+   "en": "'At last, a chance to show my stuff!{nl}I'm itching for a fight{esc:09}{esc:20}!{esc:09}{esc:02}'{nl}Or so my dear husband says!",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:00ef1",
    "jp": "（ティオちゃんを助けなきゃ…{nl}　くっ{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}間に合って！！）",
-   "en": "(I have to save Tio-chan...{nl}Ngh{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}make it in time!!)",
+   "en": "(I have to save Tio-chan...{nl}Ngh{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}please let me make it!!)",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:01112",
    "jp": "大丈夫{esc:09}{esc:20}。{esc:09}{esc:02}{nl}アステルは、いい子だよ。{nl}ティオちゃんを、守ってくれたんだ。",
-   "en": "It's okay{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Astel is a good kid.{nl}It protected you, Tio-chan.",
+   "en": "It's okay{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Astel's really nice.{nl}It kept you safe, Tio-chan.",
    "max": 255,
    "op": "msg"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:011da",
    "jp": "アステル{esc:09}{esc:09}……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっきのおっきいやつの名前？",
-   "en": "Astel{esc:09}{esc:09}......{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Is that the name of that big thing?",
+   "en": "Astel{esc:09}{esc:09}.....{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Is that the name of that big thing?",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:0130a",
    "jp": "一気に魔物たちを倒しちゃうから{nl}スゴイと思ったけど、{nl}なんだか意外と不便なのね。",
-   "en": "It wiped out the monsters in one go,{nl}so I thought it was amazing, but{nl}it's surprisingly inconvenient.",
+   "en": "It wiped them all out in one go!{nl}I thought that was amazing,{nl}but what a pain to use!",
    "max": 255,
    "op": "msg"
   },
@@ -362,7 +362,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:01501",
    "jp": "ええ！{nl}さぁ、準備はいいわよ。{nl}どっからでもかかってらっしゃい！",
-   "en": "Sure!{nl}Okay, I'm ready.{nl}Come at me from wherever you like!",
+   "en": "Yeah!{nl}All right, I'm ready!{nl}Come and get me, all of you!",
    "max": 255,
    "op": "msg"
   },
@@ -376,7 +376,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:015ed",
    "jp": "一点突破か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確かに時間は惜しいが、{nl}危険すぎはしないか？",
-   "en": "A single-point breakthrough{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Time is precious, true, but{nl}isn't that too dangerous?",
+   "en": "Break through at a single point..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Time is short, I grant you,{nl}but is that not too dangerous?",
    "max": 255,
    "op": "msg"
   },
@@ -390,7 +390,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:016b7",
    "jp": "ボクからもお願いするよ。{nl}危険かもしれないけど、{nl}砦の人たちを助けたいんだ。",
-   "en": "I'm asking too.{nl}It might be dangerous, but{nl}I want to save the fort's people.",
+   "en": "Please, I'm asking you too.{nl}I know it might be dangerous,{nl}but I want to save everyone inside.",
    "max": 255,
    "op": "msg"
   },
@@ -411,7 +411,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:01803",
    "jp": "気持ちは、みんな一緒みたいね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うふふっ、思った以上の大仕事だわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}久しぶりに本気を出さなきゃ…ね！",
-   "en": "Looks like we all feel the same{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ufufu, a bigger job than I expected{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Time I got serious again...right!",
+   "en": "Looks like we all agree{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Ooh, bigger job than I thought{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Time to pull out all the stops!",
    "max": 255,
    "op": "msg"
   },
@@ -467,14 +467,14 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:01baf",
    "jp": "あははは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだか、スゴイの見ちゃったわね。",
-   "en": "Ahaha{esc:09}{esc:20}...{esc:09}{esc:02}{nl}We just saw something amazing, huh.",
+   "en": "Ahaha..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We just saw something amazing, huh.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/01:01c1f",
    "jp": "あれは星獣…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いや、今は残りの魔物に集中すべきだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}みんな、勇者様に続け！！！",
-   "en": "That was a Star Beast{esc:09}{esc:20}...{esc:09}{esc:02}{nl}No, focus on the remaining monsters{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Everyone, follow the Hero!!!",
+   "en": "That was a Star Beast..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}No, focus on the remaining monsters{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Everyone, follow the Hero!!!",
    "max": 255,
    "op": "msg"
   },

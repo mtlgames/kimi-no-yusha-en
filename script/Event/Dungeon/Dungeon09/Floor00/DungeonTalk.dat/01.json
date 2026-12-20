@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:0004f",
    "jp": "うえー…。ジメジメしてる…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いやねえ。",
-   "en": "Eww... It's all damp{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I hate this.",
+   "en": "Eww... It's all damp..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I hate this.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:00096",
    "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、こういうところにこそ{esc:0F}{esc:10}",
-   "en": "Hehe{esc:09}{esc:20}...{esc:09}{esc:02}{nl}But it's places like this that{esc:0F}{esc:10}",
+   "en": "Hehe..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But it's places like this that{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -26,7 +26,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:00137",
    "jp": "それはわかるけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、空気がジメジメして、{nl}壁も…なんだかヌルヌルしてるし…。",
-   "en": "I get that{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but the air's all damp, and{nl}the walls are...kinda slimy, too...",
+   "en": "I get that..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}but the air's all damp, and{nl}the walls are...kinda slimy, too...",
    "max": 255,
    "op": "msg"
   },
@@ -40,14 +40,14 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:001e2",
    "jp": "……別に{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…これくらいなら。",
-   "en": "......Not really{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Not this much.",
+   "en": "......Not really{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...I can handle this.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:0021f",
    "jp": "おうおう！　こんな程度でビビんなよ！{nl}ヒドイだけなら、{nl}この世の中には色々あるぜ！",
-   "en": "Oh yeah! Don't get spooked by this!{nl}If it's just nasty stuff,{nl}the world's full of worse!",
+   "en": "Ha! This creeps ya out?{nl}You wanna see nasty?{nl}I've seen plenty worse!",
    "max": 255,
    "op": "msg"
   },

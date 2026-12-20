@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:0004e",
    "jp": "ほぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}外からの印象とは、まるで違うのだな。",
-   "en": "Hoh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's nothing like it looks outside.",
+   "en": "Interesting..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Quite different from the outside.",
    "max": 255,
    "op": "msg"
   },
@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:0010e",
    "jp": "当然であろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここは、我ら一族の神、{nl}そして勇者を祀る神殿じゃからな。",
-   "en": "Naturally{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This temple enshrines the god{nl}of our people, and the Hero.",
+   "en": "Naturally{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Here we pay homage to our God{nl}and to the Hero.",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:0020c",
    "jp": "行きゃわかるって、わかってて行かねぇ{nl}から、わかる物もわからなくなって{nl}わけがわからねぇんじゃねーかよ！",
-   "en": "Ya know goin' tells ya, but ya don't{nl}go, so what ya'd know ya don't, an'{nl}now nobody knows nothin', see!",
+   "en": "Ya know ya gotta go to know!{nl}But ya won't go, so ya don't know{nl}what ya'd know if ya'd just go!",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:002de",
    "jp": "行けば、わかるってことでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}お宝があるかどうかもね。",
-   "en": "He means we'll know once we go{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Like whether there's treasure.",
+   "en": "We'll know when we go, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Like whether there's treasure.",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:003b1",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　でも、お姫様のシルクが{nl}一緒にいるんだから、人魚族として{nl}使わせてもらうだけよ。",
-   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} But Princess Silk is{nl}with us, so we're just borrowing it{nl}on the Merfolk's behalf.",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} With Princess Silk here,{nl}we count as Merfolk, right?{nl}So we're just using our own stuff!",
    "max": 255,
    "op": "msg"
   },
@@ -89,7 +89,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:0055a",
    "jp": "交渉成立～。{nl}それじゃ、はりきって進みましょう！",
-   "en": "It's a deal~!{nl}Okay then, full steam ahead!",
+   "en": "It's a deal!{nl}Okay then, full steam ahead!",
    "max": 255,
    "op": "msg"
   },
@@ -110,7 +110,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:0066a",
    "jp": "気の早いやつだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}約束とやらを果たすのは、それがオレの{nl}探している物だったときの話だ。",
-   "en": "Impatient, aren't you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That promise of yours only stands{nl}if it's the thing I'm looking for.",
+   "en": "Impatient, I see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I will keep my end of the bargain{nl}only if that is what I seek.",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:00765",
    "jp": "先に行け{esc:09}{esc:20}。{esc:09}{esc:02}{nl}探し物とやらが本物か、奥の間で{nl}確かめておくがいい。",
-   "en": "Go on ahead{esc:09}{esc:20}.{esc:09}{esc:02}{nl}See in the inner chamber whether{nl}the thing you seek is genuine.",
+   "en": "Go on ahead{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Go to the inner chamber and see{nl}if what you seek is genuine.",
    "max": 255,
    "op": "msg"
   },

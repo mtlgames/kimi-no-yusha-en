@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:000de",
    "jp": "……変な銅像。",
-   "en": "......Weird statue.",
+   "en": "......Weird bronze statue.",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:0014d",
    "jp": "大体なんだよ、この無表情なツラは！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}価値のカケラも感じられねぇ！{nl}人形に縁のない、オレでもわかるぜ！",
-   "en": "And what's with this blank mug!?{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It ain't worth a scrap!{nl}Even a non-doll like me can tell!",
+   "en": "What's with that blank mug!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Even I can tell it ain't worth zip,{nl}and I got nothin' to do with dolls!",
    "max": 255,
    "op": "msg"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:003e7",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}どうやら、{nl}この宝を取ると洞窟が崩れる仕組みに{nl}なっているようだな。",
-   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02} It appears that{nl}taking this treasure brings the{nl}cave down. That is how it is rigged.",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02} It appears that{nl}taking this treasure brings the{nl}cave down. That is how it is rigged.",
    "max": 255,
    "op": "msg"
   },
@@ -124,14 +124,14 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:0067b",
    "jp": "像を取れば生き埋め…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}取らなきゃ、お仕事失敗…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふふっ…危険な板ばさみねぇ？",
-   "en": "Take the statue: buried alive{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Don't take it: job failed{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Ufufu...quite the risky dilemma, hm?",
+   "en": "Take it and we're buried alive..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Leave it and we blow the job..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hehe... A rock and a hard place!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00712",
    "jp": "困ったわねー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一体、どうしろっていうのよー…！",
-   "en": "What a mess{esc:09}{esc:20}...{esc:09}{esc:02}{nl}What are we supposed to do...!",
+   "en": "What a mess..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What are we supposed to do...!",
    "max": 255,
    "op": "msg"
   },

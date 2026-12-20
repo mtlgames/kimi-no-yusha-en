@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/01:00040",
    "jp": "はぁー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それにしても、見つからないわねー。",
-   "en": "*sigh*{esc:09}{esc:20}...{esc:09}{esc:02}{nl}We just can't find it, can we?",
+   "en": "*sigh*..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We just can't find it, can we?",
    "max": 255,
    "op": "msg"
   },

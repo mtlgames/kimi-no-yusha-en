@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0010d",
    "jp": "しかし、この結晶に、{nl}それほどの力があるとはのぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}にわかには信じられぬ話じゃ。",
-   "en": "Yet that this crystal should hold{nl}such power, hmm{esc:09}{esc:20}.{esc:09}{esc:02}{nl}'Tis hard to believe so readily.",
+   "en": "To think this crystal could hold{nl}such power{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I can scarce believe it.",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:002ff",
    "jp": "強い力だということはわかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、その力を黒雲だけに向ける{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんなことが出来るものなのか？",
-   "en": "I understand that it's powerful{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But aiming it only at the cloud{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Can such a thing even be done?",
+   "en": "I grant you, it is powerful{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But can you direct that power{esc:09}{esc:20}...{esc:09}{esc:02}{nl}at the black cloud alone?",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0075a",
    "jp": "まぁまぁ、やりましたわね～。{nl}お手柄ですわ～。",
-   "en": "My, my, you did it~.{nl}What a splendid job, dear~.",
+   "en": "My, my, you did it!{nl}Splendid work, my dear!",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00b1b",
    "jp": "こんなことをして、{nl}キミの立場は平気なのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}村に帰ることができるのか？",
-   "en": "After doing this,{nl}will your standing be all right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Can you even return to the village?",
+   "en": "After what you've done,{nl}are you still in good standing{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Can you even return to the village?",
    "max": 255,
    "op": "msg"
   },
@@ -250,7 +250,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00ceb",
    "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　なによ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっきから、なんの話なのよ！",
-   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} What{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What are you two going on about?!",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} Now hold on{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What are you going on about!?",
    "max": 255,
    "op": "msg"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00f6f",
    "jp": "最初にお話ししたとおりです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたたちの話を聞いて、{nl}僕もお役に立ちたいと思ったんです。",
-   "en": "It's just as I told you at first{esc:09}{esc:20}.{esc:09}{esc:02}{nl}When I heard about you all,{nl}I wanted to be of help too.",
+   "en": "It's just as I said before{esc:09}{esc:20}.{esc:09}{esc:02}{nl}When I heard your story,{nl}I wanted to help too.",
    "max": 255,
    "op": "msg"
   },
@@ -390,7 +390,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:013b0",
    "jp": "うっるさいわねー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}タンゴさん。それをなんとかするのが{nl}あなたの役目じゃない！",
-   "en": "Oh, be quiet{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Tango-san, handling that sort of{nl}thing is your job, isn't it!",
+   "en": "Oh, shut up already{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Tango-san, it's your job to{nl}talk them into it!",
    "max": 255,
    "op": "msg"
   },
@@ -481,7 +481,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:018f0",
    "jp": "まて、ちゃんと話を聞け{esc:09}{esc:20}！{esc:09}{esc:02}{nl}罰を受けるのは、フィジェじゃない。{nl}俺たちが受けるという意味だ。",
-   "en": "Wait, hear me out{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I don't mean Fije takes the blame.{nl}I mean we take it ourselves.",
+   "en": "Wait, hear me out{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Not Fije. I mean that we{nl}take the punishment ourselves.",
    "max": 255,
    "op": "msg"
   },
@@ -530,14 +530,14 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01be3",
    "jp": "そんなことないよ。フィジェは、{nl}ボクたちが助けようとした人たちの{nl}ために、掟を破ったんでしょ？",
-   "en": "Sure it does. You broke the law{nl}for the people we were trying{nl}to help, didn't you, Fije?",
+   "en": "But we are! You broke the law{nl}for the people we were trying{nl}to help, didn't you, Fije?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01c75",
    "jp": "そうそう{esc:09}{esc:20}！{esc:09}{esc:02}　それに、ここで、{nl}はい、さよならー{esc:09}{esc:20}！{esc:09}{esc:02}　なぁんて{nl}さすがに後味悪すぎだもの！",
-   "en": "Right, right{esc:09}{esc:20}!{esc:09}{esc:02} Besides, if we just{nl}went \"Okay, bye-bye{esc:09}{esc:20}!{esc:09}{esc:02}\" here,{nl}it'd leave a really bad taste!",
+   "en": "Right{esc:09}{esc:20}!{esc:09}{esc:02} Besides, if we just said{nl}\"Okay, bye-bye{esc:09}{esc:20}!{esc:09}{esc:02}\" and left,{nl}I'd feel awful!",
    "max": 255,
    "op": "msg"
   },
@@ -558,7 +558,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01dcc",
    "jp": "そっちの小さい勇者様さえよければ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}だけどね？",
-   "en": "If our little Hero over there{nl}doesn't mind{esc:09}{esc:20}...{esc:09}{esc:02}that is?",
+   "en": "Only if our little Hero agrees{esc:09}{esc:20}...{esc:09}{esc:02}{nl}What do you say?",
    "max": 255,
    "op": "msg"
   },

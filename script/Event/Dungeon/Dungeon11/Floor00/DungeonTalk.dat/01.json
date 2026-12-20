@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0005d",
    "jp": "それで{esc:09}{esc:20}…{esc:09}{esc:02}ここが{esc:05}風の遺跡{esc:01}？",
-   "en": "So{esc:09}{esc:20}...{esc:09}{esc:02}this is the {esc:05}Wind Ruins{esc:01}?",
+   "en": "So{esc:09}{esc:20}...{esc:09}{esc:02}these are the {esc:05}Wind Ruins{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00099",
    "jp": "遺跡って言うよりは塔よね、コレ。",
-   "en": "It's more a tower than ruins, this.",
+   "en": "This looks more like a tower to me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:000e4",
    "jp": "なにも、低い建物だけが遺跡という{nl}ワケではあるまい。この形状にも{nl}なにか意味があるのだろう。",
-   "en": "Ruins needn't be low buildings{nl}only. This shape must have{nl}some meaning of its own.",
+   "en": "Ruins can be tall, you know.{nl}I imagine there is a reason{nl}for this particular shape.",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:002bb",
    "jp": "もうっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そういうことは、早く言いなさいよ。",
-   "en": "Ugh{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Say that kind of thing sooner!",
+   "en": "Ugh{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You could've told me sooner!",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00374",
    "jp": "もしかしたらなのですが～、{nl}押してもダメなら、引いてみては{nl}いかがでしょうか～？",
-   "en": "This is only a thought, but~{nl}if pushing won't do, why not{nl}try pulling instead, my dear~?",
+   "en": "Just a thought, my dear...{nl}If pushing won't do, perhaps{nl}you might try pulling?",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00423",
    "jp": "あらあら、まぁまぁ～。{nl}どうしましょ～。",
-   "en": "Oh my, oh dear~.{nl}Whatever shall we do~?",
+   "en": "Oh my, oh dear.{nl}Whatever shall we do?",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:008ec",
    "jp": "ええ。{nl}なにも見つかりませんでしたわ～。",
-   "en": "Indeed.{nl}We found nothing at all, my dear~.",
+   "en": "Indeed.{nl}We found nothing at all, my dear.",
    "max": 255,
    "op": "msg"
   },
@@ -208,7 +208,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:009f9",
    "jp": "あの村に行ったせいかしら。{nl}なんだか、だんだん運に{nl}見放されてる気がするわっ！",
-   "en": "Did going to that village jinx us?{nl}I feel like my luck is running{nl}out more and more!",
+   "en": "Did going to that village jinx us?{nl}I swear our luck just keeps{nl}getting worse!",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00ce3",
    "jp": "入り口でもなんでもいいけど、{nl}それこそ、カンでもいいから{nl}見つけ出して欲しいわ。",
-   "en": "Entrance or whatever, I don't care.{nl}Just find something for me,{nl}even if it's by instinct.",
+   "en": "Can't you use those instincts{nl}of yours to find us a way in{nl}or something?",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00da5",
    "jp": "それはわかってるんだけど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、今さらなにかが見つかるとは{nl}思えないのよね…。",
-   "en": "I know that, but{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I just don't think we're going{nl}to find anything now...",
+   "en": "I know that{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But I just don't think we're{nl}going to find anything now...",
    "max": 255,
    "op": "msg"
   },
@@ -313,7 +313,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00ea2",
    "jp": "あの村に行ったせいかしら。{nl}なんだか、だんだん運に{nl}見放されてる気がするわっ！",
-   "en": "Did going to that village jinx us?{nl}I feel like my luck is running{nl}out more and more!",
+   "en": "Did going to that village jinx us?{nl}I swear our luck just keeps{nl}getting worse!",
    "max": 255,
    "op": "msg"
   },
@@ -453,7 +453,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01485",
    "jp": "村に来て、驚かれたと思います{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その{esc:09}{esc:20}…{esc:09}{esc:02}外の争いには関わるなという{nl}村の決まりごとに。",
-   "en": "You must have been surprised{esc:09}{esc:20}.{esc:09}{esc:02}{nl}By{esc:09}{esc:20}...{esc:09}{esc:02}our village's rule that we{nl}stay out of conflicts outside.",
+   "en": "You must have been surprised{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Um{esc:09}{esc:20}...{esc:09}{esc:02} our village forbids us to{nl}get involved in outside conflicts.",
    "max": 255,
    "op": "msg"
   },
@@ -502,14 +502,14 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0176e",
    "jp": "はい。この遺跡の最上階には、{nl}風の精霊たちの力を集めた{nl}{esc:05}風の結晶{esc:01}があると聞いています。",
-   "en": "Yes. I've heard that the top floor{nl}holds the {esc:05}Wind Crystal{esc:01}, which{nl}gathers the wind spirits' power.",
+   "en": "Yes. I hear the top floor holds{nl}the {esc:05}Wind Crystal{esc:01}, filled with{nl}the wind spirits' combined power.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01802",
    "jp": "結晶{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それを使えば風を起こして、{nl}あの黒い雲も、吹き飛ばせるのね？",
-   "en": "A crystal{esc:09}{esc:20}?{esc:09}{esc:02}{nl}So with it, we could make a wind{nl}and blow that black cloud away?",
+   "en": "A crystal{esc:09}{esc:20}?{esc:09}{esc:02}{nl}So we could use it to whip up a wind{nl}and blow that black cloud away?",
    "max": 255,
    "op": "msg"
   },
@@ -558,7 +558,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01a17",
    "jp": "まずは、扉を開けるための{nl}カギの元へご案内します。",
-   "en": "First, I'll take you to where{nl}the key to the door is.",
+   "en": "First, I'll show you where{nl}to find the key.",
    "max": 255,
    "op": "msg"
   },
