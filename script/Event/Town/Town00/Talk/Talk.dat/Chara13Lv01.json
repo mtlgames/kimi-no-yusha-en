@@ -33,14 +33,14 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara13Lv01:0014b",
    "jp": "あら、お嬢ちゃん。{nl}あの時は世話になったのう。",
-   "en": "Oh, it's you, missy.{nl}Thank ya kindly for that time.",
+   "en": "Oh, it's you, missy.{nl}Thanks again for helpin' me out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara13Lv01:00190",
    "jp": "…いやね、やはり若者とは{nl}話が合わないんじゃよ。{nl}世間話もできん。",
-   "en": "...Well, ya see, I just couldn't{nl}get along with young folks.{nl}Couldn't even make small talk.",
+   "en": "...Well, ya see, those young folks{nl}and I had nothin' in common.{nl}Couldn't even make small talk.",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara13Lv01:00262",
    "jp": "まあ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}人生ってわからないものねぇ…。{nl}でも、幸せそうで良かったわ。",
-   "en": "Oh my...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You never can tell with life...{nl}But I'm glad you look so happy.",
+   "en": "Oh my...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Life sure is full of surprises...{nl}But I'm glad you look so happy.",
    "max": 255,
    "op": "msg"
   }

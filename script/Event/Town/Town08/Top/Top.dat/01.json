@@ -12,7 +12,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/01:000c1",
    "jp": "なんか、街以上にギスギスしてない{esc:09}{esc:20}？{esc:09}{esc:02}{nl}嫌な感じだわ。",
-   "en": "Doesn't it feel even pricklier than{nl}a town{esc:09}{esc:20}?{esc:09}{esc:02} I don't like it.",
+   "en": "Doesn't it feel even tenser than{nl}the town did{esc:09}{esc:20}?{esc:09}{esc:02} I don't like it.",
    "max": 255,
    "op": "msg"
   },
@@ -271,7 +271,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/01:00e93",
    "jp": "ここでいいんじゃない{esc:09}{esc:20}？{esc:09}{esc:02}{nl}わたしたちが来たのは、この場所の{nl}兵士が足りなかったからでしょ？",
-   "en": "Isn't here fine{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We came because this spot{nl}didn't have enough soldiers, right?",
+   "en": "Why not just stay here{esc:09}{esc:20}?{esc:09}{esc:02}{nl}They sent us because this spot{nl}was short on soldiers, right?",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/01:01251",
    "jp": "ティ～オちゃん！",
-   "en": "Ti-o-chaaan!",
+   "en": "Tio-chaaan!",
    "max": 255,
    "op": "msg"
   },
@@ -355,7 +355,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/01:01341",
    "jp": "ティオちゃんたちを見てたおじさんが、{nl}選んでくれたんだ。{nl}みんな頭が弱そう、だってさ？",
-   "en": "The man watching Tio-chan and the{nl}rest picked these out. He said you{nl}all look weak in the head!",
+   "en": "The man watching you guys picked{nl}these out, Tio-chan. He said you{nl}all look a little soft in the head!",
    "max": 255,
    "op": "msg"
   },
@@ -383,7 +383,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/01:0147d",
    "jp": "相変わらずじゃのう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}戦の前にかたくならぬのは、{nl}ほめるべきところなのじゃが…。",
-   "en": "Same as ever, eh{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Not stiffening up before battle{nl}is praiseworthy, I suppose, but...",
+   "en": "Same as ever, I see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Such composure before battle{nl}is to be commended, and yet...",
    "max": 255,
    "op": "msg"
   },
@@ -495,7 +495,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/01:01a77",
    "jp": "なにが決まりよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}マジメに聞いたわたしがバカだったわ。",
-   "en": "Settles what..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I was an idiot to ask you seriously.",
+   "en": "Settles what..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Silly me for taking you seriously.",
    "max": 255,
    "op": "msg"
   },
@@ -558,7 +558,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/01:01dcd",
    "jp": "くっ、火まで出ているのか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}このままでは、進めなくなるぞ。",
-   "en": "Tch, there is fire, too..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}At this rate, we cannot advance.",
+   "en": "Tch, now there is a fire, too..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Soon we will be unable to advance.",
    "max": 255,
    "op": "msg"
   },
@@ -642,7 +642,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/01:0224d",
    "jp": "あ、あの{esc:09}{esc:20}…{esc:09}{esc:02}皆さん。{nl}それより、先を急ぎましょう！",
-   "en": "U-um{esc:09}{esc:20}...{esc:09}{esc:02}everyone.{nl}More importantly, let's hurry on!",
+   "en": "U-um{esc:09}{esc:20}...{esc:09}{esc:02}everyone.{nl}Never mind that, let's hurry on!",
    "max": 255,
    "op": "msg"
   },
@@ -663,7 +663,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/01:02455",
    "jp": "それに、ほかの場所にいた{nl}魔物の気配も弱くなってる…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もしかして、あきらめたのかな？",
-   "en": "And the monsters elsewhere feel{nl}weaker too..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Maybe they gave up?",
+   "en": "And I can barely sense the monsters{nl}elsewhere anymore..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Maybe they gave up?",
    "max": 255,
    "op": "msg"
   },
@@ -684,7 +684,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/01:02590",
    "jp": "奇襲部隊じゃな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}砦を混乱させて、その隙をつく{nl}作戦だったのじゃろう。",
-   "en": "A surprise attack force..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Their plan must have been to sow{nl}chaos in the fort and strike.",
+   "en": "A raiding party, I warrant..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They meant to throw the fort into{nl}chaos and strike while it reeled.",
    "max": 255,
    "op": "msg"
   },

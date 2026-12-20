@@ -33,7 +33,7 @@
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00162",
    "jp": "いい{esc:09}{esc:20}？{esc:09}{esc:02}　バルア様ってのはね、{nl}魔法使いの間では有名な{nl}偉大なる魔法使いなのよ。",
-   "en": "Listen{esc:09}{esc:20}?{esc:09}{esc:02} Barua-sama is{nl}a great wizard who's famous{nl}among magic users.",
+   "en": "Listen up{esc:09}{esc:20}!{esc:09}{esc:02} Barua-sama is a great{nl}wizard, famous among everyone{nl}who uses magic!",
    "max": 255,
    "op": "msg"
   },
@@ -61,14 +61,14 @@
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:002b2",
    "jp": "また、戦地で傷ついた兵士たちを{nl}見つければ、癒し、元気づけ、{nl}再度戦地へと送り出した{esc:09}{esc:20}…{esc:09}{esc:02}だな。",
-   "en": "And on finding soldiers wounded{nl}in battle, heals them, cheers them,{nl}and sends them back to war{esc:09}{esc:20}...{esc:09}{esc:02}yes.",
+   "en": "Barua also healed wounded soldiers,{nl}lifted their spirits and sent them{nl}back into battle{esc:09}{esc:20}...{esc:09}{esc:02}I believe.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:0032c",
    "jp": "もちろん、魔法だけじゃなくて、{nl}占い師としての腕もすごいんだから{esc:09}{esc:20}！{esc:09}{esc:02}{nl}全マジックドライバーの憧れよ！",
-   "en": "Of course, not just magic--Barua's{nl}an amazing fortune-teller too{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The idol of every Magic Driver!",
+   "en": "Of course, Barua-sama's not just{nl}a wizard, but a top fortune-teller{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The idol of every Magic Driver!",
    "max": 255,
    "op": "msg"
   },

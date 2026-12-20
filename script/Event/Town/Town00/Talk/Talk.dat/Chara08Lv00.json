@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:003be",
    "jp": "…仕方ないわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大サービスで揉んであげるわ。{nl}まったく、感謝して欲しいわね。",
-   "en": "...Fine, then{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll rub them, as a special favor.{nl}Honestly, you'd better be grateful.",
+   "en": "...Fine, then{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just this once, as a special favor!{nl}You'd better appreciate this!",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:007b5",
    "jp": "もう！　人をこき使って！！{nl}わたしはマッサージ屋さんじゃなくて{nl}薬屋さんなのっ！",
-   "en": "Ugh! Ordering people around!!{nl}I'm not a massage parlor,{nl}I'm a pharmacy!",
+   "en": "Ugh! Quit working me to death!!{nl}I'm here to sell medicine,{nl}not give massages!",
    "max": 255,
    "op": "msg"
   },

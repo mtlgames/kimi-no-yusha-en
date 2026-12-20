@@ -264,7 +264,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:00b4e",
    "jp": "戦士長！{esc:09}{esc:20}？{esc:09}{esc:02}　それを盾にして{nl}逃げてるんじゃねぇの！？{nl}ああん！{esc:09}{esc:20}？{esc:09}{esc:02}　どうなんだ、おい！！",
-   "en": "Warrior Chief!{esc:09}{esc:20}?{esc:09}{esc:02} You're hidin'{nl}behind that title to run away, huh!?{nl}Ehh!{esc:09}{esc:20}?{esc:09}{esc:02} Well, how 'bout it, huh!!",
+   "en": "Warrior Chief!{esc:09}{esc:20}?{esc:09}{esc:02} Is that title{nl}your excuse to chicken out, huh!?{nl}Ehh!{esc:09}{esc:20}?{esc:09}{esc:02} Well, how 'bout it, huh!!",
    "max": 255,
    "op": "msg"
   },
@@ -299,7 +299,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:00ce6",
    "jp": "人魚族、戦士長の名にかけて{nl}わらわは勝つのじゃ！",
-   "en": "On my name as Warrior Chief{nl}of the Merfolk, I shall win!",
+   "en": "On my honor as Warrior Chief{nl}of the Merfolk, I shall win!",
    "max": 255,
    "op": "msg"
   },
@@ -313,7 +313,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:00d75",
    "jp": "あらあら…{esc:09}{esc:20}。{esc:09}{esc:02}ふふ。{nl}燃えてきたわね。",
-   "en": "My, my..{esc:09}{esc:20}.{esc:09}{esc:02} Hee hee.{nl}Now I'm all fired up.",
+   "en": "My, my..{esc:09}{esc:20}.{esc:09}{esc:02} Hee hee.{nl}Things are heating up, aren't they?",
    "max": 255,
    "op": "msg"
   },
@@ -362,7 +362,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:00f3c",
    "jp": "ふ、復讐でげすか～？",
-   "en": "R-revenge, is it, yessir?",
+   "en": "R-revenge, ma'aaam?",
    "max": 255,
    "op": "msg"
   },
@@ -474,7 +474,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:0145a",
    "jp": "だったら、ティアラは舞台に来る。{nl}それを待っていればいいのよ。",
-   "en": "So the tiara will come to the stage.{nl}We just have to wait for it.",
+   "en": "So they'll bring the tiara onstage.{nl}All we have to do is wait.",
    "max": 255,
    "op": "msg"
   },
@@ -649,7 +649,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:01bcb",
    "jp": "今年は誰が戦乙女に選ばれるのか！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}さぁ、参加者の入場です！！{nl}盛大な拍手でお迎えください！",
-   "en": "Who will be chosen as this year's{nl}Valkyrie{esc:09}{esc:20}?{esc:09}{esc:02} Now, the contestants{nl}take the stage! A big hand, please!",
+   "en": "Who will be chosen as this year's{nl}Valkyrie!{esc:09}{esc:20}?{esc:09}{esc:02} Now, the contestants{nl}take the stage! A big hand, please!",
    "max": 255,
    "op": "msg"
   },
@@ -691,7 +691,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:01d9d",
    "jp": "あぁ{esc:09}{esc:20}！{esc:09}{esc:02}　勇者の仲間の日焼け女！",
-   "en": "Ah{esc:09}{esc:20}!{esc:09}{esc:02} The Hero's tanned girl!",
+   "en": "Ah{esc:09}{esc:20}!{esc:09}{esc:02} The tanned girl with the Hero!",
    "max": 255,
    "op": "msg"
   },
@@ -712,7 +712,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:01e5a",
    "jp": "敵のあんたなんかに{nl}教えてあげないんだから！",
-   "en": "Like I'd tell an enemy{nl}like you!",
+   "en": "As if I'd tell an enemy like you!",
    "max": 255,
    "op": "msg"
   },
@@ -747,7 +747,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:01fef",
    "jp": "ふふ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そこで指をくわえてみてなさい！{nl}ワタシが優勝するんだから！",
-   "en": "Heh heh...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Sit there and suck your thumb!{nl}I'm the one who's gonna win!",
+   "en": "Heh heh...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Sit there and watch with envy!{nl}I'm the one who's gonna win!",
    "max": 255,
    "op": "msg"
   },
@@ -810,7 +810,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:02259",
    "jp": "でも、なにかあったらボクたちで{nl}カバーすればいいと思うよ。",
-   "en": "But if anything happens,{nl}I think we can just cover for it.",
+   "en": "But if anything happens,{nl}I think we can just cover for them.",
    "max": 255,
    "op": "msg"
   },
@@ -831,7 +831,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:0233d",
    "jp": "では、今からアピールタイムです{esc:09}{esc:20}！{esc:09}{esc:02}{nl}各参加者は順に{nl}アピールをお願いしまーす！",
-   "en": "And now it's appeal time{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Contestants, one by one,{nl}show us what you've got!",
+   "en": "And now, time to strut your stuff{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Contestants, one by one,{nl}show us what you've got!",
    "max": 255,
    "op": "msg"
   },
@@ -1111,7 +1111,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:02ec9",
    "jp": "大人しく、返すのじゃ！",
-   "en": "Hand it over quietly!",
+   "en": "Hand it back without a fuss!",
    "max": 255,
    "op": "msg"
   },
@@ -1125,7 +1125,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:02f43",
    "jp": "{esc:03}ティアラ{esc:01}を{nl}取り返した！！",
-   "en": "Got back the{nl}{esc:03}Tiara{esc:01}!!",
+   "en": "Got the{nl}{esc:03}Tiara{esc:01} back!!",
    "max": 255,
    "op": "caption"
   },
@@ -1153,7 +1153,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:030f4",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何とか、ティアラは取られなくて{nl}すんだのじゃ。",
-   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Somehow, we kept the tiara{nl}from being taken.",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Somehow, we did not lose{nl}the tiara after all.",
    "max": 255,
    "op": "msg"
   },
@@ -1244,7 +1244,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:034e1",
    "jp": "うむ。それでよいのじゃ。{nl}わらわたちには、やることがある{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それのほうが大事じゃ…{esc:09}{esc:20}…{esc:09}{esc:02}の。",
-   "en": "Aye. And that is fine.{nl}We have work to do{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That matters more...{esc:09}{esc:20}...{esc:09}{esc:02}truly.",
+   "en": "Aye. 'Tis just as well.{nl}We have work to do{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That matters more...{esc:09}{esc:20}...{esc:09}{esc:02}does it not?",
    "max": 255,
    "op": "msg"
   },
@@ -1258,7 +1258,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/02:035d3",
    "jp": "だ、誰が！{nl}そのような戯言を…。",
-   "en": "Wh-who is!{nl}Such nonsense...",
+   "en": "Wh-who says I am!?{nl}What utter nonsense...",
    "max": 255,
    "op": "msg"
   },

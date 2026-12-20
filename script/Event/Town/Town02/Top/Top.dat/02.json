@@ -26,7 +26,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:0012f",
    "jp": "そ、そんな大金払えるわけ{nl}ないじゃろう！",
-   "en": "Th-there's no way I can pay{nl}that kind of money!",
+   "en": "H-how's an old man like me{nl}supposed to pay that much!?",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:00220",
    "jp": "そんな大金、あるわけないじゃろう！",
-   "en": "I haven't got that kind of money!",
+   "en": "I haven't got that much, I tell ye!",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:002cd",
    "jp": "そうだね。{nl}たぶん、あれが悪徳錬銀術師だよ。",
-   "en": "Yeah.{nl}That's probably the evil alchemist.",
+   "en": "Yeah. I think that's{nl}the crooked Silver Alchemist.",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/02:0046f",
    "jp": "錬銀術師かと聞いている！",
-   "en": "I asked, are you a Silver Alchemist!",
+   "en": "Are you a Silver Alchemist or not!?",
    "max": 255,
    "op": "msg"
   },

@@ -68,7 +68,7 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00297",
    "jp": "いえ。{nl}あなたのところの物でないと{nl}ダメなだけです。",
-   "en": "Not at all.{nl}It simply must be your goods;{nl}nothing else will do.",
+   "en": "Not at all.{nl}Only the goods from your shop{nl}will do, I'm afraid.",
    "max": 255,
    "op": "msg"
   },
@@ -96,7 +96,7 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:003ab",
    "jp": "（じい、意外と買い物上手なのね）",
-   "en": "(Gramps is surprisingly good{nl}at shopping.)",
+   "en": "(Who knew Gramps was such{nl}a savvy shopper?)",
    "max": 255,
    "op": "msg"
   },

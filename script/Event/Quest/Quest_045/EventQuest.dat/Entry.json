@@ -19,7 +19,7 @@
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:00118",
    "jp": "内容もなにも{esc:09}{esc:20}…{esc:09}{esc:02}闘技大会って言やぁ、{nl}敵をブチのめして優勝を目指すっていう{nl}シンプルな{esc:0F}{esc:10}",
-   "en": "Explain what{esc:09}{esc:20}...{esc:09}{esc:02}a tournament means{nl}you pound your foes and aim to win.{nl}It's simple{esc:0F}{esc:10}",
+   "en": "What's to explain{esc:09}{esc:20}...{esc:09}{esc:02} Ya go in,{nl}clobber the other guys and win.{nl}It's as simple as{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -40,28 +40,28 @@
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:00268",
    "jp": "なんて言ったらいいか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}市民の武術活性化のためだとかで{nl}{esc:05}ファミル{esc:01}国から要請が来てるんだわ。",
-   "en": "How do I put it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}The nation of {esc:05}Famil{esc:01} asked us, sayin'{nl}it's to boost folks' martial arts.",
+   "en": "How do I put it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}The nation of {esc:05}Famil{esc:01} asked us to get{nl}more folks into martial arts.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:002e4",
    "jp": "ほう、あの騎士大国の{esc:05}ファミル{esc:01}が…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}全国のギルドを通じて、大々的に{nl}知らしめようということか。",
-   "en": "Hoh, the knight nation {esc:05}Famil{esc:01}...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}So they mean to spread the word{nl}far and wide through every Guild.",
+   "en": "Hoh, {esc:05}Famil{esc:01}, land of knights...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}So they mean to spread the word{nl}far and wide through every Guild.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:00364",
    "jp": "ああ。それだけに報酬はすごいぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}莫大な賞金に加えてなんと{esc:0F}{esc:0E}{esc:10}",
-   "en": "Yep. And the reward's huge for it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A fat cash prize, and get this{esc:0F}{esc:0E}{esc:10}",
+   "en": "Yep. And the reward's a doozy{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A fat cash prize, and get this{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_045/EventQuest.dat/Entry:003c3",
    "jp": "ファミル騎士の称号も授与されるって{nl}特典つきだっ！！",
-   "en": "You also get named a Famil Knight{nl}as a bonus perk!!",
+   "en": "They'll even make the winner{nl}a Famil Knight!!",
    "max": 255,
    "op": "msg"
   },

@@ -12,7 +12,7 @@
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0009e",
    "jp": "ええ。はい、キロク{esc:0F}{esc:10}{nl}って、キロク取り忘れたーーー！！",
-   "en": "Yeah. Here's the record{esc:0F}{esc:10}{nl}Wait, I forgot to take the record!!!",
+   "en": "Yeah. Here's the record{esc:0F}{esc:10}{nl}Wait! I forgot to make one!!!",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0023e",
    "jp": "ちょ、ちょっと、タンゴさん！{nl}いつキロクなんて取ったのよ！？",
-   "en": "H-Hey, Tango-san!{nl}When did you take a record!?",
+   "en": "H-Hey, Tango-san!{nl}When did you make a record!?",
    "max": 255,
    "op": "msg"
   },

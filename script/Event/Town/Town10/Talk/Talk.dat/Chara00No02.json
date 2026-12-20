@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No02:0004c",
    "jp": "勇者様、従者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}本当は皆さまには{nl}手伝っていただきたいところです。",
-   "en": "Hero, Servants{esc:09}{esc:20}.{esc:09}{esc:02}{nl}In truth, I would like to{nl}ask for your help.",
+   "en": "Hero, servants{esc:09}{esc:20}.{esc:09}{esc:02}{nl}In truth, I would like to{nl}ask for your help.",
    "max": 255,
    "op": "msg"
   },
@@ -19,7 +19,7 @@
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No02:000f3",
    "jp": "勇者様、従者様。{nl}勝てるように祈っててくだされ。",
-   "en": "Hero, Servants.{nl}Please pray for our victory.",
+   "en": "Hero, servants.{nl}Please pray for our victory.",
    "max": 255,
    "op": "msg"
   }

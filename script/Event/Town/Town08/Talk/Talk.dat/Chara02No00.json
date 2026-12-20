@@ -47,7 +47,7 @@
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:00172",
    "jp": "ここは昔から、{nl}魔物と戦っていたんだよ。",
-   "en": "Since way back, this place{nl}has been fighting monsters.",
+   "en": "Folks here've been fightin'{nl}monsters since way back.",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:003da",
    "jp": "そうだねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ、近くと言えば、{nl}{esc:05}ファミル{esc:01}があるねぇ。",
-   "en": "Let's see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Oh, speaking of nearby, there's{nl}{esc:05}Famil{esc:01}.",
+   "en": "Let's see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Oh, if you want somewhere close,{nl}there's always {esc:05}Famil{esc:01}.",
    "max": 255,
    "op": "msg"
   },

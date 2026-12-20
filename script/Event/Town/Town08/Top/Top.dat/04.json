@@ -54,28 +54,28 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/04:003c1",
    "jp": "地の炎は力の源…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この地にある限り、あの程度の傷で{nl}我が滅びることはない！！",
-   "en": "The earth's fire is my source...{esc:09}{esc:20}.{esc:09}{esc:02}{nl}While I stand on this land, wounds{nl}like those cannot destroy me!!",
+   "en": "The earth's fire gives me power..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So long as I stand on this soil,{nl}such wounds cannot destroy me!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Top/Top.dat/04:00420",
    "jp": "確かに先の戦いでは、{nl}思わぬ不覚をとった。",
-   "en": "True, in our last battle I suffered{nl}an unexpected blunder.",
+   "en": "True, in our last battle{nl}I was caught off guard.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Top/Top.dat/04:00454",
    "jp": "だが{esc:09}{esc:20}、{esc:09}{esc:02}イレギュラーな存在である{nl}おまえたちが、この地で消えることに{nl}変わりはない！",
-   "en": "But{esc:09}{esc:20},{esc:09}{esc:02} it changes nothing. You{nl}anomalies shall still vanish{nl}from this land!",
+   "en": "But{esc:09}{esc:20},{esc:09}{esc:02} it changes nothing! You{nl}anomalies shall meet your end{nl}right here!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Top/Top.dat/04:004e5",
    "jp": "おめでたい魔族だな…。",
-   "en": "What a foolishly hopeful demon...",
+   "en": "How very optimistic, demon...",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/04:007cf",
    "jp": "火山での後始末だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}行くぞ…！！",
-   "en": "Cleanup from the volcano{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let us go...!!",
+   "en": "Loose ends from the volcano{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Here we go...!!",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/04:009be",
    "jp": "迷うな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ためらえば、何度でも蘇るぞ。",
-   "en": "Do not hesitate{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Waver, and he will rise again.",
+   "en": "Do not hesitate{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Waver, and he will keep coming back.",
    "max": 255,
    "op": "msg"
   },

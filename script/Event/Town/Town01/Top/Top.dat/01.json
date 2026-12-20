@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:0006b",
    "jp": "はい、船長さん。{nl}探していた船の部品って、これでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}確かに渡したわよ。",
-   "en": "Here you go, Captain.{nl}This is the ship part you wanted{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I've handed it over, okay?",
+   "en": "Here you go, Captain.{nl}This is the ship part you wanted{esc:09}{esc:20}?{esc:09}{esc:02}{nl}There, it's all yours!",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:00212",
    "jp": "ああ、もちろんだとも！{nl}ちぃっとばかり、待っててくれや…。",
-   "en": "Yeah, you bet it can!{nl}Just hang on a teeny bit...",
+   "en": "Yeah, you bet it can!{nl}Just sit tight a spell...",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:00327",
    "jp": "合点でぃ！",
-   "en": "Aye aye, Cap'n!",
+   "en": "Aye aye, Captain!",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:003f7",
    "jp": "おおーーーー！！",
-   "en": "Ooooooh!!",
+   "en": "Hurraaah!!",
    "max": 255,
    "op": "msg"
   },
@@ -110,7 +110,7 @@
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:004fa",
    "jp": "合点でぃ！",
-   "en": "Aye aye, Cap'n!",
+   "en": "Aye aye, Captain!",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:00640",
    "jp": "マ{esc:09}{esc:20}！{esc:09}{esc:02}　マ！！",
-   "en": "Ma{esc:09}{esc:20}!{esc:09}{esc:02} Ma!!",
+   "en": "Maa{esc:09}{esc:20}!{esc:09}{esc:02} Maa!!",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:008bc",
    "jp": "おうよ。船の部品{esc:0F}{esc:0E}{esc:10}{nl}浮翼が戻る日を夢見て、{nl}整備だけは欠かさなかったからな。",
-   "en": "You bet. The ship's part{esc:0F}{esc:0E}{esc:10}{nl}I dreamed of the float-wing comin'{nl}back, so I never skipped upkeep.",
+   "en": "You bet. The ship's part{esc:0F}{esc:0E}{esc:10}{nl}the float-wing--I dreamed it'd come{nl}back, so I kept her shipshape.",
    "max": 255,
    "op": "msg"
   },
@@ -250,7 +250,7 @@
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:00ac8",
    "jp": "誰がなんと言おうとあんたらは{esc:0F}{esc:0E}{esc:0E}{esc:10}{nl}オレたちを救ってくれた{nl}勇者様なんだよ。",
-   "en": "Whatever anyone says, you{esc:0F}{esc:0E}{esc:0E}{esc:10}{nl}you're the heroes{nl}who saved us.",
+   "en": "Whatever folks say, you two{esc:0F}{esc:0E}{esc:0E}{esc:10}{nl}are the Heroes{nl}who saved us.",
    "max": 255,
    "op": "msg"
   },
@@ -299,21 +299,21 @@
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:00c9a",
    "jp": "合点でぃ！",
-   "en": "Aye aye, Cap'n!",
+   "en": "Aye aye, Captain!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:00ce3",
    "jp": "お！{esc:09}{esc:20}？{esc:09}{esc:02}　船長もようやく営業再開か。{nl}やっぱりこうでなくっちゃ、{nl}風港って気がしねぇぜ！",
-   "en": "Oh!{esc:09}{esc:20}?{esc:09}{esc:02} Cap'n's finally back{nl}in business? That's more like it!{nl}Wouldn't be Windport without it!",
+   "en": "Oh!{esc:09}{esc:20}?{esc:09}{esc:02} The Captain's finally back{nl}in business? That's more like it!{nl}Wouldn't be Windport without it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:00d6a",
    "jp": "大陸横断、再開の第一便か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これでこの街もまた、{nl}にぎやかになりそうだ！",
-   "en": "The first flight across since it{nl}reopened..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This town'll be lively again!",
+   "en": "The first flight to the mainland{nl}since service resumed..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This town'll be lively again!",
    "max": 255,
    "op": "msg"
   },
@@ -341,7 +341,7 @@
   {
    "id": "Event/Town/Town01/Top/Top.dat/01:00e95",
    "jp": "ええ、そうね。{nl}やっぱり、勇者一行の旅立ちは{nl}こうでなくっちゃ！",
-   "en": "Yes, you're right.{nl}A hero's party should set out{nl}just like this!",
+   "en": "Yes, you're right.{nl}That's how the Hero's party{nl}should set out!",
    "max": 255,
    "op": "msg"
   },

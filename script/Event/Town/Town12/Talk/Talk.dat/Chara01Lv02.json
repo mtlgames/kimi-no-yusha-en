@@ -26,7 +26,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv02:00108",
    "jp": "それじゃ、タンゴちゃんに{nl}いつでも待ってるわって{nl}伝えてちょうだい。それじゃあね。",
-   "en": "Well then, tell Tango-chan{nl}I'll be waiting for him anytime.{nl}Toodles!",
+   "en": "Well then, tell Tango-chan{nl}I'll be here for him anytime.{nl}Toodles!",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv02:00282",
    "jp": "その言葉は、先の俺の姿を見て{nl}発言していると取っていいのか？",
-   "en": "Am I to take it you say that{nl}after seeing what happened to me?",
+   "en": "You saw what happened to me,{nl}and you still say that?",
    "max": 255,
    "op": "msg"
   },

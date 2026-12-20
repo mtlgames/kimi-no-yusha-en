@@ -523,14 +523,14 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01b3c",
    "jp": "ティオ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}試合前に変わりはないのだぞ？{nl}気持ちはわかるが、気を抜きすぎだ。",
-   "en": "Tio{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The match has not started yet.{nl}I understand, but you're too slack.",
+   "en": "Tio{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We still have a match ahead of us.{nl}I understand, but stay sharp.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01ba4",
    "jp": "わ、わかってるわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それにボーっとして気を抜いてるのは{nl}ワンダさんだって{esc:0F}{esc:0E}{esc:10}",
-   "en": "I-I know that{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Besides, the one spacing out and{nl}slacking off is Wanda-san{esc:0F}{esc:0E}{esc:10}",
+   "en": "I-I know that{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Besides, Wanda-san's just standing{nl}there spacing out, too{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -551,7 +551,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01c9d",
    "jp": "しっかし、前回の優勝者が消えるなんて{nl}どうなってるんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}間違いなく優勝候補だったんだろ？",
-   "en": "Still, last year's champ vanishin'?{nl}What's goin' on{esc:09}{esc:20}?{esc:09}{esc:02}{nl}He was a sure favorite, right?",
+   "en": "Still, the last champion vanishin'?{nl}What's goin' on{esc:09}{esc:20}?{esc:09}{esc:02}{nl}He was a shoo-in to win, right?",
    "max": 255,
    "op": "msg"
   },
@@ -572,7 +572,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01db9",
    "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}強い人ばかりが{nl}何人もいなくなってるんだって。",
-   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} They said lots of strong{nl}people have been disappearing.",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} Lots of people are missing,{nl}and they're all strong ones.",
    "max": 255,
    "op": "msg"
   },
@@ -586,7 +586,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:01e5d",
    "jp": "ちょっと待ちなさいよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今は大会の真っ最中でしょう？{nl}賞金を目の前にして…{esc:09}{esc:20}…{esc:09}{esc:02}ううん！",
-   "en": "Hold it right there{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We're in the middle of a tournament!{nl}With the prize money right..{esc:09}{esc:20}.{esc:09}{esc:02}No!",
+   "en": "Hold it right there{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We're in the middle of a tournament!{nl}The prize is so close{esc:09}{esc:20}...{esc:09}{esc:02} No!",
    "max": 255,
    "op": "msg"
   },
@@ -761,7 +761,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:0297a",
    "jp": "まぁいいわ。さっさと倒して、{nl}決勝戦に勢いをつけるわよ！",
-   "en": "Fine by me. Let's beat it fast and{nl}carry the momentum into the finals!",
+   "en": "Fine! Let's make short work of it{nl}and go into the finals on a roll!",
    "max": 255,
    "op": "msg"
   },
@@ -803,7 +803,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:02c05",
    "jp": "わぁぁぁぁぁ{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
-   "en": "Waaaaaah{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "Woooooo{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },

@@ -12,7 +12,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:000c0",
    "jp": "うん、みんな無事みたいだね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔王軍も、追い払ったみたいだし、{nl}本当によかった…。",
-   "en": "Yeah, looks like they're all safe{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And the Demon King's army seems{nl}driven off too. I'm so glad...",
+   "en": "Yeah, looks like they're all safe{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And looks like they drove off the{nl}Demon King's army. I'm so glad...",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:00265",
    "jp": "あんたらが、魔王軍の指揮官を{nl}倒してくれたおかげで、{nl}兵士たちの被害はほとんどなしだ。",
-   "en": "Thanks to you takin' down the{nl}Demon King's army's commander, our{nl}soldiers barely took any losses.",
+   "en": "Thanks to you takin' out the{nl}commander of the Demon King's army,{nl}our soldiers barely took any losses.",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:00779",
    "jp": "まぁ、気にすんな。{nl}色々と複雑なやつなんだろ？",
-   "en": "Eh, don't sweat it.{nl}Guy's got his complications, right?",
+   "en": "Eh, don't sweat it.{nl}He's a complicated guy, right?",
    "max": 255,
    "op": "msg"
   },
@@ -243,7 +243,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:00c38",
    "jp": "そ、遅すぎた援軍様だ。{nl}問題はそこなんだがな。",
-   "en": "Yep, the reinforcements who came{nl}way too late. That's the problem.",
+   "en": "Yep, our gallant reinforcements.{nl}Way too late. That's the problem.",
    "max": 255,
    "op": "msg"
   },
@@ -348,7 +348,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:010de",
    "jp": "また、ノンキなこと言って…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんなこと言ってる場合？",
-   "en": "There you go, all carefree again{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Is this really the time?",
+   "en": "Here you go again, so easygoing{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Is this really the time for that?",
    "max": 255,
    "op": "msg"
   },
@@ -397,7 +397,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:0137f",
    "jp": "{esc:03}万能薬{esc:01}を{nl}３個手に入れた！",
-   "en": "Got 3{nl}{esc:03}Panacea{esc:01}!",
+   "en": "Obtained{nl}{esc:03}Panacea{esc:01} x3!",
    "max": 255,
    "op": "caption"
   },
@@ -425,7 +425,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:014f2",
    "jp": "{esc:0F}{esc:0E}{esc:10}ということだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっきも話したが、先の作戦の責任は{nl}全てオレがとる！",
-   "en": "{esc:0F}{esc:0E}{esc:10}and that's that{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Like I said, I take full blame{nl}for the last operation!",
+   "en": "{esc:0F}{esc:0E}{esc:10}and that's that{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Like I said, the last operation's{nl}all on me, every bit of it!",
    "max": 255,
    "op": "msg"
   },
@@ -439,7 +439,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:01573",
    "jp": "ぶっちゃけた話、おまえたちに{nl}罰が及ぶことはねぇよ。安心しな。",
-   "en": "Straight talk: none of the{nl}punishment's fallin' on you. Relax.",
+   "en": "Straight up, none of you are{nl}gettin' punished. Relax.",
    "max": 255,
    "op": "msg"
   },
@@ -474,7 +474,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:01756",
    "jp": "そんな話、聞いてられるか！{nl}戦いもしない臆病者のどこが騎士だ？",
-   "en": "Like I'll listen to that!{nl}Cowards who won't fight? Knights!?",
+   "en": "Like I'll listen to that!{nl}Cowards who won't even fight,{nl}and they call themselves knights?",
    "max": 255,
    "op": "msg"
   },
@@ -537,7 +537,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:01a76",
    "jp": "なに言ってるのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こんな無意味な争い、させちゃダメ。{nl}放っておいちゃダメなのよ！",
-   "en": "What are you saying{esc:09}{esc:20}!?{esc:09}{esc:02}{nl}We can't allow a pointless fight.{nl}We can't just leave it!",
+   "en": "What are you saying{esc:09}{esc:20}!?{esc:09}{esc:02}{nl}We can't let this pointless fight{nl}happen! We can't just leave it!",
    "max": 255,
    "op": "msg"
   },
@@ -607,7 +607,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:01dfb",
    "jp": "でも、そんなことしたらケガ人が…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに、砦の人たちに恨まれちゃうわ！",
-   "en": "But if you do that, people get hurt{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And the fort's people will hate you!",
+   "en": "But then people would get hurt..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And everyone here will hate you!",
    "max": 255,
    "op": "msg"
   },
@@ -642,7 +642,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:01fb0",
    "jp": "いい覚悟だ。",
-   "en": "Good resolve.",
+   "en": "Now that is resolve.",
    "max": 255,
    "op": "msg"
   },
@@ -677,7 +677,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:020b1",
    "jp": "でも…いい{esc:09}{esc:20}？{esc:09}{esc:02}{nl}砦の人を、{nl}あんまり傷つけちゃだめだよ？",
-   "en": "But... okay{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Try not to hurt the{nl}fortress people too much, okay?",
+   "en": "But... one thing, okay{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Don't hurt the people at the fort{nl}too much.",
    "max": 255,
    "op": "msg"
   },
@@ -691,7 +691,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:0214a",
    "jp": "余計な心配をしているヒマがあるなら{nl}さっさと行け！",
-   "en": "If you have time for idle worry,{nl}then go!",
+   "en": "If you have time for needless{nl}worry, get moving!",
    "max": 255,
    "op": "msg"
   },
@@ -733,7 +733,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:022cc",
    "jp": "（やってくれる…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　これだけ力の差を見せつければ{nl}　少しは、おとなしくもなるだろ）",
-   "en": "(Nice work...{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Show 'em a gap in strength that big{nl}and they oughta settle down some.)",
+   "en": "(Nice work..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Seein' how outmatched they are{nl}oughta calm 'em down a bit.)",
    "max": 255,
    "op": "msg"
   },
@@ -873,7 +873,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:029fd",
    "jp": "（やってくれる…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　これだけ力の差を見せつければ{nl}　おとなしくもなるだろうぜ）",
-   "en": "(Nice work...{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Show 'em a gap in strength that big{nl}and they'll settle down, all right.)",
+   "en": "(Nice work..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Seein' how outmatched they are{nl}oughta settle 'em down, all right.)",
    "max": 255,
    "op": "msg"
   },
@@ -915,7 +915,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:02be9",
    "jp": "さてと{esc:09}{esc:20}…{esc:09}{esc:02}今回の件だがな。{nl}オレからは、どっちに対しても{nl}不問にさせてもらう。",
-   "en": "Now then{esc:09}{esc:20}...{esc:09}{esc:02} about this incident.{nl}I'm lettin' it go without{nl}charges, for both sides.",
+   "en": "Now then{esc:09}{esc:20}...{esc:09}{esc:02} as for this mess,{nl}I'm lettin' both sides off the hook.",
    "max": 255,
    "op": "msg"
   },
@@ -950,7 +950,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:02d56",
    "jp": "この争いの始まりは…{nl}なにが原因で、誰が悪いのか、{nl}胸に手を当てて考えてみろ。",
-   "en": "How this fight started...{nl}what caused it, who's to blame--{nl}put a hand on your heart and think.",
+   "en": "How this fight started...{nl}what caused it, who's to blame--{nl}take a good hard look at yourselves.",
    "max": 255,
    "op": "msg"
   },
@@ -1069,14 +1069,14 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:0337f",
    "jp": "大騎士！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}騎士の中の騎士にのみ与えられるという{nl}騎士の最上位…。",
-   "en": "Grand Knight!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}The highest rank, granted only to{nl}the knight among knights...",
+   "en": "Grand Knight!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}The highest rank of knighthood,{nl}granted only to the very finest...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:033df",
    "jp": "あちゃー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ったく、覚えてろよゲイリー。",
-   "en": "Oh, crud...{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Jeez, I won't forget this, Gary.",
+   "en": "Oh, crud..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Jeez, I'll get you for this, Gary.",
    "max": 255,
    "op": "msg"
   },
@@ -1118,7 +1118,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/03:03633",
    "jp": "なにも変わらねぇってか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}やれやれ{esc:09}{esc:20}…{esc:09}{esc:02}そう言われちまうと、{nl}立場がねぇな。",
-   "en": "Nothin's changed, huh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Sheesh{esc:09}{esc:20}...{esc:09}{esc:02} put like that, I{nl}don't know where I stand.",
+   "en": "Nothin's changed, huh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Sheesh{esc:09}{esc:20}...{esc:09}{esc:02} so much for{nl}my fancy title.",
    "max": 255,
    "op": "msg"
   },

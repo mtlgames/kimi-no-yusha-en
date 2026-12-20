@@ -12,7 +12,7 @@
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:000b3",
    "jp": "もちろんよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしたちが依頼人を{nl}死なせちゃうようなマネはしないわ！",
-   "en": "Of course{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We'd never do anything like{nl}letting a client die!",
+   "en": "Of course{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We'd never let a client{nl}die on our watch!",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:00283",
    "jp": "エルフのお嬢ちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}色々ありがとう。{nl}キミの言ったこと、忘れないよ。",
-   "en": "Little Elf miss{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thanks for everything.{nl}I won't forget what you said.",
+   "en": "Young Elf lady{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thanks for everything.{nl}I won't forget what you said.",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:00412",
    "jp": "普段、何気なく接している自然に{nl}俺たちは感謝をしなくてはならない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミが言ったことは間違っていない。",
-   "en": "We must be grateful for the nature{nl}we take for granted every day{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What you said was not wrong.",
+   "en": "We must appreciate the natural world{nl}we take for granted every day{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What you said was not wrong.",
    "max": 255,
    "op": "msg"
   },
@@ -124,14 +124,14 @@
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:00674",
    "jp": "わあ！{nl}うれしいわ！",
-   "en": "Wow!{nl}How lovely!",
+   "en": "Wow!{nl}I'd love some!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_032/EventQuest.dat/Clear:006c3",
    "jp": "ティオちゃん、{nl}食費が浮いてよかったね。",
-   "en": "Isn't that great, Tio-chan?{nl}We'll save on food money.",
+   "en": "Isn't that great, Tio-chan?{nl}We'll save money on food!",
    "max": 255,
    "op": "msg"
   },

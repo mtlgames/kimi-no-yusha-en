@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No03:0005a",
    "jp": "お嬢様。{nl}よければこれをお持ちください。",
-   "en": "Milady.{nl}Please take this, if you would.",
+   "en": "Milady.{nl}Please take these, if you would.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No03:0008c",
    "jp": "旅には必要かと思いまして、{nl}用意させていただきました。",
-   "en": "I thought you might need it on{nl}your journey, so I prepared it.",
+   "en": "I thought you might need them on{nl}your journey, so I prepared them.",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No03:0011f",
    "jp": "大切に使わせてもらうわ。",
-   "en": "I'll take good care of it.",
+   "en": "I'll put them to good use.",
    "max": 255,
    "op": "msg"
   },

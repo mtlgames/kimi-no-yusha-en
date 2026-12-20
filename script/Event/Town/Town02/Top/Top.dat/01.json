@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:00060",
    "jp": "すまねぇな。交易船以外が勝手に街に{nl}船を停めるわけにはいかなくてよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここから先は、歩いて行ってくれい！",
-   "en": "Sorry 'bout this. Only trade ships{nl}can dock in town{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You'll have to walk from here!",
+   "en": "Sorry 'bout this. Only trade ships{nl}can dock in town as they please{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You'll have to walk from here!",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:00219",
    "jp": "それはそうと、船長{esc:09}{esc:20}。{esc:09}{esc:02}{nl}フェイスに頼まれたとはいえ、どうして{nl}そこまで協力してくれるのだ？",
-   "en": "By the way, Captain{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Even if Face asked you, why do{nl}you help us so much?",
+   "en": "By the way, Captain{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I know Face asked you, but why{nl}go to such lengths to help us?",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:0067e",
    "jp": "ベージュコウモリだキー！{nl}ハンパに間違えるなキー！",
-   "en": "It's Beige Bat, kee!{nl}Don't get it half wrong, kee!",
+   "en": "It's Beige Bat, kee!{nl}Half right is still wrong, kee!",
    "max": 255,
    "op": "msg"
   },
@@ -194,14 +194,14 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:0099d",
    "jp": "それにワタシたちは、一族の{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ううん。{nl}魔王様のために動いてるんだからっ！",
-   "en": "Besides, we're acting for our{nl}clan's{esc:09}{esc:20}...{esc:09}{esc:02}{nl}No. For His Majesty the Demon King!",
+   "en": "Besides, we're doing this for{nl}our clan{esc:09}{esc:20}...{esc:09}{esc:02}{nl}No! For His Majesty the Demon King!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:00a05",
    "jp": "魔王様の復活に邪魔な勇者を{nl}倒すのは当然なのっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}とにかく、勝負よ！！！",
-   "en": "The Hero's in the way of the Demon{nl}King's revival, so we beat you{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Anyway, let's fight!!!",
+   "en": "The Hero blocks the Demon King's{nl}revival, so beating you is a must{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Anyway, let's fight!!!",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:00f7f",
    "jp": "確かに、四天王やほかの魔物と違い{nl}他人を滅ぼしてでも、悪を通すような{nl}気迫は感じませんでしたが…。",
-   "en": "True, unlike the Four Heavenly Kings{nl}and other monsters, I sensed no will{nl}to push evil through at any cost...",
+   "en": "True, unlike the Four Heavenly Kings{nl}and other monsters, she showed no{nl}will to destroy others for evil...",
    "max": 255,
    "op": "msg"
   },
@@ -348,7 +348,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:01252",
    "jp": "えへへ…そんなことよりさ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お兄ちゃんって、{nl}ゆーしゃさまなんでしょ？",
-   "en": "Hehe... Never mind that{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Mister, you're{nl}the Heero, right?",
+   "en": "Hehe... Never mind that{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Mister, is it true{nl}you're the Hero?",
    "max": 255,
    "op": "msg"
   },
@@ -383,7 +383,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:0142a",
    "jp": "あ…いけない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お母さんにおつかい頼まれてたんだ。{nl}それじゃまたね、ゆーしゃさま！",
-   "en": "Ah... oh no{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Mom asked me to run an errand.{nl}See you later, Mister Heero!",
+   "en": "Ah... oh no{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Mom asked me to run an errand.{nl}See you later, Mister Hero!",
    "max": 255,
    "op": "msg"
   },
@@ -453,7 +453,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:01871",
    "jp": "タンゴさんも、しつこいわねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}せっかくここまで来たんだから、{nl}とにかく、調べてみればいいのよ！",
-   "en": "You're so persistent, Tango-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We came all this way, so we'll{nl}just look into it, period!",
+   "en": "You never let up, Tango-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We came all this way, so we'll{nl}just look into it, period!",
    "max": 255,
    "op": "msg"
   },
@@ -495,14 +495,14 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:01acc",
    "jp": "そうだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}全ての街をまわるくらいの気持ちで{nl}探すしかあるまい。",
-   "en": "Indeed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We must search as if we mean{nl}to visit every town.",
+   "en": "Indeed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We must be prepared to search{nl}every town if need be.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:01b48",
    "jp": "それでしたら、一度{esc:05}コーンパル{esc:01}に{nl}向かっていただきたいのですわ～。",
-   "en": "In that case, we'd like you to{nl}head to {esc:05}Cornpal{esc:01} once, my dears.",
+   "en": "In that case, my dears, we'd love{nl}for you to visit {esc:05}Cornpal{esc:01}!",
    "max": 255,
    "op": "msg"
   },
@@ -523,7 +523,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:01c59",
    "jp": "はい。{esc:05}星の坑道{esc:01}のさらに奥深く{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこに古い時代の鍛冶師が住んでいると{nl}言い伝えられているのだ。",
-   "en": "Yes. Deep beyond the {esc:05}Star Mine{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Legend has it that a smith from{nl}ancient times lives there.",
+   "en": "Yes. Deep within the {esc:05}Star Mine{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Legend has it that a smith from{nl}ancient times lives there.",
    "max": 255,
    "op": "msg"
   },
@@ -537,14 +537,14 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:01d2f",
    "jp": "なるほど{esc:09}{esc:20}。{esc:09}{esc:02}大陸一の鍛冶師として名高い{nl}ドワーフの街。",
-   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02} The Dwarven town, famed for{nl}the finest smiths on the mainland.",
+   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02} The dwarven town, famed for{nl}the finest smiths on the mainland.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:01d82",
    "jp": "そのドワーフたちの言い伝えであれば、{nl}行ってみる価値は{nl}あるかもしれないな…。",
-   "en": "If it is a Dwarven legend,{nl}it may well be worth{nl}a visit...",
+   "en": "If it is a dwarven legend,{nl}it may well be worth{nl}a visit...",
    "max": 255,
    "op": "msg"
   },

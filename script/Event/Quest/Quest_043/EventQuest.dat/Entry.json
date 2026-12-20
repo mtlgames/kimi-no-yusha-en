@@ -12,7 +12,7 @@
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Entry:00064",
    "jp": "お、今回の依頼はだな…。",
-   "en": "Oh, this time's job is...",
+   "en": "Oh, so about this job...",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Entry:0011f",
    "jp": "ギルドのおじさん。{nl}夜更かしはよくないよ？",
-   "en": "Mister from the Guild,{nl}staying up late is bad for you!",
+   "en": "Hey, Guild guy!{nl}Staying up late is bad for you!",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Entry:00832",
    "jp": "ねぇ、なんとかするって{nl}言ったはいいけど…。",
-   "en": "Hey, it's great that you said{nl}we'd deal with him, but...",
+   "en": "Hey, saying we'll deal with him{nl}is all well and good, but...",
    "max": 255,
    "op": "msg"
   },

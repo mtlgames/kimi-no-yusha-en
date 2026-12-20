@@ -61,7 +61,7 @@
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:0027e",
    "jp": "そのクスリ{esc:09}{esc:20}…{esc:09}{esc:02}ちょっとわけて{nl}もらいたいなぁ{esc:09}{esc:20}…{esc:09}{esc:02}なんて…。",
-   "en": "That potion{esc:09}{esc:20}...{esc:09}{esc:02}I'd kinda like{nl}a little share of it{esc:09}{esc:20}...{esc:09}{esc:02}maybe...",
+   "en": "That potion{esc:09}{esc:20}...{esc:09}{esc:02}I'd kinda like{nl}a little of it{esc:09}{esc:20}...{esc:09}{esc:02}maybe...",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00682",
    "jp": "ふむ…。{nl}俺も妙にメガネが曇るな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これは何か嫌な兆候だ。",
-   "en": "Hmm...{nl}My glasses are oddly fogging up{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is an ill omen.",
+   "en": "Hmm...{nl}My glasses are strangely fogged too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is an ill omen.",
    "max": 255,
    "op": "msg"
   },
@@ -173,14 +173,14 @@
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:007c2",
    "jp": "僕の胸もドキドキしてます{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何か、変な物を感じるといいますか。{nl}おかしいです。",
-   "en": "My heart's pounding too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I sense something strange, I mean.{nl}It's odd.",
+   "en": "My heart's pounding too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's like I sense something weird,{nl}or... It's strange.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:0085a",
    "jp": "ねぇ、マスター{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっきの話{esc:09}{esc:20}…{esc:09}{esc:02}クスリをもらうって話、{nl}やっぱりなかったことに…。",
-   "en": "Hey, Master{esc:09}{esc:20}.{esc:09}{esc:02}{nl}About earlier{esc:09}{esc:20}...{esc:09}{esc:02}getting the potion,{nl}let's just forget about it...",
+   "en": "Hey, Master{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That potion{esc:09}{esc:20}...{esc:09}{esc:02}the one I asked for?{nl}Let's forget I ever asked...",
    "max": 255,
    "op": "msg"
   },
@@ -292,14 +292,14 @@
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00ca4",
    "jp": "は、はい…。{nl}とほほほほほ…。",
-   "en": "Y-Yes ma'am...{nl}*sob sob*",
+   "en": "Y-Yes...{nl}Woe is me...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Clear:00ccc",
    "jp": "（{esc:09}{esc:20}…{esc:09}{esc:02}メガネの小僧{esc:09}{esc:20}…{esc:09}{esc:02}すまない）",
-   "en": "({esc:09}{esc:20}...{esc:09}{esc:02}Glasses kid{esc:09}{esc:20}...{esc:09}{esc:02}sorry)",
+   "en": "({esc:09}{esc:20}...{esc:09}{esc:02}Kid with the glasses{esc:09}{esc:20}...{esc:09}{esc:02}sorry.)",
    "max": 255,
    "op": "msg"
   },

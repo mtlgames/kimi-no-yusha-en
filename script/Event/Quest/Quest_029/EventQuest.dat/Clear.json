@@ -40,7 +40,7 @@
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:001a3",
    "jp": "今日は、いろいろ疲れたけど、{nl}何とか上手くいったわね。",
-   "en": "Today was exhausting in all sorts{nl}of ways, but it worked out somehow.",
+   "en": "What an exhausting day...{nl}But we pulled it off somehow.",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:005c9",
    "jp": "セ、セバスのせいだキー。{nl}こいつにそそのかされたキー。",
-   "en": "I-It's Sebas's fault, kee.{nl}He put us up to it, kee.",
+   "en": "I-It's Sebas's fault, kee.{nl}He put me up to it, kee.",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Quest/Quest_029/EventQuest.dat/Clear:006f4",
    "jp": "ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}　アンタたち！{nl}なにやってんのよぉ！",
-   "en": "Hey{esc:09}{esc:20}!{esc:09}{esc:02} You two!{nl}What do you think you're doinggg!",
+   "en": "Hey{esc:09}{esc:20}!{esc:09}{esc:02} You two!{nl}What do you think you're doooing!",
    "max": 255,
    "op": "msg"
   },

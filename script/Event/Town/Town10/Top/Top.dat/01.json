@@ -19,14 +19,14 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:0010c",
    "jp": "今はそれどころじゃないでしょ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたしたちの目的は、{nl}星鍵を直すことなんですからね！",
-   "en": "This is no time for that{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We're here to get the{nl}Star Key fixed, remember!",
+   "en": "Not now{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We're here to get the{nl}Star Key fixed, remember!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:0019c",
    "jp": "今は…だと{esc:09}{esc:20}？{esc:09}{esc:02}　まぁいい。{nl}ともかく、くれぐれも城の人間に{nl}失礼のないようにな。",
-   "en": "\"No time\"{esc:09}{esc:20}?{esc:09}{esc:02} ...Never mind.{nl}In any case, mind you don't{nl}offend anyone in the castle.",
+   "en": "\"Not now,\" you say{esc:09}{esc:20}?{esc:09}{esc:02} ...Never mind.{nl}In any case, mind you don't{nl}offend anyone in the castle.",
    "max": 255,
    "op": "msg"
   },
@@ -110,14 +110,14 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:00627",
    "jp": "それでだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}文献、伝承なんでも構わない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この城にある情報が欲しい。",
-   "en": "Which brings us here{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Records, legends, anything at all{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We want what this castle knows.",
+   "en": "Which brings us here{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Records, legends, anything at all{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We need any information you have.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:00691",
    "jp": "ふぅ{esc:09}{esc:20}…{esc:09}{esc:02}そのことなんだが、{nl}あれからオレは{nl}砦の責任を取って謹慎中でな。",
-   "en": "*sigh*{esc:09}{esc:20}...{esc:09}{esc:02} About that. Since then,{nl}I've been confined to quarters,{nl}takin' the blame for the fortress.",
+   "en": "*sigh*{esc:09}{esc:20}...{esc:09}{esc:02} About that. Since then,{nl}I've been on suspension over what{nl}happened at the fortress.",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:00873",
    "jp": "あらら{esc:09}{esc:20}…{esc:09}{esc:02}こう空振り続きだと、{nl}さすがにそろそろ{nl}厳しくなってくるわね。",
-   "en": "Oh dear{esc:09}{esc:20}...{esc:09}{esc:02} With strike after{nl}strike like this, things are{nl}really getting tough.",
+   "en": "Oh dear{esc:09}{esc:20}...{esc:09}{esc:02} If we keep coming up{nl}empty-handed, things are going to{nl}get really tough.",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:00973",
    "jp": "星の加護か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさに神にもすがりたい状況だな。",
-   "en": "The stars' protection...{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We would cling even to God now.",
+   "en": "The stars' protection..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Right now, we would gladly beg{nl}even God for help.",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:00bfa",
    "jp": "本気か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}旅のほう、随分困っているようだな。",
-   "en": "You're serious...{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Your journey must be in a real bind.",
+   "en": "You're serious..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You lot must be in a real bind.",
    "max": 255,
    "op": "msg"
   },
@@ -390,14 +390,14 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:015e5",
    "jp": "ふん…兵士に突き出さないで{nl}こんなところまでつれて来るなんて…",
-   "en": "Hmph... Not turning us over to the{nl}soldiers, dragging us out here...",
+   "en": "Hmph... You brought us all the way{nl}out here instead of turning us in...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:0162d",
    "jp": "ワタシたちに、{nl}恩でも売ったつもり！？",
-   "en": "Think you've made us owe{nl}you one or something!?",
+   "en": "What, trying to put us{nl}in your debt!?",
    "max": 255,
    "op": "msg"
   },
@@ -432,7 +432,7 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:0179f",
    "jp": "まぁ、アンタがそこまで言うなら{nl}ここで戦ってあげる。",
-   "en": "Well, if you insist that much,{nl}I'll fight you here.",
+   "en": "Well, if you insist that badly,{nl}I'll let you fight me here.",
    "max": 255,
    "op": "msg"
   },
@@ -474,7 +474,7 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:01a12",
    "jp": "元気出して{esc:09}{esc:20}！{esc:09}{esc:02}　今はムリでも、次は{nl}勝てるようにがんばればいいじゃない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、またね！",
-   "en": "Cheer up{esc:09}{esc:20}!{esc:09}{esc:02} You can't win now, but{nl}just work hard to win next time{esc:09}{esc:20}.{esc:09}{esc:02}{nl}See you!",
+   "en": "Cheer up{esc:09}{esc:20}!{esc:09}{esc:02} You may not win now, but{nl}keep at it and you'll win next time{esc:09}{esc:20}.{esc:09}{esc:02}{nl}See you!",
    "max": 255,
    "op": "msg"
   },

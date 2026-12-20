@@ -33,14 +33,14 @@
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Clear:00168",
    "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}てっきりでかいものを{nl}想像していたが…そうだったんだな。",
-   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02} I'd pictured somethin' big,{nl}but... so that's how it was.",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02} I'd pictured somethin' big,{nl}but... so it was a little one, huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_046/EventQuest.dat/Clear:001ed",
    "jp": "王＝大きい魔物{esc:09}{esc:20}…{esc:09}{esc:02}という想像のせいで、{nl}今までやつを見つけられなかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こういうこともあるんだな。",
-   "en": "Picturing a king as a big monster{esc:09}{esc:20}...{esc:09}{esc:02}{nl}is why it went unfound until now{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I suppose such things happen.",
+   "en": "Everyone assumed a king was big{esc:09}{esc:20}...{esc:09}{esc:02}{nl}That is why no one found it sooner{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I suppose such things happen.",
    "max": 255,
    "op": "msg"
   },

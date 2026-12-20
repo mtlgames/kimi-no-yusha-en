@@ -12,7 +12,7 @@
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:000b5",
    "jp": "美容のためのクスリ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんだか、いつもと違うわね。{nl}女の人の依頼かしら。",
-   "en": "A beauty potion...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That's different from usual.{nl}Is it from a woman, I wonder?",
+   "en": "A beauty potion...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Well, that's a new one.{nl}Did a woman put in the request?",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:003b7",
    "jp": "スライムが落とす、{nl}{esc:03}スライム玉{esc:01}を８個だそうだ。",
-   "en": "Says here: the kind Slimes drop,{nl}{esc:03}Slime Balls{esc:01}, eight of 'em.",
+   "en": "Says here they want eight{nl}{esc:03}Slime Balls{esc:01}. Slimes drop 'em.",
    "max": 255,
    "op": "msg"
   },

@@ -215,7 +215,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:009c6",
    "jp": "あ、あの{esc:09}{esc:20}…{esc:09}{esc:02}なんで、{nl}命を粗末にするんですか？",
-   "en": "U-um{esc:09}{esc:20}...{esc:09}{esc:02}why would you treat{nl}your life so carelessly?",
+   "en": "U-um{esc:09}{esc:20}...{esc:09}{esc:02}why would you put{nl}your life in danger like that?",
    "max": 255,
    "op": "msg"
   },
@@ -236,14 +236,14 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:00ab1",
    "jp": "僕は{esc:09}{esc:20}…{esc:09}{esc:02}救える命があるなら、{nl}一つでも、救いたいです…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに、あのときのあなたは{esc:0F}{esc:10}",
-   "en": "I{esc:09}{esc:20}...{esc:09}{esc:02}if there's a life I can save,{nl}I want to save every one I can{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And besides, back then, you{esc:0F}{esc:10}",
+   "en": "I{esc:09}{esc:20}...{esc:09}{esc:02} If there's a life I can save,{nl}I want to save it, even just one{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And back then, your eyes{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:00b2d",
    "jp": "とても{nl}助けてほしそうな目をしてました。",
-   "en": "had the eyes of someone who{nl}really wanted to be saved.",
+   "en": "were practically begging{nl}for someone to help you.",
    "max": 255,
    "op": "msg"
   },
@@ -264,7 +264,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:00ba4",
    "jp": "{esc:09}{esc:09}………{esc:09}{esc:02}いの…。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:02}ickly...",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:02}weak...",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:00be3",
    "jp": "あたし、体が弱いの…。",
-   "en": "I'm sickly...",
+   "en": "My body's weak...",
    "max": 255,
    "op": "msg"
   },
@@ -348,7 +348,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:00e81",
    "jp": "ここにしかない思い出があるから{esc:09}{esc:20}…{esc:09}{esc:02}{nl}離れるのは嫌なのよ…。",
-   "en": "My memories are only here{esc:09}{esc:20}...{esc:09}{esc:02}{nl}That's why I don't want to leave...",
+   "en": "There are memories only this{nl}place holds{esc:09}{esc:20}...{esc:09}{esc:02}{nl}That's why I don't want to leave...",
    "max": 255,
    "op": "msg"
   },
@@ -390,7 +390,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:01052",
    "jp": "そ、そんな気休めの言葉なんて{nl}いらないわ！",
-   "en": "I-I don't need your{nl}empty comfort!",
+   "en": "D-don't just say that{nl}to make me feel better!",
    "max": 255,
    "op": "msg"
   },
@@ -404,7 +404,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:010e8",
    "jp": "うるさいわね！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そんな言葉、いらないったら{nl}いらないわよ！！",
-   "en": "Shut up!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I don't need words like that,{nl}I said I don't!!",
+   "en": "Shut up!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I said I don't want to hear it!{nl}I don't!!",
    "max": 255,
    "op": "msg"
   },
@@ -474,7 +474,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:013a0",
    "jp": "冗談にも程があるわよ！！",
-   "en": "Even a joke has its limits!!",
+   "en": "That's taking the joke way too far!!",
    "max": 255,
    "op": "msg"
   },

@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara01No00:0004b",
    "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　勇者様に従者様だ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ねぇ！　今日はどうしたの！？",
-   "en": "Oh{esc:09}{esc:20}!{esc:09}{esc:02} It's the Hero and Servants{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Hey! What's up today!?",
+   "en": "Oh{esc:09}{esc:20}!{esc:09}{esc:02} It's the Hero and servants{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Hey! What's up today!?",
    "max": 255,
    "op": "msg"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara01No00:00272",
    "jp": "そうだなぁ。この辺って、{nl}森で囲まれている以外、{nl}なにもないよ？",
-   "en": "Hmm. Around here, there's{nl}nothing but the forest{nl}all around, you know?",
+   "en": "Hmm. There's nothing much here{nl}except the forest all around,{nl}you know?",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara01No00:00427",
    "jp": "おねえちゃんたちも、{nl}手に入れたら、食べてみてね。",
-   "en": "If you get some, Big Sis,{nl}you should try them too.",
+   "en": "If you get some, Big Sis,{nl}you guys should try 'em too!",
    "max": 255,
    "op": "msg"
   },

@@ -124,7 +124,7 @@
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:004fe",
    "jp": "あんたと最後まで{nl}張り合ってた子供が多分、{nl}あんたの依頼を受けたやつらだぜ。",
-   "en": "That kid who was up against you{nl}till the end? Pretty sure they're{nl}the ones who took your job.",
+   "en": "That kid you were up against till{nl}the end? Pretty sure that's one of{nl}the folks who took your job.",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:005ea",
    "jp": "それに、結局は勝とうが負けようが{nl}その像があんたの物になったんだから{nl}問題ないじゃねえか。",
-   "en": "Besides, win or lose, that statue{nl}ended up yours in the end, so{nl}where's the problem?",
+   "en": "Besides, win or lose, you got{nl}the statue you wanted, so{nl}where's the problem?",
    "max": 255,
    "op": "msg"
   },

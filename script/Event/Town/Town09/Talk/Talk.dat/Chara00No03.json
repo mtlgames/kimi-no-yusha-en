@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No03:00048",
    "jp": "勇者様に従者様{nl}リュネートのこと頼みましたぞ。",
-   "en": "Hero, Servants,{nl}I leave Lunate in your care.",
+   "en": "Hero, servants,{nl}I leave Lunate in your care.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No03:000aa",
    "jp": "リュネート、たくさんの物を見て、{nl}たくさんの経験をして、{nl}立派に成長をするのじゃぞ。",
-   "en": "Lunate, see many things,{nl}have many experiences,{nl}and grow up fine and strong, eh?",
+   "en": "Lunate, see all you can,{nl}try all sorts of things,{nl}and grow up fine and strong, eh?",
    "max": 255,
    "op": "msg"
   }

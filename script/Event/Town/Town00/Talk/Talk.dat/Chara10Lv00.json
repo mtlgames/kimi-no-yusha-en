@@ -12,7 +12,7 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:0008b",
    "jp": "{esc:09}{esc:09}………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（なぁに、このおばあさん。{nl}　嫌な感じねー…）",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}.{esc:09}{esc:02}{nl}(What's with this old lady?{nl}How unpleasant...)",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}.{esc:09}{esc:02}{nl}(What's with this old lady?{nl}Talk about rude...)",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:001c1",
    "jp": "と思ったけど、やっぱり、{nl}解毒薬を五つにしようかねぇ。",
-   "en": "Or so I thought, but on second{nl}thought, maybe five Antidotes.",
+   "en": "No, on second thought,{nl}make that five Antidotes, dearie.",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:002e1",
    "jp": "んもう！{esc:09}{esc:20}！{esc:09}{esc:02}　なんなのよ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっきっから！{nl}コロコロ注文変えないでよ！",
-   "en": "Oh, come ON!{esc:09}{esc:20}!{esc:09}{esc:02} What is with you!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}This whole time!{nl}Quit changing your order!",
+   "en": "Oh, come ON!{esc:09}{esc:20}!{esc:09}{esc:02} What is with you!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You keep changing your order!{nl}Make up your mind!",
    "max": 255,
    "op": "msg"
   },

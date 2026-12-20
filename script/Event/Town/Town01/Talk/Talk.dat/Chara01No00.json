@@ -12,7 +12,7 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:000b0",
    "jp": "お主らも、そういった考えなら、{nl}やめておくがいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確実に力尽きて、下へと落ちる。",
-   "en": "If that's your idea too, my boy,{nl}best give it up{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You'll run out of strength and fall.",
+   "en": "If you young'uns have the same idea,{nl}best give it up{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You'll run out of strength and fall.",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:0026f",
    "jp": "どちらにせよ{esc:09}{esc:20}…{esc:09}{esc:02}魔王が現れるのは{nl}もっと先だといいのじゃが…。",
-   "en": "Either way{esc:09}{esc:20}...{esc:09}{esc:02}I'd hope the Demon{nl}King shows up a good while later...",
+   "en": "Either way{esc:09}{esc:20}...{esc:09}{esc:02}I pray the Demon{nl}King's coming is a long way off...",
    "max": 255,
    "op": "msg"
   }

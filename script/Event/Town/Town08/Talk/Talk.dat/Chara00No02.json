@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:0005a",
    "jp": "勇者様に従者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よろしければ、{nl}これをお持ちください。",
-   "en": "Hero, Servants{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If you like, please{nl}take this.",
+   "en": "Hero, servants{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If you like, please{nl}take this.",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:00234",
    "jp": "勇者様に従者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}強力な魔物が出てきたら{nl}ムリしないでください。",
-   "en": "Hero, Servants{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If strong monsters show up,{nl}don't push yourselves.",
+   "en": "Hero, servants{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If strong monsters show up,{nl}don't push yourselves.",
    "max": 255,
    "op": "msg"
   },

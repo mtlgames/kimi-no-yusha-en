@@ -68,7 +68,7 @@
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:002cb",
    "jp": "いたるところに、{nl}謎が仕掛けられてるらしくてな…。",
-   "en": "Seems they're packed with{nl}puzzles all over...",
+   "en": "Seems the place is riddled{nl}with puzzles...",
    "max": 255,
    "op": "msg"
   },
@@ -89,7 +89,7 @@
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:003da",
    "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}そんなことして{nl}遺跡を台無しにしてみろ。",
-   "en": "Whoa, whoa..{esc:09}{esc:20}.{esc:09}{esc:02} Try trashin'{nl}the ruins like that and see.",
+   "en": "Whoa, whoa..{esc:09}{esc:20}.{esc:09}{esc:02} If ya go and{nl}wreck the ruins like that...",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:005bb",
    "jp": "私なら…そいつ{esc:09}{esc:20}…{esc:09}{esc:02}うらむ。",
-   "en": "If it were me...that one{esc:09}{esc:20}...{esc:09}{esc:02}I'd hate.",
+   "en": "If it were me...whoever did it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'd never forgive.",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00748",
    "jp": "ちょっと、トム！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}最後のは関係ないでしょ！！",
-   "en": "Hey, Tom!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That last one's off-topic!!",
+   "en": "Hey, Tom!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That last one was uncalled for!!",
    "max": 255,
    "op": "msg"
   },

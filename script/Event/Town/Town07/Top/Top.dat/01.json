@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/01:004d3",
    "jp": "そいつは、よかった。{nl}ついでってわけでもないが、{nl}こっちにもいい報せがあるんだぜ？",
-   "en": "Glad to hear it.{nl}Not that it's a trade or anything,{nl}but I've got some good news too.",
+   "en": "Glad to hear it.{nl}While we're at it, I've got some{nl}good news of my own, y'know?",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/01:0075c",
    "jp": "魔王は、も{esc:09}{esc:0C}・う・{esc:09}{esc:02}倒したの！",
-   "en": "We al{esc:09}{esc:0C}-rea-dy{esc:09}{esc:02} beat the Demon King!",
+   "en": "We al{esc:09}{esc:0C}-read-y{esc:09}{esc:02} beat the Demon King!",
    "max": 255,
    "op": "msg"
   },
@@ -313,7 +313,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/01:00f18",
    "jp": "礼儀作法の勉強や礼服の仕立て、{nl}しばらく身動きがとれなくなるはずだ。",
-   "en": "Etiquette lessons, tailoring formal{nl}wear... We would be stuck there{nl}for quite some time.",
+   "en": "Etiquette lessons, fittings for{nl}formal attire... We would be stuck{nl}there for quite some time.",
    "max": 255,
    "op": "msg"
   },
@@ -348,7 +348,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/01:01122",
    "jp": "ワンダさん…どうしてあなたが",
-   "en": "Wanda-san... Why are you the one...",
+   "en": "Wanda-san...{nl}Why are you the one narrating...",
    "max": 255,
    "op": "msg"
   },
@@ -390,7 +390,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/01:012ca",
    "jp": "まぁな。あんたたちも、{nl}近くまで来ることがあったら、{nl}顔くらいは見せてくれよ？",
-   "en": "Pretty much. If you folks are{nl}ever in the neighborhood,{nl}at least come show your face, yeah?",
+   "en": "Pretty much. If you folks are{nl}ever in the neighborhood,{nl}at least come show your faces, yeah?",
    "max": 255,
    "op": "msg"
   },

@@ -26,7 +26,7 @@
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:00172",
    "jp": "ほら、報酬。{nl}これで元気出せって、な？",
-   "en": "Here, your reward.{nl}Cheer up with this, huh?",
+   "en": "Here, your reward.{nl}Maybe that'll cheer ya up, eh?",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0024a",
    "jp": "なぁに、シケたツラしてんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お嬢ちゃんは、もっと、こう{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ワガママで元気で、ちょっとドジでー",
-   "en": "What's with the long face{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You're supposed to be more, like{esc:09}{esc:20}...{esc:09}{esc:02}{nl}bratty and peppy and a bit klutzy--",
+   "en": "What's with the long face{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You're supposed to be more, like{esc:09}{esc:20}...{esc:09}{esc:02}{nl}bratty and peppy and a bit klutzy--",
    "max": 255,
    "op": "msg"
   },

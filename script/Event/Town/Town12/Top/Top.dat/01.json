@@ -68,7 +68,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/01:002e9",
    "jp": "全然、雰囲気出てないじゃないー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やる気がそがれちゃうわ。",
-   "en": "There's no atmosphere at all{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It totally kills my motivation.",
+   "en": "There's no atmosphere at all{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Now I'm not even in the mood.",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/01:0039e",
    "jp": "タンゴさんに言われなくても{nl}そんなことわかってるわよ！{nl}もう！",
-   "en": "I know that without you telling{nl}me, Tango-san!{nl}Honestly!",
+   "en": "I know that, Tango-san!{nl}You don't have to tell me!{nl}Honestly!",
    "max": 255,
    "op": "msg"
   },
@@ -222,7 +222,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/01:00907",
    "jp": "ええ！{nl}この次も勝たなきゃ{esc:0F}{esc:0E}{esc:10}ってあら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}タンゴさん…？",
-   "en": "Yeah!{nl}Gotta win the next one too{esc:0F}{esc:0E}{esc:10}huh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Tango-san...?",
+   "en": "Yeah!{nl}Gotta win the next one{esc:0F}{esc:0E}{esc:10} Huh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Tango-san...?",
    "max": 255,
    "op": "msg"
   },
@@ -334,7 +334,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/01:00e90",
    "jp": "ふふっ{esc:09}{esc:20}！{esc:09}{esc:02}　じゃんけんだったら{nl}子供の頃から負けたことないのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ここまで来たら{esc:09}{esc:20}…{esc:09}{esc:02}優勝を狙うわ！",
-   "en": "Heh heh{esc:09}{esc:20}!{esc:09}{esc:02} At rock-paper-scissors,{nl}I've never lost since I was a kid{esc:09}{esc:20}!{esc:09}{esc:02}{nl}This far in{esc:09}{esc:20}...{esc:09}{esc:02}I'm going for the win!",
+   "en": "Heh heh{esc:09}{esc:20}!{esc:09}{esc:02} Rock-paper-scissors?{nl}I haven't lost since I was a kid{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Now{esc:09}{esc:20}...{esc:09}{esc:02}I'm going for the title!",
    "max": 255,
    "op": "msg"
   },
@@ -425,7 +425,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/01:0113e",
    "jp": "そんなぁ…{esc:09}{esc:20}。{esc:09}{esc:02}こんなところで{nl}負けちゃうなんて…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}くやしいわーーー！！",
-   "en": "Nooo..{esc:09}{esc:20}.{esc:09}{esc:02} To lose at{nl}a point like this..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's so frustratiiing!!",
+   "en": "Nooo..{esc:09}{esc:20}.{esc:09}{esc:02} I made it this far{nl}only to lose now..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's so frustratiiing!!",
    "max": 255,
    "op": "msg"
   },
@@ -642,7 +642,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/01:01ba9",
    "jp": "かわいいと思うけどなあ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあ、ギルドに行こう。{nl}おじさんも待ってると思うし。",
-   "en": "I think it's cute, though{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Well, let's go to the Guild.{nl}The mister there must be waiting.",
+   "en": "I think it's cute, though{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's go to the Guild, then.{nl}I bet that man's waiting for us.",
    "max": 255,
    "op": "msg"
   }

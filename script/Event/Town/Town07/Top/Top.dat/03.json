@@ -40,7 +40,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/03:00195",
    "jp": "どうしたの{esc:09}{esc:20}？{esc:09}{esc:02}　ティオちゃん。",
-   "en": "What's wrong{esc:09}{esc:20}?{esc:09}{esc:02} Tio-chan.",
+   "en": "Tio-chan{esc:09}{esc:20}?{esc:09}{esc:02} What's wrong?",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town07/Top/Top.dat/03:00399",
    "jp": "あの人たちに冷たいこと言ってたけど{nl}岩が落ちてきたとき、助けたし、{nl}それに、あの癒しの石だって{esc:0F}{esc:10}",
-   "en": "You were cold to those people, but{nl}you saved them when the rocks fell,{nl}and that Healing Stone, too{esc:0F}{esc:10}",
+   "en": "You were cold to those people, but{nl}you saved them when the rocks fell,{nl}and what about the Healing Stone{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },

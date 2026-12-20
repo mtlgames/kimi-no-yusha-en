@@ -68,7 +68,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:0034c",
    "jp": "まったく…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何をやっているんだティオ。",
-   "en": "Honestly..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What are you doing, Tio.",
+   "en": "Honestly..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What are you doing, Tio?",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00a8a",
    "jp": "タンゴさん、なんで、{nl}あんなに子供だけに優しいの？",
-   "en": "Tango-san, why are you so{nl}nice only to kids?",
+   "en": "How come kids are the only ones{nl}you're nice to, Tango-san?",
    "max": 255,
    "op": "msg"
   },
@@ -313,7 +313,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00c9f",
    "jp": "当然のことをしたまでだ。{nl}礼はいらん。",
-   "en": "I only did what was natural.{nl}No thanks needed.",
+   "en": "I only did what anyone would.{nl}No thanks needed.",
    "max": 255,
    "op": "msg"
   },
@@ -327,14 +327,14 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00d19",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}そういうところだけは{nl}優しくないのね…。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}That's the one part of{nl}you that isn't nice...",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Funny how that's the one{nl}thing you're not nice about...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00d96",
    "jp": "なにか困ったことがあったら{nl}おねえさんたちに言ってね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なにか手伝えるかもしれないから。",
-   "en": "If you ever have any trouble,{nl}tell us big sisters, okay{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Maybe we can help.",
+   "en": "If you ever have any trouble,{nl}just let us know, okay{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Maybe we can help.",
    "max": 255,
    "op": "msg"
   },
@@ -362,7 +362,7 @@
   {
    "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00edf",
    "jp": "楽しみにしててね！",
-   "en": "Look forward to it!",
+   "en": "It's gonna be great!",
    "max": 255,
    "op": "msg"
   }

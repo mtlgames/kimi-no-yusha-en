@@ -40,21 +40,21 @@
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:001f8",
    "jp": "そういうやつに限って{nl}コテンパンにやられるんだよ！{nl}浮き足立ってるんじゃねえ！",
-   "en": "It's always types like that who{nl}get their butts handed to 'em!{nl}Get your feet back on the ground!",
+   "en": "It's always loudmouths like you{nl}who get their butts handed to 'em!{nl}Get your feet back on the ground!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:0025c",
    "jp": "浮き足って人形のアンタに{nl}言われたくないわよ！",
-   "en": "\"Feet on the ground\"? Not from{nl}a doll like you, I won't!",
+   "en": "\"Feet on the ground\"? Says the doll{nl}whose feet never touch the ground!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:002d0",
    "jp": "で、依頼内容だが{esc:09}{esc:20}、{esc:09}{esc:02}{esc:05}ゴブリンウルフ{esc:01}、{nl}{esc:05}プテラノドン{esc:01}、{esc:05}ダークコンドル{esc:01}を{nl}３匹ずつ倒してきてくれるか？",
-   "en": "Now, about the job{esc:09}{esc:20},{esc:09}{esc:02} can you beat{nl}three each of {esc:05}Goblin Wolves{esc:01},{nl}{esc:05}Pteranodons{esc:01} and {esc:05}Dark Condors{esc:01}?",
+   "en": "Now, about the job{esc:09}{esc:20},{esc:09}{esc:02} take out three{nl}{esc:05}Goblin Wolves{esc:01}, three {esc:05}Pteranodons{esc:01}{nl}and three {esc:05}Dark Condors{esc:01}, will ya?",
    "max": 255,
    "op": "msg"
   },

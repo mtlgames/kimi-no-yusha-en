@@ -33,7 +33,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00203",
    "jp": "ウフ{esc:09}{esc:09}！{esc:09}{esc:02}　かわいいわねぇ{esc:09}{esc:20}！{esc:09}{esc:02}　顔よし{esc:09}{esc:20}！{esc:09}{esc:02}{nl}スタイルよし{esc:09}{esc:20}！{esc:09}{esc:02}　そっけない態度よし{esc:09}{esc:20}！{esc:09}{esc:02}{nl}すばらしいわ！！",
-   "en": "Tee hee{esc:09}{esc:09}!{esc:09}{esc:02} So cute{esc:09}{esc:20}!{esc:09}{esc:02} Nice face{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Nice figure{esc:09}{esc:20}!{esc:09}{esc:02} Nice cold attitude{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Simply marvelous!!",
+   "en": "Tee hee{esc:09}{esc:09}!{esc:09}{esc:02} So cute{esc:09}{esc:20}!{esc:09}{esc:02} Face, check{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Build, check{esc:09}{esc:20}!{esc:09}{esc:02} Cold shoulder, check{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Simply marvelous!!",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:0038a",
    "jp": "ティオ{esc:09}{esc:20}！{esc:09}{esc:02}　キミも見ているなら{nl}どうにかしろっ！{nl}これでは先に進めん！",
-   "en": "Tio{esc:09}{esc:20}!{esc:09}{esc:02} If you're watching,{nl}do something about this!{nl}I can't go anywhere like this!",
+   "en": "Tio{esc:09}{esc:20}!{esc:09}{esc:02} Don't just watch,{nl}do something about this!{nl}I can't go anywhere like this!",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:005f9",
    "jp": "く…！{esc:09}{esc:20}！{esc:09}{esc:02}　こうなったらっ！！",
-   "en": "Ngh...!{esc:09}{esc:20}!{esc:09}{esc:02} If it's come to this!!",
+   "en": "Ngh...!{esc:09}{esc:20}!{esc:09}{esc:02} You leave me no choice!!",
    "max": 255,
    "op": "msg"
   },
@@ -166,7 +166,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:008b7",
    "jp": "それじゃ、タンゴちゃんに{nl}いつでも待ってるわって{nl}伝えてちょうだい。それじゃあね。",
-   "en": "Well then, tell Tango-chan{nl}I'll be waiting for him anytime.{nl}Toodles!",
+   "en": "Well then, tell Tango-chan{nl}I'll be here for him anytime.{nl}Toodles!",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00a31",
    "jp": "その言葉は、先の俺の姿を見て{nl}発言していると取っていいのか？",
-   "en": "Am I to take it you say that{nl}after seeing what happened to me?",
+   "en": "You saw what happened to me,{nl}and you still say that?",
    "max": 255,
    "op": "msg"
   },

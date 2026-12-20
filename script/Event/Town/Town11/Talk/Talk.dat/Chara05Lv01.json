@@ -12,7 +12,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:000a9",
    "jp": "ああ、あなたも巡礼の方ですね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}塔の中には立ち入れませんが、{nl}外から眺めるだけでも充分です。",
-   "en": "Ah, you are a pilgrim too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}None may enter the tower, but just{nl}gazing on it from outside is enough.",
+   "en": "Ah, you are a pilgrim too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You cannot enter the tower, but just{nl}gazing on it from outside is enough.",
    "max": 255,
    "op": "msg"
   },
@@ -110,7 +110,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:0062f",
    "jp": "まさか！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}いえ…なるほど、わかりました。{nl}貴重なお話ありがとうございます。",
-   "en": "It can't be!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}No... I see. I understand.{nl}Thank you for this valuable account.",
+   "en": "It can't be!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}No... I see. I understand.{nl}Thank you. That was most valuable.",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00877",
    "jp": "でも、塔の扉は開かないって言うのに、{nl}グレイさんは、どうやって入ったの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それと、さっきの光の話！",
-   "en": "But they say the tower door won't{nl}open. How did Gray-san get in{esc:09}{esc:20}?{esc:09}{esc:02}{nl}And what about that light just now!",
+   "en": "But they say the tower door won't{nl}open. How did Gray-san get in{esc:09}{esc:20}?{esc:09}{esc:02}{nl}And that story about the light!",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00ab3",
    "jp": "それと、塔の光の真実を！{nl}ボクたちは、そのために{nl}ここに来たんだから。",
-   "en": "And the truth of the tower's light!{nl}That's what we came{nl}here for, after all.",
+   "en": "And what the tower's light{nl}really is! That's what we came{nl}here for, after all.",
    "max": 255,
    "op": "msg"
   },
@@ -222,7 +222,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00d37",
    "jp": "フィジェのときみたいに{nl}血筋とか儀式が必要な仕掛けになると、{nl}ちょっと厄介かも？",
-   "en": "Like with Fije, if it's a device{nl}that needs a bloodline or a ritual,{nl}it could be kind of a pain, huh?",
+   "en": "If it's like with Fije and needs{nl}the right bloodline or a ritual,{nl}it could be kind of a pain, huh?",
    "max": 255,
    "op": "msg"
   },
@@ -243,7 +243,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00ed9",
    "jp": "まぁ、普通に考えれば{nl}ティオの言う通りなのだがな…。",
-   "en": "Well, by normal logic,{nl}Tio would be right...",
+   "en": "Well, ordinarily,{nl}Tio would be right...",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00fb2",
    "jp": "もー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ごちゃごちゃ言ってないで、{nl}とにかく塔に向かうわよ！",
-   "en": "Ugh{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Quit your quibbling, all of you,{nl}we're heading for the tower!",
+   "en": "Ugh{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Quit going on about it!{nl}We're heading to the tower, period!",
    "max": 255,
    "op": "msg"
   },
@@ -271,7 +271,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:0109a",
    "jp": "そんな{esc:09}{esc:20}…{esc:09}{esc:02}ティオさん。{nl}そ、それは、ちょっと乱暴すぎます。",
-   "en": "Oh no{esc:09}{esc:20}...{esc:09}{esc:02}Tio-san.{nl}Th-that's a little too rough!",
+   "en": "Oh no{esc:09}{esc:20}...{esc:09}{esc:02}Tio-san.{nl}Th-that's a little too drastic!",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:01194",
    "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオちゃんの言ってることは{nl}乱暴だけど{esc:0F}{esc:0E}{esc:10}",
-   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What Tio-chan's saying is{nl}rough, but{esc:0F}{esc:0E}{esc:10}",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tio-chan's idea is a bit{nl}drastic, but{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -320,7 +320,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:012cc",
    "jp": "決まれば、すぐに出発よ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そう{esc:09}{esc:20}！{esc:09}{esc:02}　いつも通りにね！！",
-   "en": "Once it's settled, we leave at once{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That's right{esc:09}{esc:20}!{esc:09}{esc:02} Same as always!!",
+   "en": "So it's settled. Let's get moving{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That's right{esc:09}{esc:20}!{esc:09}{esc:02} Same as always!!",
    "max": 255,
    "op": "msg"
   }

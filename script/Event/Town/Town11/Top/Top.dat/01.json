@@ -19,7 +19,7 @@
   {
    "id": "Event/Town/Town11/Top/Top.dat/01:000cd",
    "jp": "だったら、このまま向かっちゃえば{nl}いいじゃない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうして、こんなところに寄るの？",
-   "en": "Then let's just keep going there{nl}already{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Why stop off at a place like this?",
+   "en": "Then why not just head{nl}straight there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Why stop off at a place like this?",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Town/Town11/Top/Top.dat/01:0024a",
    "jp": "だから、{nl}この街で情報を集めようってわけね。",
-   "en": "So that's why{nl}we're gathering info in this city.",
+   "en": "So that's why{nl}we're asking around in this city.",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Town/Town11/Top/Top.dat/01:00383",
    "jp": "さすがのアタシも、{nl}あそこは{esc:09}{esc:20}…{esc:09}{esc:02}ちょっとね。",
-   "en": "Even someone like me is{nl}a bit{esc:09}{esc:20}...{esc:09}{esc:02}iffy about that place.",
+   "en": "Even for me, that place{nl}is just{esc:09}{esc:20}...{esc:09}{esc:02} a bit much.",
    "max": 255,
    "op": "msg"
   },
@@ -89,7 +89,7 @@
   {
    "id": "Event/Town/Town11/Top/Top.dat/01:0048f",
    "jp": "ここは人種を問わず、{nl}神への信仰が強い者たちが{nl}集まる街です。",
-   "en": "Regardless of race, this city{nl}draws those with a strong{nl}faith in God.",
+   "en": "This city draws people of every{nl}race who share a strong{nl}faith in God.",
    "max": 255,
    "op": "msg"
   },
@@ -110,7 +110,7 @@
   {
    "id": "Event/Town/Town11/Top/Top.dat/01:005b9",
    "jp": "そういうことだ。{nl}くれぐれも、情報集めは慎重に{esc:0F}{esc:10}",
-   "en": "Exactly.{nl}Be very careful gathering info{esc:0F}{esc:10}",
+   "en": "Exactly.{nl}Be very careful asking around{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Town/Town11/Top/Top.dat/01:007d0",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}それに風が教えてくれたんです。{nl}星海の向こう側で、{nl}多くの命が消えたって…。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}And the wind told me.{nl}That beyond the Star Sea,{nl}many lives were lost...",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}And the wind told me{nl}that beyond the Star Sea,{nl}many lives were lost...",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Town/Town11/Top/Top.dat/01:008b9",
    "jp": "急いだほうがよさそうだわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、なにが起きているのか、{nl}さっさと情報を集めるわよ！",
-   "en": "We'd better hurry..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Now then, let's gather info on{nl}what's going on, and fast!",
+   "en": "We'd better hurry..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Now then, let's find out{nl}what's going on, and fast!",
    "max": 255,
    "op": "msg"
   },

@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No02:00048",
    "jp": "あの雲の影響で、大陸に渡る人が{nl}少なくなってるみたいだね。",
-   "en": "Seems that cloud has fewer people{nl}crossing over to the mainland.",
+   "en": "Seems fewer people are flying to{nl}the mainland because of that cloud.",
    "max": 255,
    "op": "msg"
   },
@@ -19,7 +19,7 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No02:000d7",
    "jp": "運行再開したのに、{nl}乗る人がいないんじゃ、{nl}なんだかなぁ…。",
-   "en": "The flights are running again,{nl}but if nobody's riding them,{nl}what's the point...",
+   "en": "The flights are running again,{nl}but with no one on board...{nl}what's the point...",
    "max": 255,
    "op": "msg"
   }

@@ -68,7 +68,7 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:001e8",
    "jp": "毎日、あれに乗って、{nl}大陸に夢を持って行く者。",
-   "en": "Every day, people ride it to{nl}take their dreams to the mainland.",
+   "en": "Every day, some fly to the mainland{nl}to chase their dreams.",
    "max": 255,
    "op": "msg"
   },
@@ -208,7 +208,7 @@
   {
    "id": "Event/Town/Town01/Talk/Talk.dat/Chara03No00:00797",
    "jp": "ええ。感謝するわ。",
-   "en": "Yes. Thank you kindly.",
+   "en": "Yes. Thanks, that really helps.",
    "max": 255,
    "op": "msg"
   },

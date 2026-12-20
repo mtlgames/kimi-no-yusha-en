@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0004b",
    "jp": "あれを見ろ。{nl}あの老人、村人から妙に避けられてる。",
-   "en": "Look over there. The villagers are{nl}strangely avoiding that old man.",
+   "en": "Look at that old man.{nl}Odd how the villagers avoid him.",
    "max": 255,
    "op": "msg"
   },
@@ -47,14 +47,14 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00290",
    "jp": "お主、準備はできたかのぅ？",
-   "en": "Are you ready, then, eh?",
+   "en": "Ready to begin, are you, lad?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:002c2",
    "jp": "ご老人。{nl}なぞなぞを出す前に一つだけ{nl}頼みごとを聞いてくれないか。",
-   "en": "Old man.{nl}Before you pose your riddles,{nl}will you grant me one request?",
+   "en": "Good sir.{nl}Before you pose your riddles,{nl}will you grant me one request?",
    "max": 255,
    "op": "msg"
   },
@@ -285,7 +285,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:008c6",
    "jp": "手紙",
-   "en": "Letter",
+   "en": "Wax seal",
    "max": 255,
    "op": "choice"
   },
@@ -341,14 +341,14 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00ae6",
    "jp": "「食べてはいけないよ」と言われる{nl}鍋料理はなんでしょう？",
-   "en": "What pot dish has a name that{nl}tells you, \"Don't eat it\"?",
+   "en": "Which hotpot's name tells you{nl}it's not yours to eat?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00b2b",
    "jp": "{esc:0B}「食べてはいけないよ」と言われる{nl}鍋料理はなんでしょう？",
-   "en": "{esc:0B}What pot dish has a name that{nl}tells you, \"Don't eat it\"?",
+   "en": "{esc:0B}Which hotpot's name tells you{nl}it's not yours to eat?",
    "max": 255,
    "op": "msg"
   },
@@ -369,21 +369,21 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00b7b",
    "jp": "よせ鍋",
-   "en": "Fondue",
+   "en": "Nacho Hotpot",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00bb1",
    "jp": "よせ鍋{esc:09}{esc:20}…{esc:09}{esc:02}よせ、鍋…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よせ{esc:09}{esc:20}！{esc:09}{esc:02}　鍋…。",
-   "en": "Fondue{esc:09}{esc:20}...{esc:09}{esc:02}fon, due..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Fon-don't{esc:09}{esc:20}!{esc:09}{esc:02} Don't eat it...",
+   "en": "Nacho Hotpot{esc:09}{esc:20}...{esc:09}{esc:02}Nacho, hotpot..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hands off{esc:09}{esc:20}!{esc:09}{esc:02} Not yo' hotpot...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00bfb",
    "jp": "うむ。全問正解じゃ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}お主、よくワシのなぞなぞを{nl}全クリアすることができたのう！",
-   "en": "Mm. All correct{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Well done, clearing every last{nl}one of my riddles, eh!",
+   "en": "Mm. All correct{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You solved every last one of my{nl}riddles! Quite a feat, lad!",
    "max": 255,
    "op": "msg"
   },
@@ -397,7 +397,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00c96",
    "jp": "は{esc:09}{esc:20}？{esc:09}{esc:02}　何を言っておるのじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワシは認めぬぞ？",
-   "en": "Eh{esc:09}{esc:20}?{esc:09}{esc:02} What are you talking about{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I agreed to no such thing, eh?",
+   "en": "Eh{esc:09}{esc:20}?{esc:09}{esc:02} What are you on about, lad{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I never agreed to that!",
    "max": 255,
    "op": "msg"
   },
@@ -425,7 +425,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00e16",
    "jp": "ふん{esc:09}{esc:20}…{esc:09}{esc:02}言いがかりじゃ。{nl}ワシは考えるとは言ったが{nl}やめるとは一言も言っておらん！",
-   "en": "Hmph{esc:09}{esc:20}...{esc:09}{esc:02}false accusations.{nl}I said I'd consider it, but I{nl}never said a word about stopping!",
+   "en": "Hmph{esc:09}{esc:20}...{esc:09}{esc:02} Don't put words in my mouth!{nl}I said I'd consider it. I never{nl}said a word about stopping!",
    "max": 255,
    "op": "msg"
   },
@@ -607,7 +607,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01658",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}少しは住人の気持ちを理解できたか？",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Now do you understand a bit{nl}how the villagers feel?",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Do you have some idea now{nl}how the villagers feel?",
    "max": 255,
    "op": "msg"
   },
@@ -621,7 +621,7 @@
   {
    "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:016e7",
    "jp": "では、老人。{nl}これからなにをすべきか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}わかっているな？",
-   "en": "Then, old man.{nl}What you must do from now on{esc:09}{esc:20}...{esc:09}{esc:02}{nl}you understand?",
+   "en": "Well, old man,{nl}you know what you must do{esc:09}{esc:20}...{esc:09}{esc:02}{nl}don't you?",
    "max": 255,
    "op": "msg"
   },

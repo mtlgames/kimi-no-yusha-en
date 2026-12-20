@@ -40,14 +40,14 @@
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:00178",
    "jp": "ああ、いいとも{esc:09}{esc:20}。{esc:09}{esc:02}{nl}使ってこそ価値のあるものだし、{nl}それにその辺で採れるしねぇ。",
-   "en": "Oh, of course{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Things like this are worth more{nl}used. Besides, they grow nearby.",
+   "en": "Oh, of course{esc:09}{esc:20}.{esc:09}{esc:02}{nl}They're only good if you use 'em.{nl}Besides, they grow right nearby.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:001e3",
    "jp": "{esc:03}極上やくそう{esc:01}を{nl}２個手に入れた！",
-   "en": "Got 2{nl}{esc:03}Supreme Herb{esc:01}!",
+   "en": "Obtained{nl}{esc:03}Supreme Herb{esc:01} x2!",
    "max": 255,
    "op": "caption"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:0030f",
    "jp": "リュネートちゃん、{nl}なんだかうれしそうだねぇ。{nl}旅楽しいかい？",
-   "en": "Lunate-chan, dear, you look{nl}awfully happy somehow.{nl}Enjoying your journey?",
+   "en": "Lunate-chan, dear,{nl}you look happy as can be!{nl}Enjoying your travels?",
    "max": 255,
    "op": "msg"
   },

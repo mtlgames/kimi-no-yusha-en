@@ -61,14 +61,14 @@
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:00247",
    "jp": "プ、プレゼント{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちいちゃいし、一つしか{nl}ないけど……{esc:09}{esc:20}…{esc:09}{esc:02}やる。",
-   "en": "A-a present{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's tiny, and there's only{nl}one, but......{esc:09}{esc:20}.{esc:09}{esc:02}it's yours.",
+   "en": "A-a present{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's tiny, and there's only{nl}one, but{esc:09}{esc:20}...{esc:09}{esc:02} it's yours.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:002ab",
    "jp": "ううん。{nl}うれしい…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}その気持ちが、うれしいの！",
-   "en": "No, no.{nl}I'm so happy...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's the thought that counts!",
+   "en": "No, no.{nl}I'm so happy...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Happy you thought of me!",
    "max": 255,
    "op": "msg"
   },
@@ -89,14 +89,14 @@
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:00397",
    "jp": "わたしにも、ああいう王子様、{nl}現れたりしないかしらー？",
-   "en": "I wonder if a prince like that{nl}will ever show up for me~?",
+   "en": "I wonder if a prince like that{nl}will ever show up for meee?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:00408",
    "jp": "王子様というよりも、{nl}下僕になりそうだね。",
-   "en": "More like a servant than{nl}a prince, I bet.",
+   "en": "Your prince would probably end up{nl}as your servant, though.",
    "max": 255,
    "op": "msg"
   },

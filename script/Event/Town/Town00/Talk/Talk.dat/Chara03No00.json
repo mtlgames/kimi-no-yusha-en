@@ -131,7 +131,7 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:0045b",
    "jp": "構造もほかの遺跡よりかは{nl}わかりやすくなっているらしいぜ。",
-   "en": "Word is the layout's easier to{nl}figure out than other ruins, too.",
+   "en": "Word is these ruins are easier{nl}to find your way around than most.",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00655",
    "jp": "仕方ねぇな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかったよ、話してやるよ。",
-   "en": "Can't be helped, huh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Fine, I'll tell ya.",
+   "en": "Guess I can't say no..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}All right, I'll tell ya.",
    "max": 255,
    "op": "msg"
   },
