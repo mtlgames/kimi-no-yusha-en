@@ -10,7 +10,9 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 build.py` -> build/kimi_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kimi_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kimi_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kimi_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 2000 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- States:   `python -X utf8 tools/phase2_check.py` (regenerates `work/states/<scene>.dst` + proof shots, then a string-viewer sample; after any code, font or graphics change)
+- Viewer:   any string in the game's box: add `--script tools/debug/viewer.lua --var "VIEW_LIST=[[<abs path>/work/viewer/strings.tsv]]" --var "VIEW_IDS='<id>,..'"` to a warp with `SCENE='viewer'` and `--frames 20000` (list: `tools/debug/viewer_strings.py`; usage in viewer.lua)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 
