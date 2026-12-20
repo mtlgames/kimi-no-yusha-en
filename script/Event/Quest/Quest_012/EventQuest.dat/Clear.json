@@ -131,7 +131,7 @@
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:005c7",
    "jp": "あーー！！　忘れてた！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}勝負なら、わたしたちの勝ちよ！！",
-   "en": "Ahhh!! I almost forgot!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}If this was a contest, we won!!",
+   "en": "Ahhh!! I totally forgot!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}As for our contest, we won!!",
    "max": 255,
    "op": "msg"
   },
@@ -243,7 +243,7 @@
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Clear:00a62",
    "jp": "人は見かけによらんってことが{nl}よくわかっただろう{esc:09}{esc:20}？{esc:09}{esc:02}　だから、{nl}あんまり相手を甘く見るなよ？",
-   "en": "Now ya know you can't judge folks{nl}by their looks{esc:09}{esc:20}?{esc:09}{esc:02} So quit{nl}underestimatin' people, got it?",
+   "en": "So now ya see ya can't judge folks{nl}by their looks, right{esc:09}{esc:20}?{esc:09}{esc:02} So don't{nl}go sellin' people short, got it?",
    "max": 255,
    "op": "msg"
   },

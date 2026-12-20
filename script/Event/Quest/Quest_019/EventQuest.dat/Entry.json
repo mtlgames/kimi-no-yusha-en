@@ -26,7 +26,7 @@
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:000dd",
    "jp": "……確かに簡単だけど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにか、地味でつまらない{nl}依頼ねえ。",
-   "en": "......Sure, it's easy{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But what a plain, boring{nl}job it is.",
+   "en": "......Sure, it's easy{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But could this job be{nl}any more boring?",
    "max": 255,
    "op": "msg"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00392",
    "jp": "お弁当配達ですかー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とても楽しそうですわ～。",
-   "en": "Delivering box lunches{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What fun that sounds, my dear.",
+   "en": "Delivering box lunches{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Oh, that sounds delightful, dear!",
    "max": 255,
    "op": "msg"
   },
@@ -180,14 +180,14 @@
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:009a4",
    "jp": "おいおい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それくらいで足腰フラフラだと？{nl}どんだけヤワなんだっ！？",
-   "en": "Hey, hey{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Wobblin' on your legs over that?{nl}How flimsy can ya get!?",
+   "en": "Hey, hey{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Knees bucklin' already?{nl}What kinda wimp are ya!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Entry:00a06",
    "jp": "オレのように普段からしっかり歩いて{nl}鍛えてねえからそうなるんだっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}見よ！　このフットワーク！",
-   "en": "That's what ya get for not trainin'{nl}by walkin' every day like me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Behold! This footwork!",
+   "en": "That's what ya get for not trainin'{nl}by walkin' every day like me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Get a load of this footwork!",
    "max": 255,
    "op": "msg"
   },

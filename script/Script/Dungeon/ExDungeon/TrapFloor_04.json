@@ -5,7 +5,7 @@
   {
    "id": "Script/Dungeon/ExDungeon/TrapFloor_04:0000f",
    "jp": "{esc:05}フロアボーナス！{esc:01}{nl}報酬物獲得率増加",
-   "en": "",
+   "en": "{esc:05}Floor Bonus!{esc:01}{nl}Item Drop Rate Up",
    "max": 255,
    "op": "caption"
   }

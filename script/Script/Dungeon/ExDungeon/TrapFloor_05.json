@@ -5,7 +5,7 @@
   {
    "id": "Script/Dungeon/ExDungeon/TrapFloor_05:0000f",
    "jp": "{esc:05}フロアボーナス！{esc:01}{nl}獲得経験値増加",
-   "en": "",
+   "en": "{esc:05}Floor Bonus!{esc:01}{nl}Experience Up",
    "max": 255,
    "op": "caption"
   }

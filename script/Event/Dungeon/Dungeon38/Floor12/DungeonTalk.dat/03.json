@@ -82,7 +82,7 @@
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:0036e",
    "jp": "ほかに、深い理由などない。{nl}あるとしたら{esc:09}{esc:20}…{esc:09}{esc:02}我の気まぐれ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…これが答えだ。",
-   "en": "There is no deeper reason.{nl}If any{esc:09}{esc:20}...{esc:09}{esc:02}my own whim..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...That is my answer.",
+   "en": "There is no deeper reason.{nl}Unless{esc:09}{esc:20}...{esc:09}{esc:02}it be a whim of mine..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...That is my answer.",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:005b9",
    "jp": "その心に敬意を表して、この地の{nl}出入りを自由にしても構わぬ。",
-   "en": "In respect for that spirit, you may{nl}come and go here as you please.",
+   "en": "In honor of that spirit, you may{nl}come and go here as you please.",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:006df",
    "jp": "ふ…{esc:09}{esc:20}。{esc:09}{esc:02}この申し出を断らぬとはな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}再び相見えるとき、後悔せぬように{nl}腕をあげておけ…。",
-   "en": "Heh..{esc:09}{esc:20}.{esc:09}{esc:02} So you accept my offer..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}When next we meet, hone your skill{nl}well, lest you regret it...",
+   "en": "Heh..{esc:09}{esc:20}.{esc:09}{esc:02} So you accept my offer..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hone your skills now, lest you{nl}regret it when next we meet...",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:009ce",
    "jp": "リュネートさん、残念って、{nl}{esc:05}普通すぎて、本にできない{esc:09}{esc:20}～{esc:09}{esc:02}{esc:01}{nl}なんて理由じゃないでしょうね。",
-   "en": "Lunate-san, \"a shame\"? Don't tell me{nl}it's {esc:05}too ordinary to write a boo{esc:09}{esc:20}ok{esc:09}{esc:02}{esc:01}{nl}or some reason like that.",
+   "en": "Lunate-san, \"a shame\"? Don't tell me{nl}it's {esc:05}too ordinary for a boo{esc:09}{esc:20}ok{esc:09}{esc:02}{esc:01}{nl}or something like that.",
    "max": 255,
    "op": "msg"
   },

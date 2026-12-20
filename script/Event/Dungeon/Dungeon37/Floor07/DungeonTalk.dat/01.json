@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:001d3",
    "jp": "これ{esc:09}{esc:20}…{esc:09}{esc:02}星の記憶じゃない…ね。",
-   "en": "This{esc:09}{esc:20}...{esc:09}{esc:02}isn't a Star Memory... is it.",
+   "en": "This{esc:09}{esc:20}...{esc:09}{esc:02}isn't a Star Memory... is it?",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0055e",
    "jp": "ちょ、ちょっと～～{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんなのよ、この揺れは～～！",
-   "en": "H-heyyy{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What's with all this shakiiing!",
+   "en": "H-heyyy{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What's with all this shakiiing!?",
    "max": 255,
    "op": "msg"
   },

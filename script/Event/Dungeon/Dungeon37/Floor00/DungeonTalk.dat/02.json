@@ -40,7 +40,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:0016f",
    "jp": "おい、浮かれるのはいいが、{nl}{esc:05}会えるかも{esc:01}という程度だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あまり過度に期待するな。",
-   "en": "Hey, be giddy if you like, but we{nl}only {esc:05}might get to meet{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do not get your hopes up too high.",
+   "en": "Hey, be giddy all you like, but{nl}we {esc:05}might meet him{esc:01}, that is all{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do not get your hopes up too high.",
    "max": 255,
    "op": "msg"
   },

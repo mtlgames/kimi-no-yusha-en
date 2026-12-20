@@ -5,14 +5,14 @@
   {
    "id": "Script/Dungeon/Dn_33/Fl_05.dat/04:0003c",
    "jp": "{esc:03}凍てつく宝珠・緑{esc:01}を乗せた。",
-   "en": "",
+   "en": "Placed the {esc:03}Green Frost Orb{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_33/Fl_05.dat/04:000d2",
    "jp": "台座がある。",
-   "en": "",
+   "en": "There is a pedestal here.",
    "max": 255,
    "op": "msg"
   }

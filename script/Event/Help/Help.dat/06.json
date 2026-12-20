@@ -12,7 +12,7 @@
   {
    "id": "Event/Help/Help.dat/06:00095",
    "jp": "現在どの依頼を受けているのか、{nl}報酬や依頼内容は何だったのかは、{nl}この画面で確認できます。",
-   "en": "This screen shows which quests{nl}you've taken, and what their{nl}rewards and details were.",
+   "en": "You can check your active quests,{nl}what you need to do and what{nl}you'll earn on this screen.",
    "max": 255,
    "op": "msg"
   },

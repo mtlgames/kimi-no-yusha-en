@@ -40,7 +40,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara01:001a3",
    "jp": "いやいや、本当だって{esc:09}{esc:20}！{esc:09}{esc:02}{nl}山から下りたドワーフの武器屋って{nl}大陸中で評判になってるんだぜ？",
-   "en": "Nah, really{esc:09}{esc:20}!{esc:09}{esc:02} A dwarf weapon shop{nl}come down from the mountain? It's{nl}the talk of the whole mainland!",
+   "en": "I mean it{esc:09}{esc:20}!{esc:09}{esc:02} The whole mainland's{nl}talkin' about the weapons shop run{nl}by the Dwarves from the mountain!",
    "max": 255,
    "op": "msg"
   },
@@ -194,7 +194,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara01:00699",
    "jp": "あの旅を通して、{nl}もっと広く、人の役に立つ仕事を{nl}始めようと思った。",
-   "en": "\"That journey made me want to start{nl}work that helps people on a{nl}much wider scale.\"",
+   "en": "\"That journey made me want to find{nl}a way to help more people{nl}through my work.\"",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara01:00bb4",
    "jp": "まぁまぁ～、それはそれは～{nl}わかりましたわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}では、少々お待ちくださいませ～。",
-   "en": "Oh my, my! Well, well, well!{nl}Understood{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do wait just a moment, pleeease.",
+   "en": "Oh my, my! How wonderful!{nl}I understand{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Do wait just a moment, pleeease.",
    "max": 255,
    "op": "msg"
   },

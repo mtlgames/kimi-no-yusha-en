@@ -89,7 +89,7 @@
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:004d2",
    "jp": "こ、こんな砂は見たことがない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}光を吸収し、無限の色を持ち、{nl}一つ一つが環境によって変化する！",
-   "en": "I've never seen sand like this{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It soaks up light, has endless hues,{nl}each grain shifts with its setting!",
+   "en": "I-I've never seen sand like this{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It drinks in light! Endless hues!{nl}Each grain changes with its setting!",
    "max": 255,
    "op": "msg"
   },
@@ -110,7 +110,7 @@
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00649",
    "jp": "ま、どうやら依頼人も納得して{nl}くれたし、いいじゃねえか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そのアクセサリーはいらないのかい？",
-   "en": "Well, seems the client's happy,{nl}so all's well, ain't it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You don't need the accessory?",
+   "en": "Well, the client seems satisfied,{nl}so I'd say we're all good{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Sure ya don't want the accessory?",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00a7a",
    "jp": "ほら、報酬だ。{nl}今回はよくやってくれたな。{nl}また次も頼むぜ、お嬢ちゃん。",
-   "en": "Here, your reward.{nl}You did real good this time.{nl}Count on ya again, little lady.",
+   "en": "Here's your reward.{nl}You did real good this time.{nl}I'll be countin' on ya, little lady.",
    "max": 255,
    "op": "msg"
   },

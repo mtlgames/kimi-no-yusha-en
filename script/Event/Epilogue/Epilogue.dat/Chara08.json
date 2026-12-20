@@ -54,7 +54,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara08:00299",
    "jp": "おーい！{nl}こっち、注文まだか！？",
-   "en": "Hey!{nl}Where's our order over here!?",
+   "en": "Hey!{nl}We gonna get to order or what!?",
    "max": 255,
    "op": "msg"
   },
@@ -96,7 +96,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara08:003f9",
    "jp": "コーヒーとチョコケ一つ。",
-   "en": "A coffee and a choc-cake.",
+   "en": "Coffee and a slice of Choco-K.",
    "max": 255,
    "op": "msg"
   },
@@ -110,7 +110,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara08:0043c",
    "jp": "チョコケだよ、知らねーのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}コーヒーとチョコレートケーキって{nl}頼んでんだろうがよ！",
-   "en": "Choc-cake, ya don't know it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I'm orderin' a coffee and{nl}a chocolate cake, ain't I!",
+   "en": "Choco-K! Ya never heard of it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I'm orderin' a coffee and{nl}a chocolate cake, ain't I!",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara08:00c0d",
    "jp": "じゃあ～{esc:09}{esc:20}…{esc:09}{esc:0C}ワ・タ・シ・{esc:09}{esc:02}も{esc:09}{esc:20}！{esc:09}{esc:02}{nl}うふふふふふっ…。",
-   "en": "Theeen{esc:09}{esc:20}...{esc:09}{esc:0C}y-o-u t-o-{esc:09}{esc:02}o{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Hee hee hee hee...",
+   "en": "Theeen{esc:09}{esc:20}...{esc:09}{esc:0C}m-e t-o-{esc:09}{esc:02}o{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Hee hee hee hee...",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara08:00d4c",
    "jp": "まだだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あと、今、いいところなんだから{nl}邪魔しないでよ。",
-   "en": "Not yet{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Also, we're at a good part,{nl}so don't interrupt.",
+   "en": "Not yet{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And don't interrupt! We were{nl}just getting to the good part.",
    "max": 255,
    "op": "msg"
   },
@@ -509,7 +509,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara08:014c7",
    "jp": "いいんじゃよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ハイムちゃんの笑顔を見るのが{nl}ワシの日課じゃからな。",
-   "en": "It's quite all right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Seeing your smile, Heim-chan,{nl}is my daily routine.",
+   "en": "It's quite all right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I come by every day to see{nl}that smile of yours, Heim-chan.",
    "max": 255,
    "op": "msg"
   },
@@ -572,7 +572,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara08:01780",
    "jp": "（こいつらは、滅んでしまえ…！）",
-   "en": "(But these two can go perish...!)",
+   "en": "(But these two can drop dead...!)",
    "max": 255,
    "op": "msg"
   },

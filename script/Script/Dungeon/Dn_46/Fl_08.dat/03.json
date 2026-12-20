@@ -5,42 +5,42 @@
   {
    "id": "Script/Dungeon/Dn_46/Fl_08.dat/03:0000f",
    "jp": "墓石には、こう刻まれている。",
-   "en": "",
+   "en": "The gravestone bears these words:",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_46/Fl_08.dat/03:0003e",
    "jp": "{esc:0F}{esc:0E}{esc:0E}{esc:10}{nl}ここに眠る。",
-   "en": "",
+   "en": "{esc:0F}{esc:0E}{esc:0E}{esc:10}{nl}rests here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_46/Fl_08.dat/03:00066",
    "jp": "名前の部分が埋もれていて{nl}何と書かれているか判別できない。",
-   "en": "",
+   "en": "The name is buried, so you can't{nl}make out what it says.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_46/Fl_08.dat/03:000a7",
    "jp": "文字を読めるようにする",
-   "en": "",
+   "en": "Uncover the lettering",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/Dn_46/Fl_08.dat/03:000bf",
    "jp": "なにもしない",
-   "en": "",
+   "en": "Do nothing",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/Dn_46/Fl_08.dat/03:000e3",
    "jp": "地の底から激しい咆哮が轟いた！",
-   "en": "",
+   "en": "A violent roar thundered up from{nl}the depths of the earth!",
    "max": 255,
    "op": "msg"
   }

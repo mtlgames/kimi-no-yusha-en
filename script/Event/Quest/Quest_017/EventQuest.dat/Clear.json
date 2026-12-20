@@ -96,7 +96,7 @@
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:0049c",
    "jp": "はぁー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}散々な目にあっちゃったわねえ。",
-   "en": "Haaah..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What an ordeal that was.",
+   "en": "*Siiigh*..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What a nightmare that was!",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Quest/Quest_017/EventQuest.dat/Clear:00764",
    "jp": "そんな…こと…ない…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}恥ずか…しい。",
-   "en": "That's...not...true..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Embarr...assing.",
+   "en": "That's...not...true..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is...embarrassing.",
    "max": 255,
    "op": "msg"
   },

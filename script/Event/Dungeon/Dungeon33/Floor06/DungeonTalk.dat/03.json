@@ -40,7 +40,7 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00239",
    "jp": "{esc:09}{esc:08}私の命運も…ここまでのようだ{esc:09}{esc:20}。{nl}{esc:09}{esc:08}彼ら…兵器たちの意識とともに{nl}…私は往こう。",
-   "en": "{esc:09}{esc:08}My fate too, it seems, ends here{esc:09}{esc:20}.{nl}{esc:09}{esc:08}With them... the weapons' souls,{nl}...I shall go.",
+   "en": "{esc:09}{esc:08}My fate too, it seems, ends here{esc:09}{esc:20}.{nl}{esc:09}{esc:08}With them... the weapons' minds,{nl}...I shall go.",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:0084b",
    "jp": "ええ{esc:09}{esc:20}。{esc:09}{esc:02}では、行きましょう。{nl}囲まれたら厄介です。",
-   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02} Now, let us go.{nl}Being surrounded would be trouble.",
+   "en": "Yes{esc:09}{esc:20}.{esc:09}{esc:02} Now, let us go.{nl}We must not get surrounded.",
    "max": 255,
    "op": "msg"
   },
@@ -292,14 +292,14 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00d8e",
    "jp": "キミは{esc:09}{esc:20}…{esc:09}{esc:02}キミの強い想いは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}今でもボクたちを…。",
-   "en": "You{esc:09}{esc:20}...{esc:09}{esc:02}your strong will{esc:09}{esc:20}...{esc:09}{esc:02}{nl}even now, for our sake...",
+   "en": "You{esc:09}{esc:20}...{esc:09}{esc:02}your strong will{esc:09}{esc:20}...{esc:09}{esc:02}{nl}even now, it's protecting us...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00de5",
    "jp": "そして、世界を守るために…。",
-   "en": "And to protect the world...",
+   "en": "And protecting the world...",
    "max": 255,
    "op": "msg"
   },

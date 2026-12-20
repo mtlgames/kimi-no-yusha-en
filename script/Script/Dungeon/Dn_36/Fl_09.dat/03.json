@@ -5,14 +5,14 @@
   {
    "id": "Script/Dungeon/Dn_36/Fl_09.dat/03:0000f",
    "jp": "日沈むところ、闇の道あり。{nl}日昇るところ、光の道あり。",
-   "en": "",
+   "en": "Where the sun sets: a path of dark.{nl}Where it rises: a path of light.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_36/Fl_09.dat/03:0004f",
    "jp": "汝、なにを求め、ここにいる？",
-   "en": "",
+   "en": "What seekest thou, that thou{nl}standest here?",
    "max": 255,
    "op": "msg"
   }

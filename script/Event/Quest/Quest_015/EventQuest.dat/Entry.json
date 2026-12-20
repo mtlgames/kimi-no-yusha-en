@@ -5,7 +5,7 @@
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0004f",
    "jp": "これはな、引退した冒険者からの依頼で{nl}ある場所まで護衛して欲しいって話だ。",
-   "en": "This is a retired adventurer's job.{nl}He needs an escort somewhere.",
+   "en": "A retired adventurer needs ya{nl}to escort him somewhere.",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:004d8",
    "jp": "…老人扱いせず、{nl}常に気を配ればいいかと思います。",
-   "en": "...Don't treat him as elderly,{nl}but keep a constant eye on him,{nl}I would think.",
+   "en": "...I suggest we avoid treating him{nl}like an old man, while keeping{nl}a close eye on him at all times.",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00879",
    "jp": "ふん。別に名乗らんでもいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうせ、一回限りの依頼じゃからな。{nl}二度と会わぬ人間の名など…。",
-   "en": "Hmph. Don't bother with your name{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's a one-time job anyhow. Why{nl}learn names I'll never hear again...",
+   "en": "Hmph. No need to give your name{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's a one-time job anyhow. Names{nl}of folks I'll never see again...",
    "max": 255,
    "op": "msg"
   },
@@ -236,7 +236,7 @@
   {
    "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00b7b",
    "jp": "はいはい、わかりました！{nl}じゃあ、行くわよ！",
-   "en": "Fine, fine, understood!{nl}Let's go, then!",
+   "en": "Yeah, yeah, I get it!{nl}Let's go, then!",
    "max": 255,
    "op": "msg"
   },

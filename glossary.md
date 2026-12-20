@@ -136,6 +136,7 @@ previous Hero's servant; 英雄 lowercase "hero" (not the title); 鍵技 "Key Sk
 |---|---|---|---|---|
 | 勇者 | Hero | | title; 勇者様 = "Hero" (no -sama on a title); 星の勇者 = Star Hero; 先代勇者 = previous Hero | Brave |
 | 魔王 | Demon King | | | Demon Lord, Maou |
+| 蒼鉛石 | Bismuth | | ore in item names: Bismuth Sword, Bismuth Plate | Azure Lead, Blue Lead |
 | 四天王 | Four Heavenly Kings | | | Big Four |
 | 神 | God | | the god who rules Midiarias (神様 too) | |
 | 星鍵 | Star Key | | the hero's weapon | |

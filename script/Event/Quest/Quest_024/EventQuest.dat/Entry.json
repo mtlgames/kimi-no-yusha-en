@@ -54,7 +54,7 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00351",
    "jp": "おう！　失礼だぜ、このモジャモジャ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}セラはこうみえてもベテラン冒険者だ！{nl}なめてもらっちゃあ困るなあ？",
-   "en": "Oi! That's rude, ya shaggy mop{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Sera may look small, but she's a{nl}veteran! Don't go sellin' her short!",
+   "en": "Oi! That's rude, ya shaggy mop{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Sera's a veteran adventurer!{nl}Don't let her size fool ya!",
    "max": 255,
    "op": "msg"
   },
@@ -124,21 +124,21 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:006ff",
    "jp": "何言ってやがる、このポンコツ魔術師。{nl}それと、セラへの侮辱も許さねー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}自慢のこの足で蹴り飛ばすぞ！",
-   "en": "Pipe down, ya busted-up mage!{nl}And no insultin' Sera, neither{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'll kick ya with my mighty legs!",
+   "en": "What're ya on about, ya lousy mage?{nl}And no insultin' Sera, neither{esc:09}{esc:20}!{esc:09}{esc:02}{nl}My mighty legs'll kick ya flyin'!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00781",
    "jp": "なーに言ってるのよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんたに蹴る足なんてないでしょ！{nl}セラさんも何か言ってやってよ。",
-   "en": "What are you talking about{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You don't have any legs to kick!{nl}Sera-san, say something to him.",
+   "en": "Oh, please{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You don't have legs to kick with!{nl}Sera-san, say something to him!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00819",
    "jp": "ティ{esc:09}{esc:20}…{esc:09}{esc:02}ティオさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}トムはセラさんの腹話術で動く{nl}人形で{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "T{esc:09}{esc:20}...{esc:09}{esc:02}Tio-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tom is just a doll that Sera-san{nl}moves by ventriloquism{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "T{esc:09}{esc:20}...{esc:09}{esc:02}Tio-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tom's just a doll that Sera-san{nl}voices with ventriloquism{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00d55",
    "jp": "姉さま…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…うぅ。",
-   "en": "Sister..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Uuu.",
+   "en": "Sister..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...*sniff*",
    "max": 255,
    "op": "msg"
   },
@@ -348,7 +348,7 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01134",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}トム…返して？",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Give...Tom back?",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Can I have Tom back...?",
    "max": 255,
    "op": "msg"
   },
@@ -425,7 +425,7 @@
   {
    "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0144a",
    "jp": "ちょっと、耳貸してくれる？",
-   "en": "Mind lending me your ear?",
+   "en": "Can you lean in for a sec?",
    "max": 255,
    "op": "msg"
   },

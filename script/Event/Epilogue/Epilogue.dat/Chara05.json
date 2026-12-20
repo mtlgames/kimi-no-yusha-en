@@ -47,7 +47,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara05:00231",
    "jp": "女とあなどったことが{nl}お主の敗因じゃ。",
-   "en": "Scorning me for a woman{nl}was the cause of thy defeat.",
+   "en": "Thou didst think me weak for being{nl}a woman. That was thy undoing.",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara05:0032b",
    "jp": "これはそなたの強さに対する敬意と{nl}受け取るがよい。",
-   "en": "Accept this as my respect{nl}for thy strength.",
+   "en": "Take my hand as a token{nl}of my respect for thy strength.",
    "max": 255,
    "op": "msg"
   },
@@ -110,7 +110,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara05:00448",
    "jp": "おぉーっと{esc:09}{esc:20}！{esc:09}{esc:02}　両選手！{nl}お互いの健闘を称えあっている！！",
-   "en": "Whoa there{esc:09}{esc:20}!{esc:09}{esc:02} Look, folks!{nl}Both fighters are honoring each{nl}other's fine fight!!",
+   "en": "Look at that{esc:09}{esc:20}!{esc:09}{esc:02} What sportsmanship!{nl}Both fighters are giving each other{nl}credit for a hard-fought match!!",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara05:00668",
    "jp": "ドレスはもう嫌じゃ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あのような格好、{nl}外交のときだけで充分なのじゃ！！",
-   "en": "No more dresses, I say!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Such garb is quite enough at{nl}diplomatic functions!!",
+   "en": "No more dresses, I say!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I wear such garb for diplomacy{nl}alone, and that is quite enough!!",
    "max": 255,
    "op": "msg"
   },
@@ -271,7 +271,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara05:009e0",
    "jp": "まったく{esc:09}{esc:20}…{esc:09}{esc:02}旅を通して{nl}少しは成長したかと思えば…。",
-   "en": "Honestly{esc:09}{esc:20}...{esc:09}{esc:02}and here I thought{nl}your journey had grown you a bit...",
+   "en": "Hmph{esc:09}{esc:20}...{esc:09}{esc:02}and here I thought{nl}you'd grown up a bit on the road...",
    "max": 255,
    "op": "msg"
   },
@@ -292,14 +292,14 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara05:00aa3",
    "jp": "確かにそうじゃが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いないよりかはいたほうがよい。",
-   "en": "True enough{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but better you there than not, eh.",
+   "en": "True enough{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but better to have you there, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara05:00ae7",
    "jp": "しっかりと族長としての任、{nl}果たすのじゃぞ。",
-   "en": "You must fulfill your duties{nl}as chieftain properly, my girl.",
+   "en": "See that you do your duty{nl}as Chief, my girl.",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara05:00bdb",
    "jp": "シルクよ{esc:09}{esc:20}…{esc:09}{esc:02}一刻も早く{nl}族長としての自覚を身につけ、{nl}引退したワシを安心させてくれ…。",
-   "en": "Silk{esc:09}{esc:20}...{esc:09}{esc:02}hurry and grow into{nl}your role as chieftain, and let{nl}this retired old man rest easy...",
+   "en": "Silk{esc:09}{esc:20}...{esc:09}{esc:02}do hurry and grow into{nl}your role as Chief, so this old man{nl}can rest easy in retirement...",
    "max": 255,
    "op": "msg"
   },

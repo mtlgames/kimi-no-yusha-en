@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0004f",
    "jp": "一人でこんなところに来るなんて、{nl}どんな神経してるのかしら{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あぶないのに…。",
-   "en": "Coming all the way out here alone...{nl}What were they thinking{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's dangerous...",
+   "en": "Coming all the way out here alone...{nl}What were they thinking{esc:09}{esc:20}?{esc:09}{esc:02}{nl}It's dangerous...",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0072b",
    "jp": "なにボサッとしてんのよ。{nl}行くわよ。",
-   "en": "What are you spacing out for?{nl}We're going.",
+   "en": "Don't just stand there!{nl}Come on, we're going.",
    "max": 255,
    "op": "msg"
   },

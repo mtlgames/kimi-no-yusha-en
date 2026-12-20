@@ -5,7 +5,7 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0004f",
    "jp": "この依頼はな、{nl}ドワーフの子供の子守りだ。{nl}簡単な仕事でいいだろ？",
-   "en": "This job here's babysittin'{nl}a dwarf kid. Easy work,{nl}not bad, huh?",
+   "en": "This job here's babysittin'{nl}a dwarven kid. Easy work,{nl}not bad, huh?",
    "max": 255,
    "op": "msg"
   },
@@ -19,7 +19,7 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00114",
    "jp": "ドワーフの子供だなんて、{nl}一体どの家の子でしょうね～。",
-   "en": "A dwarf child, you say?{nl}I wonder which family it's from.",
+   "en": "A dwarven child, you say?{nl}I wonder whose little one it is.",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:001d1",
    "jp": "ドワーフの子供か…。",
-   "en": "A dwarf child, hm...",
+   "en": "A dwarven child, hm...",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0043f",
    "jp": "ですが、わたくしたちは{nl}正式に依頼を受けたのですから{nl}その辺は気にしないでください～。",
-   "en": "But we accepted the request{nl}properly, so please don't{nl}trouble yourself about it, dear.",
+   "en": "But we've officially accepted{nl}the job, so please don't give it{nl}another thought, my dear.",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:007dd",
    "jp": "ええ。{nl}それでなかなか見舞いに行けず…。",
-   "en": "Yes. Which is why I've hardly{nl}been able to go and visit...",
+   "en": "Yes. Which is why I've hardly{nl}been able to visit the sickbed...",
    "max": 255,
    "op": "msg"
   },
@@ -418,7 +418,7 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:013f3",
    "jp": "まさか。{nl}ああいうのも、ちょっとステキね{nl}って思っただけよ。",
-   "en": "As if.{nl}I just thought something like{nl}that's kinda nice, that's all.",
+   "en": "As if.{nl}I just thought that sort of thing{nl}is kinda lovely, that's all.",
    "max": 255,
    "op": "msg"
   },
@@ -432,7 +432,7 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01524",
    "jp": "リュ、リュネートさん？{nl}執筆活動もいいけど、お仕事もね。",
-   "en": "L-Lunate-san?{nl}Writing's fine, but mind the job.",
+   "en": "L-Lunate-san?{nl}Save the novel for after work!",
    "max": 255,
    "op": "msg"
   },
@@ -446,14 +446,14 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:015d5",
    "jp": "ドワーフにはドワーフにしか{nl}わからないこともあるんだろう。",
-   "en": "Some things, I suppose, only{nl}a dwarf can understand.",
+   "en": "Some things, I suppose, only{nl}a Dwarf can understand.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01675",
    "jp": "そ、そうね…{esc:09}{esc:20}。{esc:09}{esc:02}って、奥さんは{nl}ドワーフじゃないじゃない…。",
-   "en": "Y-yeah..{esc:09}{esc:20}.{esc:09}{esc:02} Wait, the Missus{nl}isn't even a dwarf...",
+   "en": "Y-yeah..{esc:09}{esc:20}.{esc:09}{esc:02} Wait, the Missus{nl}isn't even a Dwarf...",
    "max": 255,
    "op": "msg"
   },
@@ -565,7 +565,7 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01afb",
    "jp": "そうねー{esc:09}{esc:20}。{esc:09}{esc:02}近くで見ると無言で{nl}ちょっと不気味だけど、遠くから見ると{nl}仲のいい親子みたいねー。",
-   "en": "Yeahh{esc:09}{esc:20}.{esc:09}{esc:02} Up close it's kinda{nl}creepy how silent they are, but from{nl}afar they look like father and son.",
+   "en": "Yeahh{esc:09}{esc:20}.{esc:09}{esc:02} Up close, that silence{nl}is kinda creepy. But from here,{nl}they look like one happy family.",
    "max": 255,
    "op": "msg"
   },
@@ -733,7 +733,7 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:022e1",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすがドワーフ族だな。手際がいい。",
-   "en": "Hm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A true dwarf. Such deft hands.",
+   "en": "Hm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A true Dwarf. Such deft hands.",
    "max": 255,
    "op": "msg"
   },
@@ -908,7 +908,7 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0298a",
    "jp": "さ、そろそろギルドに行きましょう。{nl}このままじゃ、日も暮れちゃうし。",
-   "en": "Okay, let's head to the Guild.{nl}At this rate the sun'll go down.",
+   "en": "Okay, let's head to the Guild.{nl}We'll be here till dark otherwise!",
    "max": 255,
    "op": "msg"
   },

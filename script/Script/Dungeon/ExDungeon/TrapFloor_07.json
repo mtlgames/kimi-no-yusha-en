@@ -5,7 +5,7 @@
   {
    "id": "Script/Dungeon/ExDungeon/TrapFloor_07:0000f",
    "jp": "{esc:05}フロアボーナス！{esc:01}{nl}敵遭遇率減少",
-   "en": "",
+   "en": "{esc:05}Floor Bonus!{esc:01}{nl}Encounter Rate Down",
    "max": 255,
    "op": "caption"
   }

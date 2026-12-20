@@ -33,7 +33,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor01/DungeonTalk.dat/01:0016b",
    "jp": "…うるさいな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}黙ってろ、この悪魔女。",
-   "en": "...You are noisy{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Be quiet, you she-devil.",
+   "en": "...Enough{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Shut up, you she-devil.",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor01/DungeonTalk.dat/01:00352",
    "jp": "ねぇ、キミ。{nl}さっきの歌、歌ってくれるかな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あの歌詞、ステキだったよ！",
-   "en": "Hey, you.{nl}Will you sing that earlier song{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Those lyrics were so lovely!",
+   "en": "Hey, you.{nl}Can you sing that song from before{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I loved the words!",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor01/DungeonTalk.dat/01:006f9",
    "jp": "おうおうおう{esc:09}{esc:20}！{esc:09}{esc:02}　上等だ！{nl}ケンカなら買ってやる{esc:09}{esc:20}！{esc:09}{esc:02}　ただし、{nl}３割引きじゃなきゃ買わねぇぜ！",
-   "en": "Oi oi oi{esc:09}{esc:20}!{esc:09}{esc:02} Bring it on!{nl}I'll buy any fight{esc:09}{esc:20}!{esc:09}{esc:02} But only{nl}if it's thirty percent off, see!",
+   "en": "Oi oi oi{esc:09}{esc:20}!{esc:09}{esc:02} Bring it on!{nl}Sellin' a fight? I'm buyin'{esc:09}{esc:20}!{esc:09}{esc:02} But{nl}only if it's thirty percent off!",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor01/DungeonTalk.dat/01:008ae",
    "jp": "もう許さないでし{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いくでし{esc:09}{esc:20}！{esc:09}{esc:02}　泣いて驚くでし！",
-   "en": "I won't forgive you, yeth{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Here I come{esc:09}{esc:20}!{esc:09}{esc:02} Get ready to cry, yeth!",
+   "en": "I won't forgive you, yeth{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Here I come{esc:09}{esc:20}!{esc:09}{esc:02} You'll cry from thhock!",
    "max": 255,
    "op": "msg"
   },

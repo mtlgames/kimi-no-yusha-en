@@ -5,14 +5,14 @@
   {
    "id": "Script/Dungeon/Dn_36/Fl_13.dat/01:0000f",
    "jp": "夜明けの光は死神が遮り、{nl}夕暮れの光は闇に飲み込まれる。",
-   "en": "",
+   "en": "Death blocks the light of dawn;{nl}the light of dusk is swallowed{nl}by the dark.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_36/Fl_13.dat/01:00051",
    "jp": "深夜の来訪者は{nl}光へと喜んで手招きする。",
-   "en": "",
+   "en": "The midnight visitor gladly{nl}beckons toward the light.",
    "max": 255,
    "op": "msg"
   }

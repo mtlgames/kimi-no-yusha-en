@@ -131,7 +131,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara09:00611",
    "jp": "ボクが掃除してるんだから{nl}当然キー。",
-   "en": "Since I'm the one cleaning,{nl}of course, kee.",
+   "en": "Of course! I'm the one{nl}who cleans the place, kee.",
    "max": 255,
    "op": "msg"
   },
@@ -166,7 +166,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara09:00729",
    "jp": "それは少し寂しいでげす～…。",
-   "en": "That's a bit lonesome, yessir...",
+   "en": "That'd be kinda lonesome, yessir...",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara09:007b3",
    "jp": "そうキー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:09}{esc:0C}{esc:05}ボクらの{esc:01}{esc:09}{esc:02}目的は魔王軍団再結成だキー。",
-   "en": "That's right, kee{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:09}{esc:0C}{esc:05}Our{esc:01}{esc:09}{esc:02} goal is to rebuild the Demon{nl}King's army, kee.",
+   "en": "That's right, kee{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:09}{esc:0C}{esc:05}Our{esc:01}{esc:09}{esc:02} goal is to rebuild{nl}the Demon King's army, kee.",
    "max": 255,
    "op": "msg"
   },
@@ -355,7 +355,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara09:00e08",
    "jp": "ん…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんか前より数が増えてないか？",
-   "en": "Hm..{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Are there more of you than before?",
+   "en": "Hm...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Are there more of you than before?",
    "max": 255,
    "op": "msg"
   },
@@ -586,7 +586,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara09:0177d",
    "jp": "{esc:09}{esc:0C}{esc:05}ハイム様のために{esc:01}{esc:09}{esc:02}がんばれキー。",
-   "en": "{esc:09}{esc:0C}{esc:05}For Heim-sama{esc:01}{esc:09}{esc:02}, work hard, kee.",
+   "en": "{esc:09}{esc:0C}{esc:05}For Heim-sama{esc:01}{esc:09}{esc:02}, I mean!{nl}Work hard, kee.",
    "max": 255,
    "op": "msg"
   },
@@ -600,7 +600,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara09:01803",
    "jp": "さぁ、あっしらも明日から{nl}またがんばるでげすよ～！",
-   "en": "Well now, let's give it our all{nl}again from tomorrow, yessir!",
+   "en": "Well now, starting tomorrow, we'll{nl}give it our all again, yessir!",
    "max": 255,
    "op": "msg"
   },

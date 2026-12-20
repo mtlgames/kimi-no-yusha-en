@@ -47,7 +47,7 @@
   {
    "id": "Event/Help/Help.dat/05:001f2",
    "jp": "自分の力量と難易度、依頼内容をよく{nl}確認してから依頼を受けるように{nl}しましょう。",
-   "en": "Check your own strength, the{nl}difficulty and the details carefully{nl}before taking on a quest.",
+   "en": "Check the quest details and{nl}difficulty first. Make sure you're{nl}up to the job before you accept.",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Help/Help.dat/05:002b4",
    "jp": "もし、依頼をキャンセルしたい場合は{nl}ギルドに直接行き、{nl}キャンセルを行って下さい。",
-   "en": "To cancel a quest, go to the{nl}Guild in person and cancel it there.",
+   "en": "To cancel a quest, visit{nl}the Guild in person.",
    "max": 255,
    "op": "msg"
   },

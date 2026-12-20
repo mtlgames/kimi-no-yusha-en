@@ -54,7 +54,7 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:0025c",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}だが、{nl}精一杯やろうとしているのは{nl}見てとれるな。",
-   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02} Yet I can see{nl}he is giving it his utmost.",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02} Yet I can see{nl}he is doing his utmost.",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00631",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}今のままじゃ、飛べないわねぇ。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}You can't fly like this, can you.",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}You can't fly like this, can you?",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00964",
    "jp": "だが{esc:09}{esc:20}…{esc:09}{esc:02}かなりの時間、{nl}練習しているがこれでは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほかにもっといいやり方が{esc:0F}{esc:10}",
-   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}he has practiced for{nl}a long while, and still this..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Perhaps a better method{esc:0F}{esc:10}",
+   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}he has practiced for so long{nl}with so little to show for it..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Perhaps a better method{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -516,7 +516,7 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:014ad",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}これだから{nl}従者として半人前なんだ。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}This is exactly why{nl}she is still a half-baked servant.",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}As a servant, she clearly{nl}still has much to learn.",
    "max": 255,
    "op": "msg"
   },
@@ -607,7 +607,7 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01872",
    "jp": "ええ、もちろん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんたって、ソルシィエである{nl}このわたしが教えたんだもの。",
-   "en": "Yes, of course{esc:09}{esc:20}!{esc:09}{esc:02}{nl}After all, your teacher was me,{nl}a Sorciere!",
+   "en": "Of course{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You learned from yours truly,{nl}a full-fledged Sorciere!",
    "max": 255,
    "op": "msg"
   },

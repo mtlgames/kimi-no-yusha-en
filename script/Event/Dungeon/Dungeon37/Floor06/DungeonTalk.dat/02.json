@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:002d8",
    "jp": "話を戻すが、なぜ、ここにいる？",
-   "en": "As I was asking, why are you here?",
+   "en": "Back to the point: why are you here?",
    "max": 255,
    "op": "msg"
   },
@@ -208,7 +208,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/02:00854",
    "jp": "さっきみたいに魔物も出るし、{nl}二人でいるよりかは安全だと思う。",
-   "en": "There are monsters, like before,{nl}so it's safer than you two alone.",
+   "en": "There are monsters, like before.{nl}I think you're safer with us.",
    "max": 255,
    "op": "msg"
   },

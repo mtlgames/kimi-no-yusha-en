@@ -68,7 +68,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:0028c",
    "jp": "いや、とっくに誰かが倒したらしい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もしかしたら、{nl}おまえが捜しているやつかも{esc:0F}{esc:10}",
-   "en": "Nah, somebody already took it down{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Could be,{nl}it's the guy you're looking for{esc:0F}{esc:10}",
+   "en": "Nah, someone already took it down{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Maybe it was{nl}that guy you're lookin' for{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:003e2",
    "jp": "（錬銀術師協会の最年少幹部、{nl}　魔物討伐のエキスパート、そして{esc:09}{esc:20}…{esc:09}{esc:02}{nl}　かつて世界を救った救世主の一人）",
-   "en": "(Youngest Silver Alchemist officer,{nl}monster-hunting expert, and{esc:09}{esc:20}...{esc:09}{esc:02}{nl}one of the saviors of the world)",
+   "en": "(Youngest Silver Alchemist Guild{nl}officer, ace monster hunter{esc:09}{esc:20}...{esc:09}{esc:02}{nl}and one of the world's saviors)",
    "max": 255,
    "op": "msg"
   },
@@ -117,14 +117,14 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:004da",
    "jp": "（あんだけがんばってるんだから{esc:09}{esc:20}…{esc:09}{esc:02}{nl}　その勇者様とやらも{esc:09}{esc:20}…{esc:09}{esc:02}少しは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}　タンゴのやつに…）",
-   "en": "(He's working so hard{esc:09}{esc:20}...{esc:09}{esc:02}{nl}that Hero of his{esc:09}{esc:20}...{esc:09}{esc:02}could maybe{esc:09}{esc:20}...{esc:09}{esc:02}{nl}for Tango's sake...)",
+   "en": "(Tango's workin' so hard{esc:09}{esc:20}...{esc:09}{esc:02}{nl}you'd think{esc:09}{esc:20}...{esc:09}{esc:02} that Hero of his{esc:09}{esc:20}...{esc:09}{esc:02}{nl}could at least...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:00551",
    "jp": "（会いに来てやっても{nl}　いいんじゃねぇか…？）",
-   "en": "(come pay him a visit{nl}already, don't ya think...?)",
+   "en": "(spare a little time{nl}to come see Tango, huh...?)",
    "max": 255,
    "op": "msg"
   },
@@ -145,7 +145,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:00649",
    "jp": "…っ{esc:09}{esc:20}、{esc:09}{esc:02}騎士団{esc:09}{esc:20}…{esc:09}{esc:02}か…。",
-   "en": "...Ngh{esc:09}{esc:20},{esc:09}{esc:02} the knight order{esc:09}{esc:20}...{esc:09}{esc:02}huh...",
+   "en": "...Ngh{esc:09}{esc:20},{esc:09}{esc:02} the knights{esc:09}{esc:20}...{esc:09}{esc:02}huh...",
    "max": 255,
    "op": "msg"
   },
@@ -222,7 +222,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:0091f",
    "jp": "私の武器がちょうど、{nl}壊れてしまって…{esc:09}{esc:20}。{esc:09}{esc:02}並みの鍛冶師では{esc:09}{esc:20}…{esc:09}{esc:02}{nl}もう直せないと思うのですが…。",
-   "en": "My weapon happens to have{nl}broken..{esc:09}{esc:20}.{esc:09}{esc:02} An ordinary smith{esc:09}{esc:20}...{esc:09}{esc:02}{nl}could never fix it, I fear...",
+   "en": "My weapon just{nl}broke..{esc:09}{esc:20}.{esc:09}{esc:02} I fear an ordinary smith{esc:09}{esc:20}...{esc:09}{esc:02}{nl}would be unable to repair it...",
    "max": 255,
    "op": "msg"
   },
@@ -404,7 +404,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:010cb",
    "jp": "タンゴさんやティオさんたちには{nl}いち早く見てもらいたいので、{nl}今度、そちらに持っていきますね！",
-   "en": "I want Tango-san, Tio-san and all{nl}of you to see it before anyone else,{nl}so I'll bring it over soon!",
+   "en": "Tango-san, I want you, Tio-san{nl}and the others to see it first,{nl}so I'll bring it over soon!",
    "max": 255,
    "op": "msg"
   },
@@ -558,7 +558,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:01762",
    "jp": "ですが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺はあのとき、{nl}あなたについていけな{esc:0F}{esc:10}",
-   "en": "But..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}back then, I{nl}could not follow yo{esc:0F}{esc:10}",
+   "en": "But..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}back then, I{nl}could not follow you{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },

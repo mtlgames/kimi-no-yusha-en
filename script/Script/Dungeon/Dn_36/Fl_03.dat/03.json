@@ -5,14 +5,14 @@
   {
    "id": "Script/Dungeon/Dn_36/Fl_03.dat/03:0003c",
    "jp": "{esc:03}時の宝珠・黄{esc:01}を乗せた。",
-   "en": "",
+   "en": "Placed the {esc:03}Yellow Time Orb{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_36/Fl_03.dat/03:000ce",
    "jp": "台座がある。",
-   "en": "",
+   "en": "There is a pedestal here.",
    "max": 255,
    "op": "msg"
   }

@@ -5,28 +5,28 @@
   {
    "id": "Script/Dungeon/Dn_19/Fl_10.dat/03:00022",
    "jp": "（大丈夫、{nl}　わたしたちならやれるわ…）",
-   "en": "",
+   "en": "(It's all right.{nl}We can do this...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_19/Fl_10.dat/03:00054",
    "jp": "これが最後の戦いよ！{nl}みんな、準備はいい！？",
-   "en": "",
+   "en": "This is the final battle!{nl}Everyone, are you ready?!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_19/Fl_10.dat/03:00087",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/Dn_19/Fl_10.dat/03:0008d",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": 255,
    "op": "choice"
   }

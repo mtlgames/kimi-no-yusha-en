@@ -19,7 +19,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara04:000f3",
    "jp": "オレは、そういったものを聞きつけると{nl}すぐに救援に向かう日々を{nl}過ごしていたが…。",
-   "en": "Whenever I heard of such things,{nl}I'd rush off to help right away.{nl}That's how I spent my days, but...",
+   "en": "Soon as I got wind of trouble,{nl}I'd be off to save the day!{nl}That was my life, till...",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara04:003de",
    "jp": "オレの力を{esc:09}{esc:20}…{esc:09}{esc:02}待っている人たちが{nl}いるんだっ{esc:09}{esc:20}！{esc:09}{esc:02}　だから{esc:09}{esc:20}…{esc:09}{esc:02}すまねぇっ！",
-   "en": "My strength{esc:09}{esc:20}...{esc:09}{esc:02}there's folks{nl}countin' on it{esc:09}{esc:20}!{esc:09}{esc:02} So{esc:09}{esc:20}...{esc:09}{esc:02}forgive me!",
+   "en": "Folks out there{esc:09}{esc:20}...{esc:09}{esc:02}they need me{nl}to fight for 'em{esc:09}{esc:20}!{esc:09}{esc:02} So{esc:09}{esc:20}...{esc:09}{esc:02}I'm sorry!",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara04:00df1",
    "jp": "そこまでいわれちゃ、{nl}来ないわけにはいかねぇ！",
-   "en": "If ya put it like that,{nl}I can't not come!",
+   "en": "If ya put it like that,{nl}how can I say no?",
    "max": 255,
    "op": "msg"
   },

@@ -5,7 +5,7 @@
   {
    "id": "Script/Dungeon/ExDungeon/TrapFloor_00:0000f",
    "jp": "{esc:02}フロアトラップ！{esc:01}{nl}星技使用禁止",
-   "en": "",
+   "en": "{esc:02}Floor Trap!{esc:01}{nl}No Star Skills",
    "max": 255,
    "op": "caption"
   }

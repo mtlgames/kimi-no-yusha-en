@@ -5,21 +5,21 @@
   {
    "id": "Script/Dungeon/Dn_99/Fl_00.dat/02:00006",
    "jp": "ＢＧＭ変更",
-   "en": "",
+   "en": "Change BGM",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/Dn_99/Fl_00.dat/02:00012",
    "jp": "ＢＧＭ停止",
-   "en": "",
+   "en": "Stop BGM",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/Dn_99/Fl_00.dat/02:0001e",
    "jp": "ＢＧＭ戻す",
-   "en": "",
+   "en": "Restore BGM",
    "max": 255,
    "op": "choice"
   }

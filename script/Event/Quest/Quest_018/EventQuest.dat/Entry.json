@@ -54,7 +54,7 @@
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:0032d",
    "jp": "落ち着いて話をしてください。{nl}きちんと話は聞きますから。",
-   "en": "Please, calm down and tell us.{nl}We will hear you out properly.",
+   "en": "Please, calm down and tell us.{nl}You have our full attention.",
    "max": 255,
    "op": "msg"
   },
@@ -75,7 +75,7 @@
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:003f5",
    "jp": "町中を捜してはいるんですが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}見つからなくて…。",
-   "en": "I've searched all over town{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but my little one is nowhere...",
+   "en": "I've searched all over town{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but I can't find my little one...",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:006ca",
    "jp": "あの子{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ドワーフのお友達がいて…。",
-   "en": "My little one{esc:09}{esc:20}...{esc:09}{esc:02}{nl}has a dwarf friend...",
+   "en": "My little one{esc:09}{esc:20}...{esc:09}{esc:02}{nl}has a friend who's a Dwarf...",
    "max": 255,
    "op": "msg"
   },
@@ -166,7 +166,7 @@
   {
    "id": "Event/Quest/Quest_018/EventQuest.dat/Entry:00773",
    "jp": "おそらく…。{nl}そこにいる可能性が高いな。",
-   "en": "Most likely.{nl}The child is very probably there.",
+   "en": "I suspect so...{nl}The child is most likely there.",
    "max": 255,
    "op": "msg"
   },

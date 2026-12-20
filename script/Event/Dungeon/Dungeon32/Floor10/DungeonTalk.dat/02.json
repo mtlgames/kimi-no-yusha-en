@@ -110,7 +110,7 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:0044e",
    "jp": "ふふっ…そうね。",
-   "en": "Hehe... Yes, it is.",
+   "en": "Hee hee... Yeah, what a relief.",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:0056b",
    "jp": "ティオちゃん、ギルドに戻ろっか。",
-   "en": "Tio-chan, shall we head back to the{nl}Guild?",
+   "en": "Tio-chan, want to head back{nl}to the Guild?",
    "max": 255,
    "op": "msg"
   },
@@ -166,14 +166,14 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:0066b",
    "jp": "うん。{nl}今、なにか聞こえて…。",
-   "en": "Um.{nl}I just heard something...",
+   "en": "Yeah.{nl}I just heard something...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:006a0",
    "jp": "またぁ？",
-   "en": "Againnn?",
+   "en": "Agaaain?",
    "max": 255,
    "op": "msg"
   },
@@ -194,7 +194,7 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:0077e",
    "jp": "どういたしまして{esc:09}{esc:20}。{esc:09}{esc:02}{nl}また、なにか困ったことがあったら{nl}今度は逃げないでボクに教えてね。",
-   "en": "You're welcome{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If you're ever in trouble again,{nl}come to me this time, don't run off.",
+   "en": "You're welcome{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Next time you're in trouble,{nl}tell me, okay? Don't run off.",
    "max": 255,
    "op": "msg"
   },
@@ -250,7 +250,7 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00a1a",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}その頭巾だ。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}It's the hood.",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}That hood.",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00c13",
    "jp": "俺が、かつて読んだ文献にも{nl}そのような魔法道具は{nl}載っていなかった。",
-   "en": "In all the texts I have ever read,{nl}no such magic item{nl}was ever mentioned.",
+   "en": "None of the texts I have read{nl}made any mention of{nl}such a magic item.",
    "max": 255,
    "op": "msg"
   },

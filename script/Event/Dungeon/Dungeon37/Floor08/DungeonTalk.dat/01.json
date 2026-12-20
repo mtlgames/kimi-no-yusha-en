@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:002de",
    "jp": "なんだか、{nl}ちょっと雰囲気が変だね…。",
-   "en": "Something about{nl}the mood feels kinda off...",
+   "en": "I dunno...{nl}Something's a bit off about him...",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:008dd",
    "jp": "世を支配するとは{esc:09}{esc:20}…{esc:09}{esc:02}どういうことだ！",
-   "en": "Rule the world{esc:09}{esc:20}...{esc:09}{esc:02}what do you mean!",
+   "en": "Rule the world{esc:09}{esc:20}...{esc:09}{esc:02}what do you mean!?",
    "max": 255,
    "op": "msg"
   },
@@ -194,7 +194,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00946",
    "jp": "この像{esc:09}{esc:20}…{esc:09}{esc:02}聖者の像はな、{nl}魔法力を上げることができる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}私の魔力もかつてない程増大したわ！",
-   "en": "This statue{esc:09}{esc:20}...{esc:09}{esc:02}the Saint Statue,{nl}can raise one's magic power{esc:09}{esc:20}.{esc:09}{esc:02}{nl}My power has grown as never before!",
+   "en": "This statue{esc:09}{esc:20}...{esc:09}{esc:02}the Saint Statue{nl}boosts one's magic power{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I have never been so powerful!",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00a7b",
    "jp": "私が世界の神になれば、魔物にも怯えず{nl}平和に暮らすことが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}夢の世界を創ることができる！",
-   "en": "If I become the God of this world,{nl}all live without fear of monsters{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I can create a peaceful dream world!",
+   "en": "If I become the God of this world,{nl}none need fear monsters{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I can build a dream world of peace!",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00cf3",
    "jp": "バ、バルア様{esc:09}{esc:20}！{esc:09}{esc:02}{nl}見損なったわ！",
-   "en": "B-Barua-sama{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'm so disappointed in you!",
+   "en": "B-Barua-sama{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I was so wrong about you!",
    "max": 255,
    "op": "msg"
   },

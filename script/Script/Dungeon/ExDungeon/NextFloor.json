@@ -5,21 +5,21 @@
   {
    "id": "Script/Dungeon/ExDungeon/NextFloor:0000f",
    "jp": "転送魔方陣がある。",
-   "en": "",
+   "en": "There is a warp circle here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/ExDungeon/NextFloor:00029",
    "jp": "次のフロアへ進む",
-   "en": "",
+   "en": "Go to the next floor",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/ExDungeon/NextFloor:0003b",
    "jp": "なにもしない",
-   "en": "",
+   "en": "Do nothing",
    "max": 255,
    "op": "choice"
   }

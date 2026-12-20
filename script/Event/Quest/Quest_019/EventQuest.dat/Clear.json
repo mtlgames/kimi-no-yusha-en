@@ -75,7 +75,7 @@
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:0037f",
    "jp": "で、早速だがおまえら、{nl}これ、配達して来てくれないか？",
-   "en": "So, right off the bat, could you{nl}deliver this for me?",
+   "en": "So, without further ado, could you{nl}deliver this for me?",
    "max": 255,
    "op": "msg"
   },
@@ -89,7 +89,7 @@
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:003fb",
    "jp": "こういうことは度々あるらしくて、{nl}依頼人が予備の弁当を{nl}用意してくれてたのさ。",
-   "en": "Guess this happens a lot, so{nl}the client had a spare lunch{nl}all ready to go.",
+   "en": "Guess this happens a lot, so{nl}the client had spare lunches{nl}all ready to go.",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00580",
    "jp": "おかえり。その顔は…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやら大丈夫みたいだな。",
-   "en": "Welcome back. From your faces..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}looks like it all went fine.",
+   "en": "Welcome back. Those faces..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Looks like it all went fine.",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00848",
    "jp": "客から突っ込まれたんだよ。{nl}オフクーロの弁当じゃねぇってよ。",
-   "en": "A customer called us on it.{nl}Said it wasn't a Mumsy's lunch.",
+   "en": "One customer pointed out{nl}the lunch wasn't from Mumsy's.",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00904",
    "jp": "と、いうわけよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}し、仕方がなかったのよ。",
-   "en": "And...that's the story..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I-it couldn't be helped.",
+   "en": "And...that's the story..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I-I didn't have a choice!",
    "max": 255,
    "op": "msg"
   },
@@ -243,7 +243,7 @@
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00abe",
    "jp": "で、早速だがおまえら、{nl}これ、配達して来てくれないか？",
-   "en": "So, right off the bat, could you{nl}deliver this for me?",
+   "en": "So, without further ado, could you{nl}deliver this for me?",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00b3a",
    "jp": "こういうことは度々あるらしくて、{nl}依頼人が予備の弁当を{nl}用意してくれてたのさ。",
-   "en": "Guess this happens a lot, so{nl}the client had a spare lunch{nl}all ready to go.",
+   "en": "Guess this happens a lot, so{nl}the client had spare lunches{nl}all ready to go.",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00cb7",
    "jp": "おかえり。その顔は…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやら大丈夫みたいだな。",
-   "en": "Welcome back. From your faces..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}looks like it all went fine.",
+   "en": "Welcome back. Those faces..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Looks like it all went fine.",
    "max": 255,
    "op": "msg"
   },

@@ -40,7 +40,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/02:001ab",
    "jp": "でもね、力は持ってる人が{nl}どう使うかだよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}いいようにも、悪いようにも。",
-   "en": "But power depends on how the person{nl}who has it uses it, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}For good, or for bad.",
+   "en": "But what matters is how you{nl}use your power, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You can use it for good or bad.",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/02:002ae",
    "jp": "あ、でも、ワガママっぷりは{nl}上がりそうだけどね。",
-   "en": "Oh, though your selfishness{nl}would probably level up.",
+   "en": "Oh, but I bet your bossiness{nl}would level up!",
    "max": 255,
    "op": "msg"
   },

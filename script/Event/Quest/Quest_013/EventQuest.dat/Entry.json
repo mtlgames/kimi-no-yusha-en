@@ -12,14 +12,14 @@
   {
    "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:000aa",
    "jp": "{esc:05}荒廃の遺跡{esc:01}を根城にして{nl}襲撃してくる盗賊団を、{nl}なんとかして欲しいんだとさ。",
-   "en": "A bandit gang's holed up in the{nl}{esc:05}Ruins of Desolation{esc:01}, makin' raids.{nl}Client wants it taken care of.",
+   "en": "A bandit gang's holed up in the{nl}{esc:05}Ruins of Desolation{esc:01}, makin' raids.{nl}The clients want 'em dealt with.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:00110",
    "jp": "だだし、依頼主はドワーフたちだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}異種族からの依頼なんで、{nl}くれぐれも慎重に頼むぜ？",
-   "en": "Thing is, the clients are dwarves{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A job from another race, so{nl}be real careful with it, got it?",
+   "en": "Thing is, the clients are Dwarves{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A job from another race, so{nl}be real careful with it, got it?",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:001f4",
    "jp": "ドワーフの仲間連れか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}そいつは心強い！",
-   "en": "Travelin' with dwarves, are ya{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Now that's reassurin'!",
+   "en": "Travelin' with Dwarves, are ya{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Now that's reassurin'!",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:002ac",
    "jp": "いや、初耳だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そもそもドワーフ族が、盗賊程度に{nl}後れをとるとは思えないが…。",
-   "en": "No, this is news to me{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I hardly think dwarves would lose{nl}to mere bandits to begin with...",
+   "en": "No, this is news to me{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I hardly think Dwarves would lose{nl}to mere bandits to begin with...",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:004b2",
    "jp": "はい～、この依頼には、{nl}無駄な血を流したくないという願いが{nl}込められているのですわ～。",
-   "en": "Yes, dear. This request carries{nl}our wish that no blood be{nl}spilled needlessly, you see.",
+   "en": "Yes, dear. We made this request{nl}in the hope of avoiding any{nl}needless bloodshed.",
    "max": 255,
    "op": "msg"
   },

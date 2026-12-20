@@ -19,7 +19,7 @@
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:000ef",
    "jp": "おぉ！　そうか。",
-   "en": "Oh! That so.",
+   "en": "Oh! Good to hear it!",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0019c",
    "jp": "また次も頼むぜ。",
-   "en": "Count on ya next time too.",
+   "en": "I'm countin' on ya next time too.",
    "max": 255,
    "op": "msg"
   },
@@ -110,7 +110,7 @@
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0047c",
    "jp": "ね{esc:09}{esc:20}？{esc:09}{esc:02}　ドランコ。",
-   "en": "Right{esc:09}{esc:20}?{esc:09}{esc:02} Dranco.",
+   "en": "Right{esc:09}{esc:20},{esc:09}{esc:02} Dranco?",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0056f",
    "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　なにも隠してないよ？",
-   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} I'm not hiding anything?",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} I'm not hiding anything!",
    "max": 255,
    "op": "msg"
   },

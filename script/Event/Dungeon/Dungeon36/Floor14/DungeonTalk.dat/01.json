@@ -82,14 +82,14 @@
   {
    "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:00446",
    "jp": "宝には番人{esc:09}{esc:20}…{esc:09}{esc:02}定番中の…定番{esc:09}{esc:20}。{esc:09}{esc:02}{nl}油断するほうが…悪い。",
-   "en": "Treasure has a guard{esc:09}{esc:20}...{esc:09}{esc:02}{nl}the classic... of classics{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Your fault... for being careless.",
+   "en": "Treasure. A guardian{esc:09}{esc:20}...{esc:09}{esc:02}{nl}How... original{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Your fault... for getting careless.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:004a1",
    "jp": "セラの言うとおりだっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}油断大敵怪我一生{esc:09}{esc:20}！{esc:09}{esc:02}{nl}オマエと一緒に死ぬのはゴメンだね！",
-   "en": "Sera's right{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Get sloppy, get hurt for life{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I ain't dyin' with you, no way!",
+   "en": "Sera's right{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Slack for a sec, limp for life{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I ain't dyin' with you, no way!",
    "max": 255,
    "op": "msg"
   },

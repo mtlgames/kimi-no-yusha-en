@@ -5,7 +5,7 @@
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0004f",
    "jp": "これはな、{nl}ドワーフの鍛冶師見習いからの依頼だ。",
-   "en": "This one's a request from{nl}a dwarf apprentice blacksmith.",
+   "en": "This one's a request from{nl}a dwarven apprentice blacksmith.",
    "max": 255,
    "op": "msg"
   },
@@ -19,14 +19,14 @@
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:000d3",
    "jp": "今回はそのドワーフと協力して{nl}{esc:03}星の鉱石{esc:01}を採ってきてもらいたいんだ。",
-   "en": "This time, I want ya to work with{nl}that dwarf and bring back {esc:03}Star Ore{esc:01}.",
+   "en": "This time, I want ya to work with{nl}that Dwarf and bring back {esc:03}Star Ore{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00161",
    "jp": "わかりましたわ～。{nl}それでそのドワーフはどちらに？",
-   "en": "Understood, dear.{nl}And where is this dwarf?",
+   "en": "Understood, dear.{nl}And where is this Dwarf?",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:002b7",
    "jp": "もっと楽にしてくださいませ～。",
-   "en": "Oh, please, do make yourself{nl}at ease, dear.",
+   "en": "Oh, please, do relax,{nl}my dear.",
    "max": 255,
    "op": "msg"
   },
@@ -96,21 +96,21 @@
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:004ba",
    "jp": "そういえば、ドワーフって{nl}しゃべるんだったわね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}忘れてたわ…。",
-   "en": "Come to think of it, dwarves{nl}do talk, don't they..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I forgot...",
+   "en": "Come to think of it, Dwarves{nl}do talk, don't they..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I forgot...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0051a",
    "jp": "ドランコは普段、無口だからね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それになれちゃってるから、{nl}仕方ないよ。",
-   "en": "Dranco's usually so quiet{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We're used to that, so{nl}it can't be helped.",
+   "en": "Dranco's usually so quiet{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We're used to that, so{nl}it's only natural.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:005af",
    "jp": "それで、それを師匠に見せて{nl}認められれば一人前になれるんです。",
-   "en": "Then I show it to my master, and if{nl}he approves, I become a full smith.",
+   "en": "Then I show it to my master.{nl}If he approves, I'm a proper smith!",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00670",
    "jp": "ええ。ボク{esc:09}{esc:20}…{esc:09}{esc:02}どうしても{nl}一人前になりたくて{esc:09}{esc:20}…{esc:09}{esc:02}だから{nl}そのためにはそれが必要なんです！",
-   "en": "Yes. I{esc:09}{esc:20}...{esc:09}{esc:02}I want so badly{nl}to become a full smith{esc:09}{esc:20}...{esc:09}{esc:02}and{nl}for that, I need it!",
+   "en": "Yes. I{esc:09}{esc:20}...{esc:09}{esc:02}I want so badly{nl}to become a proper smith{esc:09}{esc:20}...{esc:09}{esc:02}and{nl}for that, I need it!",
    "max": 255,
    "op": "msg"
   },

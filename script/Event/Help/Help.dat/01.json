@@ -47,14 +47,14 @@
   {
    "id": "Event/Help/Help.dat/01:001e7",
    "jp": "暗闇状態になると、{nl}攻撃が当たり難くなり、さらに、{nl}ダメージの幅が安定しなくなります。",
-   "en": "When blinded, attacks are more{nl}likely to miss, and the damage{nl}they deal becomes erratic.",
+   "en": "When a character is blinded,{nl}their attacks miss more often{nl}and deal less predictable damage.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/01:00246",
    "jp": "目薬やアイクリアなどで{nl}治療して下さい。",
-   "en": "Cure it with Eye Drops,{nl}Eye Clear and the like.",
+   "en": "Cure it with Eye Drops, Eye Clear{nl}or similar items.",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Help/Help.dat/01:002d1",
    "jp": "清めのおふだやシールブレイクなどで{nl}解除して下さい。",
-   "en": "Remove it with a Purifying Ward,{nl}Seal Break and the like.",
+   "en": "Lift it with a Purifying Ward,{nl}Seal Break or similar items.",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Help/Help.dat/01:00356",
    "jp": "星のミントやスリープレスで{nl}目覚めさせてください。",
-   "en": "Wake them up with a Star Mint,{nl}Sleepless and the like.",
+   "en": "Wake them up with a Star Mint{nl}or Sleepless.",
    "max": 255,
    "op": "msg"
   },

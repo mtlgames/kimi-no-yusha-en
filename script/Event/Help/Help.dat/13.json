@@ -26,14 +26,14 @@
   {
    "id": "Event/Help/Help.dat/13:0011b",
    "jp": "一つはパラメーターの補正。{nl}もう一つはレベルアップ時の{nl}パラメーター上昇値の変動です。",
-   "en": "One is a stat bonus. The other{nl}changes how much their stats grow{nl}on level-up.",
+   "en": "One adjusts their stats. The other{nl}changes how much their stats grow{nl}on level-up.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/13:0017a",
    "jp": "星の記憶を装備しない場合は、{nl}そのキャラクターが本来持っている{nl}基本補正値になります。",
-   "en": "Without a Star Memory equipped,{nl}a character keeps the base bonuses{nl}that are naturally their own.",
+   "en": "Without a Star Memory equipped,{nl}each character uses their own{nl}base stat modifiers.",
    "max": 255,
    "op": "msg"
   },

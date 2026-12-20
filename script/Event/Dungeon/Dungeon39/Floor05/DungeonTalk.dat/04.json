@@ -26,7 +26,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:00169",
    "jp": "オレの手伝いは、ここまでだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:09}{esc:09}…………………………。{esc:09}{esc:02}{nl}限界だな。もう行くぞ。",
-   "en": "This is as far as I can help you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:09}{esc:09}..................{esc:09}{esc:02}{nl}I am at my limit. I am going.",
+   "en": "That is all I can do for you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:09}{esc:09}..................{esc:09}{esc:02}{nl}I am at my limit. I must go.",
    "max": 255,
    "op": "msg"
   },
@@ -54,7 +54,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:002e6",
    "jp": "魔法使いって…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あ！　待ちなさいよ！",
-   "en": "\"Mage\"..{esc:09}{esc:20}!{esc:09}{esc:02}?{nl}Hey! Get back here!",
+   "en": "Who are you calling a mage{esc:09}{esc:20}!?{esc:09}{esc:02}{nl}Hey! Get back here!",
    "max": 255,
    "op": "msg"
   },

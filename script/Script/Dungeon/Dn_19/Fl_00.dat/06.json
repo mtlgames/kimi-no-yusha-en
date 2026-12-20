@@ -5,7 +5,7 @@
   {
    "id": "Script/Dungeon/Dn_19/Fl_00.dat/06:0000d",
    "jp": "全ての宝珠、{nl}台座に揃う時、扉は開かれん。",
-   "en": "",
+   "en": "When every Orb rests upon its{nl}pedestal, the door shall open.",
    "max": 255,
    "op": "msg"
   }

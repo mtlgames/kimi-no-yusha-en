@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/04:00264",
    "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}歌ってて珍しかったね。{nl}ボク、もっと聞いてみたかったな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほかにはどんな歌を歌うのかな。",
-   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} A singing one, how rare!{nl}I wish I could've heard more{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I wonder what other songs it sings.",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02} A singing slime! That's new!{nl}I wish I could've heard more{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I wonder what other songs it sings.",
    "max": 255,
    "op": "msg"
   },
@@ -173,14 +173,14 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/04:008b4",
    "jp": "わーってるって{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あれはな{esc:09}{esc:20}、{esc:09}{esc:02}メタモルっていって、{nl}歌って変身する種族なんだ。",
-   "en": "Yeah, yeah, I know{esc:09}{esc:20}!{esc:09}{esc:02}{nl}See, those{esc:09}{esc:20},{esc:09}{esc:02} they're called Metamors,{nl}a race that transforms by singin'.",
+   "en": "Yeah, yeah, I know{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Look{esc:09}{esc:20},{esc:09}{esc:02} they're called Metamors,{nl}a race that changes by singin'.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/04:00926",
    "jp": "何で歌うと変身できるかだがな、歌の{nl}パルスがやつの体を包むメタル細胞に{nl}微量なファージを与えてだな{esc:0F}{esc:0E}{esc:10}",
-   "en": "Here's why singin' makes 'em change:{nl}the song pulse gives the metal cells{nl}round its body tiny phages{esc:0F}{esc:0E}{esc:10}",
+   "en": "Here's why singin' makes 'em change:{nl}the song's pulse feeds a trace of{nl}phage to its outer metal cells{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },

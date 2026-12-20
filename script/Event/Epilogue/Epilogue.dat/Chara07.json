@@ -26,7 +26,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara07:0013b",
    "jp": "きょ、今日は{nl}本を読んであげる約束を{nl}していたのにっ…！！",
-   "en": "T-today I promised{nl}to read them a book,{nl}and I...!!",
+   "en": "I-I promised I'd{nl}read to them today,{nl}and I...!!",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara07:00759",
    "jp": "ご、ごめんなさいっ！{nl}ちょ{esc:09}{esc:20}…{esc:09}{esc:02}ちょっと、本を書いてたら{esc:0F}{esc:10}",
-   "en": "I-I'm sorry!{nl}I was j{esc:09}{esc:20}...{esc:09}{esc:02}just writing{nl}a bit, and{esc:0F}{esc:10}",
+   "en": "I-I'm sorry!{nl}I was j{esc:09}{esc:20}...{esc:09}{esc:02}just working on{nl}my book, and{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara07:00ee1",
    "jp": "わ、私にもサインください！",
-   "en": "M-me too, please sign one for me!",
+   "en": "C-could I have one too, please?",
    "max": 255,
    "op": "msg"
   },

@@ -5,21 +5,21 @@
   {
    "id": "Script/Dungeon/Dn_46/Fl_03.dat/02:0000f",
    "jp": "エントランスに通じる{nl}転送魔方陣がある。",
-   "en": "",
+   "en": "There is a warp circle here{nl}leading to the Entrance.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_46/Fl_03.dat/02:0003e",
    "jp": "エントランスに戻る",
-   "en": "",
+   "en": "Return to the Entrance",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/Dn_46/Fl_03.dat/02:00052",
    "jp": "なにもしない",
-   "en": "",
+   "en": "Do nothing",
    "max": 255,
    "op": "choice"
   }

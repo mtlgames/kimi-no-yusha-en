@@ -12,7 +12,7 @@
   {
    "id": "Event/Help/Help.dat/08:00089",
    "jp": "コンボ中は、二人目以降の攻撃に{nl}プラスのダメージ補正がかかります。",
-   "en": "During a combo, every attack after{nl}the first gets a damage bonus.",
+   "en": "In a combo, the second attacker{nl}and all who follow deal more damage.",
    "max": 255,
    "op": "msg"
   },

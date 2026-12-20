@@ -19,7 +19,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara02:00192",
    "jp": "{esc:0F}{esc:0E}{esc:10}うん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大漁、大漁。{nl}この遺跡も、大当たりだったわ。",
-   "en": "{esc:0F}{esc:0E}{esc:10}Mm{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What a haul, what a haul!{nl}These ruins were a jackpot, too.",
+   "en": "{esc:0F}{esc:0E}{esc:10}Yep{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What a haul! What a haul!{nl}I hit the jackpot here, too!",
    "max": 255,
    "op": "msg"
   },
@@ -47,21 +47,21 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara02:0030b",
    "jp": "物心ついてから、ずーっと{nl}自分のウデ一つで{nl}稼いできたんだもの。",
-   "en": "Ever since I can remember,{nl}I've made my living{nl}on my own skills alone.",
+   "en": "For as long as I can remember,{nl}I've earned every coin{nl}with my own two hands!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara02:00361",
    "jp": "その辺の連中とは、年季が違うわよ。",
-   "en": "I've got way more mileage than{nl}the usual crowd, you know.",
+   "en": "I've got years of experience{nl}on those amateurs!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara02:0039b",
    "jp": "それは構わんが、{nl}そのせいで、嫁に行き遅れないように{nl}気をつけろよ？",
-   "en": "That's fine and all, but{nl}careful you don't end up{nl}too late to get hitched, eh?",
+   "en": "Sure, but don't get so caught up{nl}in work that you miss your chance{nl}to get hitched, eh?",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara02:006bd",
    "jp": "{esc:0F}{esc:0E}{esc:10}とにかく{esc:09}{esc:20}、{esc:09}{esc:02}だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}早く妹さんにいい報せを{nl}聞かせてやれよ。",
-   "en": "{esc:0F}{esc:0E}{esc:10}Anyway{esc:09}{esc:20},{esc:09}{esc:02} point is{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hurry up and send your sister{nl}some good news.",
+   "en": "{esc:0F}{esc:0E}{esc:10}Anyway{esc:09}{esc:20},{esc:09}{esc:02} listen up{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hurry up and send your sister{nl}some good news.",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara02:009c4",
    "jp": "（それが、今じゃあいつは{esc:0F}{esc:0E}{esc:10}）",
-   "en": "(And now, these days, she's{esc:0F}{esc:0E}{esc:10})",
+   "en": "(And to think, now she's{esc:0F}{esc:0E}{esc:10})",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara02:00b14",
    "jp": "ちょっと、おおげさすぎない…？",
-   "en": "Isn't that a little overboard...?",
+   "en": "Isn't that going a bit overboard...?",
    "max": 255,
    "op": "msg"
   },
@@ -327,14 +327,14 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara02:00fe8",
    "jp": "いつ顔を会わせても{nl}恥ずかしくないように。",
-   "en": "So I won't be embarrassed{nl}whenever we come face to face.",
+   "en": "So I can look my best{nl}whenever we meet again.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara02:0101c",
    "jp": "昔のままの、アロマ姉さんで{nl}待っててあげないとね{esc:09}{esc:20}…{esc:09}{esc:02}うふふふっ。",
-   "en": "I'll be waiting as the same old{nl}Big Sis Aroma{esc:09}{esc:20}...{esc:09}{esc:02}Ufufufu.",
+   "en": "Big Sis Aroma will be waiting,{nl}just as you remember her{esc:09}{esc:20}...{esc:09}{esc:02}Hee hee!",
    "max": 255,
    "op": "msg"
   }

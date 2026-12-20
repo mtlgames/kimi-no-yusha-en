@@ -19,7 +19,7 @@
   {
    "id": "Event/Help/Help.dat/11:000e3",
    "jp": "ストーリーピースは{nl}選択肢などの分岐により{nl}内容が変わるところが存在します。",
-   "en": "Some Story Pieces change{nl}depending on your choices and{nl}other branches.",
+   "en": "Some Story Pieces vary with{nl}the choices you make and the{nl}path the story takes.",
    "max": 255,
    "op": "msg"
   },

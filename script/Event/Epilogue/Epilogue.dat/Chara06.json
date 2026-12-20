@@ -47,7 +47,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:001bf",
    "jp": "素直にそう思えるのが{nl}いい子だって証明だよ。",
-   "en": "Thinking so, plain and honest,{nl}just proves you're a good child.",
+   "en": "The very fact you think so, dear,{nl}shows what a good heart you have.",
    "max": 255,
    "op": "msg"
   },
@@ -96,7 +96,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:003e9",
    "jp": "フィジェちゃん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}いけないよ。{nl}せっかく育てた花なのに…。",
-   "en": "Fije-chan{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You mustn't.{nl}Not flowers you worked to grow...",
+   "en": "Fije-chan{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Oh, you mustn't!{nl}You worked so hard to grow those...",
    "max": 255,
    "op": "msg"
   },
@@ -299,7 +299,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:00cb2",
    "jp": "でも、こんなにたくさん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうして僕に{esc:09}{esc:09}……？",
-   "en": "But this is so many..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Why are you giving me{esc:09}{esc:09}...?",
+   "en": "But there are so many..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Why me{esc:09}{esc:09}...?",
    "max": 255,
    "op": "msg"
   },
@@ -341,7 +341,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:00ea4",
    "jp": "うちの母ちゃんが、夕食に誘いたいって{nl}言うんだけど、来てもらえないかな…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}今日がダメなら明日でもいいんだ！",
-   "en": "My ma says she wants to invite you{nl}to dinner. Would you come..{esc:09}{esc:20}?{esc:09}{esc:02}{nl}If today's no good, tomorrow's fine!",
+   "en": "My ma wants you over for dinner.{nl}Think you could come...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}If today's no good, tomorrow's fine!",
    "max": 255,
    "op": "msg"
   },
@@ -376,7 +376,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:010a4",
    "jp": "でも{esc:09}{esc:20}…{esc:09}{esc:02}あれは、ちゃんと代金も{nl}いただいてますし…。",
-   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}you already paid me{nl}properly for that...",
+   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02} I've already been paid{nl}in full for that...",
    "max": 255,
    "op": "msg"
   },
@@ -425,7 +425,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:01465",
    "jp": "パン…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}この前言っていたあのパンですか？",
-   "en": "Bread..{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That bread you told me about before?",
+   "en": "Bread...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That bread you told me about before?",
    "max": 255,
    "op": "msg"
   },
@@ -460,7 +460,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:0160d",
    "jp": "ん…{esc:09}{esc:20}？{esc:09}{esc:02}　畑仕事に道具屋の手伝い{nl}キミたちは忙しいんじゃなかったのか？",
-   "en": "Hm..{esc:09}{esc:20}?{esc:09}{esc:02} Farm chores, shop errands...{nl}Weren't you two supposed to be busy?",
+   "en": "Hm...{esc:09}{esc:20}?{esc:09}{esc:02} Farm work, helping at the{nl}item shop...{nl}Weren't you two supposed to be busy?",
    "max": 255,
    "op": "msg"
   },
@@ -516,7 +516,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:018e3",
    "jp": "ああ、わかったよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺の分もわけてやる。{nl}仕方ないな…。",
-   "en": "All right, fine{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll share mine too.{nl}Can't be helped...",
+   "en": "All right, fine{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll share mine too.{nl}Guess I've got no choice...",
    "max": 255,
    "op": "msg"
   },
@@ -558,14 +558,14 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:01ad8",
    "jp": "タンゴ{esc:09}{esc:20}………{esc:09}{esc:02}男！？",
-   "en": "Tango{esc:09}{esc:20}.........{esc:09}{esc:02}a man!?",
+   "en": "Tango{esc:09}{esc:20}...{esc:09}{esc:02} A GUY!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:01b23",
    "jp": "（新しい魔法薬の作り方に{nl}　最新の魔物の傾向と分布図{esc:09}{esc:20}…{esc:09}{esc:02}{nl}　さすがタンゴさん…）",
-   "en": "(New magic potion recipes, and the{nl} latest monster trends and maps{esc:09}{esc:20}...{esc:09}{esc:02}{nl} Just like Tango-san...)",
+   "en": "(New magic potion recipes, new data{nl} on monster habits and range maps{esc:09}{esc:20}...{esc:09}{esc:02}{nl} That's Tango-san for you...)",
    "max": 255,
    "op": "msg"
   },
@@ -586,7 +586,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:01c2e",
    "jp": "{esc:0F}{esc:10}と言うことだそうだ。",
-   "en": "{esc:0F}{esc:10}Or so it would seem.",
+   "en": "{esc:0F}{esc:10}Or so I am told.",
    "max": 255,
    "op": "msg"
   },
@@ -698,7 +698,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara06:02084",
    "jp": "そういう顔ができるってことは{nl}とてもいい思い出だからじゃ{nl}ないのかい？",
-   "en": "If you can make a face like that,{nl}they must be very good memories,{nl}mustn't they?",
+   "en": "With that look on your face,{nl}they must be lovely memories,{nl}mustn't they, dear?",
    "max": 255,
    "op": "msg"
   },

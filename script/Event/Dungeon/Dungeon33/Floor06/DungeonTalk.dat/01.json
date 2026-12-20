@@ -26,7 +26,7 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:00138",
    "jp": "ああ、曖昧な記憶だが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}昔読んだ書物の中に記述があった。{nl}確か名前は…{esc:09}{esc:20}…{esc:09}{esc:02}エクサ…。",
-   "en": "Yes, though my memory is hazy{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I read of it in an old book once.{nl}It was called{esc:09}{esc:20}...{esc:09}{esc:02}Exa, I believe.",
+   "en": "Yes, though my memory is hazy{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I read of it long ago in a book.{nl}It was called{esc:09}{esc:20}...{esc:09}{esc:02}Exa, I believe.",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/01:008b3",
    "jp": "隙は充分にあるというわけか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…勝てない戦いではない！",
-   "en": "So it has openings to spare{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...This is no unwinnable fight!",
+   "en": "So it has openings aplenty{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...This is a fight we can win!",
    "max": 255,
    "op": "msg"
   },

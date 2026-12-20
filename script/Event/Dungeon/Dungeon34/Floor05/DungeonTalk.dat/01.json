@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:0021d",
    "jp": "ねぇ、せっかくだから聞かせて{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やっぱり、願いごとがあるから{nl}ここで約束をしているの？",
-   "en": "Hey, since we're here, tell me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Is it because you have a wish{nl}that you two meet here?",
+   "en": "Hey, since we're here, tell me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Did you two pick this spot{nl}because you have a wish?",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:003b7",
    "jp": "二人が次もまた無事に{nl}会えますように{esc:09}{esc:20}。{esc:09}{esc:02}って{nl}星空の下で願いながら。",
-   "en": "\"Let us both meet safely again{nl}next time{esc:09}{esc:20}.{esc:09}{esc:02}\" That's what{nl}we wish for under the starry sky.",
+   "en": "\"May we meet again, both safe{nl}and sound{esc:09}{esc:20}.{esc:09}{esc:02}\" That's what we wish{nl}for under the stars.",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:004d7",
    "jp": "どんな時でも{nl}愛想のないやつねぇー…。",
-   "en": "What a sourpuss,{nl}no matter the occasion...",
+   "en": "You're always such a sourpuss,{nl}aren't youuu...",
    "max": 255,
    "op": "msg"
   },
@@ -299,7 +299,7 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00cb4",
    "jp": "もう！{nl}何度も何度も失礼ね！",
-   "en": "Ugh!{nl}You're rude every single time!",
+   "en": "Ugh!{nl}Rude again! How many times!?",
    "max": 255,
    "op": "msg"
   },
@@ -334,7 +334,7 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:00e12",
    "jp": "ちょっとね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここに着いてから結構経つし{esc:09}{esc:20}…{esc:09}{esc:02}{nl}来ないのかなぁって思っちゃって…。",
-   "en": "It's just..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We've been here quite a while{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I began to fear he isn't coming...",
+   "en": "It's just..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We've been here quite a while{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'm starting to think he won't come.",
    "max": 255,
    "op": "msg"
   },
@@ -474,7 +474,7 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01443",
    "jp": "“最後の約束を果たすために。{nl}アンソニー、この丘に永眠す{esc:09}{esc:20}”{esc:09}{esc:02}か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これは、あなたが？",
-   "en": "\"To fulfill his final promise,{nl}Anthony sleeps on this hill{esc:09}{esc:20}\"{esc:09}{esc:02}..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Did you put this here?",
+   "en": "\"To fulfill his final promise,{nl}Anthony rests on this hill{esc:09}{esc:20}\"{esc:09}{esc:02}..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Did you put this here?",
    "max": 255,
    "op": "msg"
   },
@@ -488,7 +488,7 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01525",
    "jp": "ここは、兄が一番来たかった場所で、{nl}一番会いたかった人が来る場所だって{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そう思ったから…。",
-   "en": "My brother longed to come here most,{nl}and the one he longed to see would{nl}come here too{esc:09}{esc:20}.{esc:09}{esc:02} Or so I thought...",
+   "en": "My brother longed to be here most,{nl}and I felt the one he longed to see{nl}would come here too{esc:09}{esc:20}.{esc:09}{esc:02} That's why...",
    "max": 255,
    "op": "msg"
   },
@@ -607,7 +607,7 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:01beb",
    "jp": "約束{esc:09}{esc:20}…{esc:09}{esc:02}守れなくて、ごめんな。",
-   "en": "Our promise{esc:09}{esc:20}...{esc:09}{esc:02}sorry I broke it.",
+   "en": "Our promise{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'm sorry I couldn't keep it.",
    "max": 255,
    "op": "msg"
   },
@@ -684,7 +684,7 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:02053",
    "jp": "エミリアさん{esc:09}{esc:20}…{esc:09}{esc:02}ありがとうございます。{nl}きっと、兄も喜んでくれると思います。",
-   "en": "Emilia-san{esc:09}{esc:20}...{esc:09}{esc:02}thank you so much.{nl}I'm sure Brother will be happy too.",
+   "en": "Emilia-san{esc:09}{esc:20}...{esc:09}{esc:02}thank you so much.{nl}I'm sure my brother will be glad.",
    "max": 255,
    "op": "msg"
   },
@@ -698,14 +698,14 @@
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:02122",
    "jp": "そうね。昔からいつも、私のことばかり{nl}気にしてくれた人だから{esc:0F}{esc:0E}{esc:10}{nl}ううん{esc:09}{esc:20}…{esc:09}{esc:02}今もそうだったわね。",
-   "en": "Yes. Ever since we were young, he{nl}always worried only about me{esc:0F}{esc:0E}{esc:10}{nl}No{esc:09}{esc:20}...{esc:09}{esc:02}he still did, just now.",
+   "en": "Yes. All along, he only ever{nl}worried about me{esc:0F}{esc:0E}{esc:10}{nl}No{esc:09}{esc:20}...{esc:09}{esc:02}and he still did, even now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon34/Floor05/DungeonTalk.dat/01:021bf",
    "jp": "（そう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　死んでなお、想いは残る{esc:09}{esc:20}…{esc:09}{esc:02}か）",
-   "en": "(So..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Even in death, feelings remain{esc:09}{esc:20}...{esc:09}{esc:02}{nl}is that it.)",
+   "en": "(So..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}even in death, feelings linger{esc:09}{esc:20}...{esc:09}{esc:02})",
    "max": 255,
    "op": "msg"
   },

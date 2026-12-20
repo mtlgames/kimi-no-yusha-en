@@ -5,112 +5,112 @@
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:00027",
    "jp": "今までのデータの記録と、{nl}ワールドマップへの転送が可能です。",
-   "en": "",
+   "en": "You can record your progress{nl}and warp to the World Map.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:00068",
    "jp": "セーブ",
-   "en": "",
+   "en": "Save",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:00070",
    "jp": "転送",
-   "en": "",
+   "en": "Warp",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:00076",
    "jp": "なにもしない",
-   "en": "",
+   "en": "Do nothing",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:00091",
    "jp": "今までのデータの記録と、{nl}入り口への転送が可能です。",
-   "en": "",
+   "en": "You can record your progress{nl}and warp to the entrance.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:000ca",
    "jp": "セーブ",
-   "en": "",
+   "en": "Save",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:000d2",
    "jp": "転送",
-   "en": "",
+   "en": "Warp",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:000d8",
    "jp": "なにもしない",
-   "en": "",
+   "en": "Do nothing",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:0012b",
    "jp": "現在探索中のマップを抜けて、{nl}ワールドマップへ戻ります。{nl}よろしいですか？",
-   "en": "",
+   "en": "Leaving the map you're exploring{nl}and returning to the World Map.{nl}Is that all right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:0017b",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:00181",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:00192",
    "jp": "現在探索中のマップを抜けて、{nl}入り口へ戻ります。{nl}よろしいですか？",
-   "en": "",
+   "en": "Leaving the map you're exploring{nl}and returning to the entrance.{nl}Is that all right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:001da",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:001e0",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:00208",
    "jp": "（ダメよ…。{nl}　ワンダさんを置いてはいけない。{nl}　…早く戻らなきゃ！）",
-   "en": "",
+   "en": "(No...{nl}I can't leave Wanda-san behind.{nl}...I have to hurry back!)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/SavePoint/SavePoint_01:00259",
    "jp": "今、この機能は停止されているため、{nl}使用することができません。",
-   "en": "",
+   "en": "This function is currently{nl}disabled and cannot be used.",
    "max": 255,
    "op": "msg"
   }

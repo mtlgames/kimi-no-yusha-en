@@ -103,7 +103,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara03:0040a",
    "jp": "ほんと、バカね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}変な気の遣い方しちゃって。{nl}…{esc:09}{esc:20}…{esc:09}{esc:02}二人きりの姉妹じゃない。",
-   "en": "You're such a dummy, really..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Trying to be nice in your weird way.{nl}..{esc:09}{esc:20}.{esc:09}{esc:02}It's just us two sisters.",
+   "en": "You're such a dummy, really..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Trying to be nice in your weird way.{nl}..{esc:09}{esc:20}.{esc:09}{esc:02}We've only got each other.",
    "max": 255,
    "op": "msg"
   },
@@ -131,7 +131,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara03:00576",
    "jp": "いつだって！{nl}この島で待ってるから！！！",
-   "en": "Anytime!{nl}I'll be waiting on this island!!!",
+   "en": "I'll always be right here!{nl}Waiting for you on this island!!!",
    "max": 255,
    "op": "msg"
   },
@@ -166,7 +166,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara03:006e9",
    "jp": "遅ればせながら{esc:09}{esc:20}…{esc:09}{esc:02}で悪いけどな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}先送りになってた特別戦術技官の辞令、{nl}承認しておいたぜ。",
-   "en": "Better late than never{esc:09}{esc:20}...{esc:09}{esc:02}my bad{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I approved your delayed appointment{nl}as Special Tactics Officer.",
+   "en": "Took me a while{esc:09}{esc:20}...{esc:09}{esc:02}sorry about that{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I signed off on your appointment{nl}as Special Tactics Officer.",
    "max": 255,
    "op": "msg"
   },
@@ -194,14 +194,14 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara03:0083a",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}でも生徒。",
-   "en": "{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}But you're a student.",
+   "en": "{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}Still my student.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara03:0086e",
    "jp": "そういうこったな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}物を教わる立場じゃ{esc:09}{esc:20}、{esc:09}{esc:02}目下{esc:09}{esc:09}、{esc:09}{esc:02}格下{esc:09}{esc:20}、{esc:09}{esc:02}{nl}仕方ねーんじゃねーの？",
-   "en": "Yup, that's how it is{esc:09}{esc:20}.{esc:09}{esc:02}{nl}As a pupil{esc:09}{esc:20},{esc:09}{esc:02} you're junior{esc:09}{esc:09},{esc:09}{esc:02} lower{esc:09}{esc:20},{esc:09}{esc:02}{nl}so whaddya expect, huh?",
+   "en": "That's right, pal{esc:09}{esc:20}.{esc:09}{esc:02}{nl}As a pupil{esc:09}{esc:20},{esc:09}{esc:02} ya rank low{esc:09}{esc:09},{esc:09}{esc:02} real low{esc:09}{esc:20},{esc:09}{esc:02}{nl}so whaddya expect?",
    "max": 255,
    "op": "msg"
   },
@@ -355,7 +355,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara03:00ffb",
    "jp": "はぁ{esc:09}{esc:09}……{esc:09}{esc:20}？{esc:09}{esc:02}{nl}セラ…{esc:09}{esc:20}…{esc:09}{esc:02}先{esc:09}{esc:20}…{esc:09}{esc:02}生。",
-   "en": "Uh{esc:09}{esc:09}...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Sera..{esc:09}{esc:20}.{esc:09}{esc:02}Tea{esc:09}{esc:20}...{esc:09}{esc:02}cher.",
+   "en": "Uh{esc:09}{esc:09}...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}T{esc:09}{esc:20}...{esc:09}{esc:02}Tea{esc:09}{esc:20}...{esc:09}{esc:02}cher Sera.",
    "max": 255,
    "op": "msg"
   },
@@ -425,7 +425,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara03:01409",
    "jp": "そういうエラそうなことはだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}テメェの力だけで、魔物を倒せるように{nl}なってから言ってもらいてーな！",
-   "en": "That kinda big talk, see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Save it till ya can beat monsters{nl}on your own strength, pal!",
+   "en": "Hold it, pal{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Save the big talk till ya can{nl}take down monsters on your own!",
    "max": 255,
    "op": "msg"
   },
@@ -460,14 +460,14 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara03:0166c",
    "jp": "なんだなんだ{esc:09}{esc:20}。{esc:09}{esc:02}また、留年組の{nl}フェイスくんかよ。大騎士にもなって{nl}恥ずかしいやつだな？",
-   "en": "Well, well{esc:09}{esc:20}.{esc:09}{esc:02} Face-kun, held back{nl}again? A grand knight, and still{nl}flunkin'? You oughta be ashamed!",
+   "en": "Well, well{esc:09}{esc:20}.{esc:09}{esc:02} Face-kun again!{nl}A grand knight stuck repeatin'{nl}the class! Ain't ya ashamed?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara03:016e0",
    "jp": "それじゃ、おまえら砦１０周な！",
-   "en": "Ten laps around the fort, all of ya!",
+   "en": "You lot! Ten laps 'round the fort!",
    "max": 255,
    "op": "msg"
   },

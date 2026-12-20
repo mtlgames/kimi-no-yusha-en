@@ -19,7 +19,7 @@
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0014c",
    "jp": "よし、策を練ってから行くぞ。{nl}無策のまま、突っ込むのは自殺行為だ。",
-   "en": "Right, we form a plan before going.{nl}Charging in with no strategy{nl}is suicide.",
+   "en": "Right. We plan our approach first.{nl}Charging in without a plan{nl}would be suicide.",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:003f3",
    "jp": "盗賊になるフリをして、{nl}反乱を起こすんだ。",
-   "en": "We pretend to be bandits,{nl}then start a rebellion.",
+   "en": "We'll pretend to join the gang,{nl}then start a rebellion.",
    "max": 255,
    "op": "msg"
   },
@@ -96,7 +96,7 @@
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00483",
    "jp": "そ、そうだけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}失敗したら危険よ！{nl}囲まれちゃうものっ！！",
-   "en": "W-well, sure, but..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If it fails, it's dangerous!{nl}We'd be surrounded!!",
+   "en": "W-well, sure, but..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's risky! If we mess up,{nl}they'll have us surrounded!!",
    "max": 255,
    "op": "msg"
   },
@@ -222,7 +222,7 @@
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00aa8",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺のことはいいとして…。",
-   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Insults to me, I can let slide...",
+   "en": "Hmm..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I can overlook a personal insult...",
    "max": 255,
    "op": "msg"
   },
@@ -299,7 +299,7 @@
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00ea1",
    "jp": "やってみなきゃわからないわ！",
-   "en": "You won't know till you try!",
+   "en": "Only one way to find out!",
    "max": 255,
    "op": "msg"
   },
@@ -334,7 +334,7 @@
   {
    "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:01038",
    "jp": "俺たちが勝利したら、{nl}勇者様に言った言葉を{nl}取り消してもらおう。",
-   "en": "If we win, you will take back{nl}what you said about the Hero.",
+   "en": "If we win, you will take back{nl}what you said to the Hero.",
    "max": 255,
    "op": "msg"
   },

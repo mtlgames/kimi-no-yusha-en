@@ -75,7 +75,7 @@
   {
    "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:003cb",
    "jp": "ああ。{nl}さっきの依頼人から話を聞いたんだな。",
-   "en": "Ah.{nl}So you heard the story from{nl}the client just now.",
+   "en": "Ah.{nl}So that client who was just here{nl}told ya her story.",
    "max": 255,
    "op": "msg"
   },
@@ -96,14 +96,14 @@
   {
    "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00498",
    "jp": "そういう場合は、{nl}笑顔で送ってやればいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}笑って別れるんだ。",
-   "en": "When that happens, you just see{nl}'em off with a smile{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Part with a laugh.",
+   "en": "When that happens, you just see{nl}'em off with a smile{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Part ways smilin'.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:004e7",
    "jp": "お別れは悲しいかもしれないが{nl}裏を返せば、再会への始まりだからな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}人生なんてそんなもんよ。",
-   "en": "Partin' might be sad, but flip it{nl}around, and it's the start of a{nl}reunion{esc:09}{esc:20}.{esc:09}{esc:02} That's life for ya.",
+   "en": "Partin' might be sad, but flip it{nl}around: it's the first step to{nl}meetin' again{esc:09}{esc:20}.{esc:09}{esc:02} That's life for ya.",
    "max": 255,
    "op": "msg"
   },
@@ -236,7 +236,7 @@
   {
    "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00b48",
    "jp": "なるほど。理にかなった言葉のようだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすがはギルドの長。{nl}年季が違うということか。",
-   "en": "I see. A most reasonable view{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just what one expects of the Guild{nl}head. Experience tells, it seems.",
+   "en": "I see. A most reasonable view{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just what one expects of the{nl}Guild Master. Seasoned indeed.",
    "max": 255,
    "op": "msg"
   },

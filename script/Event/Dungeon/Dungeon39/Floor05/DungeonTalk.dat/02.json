@@ -166,7 +166,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00820",
    "jp": "自信持てばいいと思うよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}練習すれば、さっきのスライム{nl}みたいにも歌えるはずだよ！",
-   "en": "Just believe in yourself, okay{esc:09}{esc:20}?{esc:09}{esc:02}{nl}With practice, you should sing{nl}as well as that other slime!",
+   "en": "Just believe in yourself, okay{esc:09}{esc:20}?{esc:09}{esc:02}{nl}With practice, I bet you can{nl}sing as well as that other slime!",
    "max": 255,
    "op": "msg"
   },
@@ -264,7 +264,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00c33",
    "jp": "ぼく{esc:09}{esc:20}…{esc:09}{esc:02}ほかのものに変身できなくて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}仲間にバカにされるのが嫌で、必死に{nl}練習してたら{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}いつの間にか…",
-   "en": "I{esc:09}{esc:20}...{esc:09}{esc:02}couldn't change into much{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I hated the others mocking me, tho I{nl}practiced{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}and before I knew it",
+   "en": "I{esc:09}{esc:20}...{esc:09}{esc:02}couldn't change into much{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I hated being teathed. I practiced{nl}like mad{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}and before I knew it",
    "max": 255,
    "op": "msg"
   },
@@ -313,7 +313,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00e44",
    "jp": "いないでし…。",
-   "en": "No one, yeth...",
+   "en": "Not a thingle one...",
    "max": 255,
    "op": "msg"
   },
@@ -327,7 +327,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00eb7",
    "jp": "歌わなくても変身できるのは{nl}キミの努力の結晶なんだから{esc:09}{esc:20}、{esc:09}{esc:02}ね？",
-   "en": "Changing without singing is{nl}the fruit of your hard work{esc:09}{esc:20},{esc:09}{esc:02} right?",
+   "en": "You worked hard to learn how to{nl}change without singing{esc:09}{esc:20},{esc:09}{esc:02} right?",
    "max": 255,
    "op": "msg"
   },
@@ -369,7 +369,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01065",
    "jp": "おまえ、今度来たら、{nl}ぼくの相手をして欲しいでし{esc:09}{esc:20}。{esc:09}{esc:02}{nl}戦闘のスキルもあげたいでし。",
-   "en": "Next time you come,{nl}I want you to thpar with me{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I want to hone my fighting thkills.",
+   "en": "Next time you come by,{nl}I'd like to spar with you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I want to fight better too, yeth!",
    "max": 255,
    "op": "msg"
   },
@@ -397,14 +397,14 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01201",
    "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}まさかこんな形で{nl}お宝が手に入るなんてね…。",
-   "en": "Hehe..{esc:09}{esc:20}.{esc:09}{esc:02} Who'd have thought we'd{nl}get treasure in a way like this...",
+   "en": "Hehe..{esc:09}{esc:20}.{esc:09}{esc:02} Who'd have thought we'd{nl}get our loot this way...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01247",
    "jp": "才能{esc:09}{esc:20}…{esc:09}{esc:02}あるかも…。",
-   "en": "A talent{esc:09}{esc:20}...{esc:09}{esc:02}maybe...",
+   "en": "Has a knack{esc:09}{esc:20}...{esc:09}{esc:02}maybe...",
    "max": 255,
    "op": "msg"
   },
@@ -488,7 +488,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01602",
    "jp": "友情を交わした二人には{nl}きっと、何よりも大切な{nl}{esc:05}お宝{esc:01}だと思うわ{esc:09}{esc:20}。{esc:09}{esc:02}そうよね？",
-   "en": "For two who've shared a friendship,{nl}I bet it's the most precious{nl}{esc:05}treasure{esc:01} of all{esc:09}{esc:20}.{esc:09}{esc:02} Right?",
+   "en": "Now that you two are friends,{nl}I bet it's your most precious{nl}{esc:05}treasure{esc:01} of all{esc:09}{esc:20}.{esc:09}{esc:02} Right?",
    "max": 255,
    "op": "msg"
   },
@@ -614,7 +614,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01c07",
    "jp": "{esc:09}{esc:06}私は、人の心の想いを映し出す{esc:09}{esc:20}。{nl}{esc:09}{esc:06}今のおまえの{esc:09}{esc:20}、{esc:09}{esc:06}一番強い願い…{esc:09}{esc:20}。{nl}{esc:09}{esc:06}それがこの{esc:09}{esc:20}…{esc:09}{esc:06}姿…。",
-   "en": "{esc:09}{esc:06}I mirror what lies in the heart{esc:09}{esc:20}.{nl}{esc:09}{esc:06}Your deepest wish{esc:09}{esc:20},{esc:09}{esc:06} at this moment..{esc:09}{esc:20}.{nl}{esc:09}{esc:06}That is this{esc:09}{esc:20}...{esc:09}{esc:06}form...",
+   "en": "{esc:09}{esc:06}I mirror what lies in the heart{esc:09}{esc:20}.{nl}{esc:09}{esc:06}Your deepest wish{esc:09}{esc:20}...{esc:09}{esc:06} right now..{esc:09}{esc:20}.{nl}{esc:09}{esc:06}has given me{esc:09}{esc:20}...{esc:09}{esc:06} this form...",
    "max": 255,
    "op": "msg"
   },
@@ -628,7 +628,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01d09",
    "jp": "{esc:09}{esc:06}私は{esc:09}{esc:20}、{esc:09}{esc:06}この世に命あるものを{nl}{esc:09}{esc:06}一番強く{esc:09}{esc:20}、{esc:09}{esc:06}映し…出す…{esc:09}{esc:20}。{nl}{esc:09}{esc:06}安…する…よい{esc:09}{esc:20}…{esc:09}{esc:06}あの少年は…。",
-   "en": "{esc:09}{esc:06}I{esc:09}{esc:20}...{esc:09}{esc:06} mirror those who live{nl}{esc:09}{esc:06}most strongly{esc:09}{esc:20},{esc:09}{esc:06} in this...world..{esc:09}{esc:20}.{nl}{esc:09}{esc:06}Be at...ease{esc:09}{esc:20}...{esc:09}{esc:06}that boy...",
+   "en": "{esc:09}{esc:06}I{esc:09}{esc:20}...{esc:09}{esc:06} reflect most clearly{nl}{esc:09}{esc:06}those who{esc:09}{esc:20}...{esc:09}{esc:06} live in this world..{esc:09}{esc:20}.{nl}{esc:09}{esc:06}Be at...ease{esc:09}{esc:20}...{esc:09}{esc:06}that boy...",
    "max": 255,
    "op": "msg"
   },
