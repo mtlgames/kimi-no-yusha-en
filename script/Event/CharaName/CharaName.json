@@ -1,0 +1,2610 @@
+{
+ "source": "data/_Data/Event/CharaName/CharaName.dat",
+ "format": "charaname",
+ "entries": [
+  {
+   "id": "Event/CharaName/CharaName:001",
+   "jp": "ワンダ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:002",
+   "jp": "ティオ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:003",
+   "jp": "ティオ（下着）",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:004",
+   "jp": "ティオ（髪切り）",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:005",
+   "jp": "ティオ（大人）",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:006",
+   "jp": "タンゴ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:007",
+   "jp": "タンゴ２",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:008",
+   "jp": "グレイ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:009",
+   "jp": "アロマ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:010",
+   "jp": "セラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:011",
+   "jp": "トム",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:012",
+   "jp": "ドランコ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:013",
+   "jp": "奥さん",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:014",
+   "jp": "フィジェ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:015",
+   "jp": "シルク",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:016",
+   "jp": "シルク２",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:017",
+   "jp": "フェイス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:018",
+   "jp": "リュネート２",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:019",
+   "jp": "リュネート",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:020",
+   "jp": "ハイム",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:021",
+   "jp": "ハイム",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:022",
+   "jp": "セバスチャン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:023",
+   "jp": "ベージュコウモリ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:024",
+   "jp": "ベージュコウモリ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:025",
+   "jp": "ベージュコウモリ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:026",
+   "jp": "ベージュコウモリ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:027",
+   "jp": "ベージュコウモリ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:028",
+   "jp": "ベージュコウモリ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:029",
+   "jp": "マー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:030",
+   "jp": "星の記憶",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:031",
+   "jp": "ガラス珠",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:032",
+   "jp": "ギルドマスター",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:033",
+   "jp": "フィンレイ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:034",
+   "jp": "メル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:035",
+   "jp": "犬",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:036",
+   "jp": "ヘルプ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:037",
+   "jp": "盗賊頭",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:038",
+   "jp": "ベッキー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:039",
+   "jp": "エルヴィラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:040",
+   "jp": "牡エルグ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:041",
+   "jp": "牝エルグ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:042",
+   "jp": "ピコ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:043",
+   "jp": "武器屋のオヤジ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:044",
+   "jp": "ベージュコウモリ軍団",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:045",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:046",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:047",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:048",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:049",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:050",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:051",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:052",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:053",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:054",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:055",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:056",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:057",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:058",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:059",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:060",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:061",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:062",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:063",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:064",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:065",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:066",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:067",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:068",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:069",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:070",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:071",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:072",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:073",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:074",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:075",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:076",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:077",
+   "jp": "？？？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:078",
+   "jp": "爺",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:079",
+   "jp": "偽勇者",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:080",
+   "jp": "ジップ船長",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:081",
+   "jp": "船員",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:082",
+   "jp": "船員",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:083",
+   "jp": "船員",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:084",
+   "jp": "衛兵",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:085",
+   "jp": "兵士",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:086",
+   "jp": "族長",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:087",
+   "jp": "元族長",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:088",
+   "jp": "老人",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:089",
+   "jp": "風使いの村長",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:090",
+   "jp": "衛兵",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:091",
+   "jp": "兵士",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:092",
+   "jp": "ゲイリー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:093",
+   "jp": "兵士たち",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:094",
+   "jp": "ドラム",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:095",
+   "jp": "占い師",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:096",
+   "jp": "エルフの族長（仮）",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:097",
+   "jp": "ドラゴン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:098",
+   "jp": "デューク",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:099",
+   "jp": "神名",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:100",
+   "jp": "スライム",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:101",
+   "jp": "強そうなスライム",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:102",
+   "jp": "魔物",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:103",
+   "jp": "魔物",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:104",
+   "jp": "魔物",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:105",
+   "jp": "バルア２",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:106",
+   "jp": "ドゥーン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:107",
+   "jp": "狼",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:108",
+   "jp": "ダミアン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:109",
+   "jp": "凶暴化した狼",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:110",
+   "jp": "ケルベロス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:111",
+   "jp": "ゴースト",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:112",
+   "jp": "マーマン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:113",
+   "jp": "ガーディアン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:114",
+   "jp": "シルバーアイドル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:115",
+   "jp": "盗人キメラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:116",
+   "jp": "グリフォン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:117",
+   "jp": "キメラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:118",
+   "jp": "スフィンク",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:119",
+   "jp": "ゴブリン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:120",
+   "jp": "ボブゴブリン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:121",
+   "jp": "城のゴブリン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:122",
+   "jp": "ゾンビ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:123",
+   "jp": "デッドマン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:124",
+   "jp": "アンホーリデッド",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:125",
+   "jp": "ドレイク",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:126",
+   "jp": "トロル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:127",
+   "jp": "マイントロル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:128",
+   "jp": "フレアジャイアント",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:129",
+   "jp": "タイタン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:130",
+   "jp": "ギガス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:131",
+   "jp": "グレンデル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:132",
+   "jp": "オーガ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:133",
+   "jp": "ポリュペーモス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:134",
+   "jp": "プテラノドン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:135",
+   "jp": "コンガマトー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:136",
+   "jp": "エント",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:137",
+   "jp": "ダークエント",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:138",
+   "jp": "バオバブ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:139",
+   "jp": "木霊",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:140",
+   "jp": "フラウ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:141",
+   "jp": "シルフ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:142",
+   "jp": "トーチマン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:143",
+   "jp": "ゲートキーパー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:144",
+   "jp": "サンダーバード",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:145",
+   "jp": "ガルダ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:146",
+   "jp": "獄炎鳥",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:147",
+   "jp": "炎魔人",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:148",
+   "jp": "ヴァサーゴ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:149",
+   "jp": "テンタクル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:150",
+   "jp": "オクトパス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:151",
+   "jp": "砂漠の王",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:152",
+   "jp": "ゴロツキ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:153",
+   "jp": "アサシンヘッド",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:154",
+   "jp": "シャドウ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:155",
+   "jp": "ダゴンキング",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:156",
+   "jp": "フォイヴォス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:157",
+   "jp": "ゼロス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:158",
+   "jp": "ネメシスロード",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:159",
+   "jp": "ゾルヴァ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:160",
+   "jp": "アステル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:161",
+   "jp": "シュテルン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:162",
+   "jp": "プロキオン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:163",
+   "jp": "神",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:164",
+   "jp": "上級神",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:165",
+   "jp": "メタモル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:166",
+   "jp": "フィリガディア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:167",
+   "jp": "古代兵器エクサ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:168",
+   "jp": "住人たち",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:169",
+   "jp": "人魚たち",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:170",
+   "jp": "ニコロ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:171",
+   "jp": "アラン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:172",
+   "jp": "ラッド",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:173",
+   "jp": "ジーナ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:174",
+   "jp": "バーバラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:175",
+   "jp": "ミランダ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:176",
+   "jp": "リーナ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:177",
+   "jp": "ラーダ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:178",
+   "jp": "ヴィルプ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:179",
+   "jp": "ジャック",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:180",
+   "jp": "ラムス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:181",
+   "jp": "ヨルン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:182",
+   "jp": "リーナス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:183",
+   "jp": "シルヴァ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:184",
+   "jp": "リーザ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:185",
+   "jp": "アンナ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:186",
+   "jp": "アルゴス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:187",
+   "jp": "ヴァシリス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:188",
+   "jp": "ハンス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:189",
+   "jp": "エニアス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:190",
+   "jp": "アレクシア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:191",
+   "jp": "ドリス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:192",
+   "jp": "エリス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:193",
+   "jp": "ラナ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:194",
+   "jp": "サダ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:195",
+   "jp": "トニー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:196",
+   "jp": "アロン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:197",
+   "jp": "ファブリス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:198",
+   "jp": "ピット",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:199",
+   "jp": "タニア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:200",
+   "jp": "ラシェル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:201",
+   "jp": "ライラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:202",
+   "jp": "ベッキー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:203",
+   "jp": "クレイグ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:204",
+   "jp": "ライナス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:205",
+   "jp": "ライナス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:206",
+   "jp": "旅人",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:207",
+   "jp": "ベリンダ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:208",
+   "jp": "ダリア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:209",
+   "jp": "マイラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:210",
+   "jp": "バルド",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:211",
+   "jp": "クレメンス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:212",
+   "jp": "フェリー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:213",
+   "jp": "ランク",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:214",
+   "jp": "サシャ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:215",
+   "jp": "アンゼルマ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:216",
+   "jp": "レイラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:217",
+   "jp": "シンディ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:218",
+   "jp": "マリン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:219",
+   "jp": "マリナ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:220",
+   "jp": "エルナンド",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:221",
+   "jp": "ジョルディ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:222",
+   "jp": "ハヴィ（仮画像）",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:223",
+   "jp": "ジェバ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:224",
+   "jp": "ルイーズ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:225",
+   "jp": "ジェマ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:226",
+   "jp": "ファビオラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:227",
+   "jp": "ディミトリー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:228",
+   "jp": "ザウル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:229",
+   "jp": "マシュー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:230",
+   "jp": "ロイド",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:231",
+   "jp": "フィグネリア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:232",
+   "jp": "ユリヤ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:233",
+   "jp": "ニーナ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:234",
+   "jp": "衛兵",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:235",
+   "jp": "兵士",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:236",
+   "jp": "兵士",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:237",
+   "jp": "衛兵",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:238",
+   "jp": "シェリル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:239",
+   "jp": "バーサ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:240",
+   "jp": "リリアン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:241",
+   "jp": "騎士隊長",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:242",
+   "jp": "騎士隊長",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:243",
+   "jp": "騎士",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:244",
+   "jp": "騎士",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:245",
+   "jp": "オルティア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:246",
+   "jp": "侍女",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:247",
+   "jp": "ネフェリィ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:248",
+   "jp": "ニーグル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:249",
+   "jp": "ハインツ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:250",
+   "jp": "ラインヴァルト",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:251",
+   "jp": "ロイス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:252",
+   "jp": "ベラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:253",
+   "jp": "ネリア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:254",
+   "jp": "ベルティルデ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:255",
+   "jp": "フローラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:256",
+   "jp": "ヤンカ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:257",
+   "jp": "オーレリー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:258",
+   "jp": "ヨーゼフ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:259",
+   "jp": "ガストン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:260",
+   "jp": "クリフ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:261",
+   "jp": "アリスティド",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:262",
+   "jp": "ジョゼ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:263",
+   "jp": "ジェシカ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:264",
+   "jp": "ブランディーヌ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:265",
+   "jp": "コレット",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:266",
+   "jp": "エルザ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:267",
+   "jp": "コカトリ仙人",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:268",
+   "jp": "バルトロ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:269",
+   "jp": "ティント",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:270",
+   "jp": "チッチョ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:271",
+   "jp": "レナ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:272",
+   "jp": "フィオーレ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:273",
+   "jp": "ダニエラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:274",
+   "jp": "クラリス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:275",
+   "jp": "カレン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:276",
+   "jp": "アルド",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:277",
+   "jp": "ベッペ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:278",
+   "jp": "バジーリオ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:279",
+   "jp": "ジョイン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:280",
+   "jp": "マヌエラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:281",
+   "jp": "カーク",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:282",
+   "jp": "ロヴィッサ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:283",
+   "jp": "ロヴィッサ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:284",
+   "jp": "ロヴィッサ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:285",
+   "jp": "ジュリアーノ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:286",
+   "jp": "トーマス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:287",
+   "jp": "ヴラド",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:288",
+   "jp": "ヴァゲリス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:289",
+   "jp": "ソロン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:290",
+   "jp": "オレスト",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:291",
+   "jp": "参加者Ａ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:292",
+   "jp": "参加者Ｂ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:293",
+   "jp": "司会",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:294",
+   "jp": "ヨルゴス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:295",
+   "jp": "コスティ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:296",
+   "jp": "受付",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:297",
+   "jp": "盗賊",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:298",
+   "jp": "ゴロツキ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:299",
+   "jp": "クレア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:300",
+   "jp": "ヴァルガード",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:301",
+   "jp": "ドゥーン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:302",
+   "jp": "アンソニー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:303",
+   "jp": "セーガル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:304",
+   "jp": "エミリア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:305",
+   "jp": "マテュー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:306",
+   "jp": "エムリーヌ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:307",
+   "jp": "メルヴィ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:308",
+   "jp": "冒険者",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:309",
+   "jp": "冒険者",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:310",
+   "jp": "盗賊",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:311",
+   "jp": "盗賊頭",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:312",
+   "jp": "盗賊",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:313",
+   "jp": "盗賊",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:314",
+   "jp": "ウーベルト",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:315",
+   "jp": "サロ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:316",
+   "jp": "パメラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:317",
+   "jp": "ラーラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:318",
+   "jp": "盗賊",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:319",
+   "jp": "盗賊",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:320",
+   "jp": "ディーン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:321",
+   "jp": "アレシア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:322",
+   "jp": "バートラム",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:323",
+   "jp": "ダリル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:324",
+   "jp": "ライムント",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:325",
+   "jp": "グスタ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:326",
+   "jp": "ポップ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:327",
+   "jp": "ローサ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:328",
+   "jp": "ゼップル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:329",
+   "jp": "ブレージ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:330",
+   "jp": "ベルント",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:331",
+   "jp": "ルディガー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:332",
+   "jp": "オフクーロ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:333",
+   "jp": "ピーア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:334",
+   "jp": "レメイ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:335",
+   "jp": "ハビィ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:336",
+   "jp": "盗賊",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:337",
+   "jp": "アリア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:338",
+   "jp": "バフィト",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:339",
+   "jp": "盗賊頭",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:340",
+   "jp": "盗賊",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:341",
+   "jp": "盗賊",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:342",
+   "jp": "ヴァレリ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:343",
+   "jp": "冒険者",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:344",
+   "jp": "ジナイダ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:345",
+   "jp": "貴族",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:346",
+   "jp": "ラミラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:347",
+   "jp": "フォマー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:348",
+   "jp": "ゴロツキ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:349",
+   "jp": "カルル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:350",
+   "jp": "イヴァン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:351",
+   "jp": "グラント",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:352",
+   "jp": "アドルフ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:353",
+   "jp": "ボリス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:354",
+   "jp": "バルア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:355",
+   "jp": "ブランドン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:356",
+   "jp": "オーブリー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:357",
+   "jp": "バッド",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:358",
+   "jp": "チェスター",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:359",
+   "jp": "デリック",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:360",
+   "jp": "ジリアン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:361",
+   "jp": "ハイン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:362",
+   "jp": "アンネリース",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:363",
+   "jp": "ゲロルド",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:364",
+   "jp": "ダニー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:365",
+   "jp": "ダリウス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:366",
+   "jp": "シャルロッテ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:367",
+   "jp": "エメリッヒ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:368",
+   "jp": "イーター",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:369",
+   "jp": "レノス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:370",
+   "jp": "パンテリス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:371",
+   "jp": "トドリス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:372",
+   "jp": "パウロス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:373",
+   "jp": "バシリオス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:374",
+   "jp": "ゼタ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:375",
+   "jp": "セシリア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:376",
+   "jp": "シーマ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:377",
+   "jp": "アルゴス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:378",
+   "jp": "ルイス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:379",
+   "jp": "アンリ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:380",
+   "jp": "ミスコン開催委員",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:381",
+   "jp": "ミスコン開催委員長",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:382",
+   "jp": "ブラスコ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:383",
+   "jp": "クラウディオ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:384",
+   "jp": "ヴィート",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:385",
+   "jp": "なぞなぞじーさん",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:386",
+   "jp": "問題",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:387",
+   "jp": "トバ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:388",
+   "jp": "アリシア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:389",
+   "jp": "セレス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:390",
+   "jp": "ジェフ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:391",
+   "jp": "フレア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:392",
+   "jp": "重装歩兵",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:393",
+   "jp": "フロン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:394",
+   "jp": "リット",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:395",
+   "jp": "ハンナ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:396",
+   "jp": "リリー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:397",
+   "jp": "ジョン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:398",
+   "jp": "チップ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:399",
+   "jp": "ポーラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:400",
+   "jp": "カイサル",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:401",
+   "jp": "冒険者",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:402",
+   "jp": "冒険者",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:403",
+   "jp": "冒険者",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:404",
+   "jp": "冒険者",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:405",
+   "jp": "執事",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:406",
+   "jp": "船員",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:407",
+   "jp": "トムの息子",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:408",
+   "jp": "トムの妻",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:409",
+   "jp": "フルヴィオ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:410",
+   "jp": "バニア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:411",
+   "jp": "ゲオルグ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:412",
+   "jp": "司会",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:413",
+   "jp": "ノエリア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:414",
+   "jp": "サラ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:415",
+   "jp": "メルセデス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:416",
+   "jp": "シモン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:417",
+   "jp": "ルーベンス",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:418",
+   "jp": "キリアン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:419",
+   "jp": "宅配便の人",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:420",
+   "jp": "フェルディナン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:421",
+   "jp": "オルトヴィーン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:422",
+   "jp": "レリア",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:423",
+   "jp": "コスタ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:424",
+   "jp": "イヴォン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:425",
+   "jp": "ヴァレリー",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:426",
+   "jp": "ロイク",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:427",
+   "jp": "セヴラン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:428",
+   "jp": "シャルロット",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:429",
+   "jp": "ヨルゴ",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:430",
+   "jp": "騎士隊長",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:431",
+   "jp": "騎士",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:432",
+   "jp": "重装歩兵",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:433",
+   "jp": "子供たち",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Event/CharaName/CharaName:434",
+   "jp": "騎士たち",
+   "en": "",
+   "max": 255
+  }
+ ]
+}

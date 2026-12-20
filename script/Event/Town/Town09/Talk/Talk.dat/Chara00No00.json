@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Town/Town09/Talk/Talk.dat/Chara00No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:0005a",
+   "jp": "リュネート、{nl}{esc:05}魔境{esc:01}は恐ろしいところじゃ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これを持って行きなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:000c0",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:000de",
+   "jp": "遠慮はいらん。{nl}しっかりと勇者様たちを{nl}案内するのじゃぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:0012e",
+   "jp": "は、はいっ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:00153",
+   "jp": "{esc:03}上まじかる草{esc:01}を{nl}２個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:001d1",
+   "jp": "リュネート、気をつけるのじゃぞ。{nl}お主と言えど、{esc:05}魔境{esc:01}はちとキツイ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:00221",
+   "jp": "なにかあれば、{nl}勇者様たちとともに{nl}乗り切るんじゃぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

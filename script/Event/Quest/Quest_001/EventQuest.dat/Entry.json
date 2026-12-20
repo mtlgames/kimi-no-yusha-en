@@ -1,0 +1,146 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_001/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00049",
+   "jp": "おう、受けてくれるのか。{nl}助かるぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00084",
+   "jp": "これはな、この街一番の薬屋、{nl}アカツキ屋からの依頼で…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:000d3",
+   "jp": "そうだな。{nl}詳しくは、依頼人に聞いてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00138",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00154",
+   "jp": "も、もしや{esc:09}{esc:20}…{esc:09}{esc:02}あなたは{nl}リッヂモンド家のご令嬢では{nl}ありませんか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:001a5",
+   "jp": "そ、そのような方に{nl}こんなお仕事をさせるわけには{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:001f0",
+   "jp": "確かにわたしの名前は{nl}ティオ＝リッヂモンドだけど、{nl}今はそんなの気にしないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00247",
+   "jp": "し、しかし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:0026d",
+   "jp": "わたしがいいって言えば、{nl}{esc:09}{esc:0C}い・い・{esc:09}{esc:02}の{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっさと用件言いなさいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:002d5",
+   "jp": "わ、わかりました…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:002f4",
+   "jp": "実は私どもの店が、{nl}繁盛しておりまして{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00335",
+   "jp": "なぁに{esc:09}{esc:20}？{esc:09}{esc:02}{nl}繁盛してるなら別にいいじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:0037e",
+   "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}ですが、その影響で人手が不足{nl}しておりまして、困っているのです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:003d6",
+   "jp": "そこで、ティオ様にはお客様に{nl}注文を取ってきていただきたいのです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:0042f",
+   "jp": "お客様は全部で四名様おりまして{esc:09}{esc:20}、{esc:09}{esc:02}{nl}皆様、大通りにいると思いますので{nl}そこへ行って、聞いてみてください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:004b3",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}なんだか面倒くさそうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:004ed",
+   "jp": "は、はぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}申し訳ございません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00552",
+   "jp": "おいおい、お嬢ちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}依頼人あやまらせてどうすんだ。{nl}さっさと、仕事行ってこい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:005c2",
+   "jp": "わかってるわよ。{nl}じゃあ、行くわよ、マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00624",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Town/Town11/Talk/Talk.dat/Chara13No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:0004b",
+   "jp": "お兄ちゃんたち、{nl}{esc:05}慟哭の塔{esc:01}に行くの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:0007d",
+   "jp": "そうだよ。どうかした？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:000ab",
+   "jp": "うん。あそこね、面白いんだよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:000e1",
+   "jp": "面白い？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:000f4",
+   "jp": "前に、遊んでたときに見つけたんだけど{nl}柱を見て歩かないと、{nl}迷っちゃうんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:00149",
+   "jp": "だから、お兄ちゃんたちも{nl}行くんだったら、試してみて{esc:09}{esc:20}！{esc:09}{esc:02}{nl}とっても面白いから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:001b3",
+   "jp": "わかった{esc:09}{esc:20}。{esc:09}{esc:02}でも、魔物とか出るかも{nl}しれないから、危険なことは{nl}しちゃダメだよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara13No00:00212",
+   "jp": "はーい！{nl}じゃあね、お兄ちゃん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

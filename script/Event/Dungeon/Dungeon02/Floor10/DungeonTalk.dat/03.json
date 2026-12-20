@@ -1,0 +1,181 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:0004c",
+   "jp": "これで…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:00091",
+   "jp": "まだ、ダメなのっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:000e9",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:00110",
+   "jp": "勇者様…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:00125",
+   "jp": "うん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:00143",
+   "jp": "ティオちゃん！{nl}しばらく、その魔物、お願いね！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:001bb",
+   "jp": "え…？　ちょ、ちょっと！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ムリよ！！　ねぇって！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:00253",
+   "jp": "きゃあ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:002e2",
+   "jp": "きゃあ{esc:09}{esc:20}！{esc:09}{esc:02}　もーーー！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんでこんな目にあわなきゃ{nl}ならないのよー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:0034e",
+   "jp": "ワンダさーん{esc:09}{esc:20}！{esc:09}{esc:02}　タンゴさーん！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんでもいいから助けなさいよー！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:003c9",
+   "jp": "しまった！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:0042e",
+   "jp": "（ダメっ！！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:00447",
+   "jp": "てやぁぁぁぁ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:0049e",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:00525",
+   "jp": "やっぱり…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あの魔物は偽物だったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:0055d",
+   "jp": "ええ。そうですね。{nl}そして本体は{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:005be",
+   "jp": "ちょっと！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:005e2",
+   "jp": "あ、ティオちゃん。{nl}大丈夫だった？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:0061b",
+   "jp": "大丈夫だった{esc:09}{esc:20}？{esc:09}{esc:02}　じゃないわよ！！{nl}死ぬかと思ったわ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:00670",
+   "jp": "ごめんね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、ティオちゃんのおかげで{nl}魔物の本体がわかったよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:006d0",
+   "jp": "本体…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:006f0",
+   "jp": "うん。あの魔物は偽物なんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオちゃん、よく目を凝らして{nl}じーっと見て。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:007c2",
+   "jp": "あ、あれは{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すごく、小さい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:00801",
+   "jp": "砂にまぎれて、わからなかったけど{nl}ティオちゃんが時間稼いでくれたから{nl}見つけ出せたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:0086f",
+   "jp": "正体がわかれば、怖い物なんて{nl}何もないわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}きっちり落とし前つけてあげる！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

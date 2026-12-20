@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/01:00057",
+   "jp": "ちょっとちょっとちょっとちょっと！{esc:09}{esc:0C}！{esc:09}{esc:02}{nl}あーもーなんなのよっー！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor01/DungeonTalk.dat/01:000d7",
+   "jp": "ピキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

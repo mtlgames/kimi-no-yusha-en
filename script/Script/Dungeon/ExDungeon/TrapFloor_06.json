@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/ExDungeon/TrapFloor_06.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/ExDungeon/TrapFloor_06:0000f",
+   "jp": "{esc:05}フロアボーナス！{esc:01}{nl}ＨＰ・ＳＰ回復",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

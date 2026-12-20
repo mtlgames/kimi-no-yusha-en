@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town02/Talk/Talk.dat/Chara00No03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No03:00048",
+   "jp": "タンゴおにいちゃん。{nl}すごいね{esc:09}{esc:20}！{esc:09}{esc:02}　魔王倒すなんて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No03:0008c",
+   "jp": "今度、旅のお話聞かせてね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたし、楽しみにしてるから！{nl}待ってるからね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

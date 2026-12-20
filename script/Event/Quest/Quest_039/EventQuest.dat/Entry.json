@@ -1,0 +1,139 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_039/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00055",
+   "jp": "よう、こんな話知ってるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00087",
+   "jp": "{esc:05}コナ{esc:01}地方にある、{esc:05}謎の迷宮{esc:01}には、{nl}どんな病気もケガも治してしまうという{nl}石がある{esc:09}{esc:20}…{esc:09}{esc:02}って話なんだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:0010f",
+   "jp": "聞いたことないわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:0015c",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}初耳だな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:001ac",
+   "jp": "{esc:09}{esc:09}…………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:001ff",
+   "jp": "ねぇ、今回の依頼ってもしかして、{nl}その石を探して来いってお話？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00254",
+   "jp": "ああ。察しがよくて助かるぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:002ac",
+   "jp": "ねぇ、それって、もしかして、{nl}誰か病気で{esc:09}{esc:20}…{esc:09}{esc:02}それで必要なの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00305",
+   "jp": "いや…{esc:09}{esc:20}。{esc:09}{esc:02}わりぃがそんな話じゃねぇな。{nl}もっときたねぇ話さ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:0035e",
+   "jp": "どんな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00371",
+   "jp": "お偉い貴族様が私腹を{nl}肥やすために手に入れたいんだと。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:003be",
+   "jp": "ただの言い伝えだってのに{nl}ご大層なことだよな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00403",
+   "jp": "そっか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00449",
+   "jp": "ねぇ、その謎の遺跡とやらに{nl}行きましょうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:0048c",
+   "jp": "遺跡じゃねぇ、迷宮だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:004ba",
+   "jp": "そ、そうだったわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:004d9",
+   "jp": "おいおい、大丈夫か…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00507",
+   "jp": "だ、大丈夫よ！{nl}さ、行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Entry:00540",
+   "jp": "強力な魔物がウヨウヨいるそうだ。{nl}気をつけろよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

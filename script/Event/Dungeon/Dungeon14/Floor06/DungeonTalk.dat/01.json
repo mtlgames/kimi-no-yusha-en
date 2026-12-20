@@ -1,0 +1,160 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:00044",
+   "jp": "あ、タンゴさん、あれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:00085",
+   "jp": "！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:000bd",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:00135",
+   "jp": "逃がさん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:00159",
+   "jp": "ひぃ！{nl}な、なんなんだよ、おまえら！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:00196",
+   "jp": "なぜ、こんなことをする。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:001b9",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:001d7",
+   "jp": "錬銀術師であるのに、{nl}なぜこんなことをする！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:0021a",
+   "jp": "そ、そんなの金が欲しいからに{nl}決まってるじゃねぇか！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:00258",
+   "jp": "持ってる力を利用して{nl}なにがわりぃんだよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:0028c",
+   "jp": "錬銀術師としての誇りはないのか！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:002b9",
+   "jp": "そんなものはないね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:002e5",
+   "jp": "な、なんだと！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:00302",
+   "jp": "えい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:0037d",
+   "jp": "め、目が！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:00394",
+   "jp": "く{esc:09}{esc:20}…{esc:09}{esc:02}逃がすか！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:003b7",
+   "jp": "タンゴ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:003ca",
+   "jp": "く…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:0040d",
+   "jp": "みんな、大丈夫？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:00428",
+   "jp": "ええ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちょっと目がチカチカするけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:00495",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}勇者様。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor06/DungeonTalk.dat/01:004bf",
+   "jp": "うん、みんな！{nl}追いかけよう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

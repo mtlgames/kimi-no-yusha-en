@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_029/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_029/EventQuest.dat/Entry:0004f",
+   "jp": "魔物討伐の要請だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}星の坑道{esc:01}の奥に強力な魔物が{nl}棲みついちまったらしいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_029/EventQuest.dat/Entry:000b0",
+   "jp": "そいつらを倒してきて欲しいんだ。{nl}頼むぜ、おまえら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_029/EventQuest.dat/Entry:000fb",
+   "jp": "{esc:05}星の坑道{esc:01}ね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたしたちに任せてちょうだい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

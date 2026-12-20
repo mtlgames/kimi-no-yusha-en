@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town01/Talk/Talk.dat/Chara01No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No01:00048",
+   "jp": "魔王は強大…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物の大軍を引き連れて{nl}再び、総攻撃をするのじゃろうか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No01:000a3",
+   "jp": "今や魔物だけではなく、{nl}魔王にも怯えることになるとは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}嫌な世の中になったものよのぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

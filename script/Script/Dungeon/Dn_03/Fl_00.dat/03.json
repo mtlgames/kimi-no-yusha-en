@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_03/Fl_00.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_03/Fl_00.dat/03:00026",
+   "jp": "{esc:03}５００ＴＩＭ{esc:01}手に入れた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_03/Fl_00.dat/03:00057",
+   "jp": "特に何もなかった…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

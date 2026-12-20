@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:0004f",
+   "jp": "やった！{nl}これでもう、この森は安全ね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:0008c",
+   "jp": "でも、ギルドマスターの話だと{nl}ゴブリンが何とかって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ま、いいか…帰りましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:000fc",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:0011a",
+   "jp": "なによ？　マー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこに何かあるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:0015d",
+   "jp": "はっ！{nl}こ、これは！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:00214",
+   "jp": "こんなところに、城が…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:00245",
+   "jp": "ゴブリンや魔物がこんなにたくさん！{nl}魔物が大量発生した理由はこれね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:00293",
+   "jp": "森を切り開いて{nl}アジトにしてるなんて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:00364",
+   "jp": "あわわっ！{nl}み、見つかっちゃった！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:0039d",
+   "jp": "こうなったらヤケよ！！{nl}やるっきゃないわね！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

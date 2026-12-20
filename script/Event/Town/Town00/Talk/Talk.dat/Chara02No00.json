@@ -1,0 +1,139 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara02No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:0005a",
+   "jp": "あんなに小さかったお嬢様が{nl}こんなに立派な従者になって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:000ab",
+   "jp": "この爺、感激です…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:000d7",
+   "jp": "お、おおげさね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:00101",
+   "jp": "いいえ。{nl}大げさなどではありません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:0012f",
+   "jp": "あの落ち着きのなかったお嬢様が{nl}こんなに成長されて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:0017c",
+   "jp": "悪かったわね！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:001a4",
+   "jp": "お嬢様。{nl}言葉遣いに気をつけましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:001e1",
+   "jp": "う…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:001ff",
+   "jp": "この爺、お嬢様に{nl}星の神様の加護がありますように{nl}いつも祈っております。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:00250",
+   "jp": "それと{esc:09}{esc:20}…{esc:09}{esc:02}これをお持ちください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:0028e",
+   "jp": "これは…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:002a3",
+   "jp": "ええ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}夜なべして作ったものになります。{nl}多少は旅のお役にたつかと…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:00307",
+   "jp": "（夜なべ…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:0032b",
+   "jp": "わかったわ。{nl}大切に使わせてもらうわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:00367",
+   "jp": "{esc:03}スペルリング{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:003a1",
+   "jp": "それじゃ、失礼するわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:003c4",
+   "jp": "お嬢様、ご武運を。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:0040e",
+   "jp": "お嬢様{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ダンナ様とともに応援しておりますぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No00:0044e",
+   "jp": "ダンナ様もお嬢様のことを{nl}心配しておられましたので、{nl}くれぐれもお気をつけください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_021/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Clear:0004f",
+   "jp": "おう、おかえり。{nl}無事だったみてぇだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Clear:0008e",
+   "jp": "なんとかね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ひどい目にはあったけど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Clear:000c8",
+   "jp": "まぁ、なんだかよくわからねぇが{nl}ほら、報酬だ。また次も頼むぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Clear:0011e",
+   "jp": "{esc:03}１７００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Clear:0014e",
+   "jp": "{esc:03}魔法・Ｄチャージ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

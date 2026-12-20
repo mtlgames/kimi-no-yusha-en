@@ -1,0 +1,146 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:0004f",
+   "jp": "おじいさん、ケガはない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:00072",
+   "jp": "ああ。大丈夫じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに、メルも見つけられたし{esc:09}{esc:20}…{esc:09}{esc:02}{nl}感謝しておるぞ、お嬢さん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:000e6",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　見つけたの？　どこに…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:0014a",
+   "jp": "見間違いとかじゃなくて？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:0016d",
+   "jp": "ああ。{nl}メルはちゃんと、おるぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:001c9",
+   "jp": "…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:001db",
+   "jp": "ワンワン！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:001f8",
+   "jp": "へ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:00209",
+   "jp": "これがワシのかわいいメルちゃんじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:0023e",
+   "jp": "クゥーンクゥーン！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:00272",
+   "jp": "メ、メル{esc:09}{esc:20}…{esc:09}{esc:02}って犬ぅ～～～！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:002d2",
+   "jp": "みたいだね。{nl}結構かわいいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:00307",
+   "jp": "犬だなんて、一言も聞いてないわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:00341",
+   "jp": "でも、メルが人だってことも{nl}聞いてないよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:00384",
+   "jp": "う…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:003c3",
+   "jp": "よしよし、メル、家に帰ろうかねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:003f3",
+   "jp": "ワン！　ワン！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:0041e",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}はぁ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:00467",
+   "jp": "かわいい犬だね！{nl}じゃあ、街に戻ろうか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/02:004a6",
+   "jp": "はあ～。{nl}そうね…そうしましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

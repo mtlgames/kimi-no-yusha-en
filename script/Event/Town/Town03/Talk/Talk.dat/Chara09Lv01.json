@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara09Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara09Lv01:00048",
+   "jp": "{esc:05}漆黒の森{esc:01}の砦のもっと奥に{nl}長い十字路があるの、知ってる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara09Lv01:0008e",
+   "jp": "あそこはね、３時の方角から順に{nl}時計まわりに進むの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara09Lv01:000d9",
+   "jp": "そうすると、さらに奥に進むことが{nl}できるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara01No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No01:00057",
+   "jp": "あら、ティオちゃん。{nl}旅に出たはずじゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No01:00098",
+   "jp": "ああ、そうだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}飛空船が飛ばないものねぇ。{nl}大変だねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No01:000ee",
+   "jp": "幸先悪いけど{nl}おばちゃん応援してるから{nl}あきらめちゃダメよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No01:00133",
+   "jp": "じゃあ、おばさんはこれから{nl}買い物に行くから失礼するわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No01:001b7",
+   "jp": "あら、ティオちゃんに勇者さん。{nl}今日はどうしたんだい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No01:00204",
+   "jp": "あ、そういえば、{esc:05}ディンク{esc:01}の{nl}飛空船が飛ばない原因って、{nl}魔物のせいだって噂があるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No01:00272",
+   "jp": "どうなんだろうねぇ。{nl}魔物のせいだとしたら怖いねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

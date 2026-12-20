@@ -1,0 +1,90 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:00060",
+   "jp": "きゃあ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:00092",
+   "jp": "ティオちゃん、大丈夫？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:000d6",
+   "jp": "ええ{esc:09}{esc:20}…{esc:09}{esc:02}大丈夫だけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:0010c",
+   "jp": "なぁんで、こんなに{nl}注意してるのにコケるのよーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:0017b",
+   "jp": "さっきも言ったが、{nl}注意力不足だからだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:001be",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}そういうタンゴさんこそ、{nl}さっきっから{nl}ポロポロ物を落とすわよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:00220",
+   "jp": "注意力が足りないんじゃないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:00256",
+   "jp": "そんなことは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あ…あれ{esc:09}{esc:20}？{esc:09}{esc:02}　俺のペンが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ポ、ポケットに穴が！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:002ea",
+   "jp": "ほんっとに、すいません！！{nl}僕がこんなに運が悪いばかりに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:0033d",
+   "jp": "ふふふふ。{nl}人のことは、言えないわねえ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:003a4",
+   "jp": "{esc:09}{esc:09}………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…姉さま{esc:09}{esc:20}…{esc:09}{esc:02}変な声が…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/01:00419",
+   "jp": "……あら{esc:09}{esc:20}？{esc:09}{esc:02}　…あなたたち{esc:09}{esc:20}？{esc:09}{esc:02}{nl}グダグダ言い合ってる余裕は{nl}なさそうねぇ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00042",
+   "jp": "どうやら、今の相手が{nl}洞窟の魔物たちの指揮官のようだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00091",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}数にもよるが、これなら残りの魔物も{nl}倒しきれるかもしれない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:0010b",
+   "jp": "でも、村の様子が心配だわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}シルクさんを助けに向かったほうが{nl}いいんじゃない！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00179",
+   "jp": "いや、ここで戦って{nl}魔物を引きつけることができれば{nl}彼女の助けにもなるはずだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:001dd",
+   "jp": "待ってよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今は族長さんだって一緒なんだし、{nl}あまりムリはできないわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00243",
+   "jp": "う～ん。とは言ったものの、{nl}どっちも正しい気がするのよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00294",
+   "jp": "ううん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}迷ってるヒマなんてないの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ワンダさん。どうしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:002ec",
+   "jp": "魔物をすべて倒す",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:002fe",
+   "jp": "シルクのもとへ向かう",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00345",
+   "jp": "決めたよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここで、できるだけ魔物を倒そう！{nl}シルクとの約束だからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:003ca",
+   "jp": "来た道を戻れば、{nl}すぐ敵に当たるはずです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:0040b",
+   "jp": "うん。村に引き返されないように{nl}一気に敵を倒すんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:0048f",
+   "jp": "やっぱり、放っておけないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちも、村に向かおう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00504",
+   "jp": "ですが、このまま洞窟を引き返せば{nl}結局、魔物と戦うことになるでしょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}村への救援も間に合うかどうか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:005a8",
+   "jp": "そうだわ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっき言ってた、もう一つの出口。{nl}それを探すのよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00626",
+   "jp": "お待ちなさい。{nl}それなら、ワシが案内しよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:0068a",
+   "jp": "知っているのですか？{nl}もう一つの出口を。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:006bc",
+   "jp": "ここは元々、ワシらの土地の洞窟だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物たちより詳しいのは当然だろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00742",
+   "jp": "そうだね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よし、案内されてみよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:007a6",
+   "jp": "また、変な言い方して…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:007d6",
+   "jp": "シルクのことも気になるし、{nl}あまり、のんびりしてられないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}早く脱出しよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:0086e",
+   "jp": "さぁ、ここが出口です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}行きましょう。ここからならば{nl}村までは、目と鼻の先です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00908",
+   "jp": "これで最後！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:0094f",
+   "jp": "てやぁぁぁああああ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00983",
+   "jp": "すごい。魔物を次々と…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}シルクさん{esc:09}{esc:0C}…{esc:09}{esc:02}さすがだわ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:009d1",
+   "jp": "あらら{esc:09}{esc:20}。{esc:09}{esc:02}急いで戻って来たけど、{nl}余計な心配だったみたいね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00a1d",
+   "jp": "まぁ、当然でしょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ見えても、彼女はこの村の{nl}戦士長なのですから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00a76",
+   "jp": "ふむ。戦士長か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大したものだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

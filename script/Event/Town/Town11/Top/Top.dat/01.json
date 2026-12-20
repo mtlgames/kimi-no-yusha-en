@@ -1,0 +1,188 @@
+{
+ "source": "data/_Data/Event/Town/Town11/Top/Top.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:00030",
+   "jp": "希望の都{nl}クリスタルシティー",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:00075",
+   "jp": "ここまで来れば{nl}{esc:05}神の塔{esc:01}まで、もう少しだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:000cd",
+   "jp": "だったら、このまま向かっちゃえば{nl}いいじゃない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうして、こんなところに寄るの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:0015b",
+   "jp": "当然それは考えた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、{esc:05}神の塔{esc:01}で何が起きているのか、{nl}俺たちには、まるで情報がない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:001d3",
+   "jp": "もしかしたら、心配するようなことは{nl}なにもない可能性もあるわけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:0024a",
+   "jp": "だから、{nl}この街で情報を集めようってわけね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:0028d",
+   "jp": "行かなくて済むなら、{nl}そのほうがいいものね…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:002f3",
+   "jp": "意外ね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:00315",
+   "jp": "アロマさんたちなら、{nl}「神の塔のお宝～！{esc:09}{esc:20}」{esc:09}{esc:02}なんて{nl}大よろこびするかと思ってたわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:00383",
+   "jp": "さすがのアタシも、{nl}あそこは{esc:09}{esc:20}…{esc:09}{esc:02}ちょっとね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:003cc",
+   "jp": "神様が住んでるなんて、言われてるし{nl}この街の人たちって、{nl}怒らせると怖いのよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:00453",
+   "jp": "怖い？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:0048f",
+   "jp": "ここは人種を問わず、{nl}神への信仰が強い者たちが{nl}集まる街です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:004e3",
+   "jp": "神の塔の宝を狙っていると{nl}知られたが最後、街中の人間を{nl}敵にまわすことになるでしょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:00570",
+   "jp": "要は、そのようなマネをせねば{nl}問題はないのじゃろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:005b9",
+   "jp": "そういうことだ。{nl}くれぐれも、情報集めは慎重に{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:00630",
+   "jp": "皆さん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:0066a",
+   "jp": "フィ{esc:09}{esc:20}…{esc:09}{esc:02}フィジェさん！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:00693",
+   "jp": "やっぱり…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:006b7",
+   "jp": "皆さんなら、きっと来るだろうって{nl}思ってました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:00722",
+   "jp": "それじゃ、フィジェも{nl}あの光が気になって、{nl}ここに来たんだね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:00776",
+   "jp": "はい。{nl}なんて言えばいいのか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}普通じゃない力を感じました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:007d0",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}それに風が教えてくれたんです。{nl}星海の向こう側で、{nl}多くの命が消えたって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:0085d",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}そっか。{nl}やっぱり、ワンダさんのカンが{nl}正しかったみたいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:008b9",
+   "jp": "急いだほうがよさそうだわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、なにが起きているのか、{nl}さっさと情報を集めるわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Top/Top.dat/01:00945",
+   "jp": "フィジェが{nl}仲間になった！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

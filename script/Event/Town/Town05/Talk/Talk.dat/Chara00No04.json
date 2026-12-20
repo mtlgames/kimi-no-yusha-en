@@ -1,0 +1,146 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara00No04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:00047",
+   "jp": "人魚のやつら{esc:09}{esc:20}…{esc:09}{esc:02}償いなのか…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}一緒に魔物を撃退してくれるなんて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:000c6",
+   "jp": "償い{esc:09}{esc:20}…{esc:09}{esc:02}も含んでおるじゃろうな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:00104",
+   "jp": "あんたは…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:00128",
+   "jp": "じゃが、償いだけで我々が{nl}動いていると思わないで{nl}いただきたい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:0017e",
+   "jp": "我ら一族は魔物と戦う力がある{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それゆえ、その力を必要とする場で{nl}使っているだけのこと。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:001e7",
+   "jp": "決して、償いだけの気持ちで{nl}動いているわけではない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:00232",
+   "jp": "{esc:09}{esc:09}…………{esc:09}{esc:02}そうか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:00262",
+   "jp": "では、皆のもの、行くぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:00292",
+   "jp": "あ、ちょっと、待ってくれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:002c4",
+   "jp": "なんじゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:002e6",
+   "jp": "これ、持ってってくれ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その{esc:09}{esc:20}…{esc:09}{esc:02}助けてもらっている礼だ。{nl}なにかに役立つと思うんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:0035e",
+   "jp": "ふむ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:00371",
+   "jp": "{esc:09}{esc:09}………{esc:09}{esc:20}…{esc:09}{esc:02}頼む。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:003a3",
+   "jp": "わかった。ちょうだいしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:003d6",
+   "jp": "{esc:03}棘のブーメラン{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:0041f",
+   "jp": "ありがとう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:00443",
+   "jp": "では、行くぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:004b3",
+   "jp": "あ…その{esc:09}{esc:20}…{esc:09}{esc:02}{nl}人魚たち、がんばってるぞ。{nl}だから、あんたもがんばれよな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:0050a",
+   "jp": "うむ。もちろんじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No04:00536",
+   "jp": "じゃあな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

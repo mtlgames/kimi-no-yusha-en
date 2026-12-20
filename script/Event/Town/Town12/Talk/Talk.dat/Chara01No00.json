@@ -1,0 +1,244 @@
+{
+ "source": "data/_Data/Event/Town/Town12/Talk/Talk.dat/Chara01No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00057",
+   "jp": "あら{esc:09}{esc:09}？{esc:09}{esc:02}　あらあら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}きゃあ{esc:09}{esc:09}！{esc:09}{esc:02}　タンゴちゃんじゃない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こんなところで会えるなんてぇ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:000fa",
+   "jp": "な、なんだ？　誰だ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんで俺の名を知っている？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:0013c",
+   "jp": "それは、マスターから聞いたのよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ウフ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00183",
+   "jp": "……マスターが{esc:09}{esc:20}？{esc:09}{esc:02}　なぜ……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いや、それよりも{esc:09}{esc:20}…{esc:09}{esc:02}{nl}あまり近づかないでもらえるか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00203",
+   "jp": "ウフ{esc:09}{esc:09}！{esc:09}{esc:02}　かわいいわねぇ{esc:09}{esc:20}！{esc:09}{esc:02}　顔よし{esc:09}{esc:20}！{esc:09}{esc:02}{nl}スタイルよし{esc:09}{esc:20}！{esc:09}{esc:02}　そっけない態度よし{esc:09}{esc:20}！{esc:09}{esc:02}{nl}すばらしいわ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:0028e",
+   "jp": "やっぱり実物はいいわねぇ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}アタシ、タンゴちゃんのファンに{nl}なっちゃうわ！　きゃ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:0031b",
+   "jp": "よ、よせ{esc:09}{esc:20}！{esc:09}{esc:02}　放せ{esc:09}{esc:09}！{esc:09}{esc:02}　近づくなっ{esc:09}{esc:09}！{esc:09}{esc:02}{nl}触るなっ{esc:09}{esc:09}！{esc:09}{esc:02}　気色悪い！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:0038a",
+   "jp": "ティオ{esc:09}{esc:20}！{esc:09}{esc:02}　キミも見ているなら{nl}どうにかしろっ！{nl}これでは先に進めん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:0041b",
+   "jp": "どうにかって言われても…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}タンゴさん、{nl}自分でどうにかしなさいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00470",
+   "jp": "そうよね？{nl}ああいうのには、関わっちゃダメ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}放っておくのがベスト。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:004d2",
+   "jp": "だから、手を出しちゃ、ダメよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00508",
+   "jp": "え、ええ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:0055d",
+   "jp": "おい！{esc:09}{esc:20}！{esc:09}{esc:02}　ティオ！！{nl}ほかの者も{esc:09}{esc:20}！{esc:09}{esc:02}　黙って見ているな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:005af",
+   "jp": "ウフフフフ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ほ{esc:09}{esc:20}・{esc:09}{esc:02}ら{esc:09}{esc:20}、{esc:09}{esc:02}コッチ向いて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:005f9",
+   "jp": "く…！{esc:09}{esc:20}！{esc:09}{esc:02}　こうなったらっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00645",
+   "jp": "め、目が…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:0065e",
+   "jp": "うふ{esc:09}{esc:20}！{esc:09}{esc:02}　逃がさないわよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:006b6",
+   "jp": "あらあら、厄介なのに{nl}捕まっちゃったわね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00718",
+   "jp": "ねぇ、ボクたちは{nl}タンゴが戻ってくるまで{nl}どこかで待ってよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:0076c",
+   "jp": "そうね。{nl}それじゃ、行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:007fe",
+   "jp": "あら？{nl}今日はタンゴちゃん、いないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:0083b",
+   "jp": "え、ええ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんか用があるとかで…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00873",
+   "jp": "あん{esc:09}{esc:20}…{esc:09}{esc:02}残念だわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}会いたかったのに……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:008b7",
+   "jp": "それじゃ、タンゴちゃんに{nl}いつでも待ってるわって{nl}伝えてちょうだい。それじゃあね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00974",
+   "jp": "ふぅ…{esc:09}{esc:20}。{esc:09}{esc:02}行ったようだな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まったく{esc:09}{esc:20}…{esc:09}{esc:02}迷惑にもほどがあるぞ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:009e1",
+   "jp": "ねぇ、タンゴさん？{nl}いちいち隠れなくても{nl}いいんじゃない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00a31",
+   "jp": "その言葉は、先の俺の姿を見て{nl}発言していると取っていいのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00a84",
+   "jp": "う…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00aa2",
+   "jp": "なんにせよ、あの者に関わると{nl}いいことがない。面倒なだけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00af5",
+   "jp": "時間を無駄にはしたくない。{nl}みんな、行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00b82",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}今日もタンゴちゃん、いないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00bc7",
+   "jp": "え、ええ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんか用があるとかで…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00bff",
+   "jp": "あら、残念…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一体、いつになったら{nl}アタシに会いに来てくれるのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01No00:00c65",
+   "jp": "（うーん…。{nl}　きっとムリだと思うわねぇ…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

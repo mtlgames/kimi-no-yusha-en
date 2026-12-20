@@ -1,0 +1,188 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0003c",
+   "jp": "あー、疲れたわぁ。{nl}もぅ、かなり登ったんじゃない{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ねー…休憩しましょーよー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:000be",
+   "jp": "…ったく、だらしねーなー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:000f0",
+   "jp": "チンタラチンタラ歩いてねーで、{nl}気合入れて、{nl}さっさと登っちまいな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0014a",
+   "jp": "うるさいわねー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}自分で歩かない人形なんかに{nl}そんなこと言われる覚えはないわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:001b8",
+   "jp": "なにを！{esc:09}{esc:20}？{esc:09}{esc:02}　見ろよ、この足さばき！{nl}オレのカレイなステップワーク！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}このまま走って登れるぜ、イェイ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00288",
+   "jp": "むっ！　人形のクセにナマイキよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}見てなさい。{nl}わたしだって、負けないんだから！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:002f8",
+   "jp": "てりゃぁぁぁぁぁああああああ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00352",
+   "jp": "まさか、走って登ろうとはな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオのやつ、{nl}途中でバテなければいいが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:003ad",
+   "jp": "キー！{esc:09}{esc:20}！{esc:09}{esc:02}　あの人形ー！！{nl}どこまで行ったのよーーーーー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0041d",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}バカみたい{esc:09}{esc:20}。{nl}{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}ううん。完全なバカね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0047e",
+   "jp": "同じ従者として、情けない限りだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:004d7",
+   "jp": "ティオちゃん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00520",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00552",
+   "jp": "あれ？{nl}フィジェ、どうかしたの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00589",
+   "jp": "い、いえ。{nl}なんでもありません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:005c0",
+   "jp": "そう？{nl}それならいいけど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:005f1",
+   "jp": "ただ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}この遺跡に来るのも久しぶりだなって、{nl}そう思ったら、なんだか懐かしくて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0065f",
+   "jp": "す、すいません。{nl}こんな話、退屈ですよね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:006a2",
+   "jp": "そんなことないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そっか、ここはフィジェにとって{nl}すごく大切な場所なんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0070e",
+   "jp": "うん。{nl}ボクも、そういうのって{nl}ステキだと思う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00754",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00772",
+   "jp": "だって、大切に思うものがあるから{nl}がんばれたり、強くなれるときって{nl}あるでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:007d8",
+   "jp": "ワンダさん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00820",
+   "jp": "勇者様、そろそろ行きましょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}少し急がなくては、{nl}ほかの者とはぐれてしまいます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00890",
+   "jp": "うん。それじゃフィジェも急ごう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}遅れると、またティオちゃんが{nl}ウルサイからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0091f",
+   "jp": "はい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

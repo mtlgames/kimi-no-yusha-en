@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara10No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:0004b",
+   "jp": "あなたたちも{nl}{esc:05}幻の塔{esc:01}を探しているの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:0007d",
+   "jp": "うん。そうだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:000a5",
+   "jp": "じゃあ、いいこと教えてあげる。{nl}{esc:05}幻の塔{esc:01}にはね、こういう話があるの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:00102",
+   "jp": "あそこにはね、{nl}お宝が眠っているらしいんだけど、{nl}それは特別な扉で塞がれているの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:0015d",
+   "jp": "でも、その扉を開くには、世界の{nl}どこかにあるどんな扉も開くことの{nl}できる{esc:05}不思議な鍵{esc:01}が必要みたいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:001cc",
+   "jp": "もし、お宝を探してみたくなったら{nl}参考にしてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:00213",
+   "jp": "わかった。ありがとう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara10No00:00241",
+   "jp": "どういたしまして。{nl}それじゃあね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

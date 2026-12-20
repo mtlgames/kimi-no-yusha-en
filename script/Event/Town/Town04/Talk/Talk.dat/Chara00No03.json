@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town04/Talk/Talk.dat/Chara00No03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara00No03:00048",
+   "jp": "族長に奥方様、{nl}それと勇者様と従者様…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara00No03:00087",
+   "jp": "ご無事でなによりです。{nl}これで、じき平和も訪れるでしょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

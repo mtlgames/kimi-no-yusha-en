@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_07/Fl_03.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_07/Fl_03.dat/01:0000d",
+   "jp": "この辺り、迷子注意！{nl}迷ったら、看板のメッセージで{nl}場所を把握するべし！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

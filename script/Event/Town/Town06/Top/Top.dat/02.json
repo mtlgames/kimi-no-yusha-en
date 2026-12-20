@@ -1,0 +1,713 @@
+{
+ "source": "data/_Data/Event/Town/Town06/Top/Top.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00041",
+   "jp": "フィジェ{esc:09}{esc:20}…{esc:09}{esc:02}戻ったか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00088",
+   "jp": "（村長さん。{nl}　ずっと、ここで待ってたのかしら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　なんだか絶望的だわ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0010e",
+   "jp": "村長さま…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00150",
+   "jp": "あ、あの！！{nl}落ち着いて話を聞いて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0018b",
+   "jp": "フィジェさんに掟を破らせたのは{nl}わたしたちなんです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、だから…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0020f",
+   "jp": "ティオの言う通りです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}フィジェには、俺たちが無理やり{nl}協力させました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00275",
+   "jp": "罰をあたえると言うならば、{nl}その責任は、全て俺たちにあります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:002eb",
+   "jp": "罰ならボクたちが受ける。{nl}だから、フィジェのこと怒らないで！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00331",
+   "jp": "ふむ…{esc:09}{esc:20}…{esc:09}{esc:02}どうしたものかのぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00360",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0037f",
+   "jp": "そのようにかたくなるでない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:003a6",
+   "jp": "フィジェ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:003ee",
+   "jp": "は、はい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00403",
+   "jp": "風には、いくつもの種類がある{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大陸を渡る物もあれば{nl}囲われた岩山をそよぐだけの物も。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0046a",
+   "jp": "一つの場所にとらわれた風は、{nl}勢いをなくし、やがて消える{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これがワシらじゃ{esc:09}{esc:20}…{esc:09}{esc:02}わかるな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:004db",
+   "jp": "{esc:09}{esc:09}………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:004f8",
+   "jp": "じゃが、おまえは大陸を渡る風{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大陸をかけまわり希望を告げる、{nl}まさにモウスィムの風そのもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00574",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00585",
+   "jp": "自由であるための掟にしばられて、{nl}ワシらは、大切なことを見失って{nl}おったようじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:005ed",
+   "jp": "あ、あの…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、ボクは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00625",
+   "jp": "掟はあらためねばな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}はて、掟がなくなってしまいおった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これでは罰は与えられぬ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00692",
+   "jp": "ふぉふぉ{esc:09}{esc:20}…{esc:09}{esc:02}フィジェよ。{nl}お主の今回の一件、全て不問とする。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0071a",
+   "jp": "不問？{nl}それって、許すってことよね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00748",
+   "jp": "やったぁ！{nl}よかったね、フィジェ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:007ad",
+   "jp": "ありがとうございます{esc:09}{esc:20}。{esc:09}{esc:02}{nl}本当に皆さんには、{nl}なんてお礼を言えばいいか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00813",
+   "jp": "村長さまのお心遣いにも感謝します{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それで{esc:09}{esc:20}…{esc:09}{esc:02}差し出がましいようですが、{nl}一つだけお願いが{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:008be",
+   "jp": "はぁ～。色々苦労したけど、{nl}まるくおさまって、本当によかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00928",
+   "jp": "ああ。{nl}あとは彼、フィジェ自身の問題だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00967",
+   "jp": "さて、俺たちは本来の目的地、{nl}{esc:05}ファルコン{esc:01}に向かうとしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:009dd",
+   "jp": "そうだね。{nl}たくさん寄り道しちゃったし、{nl}急がなくっちゃね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00a2f",
+   "jp": "はい。{nl}挨拶が済み次第、出発しましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00a8d",
+   "jp": "皆さん。{nl}待ってください！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00ad4",
+   "jp": "フィジェ。{nl}見送りに来てくれたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00b11",
+   "jp": "違うんです！{nl}あの、急なお願いで{nl}申し訳ないんですが、でも{esc:09}{esc:20}…{esc:09}{esc:02}でも…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00b77",
+   "jp": "お願いします。{nl}僕を皆さんの旅に{nl}同行させてください！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00be7",
+   "jp": "ええっ、でもどうして…！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}せっかく村長さんに{nl}許してもらったんじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00c4f",
+   "jp": "その村長さまと話をして決めました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}僕にもまだ、お手伝いできることが{nl}あると思うんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00cc5",
+   "jp": "村長さまも、僕自身のためになる。{nl}そう言ってくれました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、お願いします！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00d27",
+   "jp": "素直に同意する",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00d37",
+   "jp": "本心を確かめる",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00d60",
+   "jp": "ちょっとフクザツな気分だけど、{nl}わたしは構わないわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}フィジェさんなら、信用できるもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00df4",
+   "jp": "村の掟を破ってまで、俺たちに{nl}協力してくれたのだからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00e61",
+   "jp": "じゃあ、決まりだね。{nl}フィジェ、よろしくね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00ec2",
+   "jp": "はい！{nl}こちらこそ、よろしくお願いします。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00f24",
+   "jp": "フィジェ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00f39",
+   "jp": "よかったぁ。{nl}まだ、出発してなかったのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00f7a",
+   "jp": "あ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00f98",
+   "jp": "これ、持ってって！{nl}旅には必要でしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00fd7",
+   "jp": "え、でも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:00fee",
+   "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　気を遣わないで。{nl}私にも、あなたの門出を祝わせて、ね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0104b",
+   "jp": "うん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大切に使わせてもらいます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0108d",
+   "jp": "{esc:03}上まじかる草{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:010d4",
+   "jp": "でも、フィジェさん。{nl}本当にいいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0110f",
+   "jp": "え！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0114e",
+   "jp": "うん…{esc:09}{esc:20}。{esc:09}{esc:02}気持ちはうれしいけど、{nl}ボクたちの旅って、{nl}結構あぶないと思うんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:011d9",
+   "jp": "それに、旅に出ちゃったら{nl}しばらくは、帰って来れないわよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ちょっと、急な話だとも思うし……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01255",
+   "jp": "それは{esc:09}{esc:20}…{esc:09}{esc:02}僕もそう思います。{nl}でも、もう決めたんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:012a8",
+   "jp": "今行かないと、きっと後悔する。{nl}そう思うから{esc:09}{esc:20}…{esc:09}{esc:02}だから、お願いします。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0132c",
+   "jp": "決心はかたいようです。{nl}勇者様、どうしますか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0138f",
+   "jp": "フィジェが自分で決めたことなら、{nl}なにも言うことなんてないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクは、賛成だな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:013ff",
+   "jp": "みんなが、旅に出たのも{nl}急な話だったでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}だから、それは関係ないと思うんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0148b",
+   "jp": "言われてみれば、それもそうね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかった。それじゃフィジェさん。{nl}これからも、よろしくね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01521",
+   "jp": "はい、{esc:02}ありがとうございます{esc:01}{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こちらこそ、よろしくお願いします！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:015d1",
+   "jp": "フィジェ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01608",
+   "jp": "村長さま。{nl}それに村の皆さん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0165b",
+   "jp": "おまえが旅に出るなんてな。{nl}少し、寂しくなるな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:016c0",
+   "jp": "ああ。近くまで来たら、{nl}ちゃんと村に寄ってくれよな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0172c",
+   "jp": "あまりムリはしないで。{nl}それと、体にだけは気をつけてね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0176e",
+   "jp": "はい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:017bd",
+   "jp": "お主らに、これを渡そう。{nl}持っていくがよい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01800",
+   "jp": "ありがとう。{nl}でも、これは…なに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0182c",
+   "jp": "これは、この村に伝わる{nl}{esc:05}ヴァーユの結晶{esc:01}というもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0186c",
+   "jp": "言い伝えでは、持ち主の潜在能力を{nl}引き出す力があるという話じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}必ずや、お主らの旅の役に立とう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:018ec",
+   "jp": "そんな大切なもの、もらえないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01917",
+   "jp": "どのみち、ワシらには無用なものじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}フィジェのお守りとでも思って、{nl}持っていってくだされ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01991",
+   "jp": "そういうことなら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかったよ。{nl}大事に使わせてもらうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:019ea",
+   "jp": "{esc:03}ヴァーユの結晶{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01a26",
+   "jp": "さて、それでは、{nl}くれぐれもフィジェのこと{nl}よろしく頼みましたぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01a7e",
+   "jp": "うん、任せてよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、こんなに心配してもらえるなんて{nl}フィジェって人気者だね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01adf",
+   "jp": "この子は、少しばかり気弱な性格でな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}風使いを超える才能を持ってはおるが、{nl}まだまだ、使いこなせてはおらぬ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01b8d",
+   "jp": "風使いをこえる…！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01bac",
+   "jp": "うむ{esc:09}{esc:20}。{esc:09}{esc:02}風と水を操る能力{esc:0F}{esc:0E}{esc:10}{nl}わしらは、雪使いと呼んでおるがの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01bfe",
+   "jp": "才能を生かしてやりたいと思っても、{nl}ワシらにとっては、娘同然{esc:09}{esc:20}。{esc:09}{esc:02}{nl}旅をさせるには、どうにも心配でな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01c7e",
+   "jp": "娘…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}息子の間違いではないのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01cb2",
+   "jp": "いいや、フィジェは女の子じゃからの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01d12",
+   "jp": "あれ、タンゴは知らなかったんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01d4e",
+   "jp": "はぁ、{nl}てっきり、男の子だとばかり…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01d8b",
+   "jp": "いや、しかし{esc:09}{esc:20}…{esc:09}{esc:02}{nl}泉で儀式の水浴びを見たときも{nl}特に女の子だとは{esc:09}{esc:09}………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01e18",
+   "jp": "な！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01e5c",
+   "jp": "なんだとー！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01eab",
+   "jp": "まさか{esc:09}{esc:20}…{esc:09}{esc:02}のぞいたの！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}タンゴさんの変態！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01efe",
+   "jp": "なっ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}違うっ{esc:09}{esc:20}！{esc:09}{esc:02}　お、俺は……っ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01f6d",
+   "jp": "あれ、皆さん。{nl}どうしたんですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:01fc3",
+   "jp": "えへへ、なんでもないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それよりフィジェ。{nl}もう挨拶はすんだよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:02025",
+   "jp": "はい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0203a",
+   "jp": "じゃあ、行こう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:020b1",
+   "jp": "あ、ちょっと！{nl}待ちなさーーーい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:020ec",
+   "jp": "ゆ、勇者様！！{nl}お待ちください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:0214c",
+   "jp": "マー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:02194",
+   "jp": "フィジェよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お主がその心を忘れぬ限り、風たちも{nl}きっと、力を貸してくれるじゃろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Top/Top.dat/02:021fb",
+   "jp": "…それにしても{esc:09}{esc:20}、{esc:09}{esc:02}まるで、{nl}嵐のような者たちじゃったのぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

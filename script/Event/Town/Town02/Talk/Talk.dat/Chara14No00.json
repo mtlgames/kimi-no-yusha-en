@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Town/Town02/Talk/Talk.dat/Chara14No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:00049",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　お主ら、もしかして{nl}{esc:05}街外れの洞窟{esc:01}に行くのか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:00093",
+   "jp": "ええ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:000a4",
+   "jp": "ならば途中に真っ暗な場所があるから{nl}心して行くのじゃぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:000e6",
+   "jp": "あそこは四つのかがり火に明かりを{nl}灯さねば先に進めぬ構造に{nl}なっておるからの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:0014a",
+   "jp": "おじいさん、詳しいのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:0016d",
+   "jp": "ワシも昔、あそこで{nl}魔物退治をしておってな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:001a3",
+   "jp": "なるほど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかったわ。{nl}それじゃ、失礼するわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara14No00:001e8",
+   "jp": "うむ。気をつけるのじゃぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

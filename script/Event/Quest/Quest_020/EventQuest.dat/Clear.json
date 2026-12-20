@@ -1,0 +1,160 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_020/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:0004e",
+   "jp": "よう、おかえり。{nl}無事、解決したみてぇだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほらよ、報酬だ。受け取ってくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:000ba",
+   "jp": "{esc:03}戦斧術・龍炎{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:000e8",
+   "jp": "{esc:03}パワーストーン{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:0014c",
+   "jp": "ホント、みんな無事でよかったね、{nl}ティオちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:00193",
+   "jp": "そうね。それじゃ、わたしたちは{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:00207",
+   "jp": "マスター！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:0021c",
+   "jp": "おう、どうした？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:00237",
+   "jp": "さっき、山の中に行ったら{nl}マタタビを見つけてな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちょっとわけてやろうと思って。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:002a7",
+   "jp": "おう、すまねぇな、いつも。{nl}ウチのにゃんこたちも喜ぶぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:00322",
+   "jp": "ああ{esc:09}{esc:20}…{esc:09}{esc:02}あのかぐわしい香りが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:0037c",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:003c1",
+   "jp": "…あの香りって{esc:09}{esc:20}…{esc:09}{esc:02}マタタビ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:003ee",
+   "jp": "マタタビって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:00445",
+   "jp": "ネコの好物よねぇ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:00464",
+   "jp": "…そう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…好物…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:00497",
+   "jp": "ネコはマタタビに目がねえぜ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ネコに真珠、豚に小判！{nl}ウマ耳に呪文だコノヤロー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:00528",
+   "jp": "意味わかんないこと{nl}言わないでよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:0057f",
+   "jp": "あぁ～～…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:005cc",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:005fa",
+   "jp": "ドランコ{esc:09}{esc:20}…{esc:09}{esc:02}外で待ってようか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:00636",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Clear:00697",
+   "jp": "あぁ～～ん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いい香りですわぁ～～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

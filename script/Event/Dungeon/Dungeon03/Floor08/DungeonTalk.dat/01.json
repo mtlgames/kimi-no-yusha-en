@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon03/Floor08/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor08/DungeonTalk.dat/01:00044",
+   "jp": "確か、この奥だったわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor08/DungeonTalk.dat/01:00087",
+   "jp": "なんじゃ{esc:09}{esc:20}？{esc:09}{esc:02}　もうボケが始まったか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor08/DungeonTalk.dat/01:000cc",
+   "jp": "な！{esc:09}{esc:20}？{esc:09}{esc:02}　今のは確認しただけよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor08/DungeonTalk.dat/01:00103",
+   "jp": "今度は逆上か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}厄介な小娘じゃのう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor08/DungeonTalk.dat/01:0014e",
+   "jp": "もう！！　頭にきたわ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor08/DungeonTalk.dat/01:001aa",
+   "jp": "わー！{esc:09}{esc:20}！{esc:09}{esc:02}　ティオちゃん、抑えて！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor08/DungeonTalk.dat/01:001e1",
+   "jp": "あんなふうに言われて、{nl}抑えられるわけないでしょーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor08/DungeonTalk.dat/01:002cc",
+   "jp": "…ティオ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor08/DungeonTalk.dat/01:00304",
+   "jp": "なに！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor08/DungeonTalk.dat/01:00324",
+   "jp": "…さっさとあの老人の依頼を{nl}終わらせたいのなら、先を急ぐぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

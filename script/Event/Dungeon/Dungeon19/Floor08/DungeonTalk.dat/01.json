@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:00044",
+   "jp": "ここだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…この先にグレイがいる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:00087",
+   "jp": "間違いない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:000c1",
+   "jp": "へぇ{esc:09}{esc:20}…{esc:09}{esc:02}それも、勇者の力なのかしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そんなことまでわかるなんて{nl}意外と便利なのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:00139",
+   "jp": "勇者だからわかるってわけじゃないよ。{nl}この感じ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}多分、グレイが呼んでるんだと思う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:001cf",
+   "jp": "勇者様、行きましょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}彼がなにかに巻き込まれているなら{nl}助け出さなくては！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:00239",
+   "jp": "どちらにしても、{nl}戦闘になる可能性もあります{esc:09}{esc:20}。{esc:09}{esc:02}{nl}気を引きしめて進んでください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:002a5",
+   "jp": "うん。わかってる。{nl}それじゃ{esc:09}{esc:20}…{esc:09}{esc:02}行こう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

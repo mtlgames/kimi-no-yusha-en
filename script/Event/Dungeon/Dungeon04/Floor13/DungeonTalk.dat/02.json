@@ -1,0 +1,202 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:0004f",
+   "jp": "なにかいるわ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}みんな、気をつけて！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:000b3",
+   "jp": "あん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんじゃ…騒々しい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:000f1",
+   "jp": "ドワーフだわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もしかしてあなたが、{nl}ここに住んでいる鍛冶師さん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00149",
+   "jp": "ああ、その通り{esc:09}{esc:20}。{esc:09}{esc:02}{nl}長年ここで鍛冶師をやっとる、{nl}ドラムと言う者じゃが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:001a2",
+   "jp": "おまえさんたちこそ、{nl}こんなところになんの用じゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:0020c",
+   "jp": "話を聞きました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたが、古い時代から生き続ける{nl}鍛冶師で、その腕前は大陸一だと。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00274",
+   "jp": "そんなことは聞いとらん。{nl}ワシは、なんの用じゃと聞いておる！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:002ca",
+   "jp": "…はい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}実は、あなたに直していただきたい{nl}武器があって、ここまで来ました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00355",
+   "jp": "これなんだけど{esc:09}{esc:20}…{esc:09}{esc:02}直るかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00385",
+   "jp": "ほぅ…ほう{esc:09}{esc:20}！{esc:09}{esc:02}　これは…すごいぞ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}全くもってすばらしい。{nl}今まで見たこともない金属じゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00424",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ということは？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:0044a",
+   "jp": "…ダメじゃな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}直し方の見当もつかん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00482",
+   "jp": "せめて、この武器を作った素材が{nl}見つかれば、補強することくらいは{nl}出来るかもしれんのじゃが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:004e9",
+   "jp": "かすかに感じる神々しさ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}恐らく、この世界にある金属では{nl}ないじゃろう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00572",
+   "jp": "へぇ、そんなことまでわかるなんて{nl}キミって、結構すごいんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:005e8",
+   "jp": "鍛冶師にも無理か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}では一体、何者なら{nl}この星鍵を直せるというのだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00642",
+   "jp": "その武器の生成には、なにやら特別な{nl}力が使われているようじゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:0068c",
+   "jp": "それを直せる者がおるとすれば、{nl}その武器をよく知る者、あるいは{nl}作り出した者だけじゃろうな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00721",
+   "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　そんなこと言われても{nl}勇者さまより星鍵に詳しい人なんて、{nl}神様くらいしかいないじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:007c0",
+   "jp": "あら～{esc:09}{esc:20}…{esc:09}{esc:02}皆さまには、無駄なお時間を{nl}とらせてしまいましたわね。{nl}本当に申しわけありませんわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:0085b",
+   "jp": "そんなことないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}鍛冶師さんでも、直せないってことは{nl}わかったんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:008e4",
+   "jp": "まぁ{esc:09}{esc:20}…{esc:09}{esc:02}大陸一のドワーフの鍛冶師に{nl}直せないなら、ほかの鍛冶師でも{nl}まず無理ということでしょうが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00967",
+   "jp": "うん！{nl}だから、次は鍛冶師さん以外の方法を{nl}探していこうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:009da",
+   "jp": "ワンダさんって、前向きっていうか{nl}お気楽っていうか…………{esc:09}{esc:20}…{esc:09}{esc:02}ふぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00a3b",
+   "jp": "いいわ。次の方法を探しましょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それで、どこに向かえばいいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00abb",
+   "jp": "…書庫{esc:09}{esc:20}…{esc:09}{esc:02}伝承{esc:09}{esc:20}…{esc:09}{esc:02}武器に詳しい人間{esc:09}{esc:20}。{esc:09}{esc:02}{nl}情報が残されていそうな場所は{nl}ふむ…{esc:09}{esc:20}…{esc:09}{esc:02}{esc:05}ファミル{esc:01}だな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00b4b",
+   "jp": "よしそれでは船長に、星海を越えて{nl}{esc:05}ファミル城{esc:01}を目指してくれるように{nl}頼むとしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor13/DungeonTalk.dat/02:00bba",
+   "jp": "わかったわ。{nl}それじゃ、戻りましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

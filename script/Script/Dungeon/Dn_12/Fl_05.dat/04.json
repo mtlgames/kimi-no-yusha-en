@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_12/Fl_05.dat/04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_12/Fl_05.dat/04:00044",
+   "jp": "泉の癒しの力で{nl}ＨＰ・ＳＰ全回復！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

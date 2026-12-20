@@ -1,0 +1,480 @@
+{
+ "source": "data/_Data/System/ItemData/AccessoryParam.dat",
+ "format": "param",
+ "entries": [
+  {
+   "id": "System/ItemData/AccessoryParam:000",
+   "jp": "防毒ペンダント",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:001",
+   "jp": "防毒ハット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:002",
+   "jp": "毒避けのリング",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:003",
+   "jp": "夜明けのゴーグル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:004",
+   "jp": "太陽のピアス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:005",
+   "jp": "心眼のメガネ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:006",
+   "jp": "目覚めのバンダナ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:007",
+   "jp": "目覚ましハット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:008",
+   "jp": "スリープレスリング",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:009",
+   "jp": "スペルリング",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:010",
+   "jp": "スペルピアス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:011",
+   "jp": "スペルクラウン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:012",
+   "jp": "飛雷のベルト",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:013",
+   "jp": "アースリング",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:014",
+   "jp": "アースネックレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:015",
+   "jp": "バンダナ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:016",
+   "jp": "おなべのフタ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:017",
+   "jp": "天使の羽飾り",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:018",
+   "jp": "リストバンド",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:019",
+   "jp": "マント",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:020",
+   "jp": "魔除けのお守り",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:021",
+   "jp": "バンパイアの瞳",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:022",
+   "jp": "ネコ耳バンド",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:023",
+   "jp": "力のチョーカー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:024",
+   "jp": "魔法のチョーカー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:025",
+   "jp": "ゴムの木のお守り",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:026",
+   "jp": "紅鏡の指輪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:027",
+   "jp": "ハヤブサのマント",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:028",
+   "jp": "盗賊の眼帯",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:029",
+   "jp": "ウサ耳バンド",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:030",
+   "jp": "ギャンブラーハット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:031",
+   "jp": "聖なる髪飾り",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:032",
+   "jp": "盗賊のバンダナ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:033",
+   "jp": "パワーベルト",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:034",
+   "jp": "メンタルネックレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:035",
+   "jp": "妖精のペンダント",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:036",
+   "jp": "疾風のリング",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:037",
+   "jp": "ドワーフの工芸品",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:038",
+   "jp": "炎のアンクレット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:039",
+   "jp": "生命の腕輪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:040",
+   "jp": "精神の腕輪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:041",
+   "jp": "退魔の指輪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:042",
+   "jp": "エルフのブローチ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:043",
+   "jp": "マジックマント",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:044",
+   "jp": "ラベンダーのしおり",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:045",
+   "jp": "アミュレット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:046",
+   "jp": "悪魔の触角",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:047",
+   "jp": "デーモンテール",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:048",
+   "jp": "戦乙女のティアラ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:049",
+   "jp": "クリスタル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:050",
+   "jp": "ガントレット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:051",
+   "jp": "魔法の帽子",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:052",
+   "jp": "コカトリスの羽",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:053",
+   "jp": "コカトリスのとさか",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:054",
+   "jp": "コカトリスの魂",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:055",
+   "jp": "バトルサークレット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:056",
+   "jp": "天使の羽帽子",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:057",
+   "jp": "賢者の指輪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:058",
+   "jp": "バーストバングル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:059",
+   "jp": "タリスマン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:060",
+   "jp": "星のお守り",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:061",
+   "jp": "戦士の心得",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:062",
+   "jp": "白魔術師の心得",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:063",
+   "jp": "黒魔術師の心得",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:064",
+   "jp": "盗賊の心得",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:065",
+   "jp": "僧侶の心得",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:066",
+   "jp": "騎士の心得",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:067",
+   "jp": "拳戦士の心得",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:068",
+   "jp": "魔法剣士の心得",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:069",
+   "jp": "勇者の心得",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:070",
+   "jp": "大魔術師の心得",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:071",
+   "jp": "誓いの証",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:072",
+   "jp": "友情の証",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:073",
+   "jp": "海の王冠",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:074",
+   "jp": "翠結晶",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:075",
+   "jp": "灼熱の杯",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:076",
+   "jp": "頭骨の首飾り",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:077",
+   "jp": "従者の証",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryParam:078",
+   "jp": "星のオーブ",
+   "en": "",
+   "max": 65535
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00044",
+   "jp": "あー、もう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}道のない場所を登らされるなんて{nl}思ってもみなかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:000bc",
+   "jp": "それより、急に暑くなるなんて{nl}なんだかすごいね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00103",
+   "jp": "ほんっと、暑いわねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうなってるのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00172",
+   "jp": "地熱のせいだろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}山全体が熱を発しているようだし、{nl}不安定な火山なのかもしれない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:001e4",
+   "jp": "すぐに噴火することはないだろうが{nl}注意が必要だな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00220",
+   "jp": "ねぇ、タンゴさん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんでそんなに涼しい顔{nl}していられるのよ{esc:09}{esc:20}…{esc:09}{esc:02}おかしくない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00292",
+   "jp": "日々の鍛錬の差だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:002bc",
+   "jp": "あっそ。{nl}ほんと、嫌な言い方するわねぇー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00323",
+   "jp": "ま、本当のことじゃ、仕方ねーよな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そして、このクールな顔のオレもまた、{nl}おまえとは、鍛錬に差があるのだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:003ab",
+   "jp": "鍛錬以前に種族が違うでしょ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大体、人形のあんたなんかに{nl}そんなこと言われたくないわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00421",
+   "jp": "ふぅ…{esc:09}{esc:20}。{esc:09}{esc:02}それよりフィジェさん。{nl}あなた、雪使いでしょう。{nl}この暑さ、どうにかできないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:004b8",
+   "jp": "あの…ここであまり大きな力を使うと{nl}魔物に見つかるかもしれないんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00536",
+   "jp": "さて、この辺で休憩をとるとしよう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}突入は、魔王軍の本隊との距離が{nl}もう少し開いてからだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:005d6",
+   "jp": "フェイスさんたちも、{nl}うまくやってるかしら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00629",
+   "jp": "ええと、あれが魔王軍の本隊だから…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}う～ん、よく見えないわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よいしょっと！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:006dd",
+   "jp": "ティオ、何をしている{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あまり目立つ場所に立つな！{nl}魔物に見つかるつもりか！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00749",
+   "jp": "まったく{esc:09}{esc:20}…{esc:09}{esc:02}少しはマシになったのかと{nl}思えば、うかつなところは{nl}まるで変わっていない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:007d1",
+   "jp": "タンゴ、こっちに魔物が近づいてくる。{nl}気づかれたのかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00820",
+   "jp": "（くっ{esc:09}{esc:20}…{esc:09}{esc:02}どうする{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　倒すべきか、やりすごすべきか）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:0086f",
+   "jp": "引きつけて倒す",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:0087f",
+   "jp": "隠れてやりすごす",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:008c5",
+   "jp": "すでに気づかれているならば{nl}隠れても無駄じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}引きつけた上で倒すしかあるまい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00933",
+   "jp": "わかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}攻撃のタイミングは、任せる。{nl}頼むぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00976",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:009a8",
+   "jp": "今じゃ！　行けい！{nl}一気に敵を倒すのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00a0e",
+   "jp": "みんな、そこの岩かげに隠れるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00a3b",
+   "jp": "動くな！{nl}俺がいいと言うまで、声も立てるな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00aa5",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00aec",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00b41",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00ba3",
+   "jp": "行ったか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よし、もういいぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00bf9",
+   "jp": "よかった。{nl}バレなかったみたいだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00c55",
+   "jp": "ぷは～～っ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにもしゃべらないのも、{nl}結構大変よね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00ccd",
+   "jp": "まーったくだ。{nl}オレなんて息まで止めちまったからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00d18",
+   "jp": "だんだん顔が青くなって来てよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いやはや、苦しいの苦しくねーの。{nl}まーったく、大変だったぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00d92",
+   "jp": "なに言ってんのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あんたには、元々ハナの穴も{nl}なにもないでしょ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00df2",
+   "jp": "そんなことより、{nl}本当に気づかれてないの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}作戦は大丈夫なのよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00e76",
+   "jp": "ああ、魔物たちに{nl}変わった動きは見られない。{nl}問題ないはずだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00eca",
+   "jp": "よかった…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしのせいで、作戦が台無しに{nl}なったら、どうしようかと思ったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00f59",
+   "jp": "タンゴが落ち着いて、{nl}指示してくれたからだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:00f9e",
+   "jp": "無駄な戦いが避けられてよかったよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:02}ありがとう{esc:01}、タンゴ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:0103a",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}そろそろね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:01083",
+   "jp": "よし、いいだろう。{nl}火口まで降りて、一気に突入する。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:010f9",
+   "jp": "ますます暑くなってきたわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物といい、暑さといい、{nl}まるでジゴクね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:01173",
+   "jp": "確かに、魔王の居場所としては{nl}相応しい場所かもしれんな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:011c2",
+   "jp": "魔王ね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}フン、そんなやつ{nl}いてもいなくても関係ないわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:0121c",
+   "jp": "作戦も始まっちゃってるんだし、{nl}誰が相手でも、倒すしかないんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:01277",
+   "jp": "そうだな。{nl}あとは、フェイスや兵士たちが{nl}どれだけ持ちこたえてくれるか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor00/DungeonTalk.dat/02:012f8",
+   "jp": "うん。フェイスたちも{nl}がんばってくれてるんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちも急ごう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

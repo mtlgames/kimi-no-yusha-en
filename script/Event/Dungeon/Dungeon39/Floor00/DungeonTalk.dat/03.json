@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:00074",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…来たか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:000a8",
+   "jp": "…グレイ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ここに…いたんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:000e7",
+   "jp": "グレイ…。{nl}また、助けてくれるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:00120",
+   "jp": "ふん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…足手まといには…なるなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:00189",
+   "jp": "久しぶりの再会と言うのに{nl}相変わらず、素直じゃないのぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:001fb",
+   "jp": "さぁ、ワタシたちもあとを追うわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/03:00249",
+   "jp": "グレイが{nl}仲間になった！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

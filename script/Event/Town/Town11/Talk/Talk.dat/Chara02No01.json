@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town11/Talk/Talk.dat/Chara02No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara02No01:00038",
+   "jp": "今日もよい空じゃ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これも魔王がいなくなったからかのぅ。{nl}これがずっと続くといいわい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara02No01:000a1",
+   "jp": "これも神様がワシらを{nl}見守っていてくださるからじゃの{esc:09}{esc:20}。{esc:09}{esc:02}{nl}感謝のお祈りをせねばならんな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_00/Fl_02.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_00/Fl_02.dat/01:0003e",
+   "jp": "{esc:05}【ヘルプメッセージ】{esc:01}{nl}これはリジェネーターと{nl}呼ばれる装置です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_00/Fl_02.dat/01:0008b",
+   "jp": "この装置では{nl}ＨＰやＳＰ、状態異常の回復を{nl}行うことができます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_00/Fl_02.dat/01:000d4",
+   "jp": "他にも、セーブや{nl}ダンジョンの外へ転送させる機能が{nl}付随したものもあります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_00/Fl_02.dat/01:00129",
+   "jp": "詳しくは【勇者日記】の{nl}【ヘルプ】を参照して下さい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

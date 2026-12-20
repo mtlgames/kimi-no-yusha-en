@@ -1,0 +1,307 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00063",
+   "jp": "グ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00098",
+   "jp": "ごめんね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:000d2",
+   "jp": "コ、コノ光ハ…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00116",
+   "jp": "（ま、まさか{esc:09}{esc:0C}…{esc:09}{esc:02}まさかっ…！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00176",
+   "jp": "やぁぁぁあ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:001c2",
+   "jp": "グァァァァア！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:001db",
+   "jp": "オ{esc:09}{esc:09}…{esc:09}{esc:02}オマ{esc:09}{esc:20}…{esc:09}{esc:02}エハ{esc:09}{esc:20}……{esc:09}{esc:02}ユ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:0022b",
+   "jp": "ま、まさか{esc:09}{esc:20}…{esc:09}{esc:02}この人は…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:0028b",
+   "jp": "ケガはない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:002a2",
+   "jp": "は、はい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:002b7",
+   "jp": "星鍵（セイケン）の力で、{nl}魔物は追い払ったから{nl}もう大丈夫だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00300",
+   "jp": "セ、セイケン！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}（てっきり、{esc:05}聖剣{esc:01}のことかと…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00346",
+   "jp": "そうだよ、セイケンだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00369",
+   "jp": "（{esc:09}{esc:20}…{esc:09}{esc:02}ということは、この人が…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:0039a",
+   "jp": "あ、あの{esc:09}{esc:20}…{esc:09}{esc:02}その……！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:003c1",
+   "jp": "ボクはワンダ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よろしくね！{nl}キミの名前は？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:003fe",
+   "jp": "わ、わたしは{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:0046c",
+   "jp": "お嬢様、道中お気をつけください{esc:09}{esc:20}。{esc:09}{esc:02}{nl}変な輩が声をかけてきても{nl}ついていってはダメですよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:004f3",
+   "jp": "はいはい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:0050d",
+   "jp": "夜、寝るときは{nl}おなかが冷えないように{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00552",
+   "jp": "あーもう！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}子供扱いしないでよ！{nl}それくらいわかってるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:0059f",
+   "jp": "ふぉっふぉ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:005e4",
+   "jp": "ねぇねぇ、ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まだ出発しないの？{nl}なにかやり残したことある？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:0064d",
+   "jp": "あ、そうね。{nl}それじゃあ、行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:0067f",
+   "jp": "{esc:09}{esc:09}………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:006a0",
+   "jp": "（最初は、ワンダさんが{nl}　勇者さまだなんて{nl}　思ってもみなかったわ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:006ed",
+   "jp": "（でも、あの強さを見たとき、{nl}　間違いない{esc:09}{esc:20}。{esc:09}{esc:02}そう思ったの）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00746",
+   "jp": "（{esc:09}{esc:20}…{esc:09}{esc:02}だけど、ワンダさんって{nl}　勇者さまなのに{nl}　全然、そうは見えないわね）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:007a1",
+   "jp": "（行動は勇者っぽく、{nl}　魔王を捜す旅をしてたらしいけど…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:007f2",
+   "jp": "（どうせなら、もう少し{nl}　身なりを勇者っぽくしたいわよね）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00843",
+   "jp": "（ソルシィエのわたしも{nl}　誇らしいように{esc:09}{esc:20}！{esc:09}{esc:02}　うふふっ…！！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:0089e",
+   "jp": "…ティオちゃん。{nl}変な顔して、どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:008e3",
+   "jp": "な、なんでもないわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00915",
+   "jp": "さぁ{esc:09}{esc:20}！{esc:09}{esc:02}　行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:0096c",
+   "jp": "行ってらっしゃいませ、{nl}お嬢様、ワンダ様。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:009a0",
+   "jp": "こちらで見つからなかった{nl}魔王の手がかりが、{nl}大陸で見つかるよう祈っております。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00a27",
+   "jp": "うん、行って来るよ。{nl}執事さんも体に気をつけてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00a8e",
+   "jp": "ふふふふふ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}目指すは大陸よー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00ae4",
+   "jp": "{esc:0F}{esc:10}こうして{esc:09}{esc:20}、{esc:09}{esc:02}{nl}わたしと星の勇者さまとの旅が{nl}始まりました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00b31",
+   "jp": "これから先{esc:09}{esc:20}、{esc:09}{esc:02}{nl}一体どんなステキな出会いや冒険が{nl}待っているのでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00b88",
+   "jp": "旅を始めたばかりの、今のわたしたちに{nl}それはまだわかりません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00bd0",
+   "jp": "でも{esc:09}{esc:20}、{esc:09}{esc:02}不思議と心が躍るような、{nl}とてもステキな予感がしています！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00c3f",
+   "jp": "ワンダが{nl}仲間になった！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

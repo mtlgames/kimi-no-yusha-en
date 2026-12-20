@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_07/Fl_01.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_07/Fl_01.dat/01:0000d",
+   "jp": "この先、迷子注意！{nl}道を間違えずに進むべし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

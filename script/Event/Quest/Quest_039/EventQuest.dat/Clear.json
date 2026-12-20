@@ -1,0 +1,202 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_039/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:0004f",
+   "jp": "よう、おかえり。{nl}どうだった？　見つかったか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:00094",
+   "jp": "それが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:000da",
+   "jp": "ちょっと、{nl}話を聞いてもらいたいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:00117",
+   "jp": "あ、ああ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:00168",
+   "jp": "なるほどな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そういうことなら、仕方ねぇな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:001d8",
+   "jp": "マスター。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:001ed",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　ああ、あんたは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:00218",
+   "jp": "{esc:05}癒しの石{esc:01}は手に入ったか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:0027b",
+   "jp": "（ね、ねぇ{esc:09}{esc:20}…{esc:09}{esc:02}あの人{esc:09}{esc:20}…{esc:09}{esc:02}{nl}　今回の依頼人じゃない…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:002d2",
+   "jp": "（うん…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:00323",
+   "jp": "で、どうなんだ？{nl}依頼してから大分経ってるが？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:00368",
+   "jp": "ああ。それなんだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:00396",
+   "jp": "どうやらあの情報はガセネタで、{nl}あったのはただの石ころだったそうだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:00420",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:0046b",
+   "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やはりただの言い伝えなんか{nl}あてにならんな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:004c1",
+   "jp": "依頼を受けたものには{nl}悪いことをしたな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:004f3",
+   "jp": "そいつらにはちゃんと{nl}報酬を払ってやってくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:0052b",
+   "jp": "ああ、わかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:00553",
+   "jp": "では…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:005bf",
+   "jp": "ねぇ、おじさん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:005e9",
+   "jp": "ああ、気にすんなよ？{nl}これはオレが好きでやったんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:00634",
+   "jp": "でも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:00654",
+   "jp": "おまえらは依頼には失敗したが、{nl}救える命を救ったんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、胸を張っていい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:006c2",
+   "jp": "まぁ{esc:09}{esc:20}…{esc:09}{esc:02}毎回、こうだと困るがな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:00700",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ありがとう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:0072e",
+   "jp": "ほらよ、報酬だ。{nl}じゃ、この次も頼んだぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:00773",
+   "jp": "{esc:03}４１００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_039/EventQuest.dat/Clear:007a3",
+   "jp": "{esc:03}タリスマン{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

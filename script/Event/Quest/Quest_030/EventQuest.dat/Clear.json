@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_030/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Clear:0004d",
+   "jp": "よう、おかえり。{nl}見つかったか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Clear:00084",
+   "jp": "もちろんよ{esc:09}{esc:20}！{esc:09}{esc:02}　なんたって、{nl}星の勇者さまと、ソルシィエである{nl}わたしがいるんだもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Clear:000f6",
+   "jp": "当然よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Clear:00116",
+   "jp": "はは、ほら、これ報酬だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Clear:00149",
+   "jp": "{esc:03}軽鎧・スレイプニル{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Clear:0017d",
+   "jp": "{esc:03}まじかるスプレー{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Clear:001c8",
+   "jp": "なによ。{nl}さんざん苦労したのに…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}結局、報酬は変わらないのねー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Clear:0022a",
+   "jp": "まぁ、そう言うなって。{nl}少年が無事帰って来たんだしな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Clear:00277",
+   "jp": "それもそうね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ま、いいわ。{nl}いいもの見せてもらっちゃったし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

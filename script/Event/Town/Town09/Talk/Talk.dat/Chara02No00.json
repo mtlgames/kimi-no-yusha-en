@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Town/Town09/Talk/Talk.dat/Chara02No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No00:00048",
+   "jp": "リュネートちゃんや、{nl}{esc:05}魔境{esc:01}は恐ろしい{esc:09}{esc:20}…{esc:09}{esc:02}{nl}気をつけるんじゃぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

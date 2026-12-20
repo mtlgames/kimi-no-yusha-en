@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town04/Talk/Talk.dat/Chara02No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara02No02:0003b",
+   "jp": "例え、魔王が復活しても{nl}この世界に救いがないとしても…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara02No02:0007d",
+   "jp": "今を生きることを{nl}がんばらなくちゃな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

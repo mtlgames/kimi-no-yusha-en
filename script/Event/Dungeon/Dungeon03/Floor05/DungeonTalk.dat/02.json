@@ -1,0 +1,48 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/02:00047",
+   "jp": "ふむ…{esc:09}{esc:20}…{esc:09}{esc:02}やはりこいつが{nl}目的の魔物だったようだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/02:000ab",
+   "jp": "やったね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これでギルドのおじさんも大喜びだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/02:0011b",
+   "jp": "フッ…{esc:09}{esc:20}。{esc:09}{esc:02}依頼とやらも{nl}これで終わりと言うわけか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/02:00188",
+   "jp": "ほんと{esc:09}{esc:20}？{esc:09}{esc:02}　ほんとに終わったの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}これで、やっと街に帰れるのね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/02:0020b",
+   "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物退治のキロクも完了している。{nl}もう、ここに用はないだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/02:00272",
+   "jp": "ほら、みんな急いで！{nl}さっさと街に戻るわよー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import check_rom  # noqa: E402
+import extract_text  # noqa: E402
 import romfs  # noqa: E402
 
 ORIGINAL = ROOT / "rom" / "Kimi no Yusha (Japan).nds"
@@ -23,8 +24,11 @@ def main():
     check_rom.check()
     orig = ORIGINAL.read_bytes()
     romfs.unpack(orig, TREE)
-    # Later phases insert translated script and redrawn graphics into TREE here.
+    # Write English from script/**/*.json into the unpacked tree (0 edits in phase 4 -> identity).
+    n = extract_text.apply_edits(TREE)
     data = romfs.pack_tree(TREE, orig)
+    if n:
+        print(f"applied {n} translated text entries")
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_bytes(data)
     print(f"wrote {OUT.relative_to(ROOT)} ({len(data)} bytes)")

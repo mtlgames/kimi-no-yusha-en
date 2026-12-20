@@ -1,0 +1,160 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:00040",
+   "jp": "あれは…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:00078",
+   "jp": "な、なんで追いかけてくんだよ！{nl}来るな！　このやろう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:000db",
+   "jp": "なんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}おまえ、なに騒いでんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:0011c",
+   "jp": "よくわかんねぇが、{nl}こいつらしつけぇんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:00161",
+   "jp": "へぇ、じゃあ、痛い目にあわせて{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:001a1",
+   "jp": "やんねぇとな！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:00219",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:00228",
+   "jp": "ちっ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:00248",
+   "jp": "その程度の不意打ち、{nl}避けるのは容易いぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:00289",
+   "jp": "なら{esc:09}{esc:20}…{esc:09}{esc:02}数で勝負だ！！{nl}いけ、おまえら！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:002ef",
+   "jp": "おおう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:00340",
+   "jp": "なぜ、錬銀術を使って悪行を働くっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:003a6",
+   "jp": "ふん。自分のために{nl}自分の力を使ってなにが悪い！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:003e0",
+   "jp": "錬銀術は学問のため、{nl}そして皆のためにあるものだ！{nl}それを対価と言って大金など…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:0046a",
+   "jp": "好き勝手に使って、{nl}それで生活できればそれでいいだろ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:004aa",
+   "jp": "錬銀術師として恥ずかしくないのか！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:004d7",
+   "jp": "うるせぇ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:0053a",
+   "jp": "く…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:0059d",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:005b2",
+   "jp": "ま、まままままま魔物だー！！{nl}お、おたすけぇ～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:0062a",
+   "jp": "勇者様！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon14/Floor10/DungeonTalk.dat/01:0063f",
+   "jp": "うん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

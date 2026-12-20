@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon39/Floor02/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor02/DungeonTalk.dat/02:0003c",
+   "jp": "いたたた…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この痛み、忘れないでしっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

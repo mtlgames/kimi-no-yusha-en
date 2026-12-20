@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_19/Fl_00.dat/06.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_19/Fl_00.dat/06:0000d",
+   "jp": "全ての宝珠、{nl}台座に揃う時、扉は開かれん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

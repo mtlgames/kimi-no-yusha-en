@@ -1,0 +1,90 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara09Lv00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:00054",
+   "jp": "すいませーん。{nl}アカツキ屋ですけど{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:00095",
+   "jp": "ね、ねぇ、キミ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:000bf",
+   "jp": "（な、なぁに…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　なんだか気持ち悪い人ねー…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:00101",
+   "jp": "こ、こんな実験があるんだけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}た{esc:09}{esc:20}…{esc:09}{esc:02}試して{esc:09}{esc:20}…{esc:09}{esc:02}みないかい…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:0015f",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:0018f",
+   "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}はぁ{esc:09}{esc:20}…{esc:09}{esc:02}どうかな…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:001cf",
+   "jp": "や、やめておくわ。{nl}し{esc:09}{esc:20}…{esc:09}{esc:02}仕事中ですもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:0021a",
+   "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それは仕方ないな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあ、解毒薬１０個頼むよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:0027e",
+   "jp": "わかったわ。{nl}解毒薬１０個{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:002b5",
+   "jp": "ね、ねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっぱり{esc:09}{esc:20}…{esc:09}{esc:02}実験に協力{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:00304",
+   "jp": "マー{esc:09}{esc:20}！{esc:09}{esc:02}　行くわよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara09Lv00:00361",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}残念だなぁ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

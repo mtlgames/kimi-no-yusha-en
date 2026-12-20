@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_038/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:0004f",
+   "jp": "おまえら、{esc:05}未来の鏡{esc:01}って知ってるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:0008d",
+   "jp": "{esc:05}未来の鏡{esc:01}？{nl}うーん、聞いたことないわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:000c3",
+   "jp": "ああ、実はな、{esc:05}慟哭の塔{esc:01}に{nl}未来を映し出す鏡が現れたって{nl}噂があるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:00147",
+   "jp": "未来を映し出す鏡…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:00166",
+   "jp": "今回の仕事は{nl}そいつを見たがっている{nl}依頼人の護衛だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:001b2",
+   "jp": "わかりました。{nl}それでその依頼人はどこに…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:001e8",
+   "jp": "ここよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:00237",
+   "jp": "あなたたちが、{nl}私を護衛してくれる人たちね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…アンリよ。よろしくね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_038/EventQuest.dat/Entry:0029b",
+   "jp": "は、はい。僕はフィジェです。{nl}よろしくお願いします。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

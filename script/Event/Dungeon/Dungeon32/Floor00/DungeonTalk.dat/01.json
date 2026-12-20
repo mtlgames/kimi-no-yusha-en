@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:00042",
+   "jp": "さーて、どこにいるのかしら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:00076",
+   "jp": "わざわざ捜すなんて、面倒ね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}向こうから来てくれないかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:000f5",
+   "jp": "ティオちゃん、{nl}そんな都合のいいことが{nl}そう起こるわけないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:00167",
+   "jp": "マー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:00188",
+   "jp": "わ{esc:09}{esc:20}…{esc:09}{esc:02}わかってるわよ。{nl}さ、行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:001e6",
+   "jp": "マー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:00207",
+   "jp": "わ{esc:09}{esc:20}…{esc:09}{esc:02}わかってるわよ。{nl}さ、行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

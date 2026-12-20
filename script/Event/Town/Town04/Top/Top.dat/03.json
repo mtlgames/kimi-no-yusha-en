@@ -1,0 +1,790 @@
+{
+ "source": "data/_Data/Event/Town/Town04/Top/Top.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00048",
+   "jp": "鉱山都市{nl}コーンパル",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00085",
+   "jp": "街が包囲されている！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}これは、魔物の襲撃か？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:000e5",
+   "jp": "…許せない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダさん。魔物退治よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0014e",
+   "jp": "ティオちゃんにしては、{nl}いいこと言うね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0018d",
+   "jp": "よし、みんな行くよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:001b9",
+   "jp": "ようやくたどり着いた街を襲うなんて{nl}許せない。{nl}コテンパンにしてあげるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0026c",
+   "jp": "ふぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんとか追い払えたね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:002c1",
+   "jp": "それはいいんだけど、困ったわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:002f9",
+   "jp": "こんな状態じゃ、落ち着いて{nl}話なんて聞けそうにないわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00348",
+   "jp": "仕方ないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それより、ティオちゃん。{nl}ケガ人の手当てをしてあげて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:003aa",
+   "jp": "へ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}え、ええ。わかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:003e7",
+   "jp": "タンゴは、ティオちゃんのサポート。{nl}よろしくね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0044f",
+   "jp": "わかりました。{nl}お任せください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:004a7",
+   "jp": "ワンダさんは、どうするつもり？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:004dd",
+   "jp": "ボクは、まわりの様子を見てくるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00552",
+   "jp": "まわりの様子って{esc:0F}{esc:10}{nl}待って、わたしも！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0059b",
+   "jp": "…って、行っちゃったわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:005e3",
+   "jp": "ティオ、さっそく手当てを始めるぞ。{nl}ケガのひどい者を優先する。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00638",
+   "jp": "もう、わかってるわよ！{nl}せかさないでよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:006a4",
+   "jp": "ふぅ、疲れたぁ……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ホントに、今ので最後よね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00706",
+   "jp": "そのようだが、念のためだ。{nl}ひとまわり街を確認して来るか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0077e",
+   "jp": "それなら大丈夫。{nl}ほかにケガ人は、いないみたいだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:007df",
+   "jp": "ワンダさん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00803",
+   "jp": "ただいま。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00825",
+   "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　わたしたちばかりに働かせて{nl}一人でフラフラどこに行ってたのよ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:008b0",
+   "jp": "ティオ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}勇者様は、街の被害を確かめて{nl}来られたのだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00908",
+   "jp": "常々思うが、キミは勇者様への{nl}信頼が足りなさすぎる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00953",
+   "jp": "はいはい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それより、街の様子はどう？{nl}せめて、宿屋が無事だといいけど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:009df",
+   "jp": "うん。それなら大丈夫{esc:09}{esc:20}。{esc:09}{esc:02}{nl}壊された物もあんまりないみたいだし、{nl}安心していいと思うよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00a75",
+   "jp": "……妙だな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ケガ人の数にくらべて、{nl}街への被害が少なすぎる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00ad1",
+   "jp": "それにドワーフ族が、{nl}あの程度の魔物に{nl}後れを取るとは考えにくい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00b29",
+   "jp": "そういえばそうだね。{nl}さっきの魔物も、{nl}そんなに強くなかったし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00ba3",
+   "jp": "むしろ楽勝と言ってもいいわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こう…片手でチョチョイって感じ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00c00",
+   "jp": "{esc:09}{esc:09}……………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00c4d",
+   "jp": "それじゃ、ドワーフの人に{nl}話を聞いてみようよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00c92",
+   "jp": "ティオちゃんたちも、{nl}がんばったんだから{nl}きっとなにか教えてくれるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00d44",
+   "jp": "ちょうどいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あそこにいるドワーフ、{nl}彼に話を聞いてみよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00ddd",
+   "jp": "すまない。{nl}聞かせて欲しいことがあるのだが？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00e13",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00e43",
+   "jp": "言葉が通じないのか？{nl}いや、そんなはずは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00e86",
+   "jp": "話{esc:09}{esc:0C}・を・聞・か・せ・て・く・{esc:09}{esc:02}れ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00eb9",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00f0a",
+   "jp": "ケガを治したドワーフは、{nl}普通に話せたはずだけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なんなの、こいつ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00f61",
+   "jp": "マーなら通じるかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00fc8",
+   "jp": "マ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:00fd7",
+   "jp": "マー、お願い。{nl}試しに話してみて？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01010",
+   "jp": "マ{esc:09}{esc:09}！{esc:09}{esc:02}　マママー{esc:09}{esc:20}！{esc:09}{esc:02}　ママーー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01054",
+   "jp": "{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}本当にわかったのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:010cd",
+   "jp": "マママ{esc:09}{esc:09}！{esc:09}{esc:02}　マー{esc:09}{esc:20}！{esc:09}{esc:02}　マー？{nl}ママママー{esc:09}{esc:09}！{esc:09}{esc:02}　マーマー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01121",
+   "jp": "{esc:09}{esc:09}…………………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01178",
+   "jp": "やっぱり、ダメね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:011be",
+   "jp": "まぁまぁ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}うちの人が、なにか失礼でも？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01207",
+   "jp": "へ…{esc:09}{esc:20}？{esc:09}{esc:02}　（ネ、ネコ！？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0123f",
+   "jp": "本当に申し訳ない限りですわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この人ったら、ひどく無口なもので。{nl}わたくしがいないと{esc:0F}{esc:0E}{esc:0E}{esc:10}あら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:012bf",
+   "jp": "もしや、あなたがたは{nl}先ほど魔物を退治してくださった{nl}方々ではありませんか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01321",
+   "jp": "本当にありがとうございました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どれほど感謝しても足りませんわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:013a3",
+   "jp": "い、いえ。{nl}当然のことですから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:013f8",
+   "jp": "ねぇ。{nl}聞きたいことがあるんだけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ちょっと、いいかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0146e",
+   "jp": "そうそう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こっちのドワーフじゃ会話に{nl}ならないものね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:014e2",
+   "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01539",
+   "jp": "まぁ！　やっぱり。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01563",
+   "jp": "ホントこの人ったら、族長のくせに{nl}人付き合いが苦手で困っておりますの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:015c0",
+   "jp": "族長！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:015e0",
+   "jp": "申し遅れましたわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この人はドワーフ族の{nl}族長を務めているドランコ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01642",
+   "jp": "そして、わたくしは、{nl}この人の妻ですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01683",
+   "jp": "（奥さんってことは、{nl}　この人もドワーフ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　ううん、どうみてもネコよね……）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01726",
+   "jp": "ティオ。{nl}言いたいことはわかるが口には出すな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0176b",
+   "jp": "きっと、深い事情があるに違いない！{nl}俺はそう思うことにした…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:017fa",
+   "jp": "じゃあ、その奥さんに聞くね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ドワーフのみんなのケガだけど、{nl}さっきの魔物のせいじゃないよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01876",
+   "jp": "それは、街を襲う魔物の中にいた{nl}{esc:05}強力な魔物{esc:01}のしわざですわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:018ec",
+   "jp": "なるほど、強力な魔物か{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…しかし、さきほどの戦いでは{nl}見かけなかったようだが？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0197b",
+   "jp": "気づかないうちに倒したんじゃない{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もしかしてわたし、強くなってる！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:019e0",
+   "jp": "それはありませんわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01a0c",
+   "jp": "{esc:09}{esc:09}………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01a34",
+   "jp": "最初は一緒に襲って来たのですが、{nl}今は別行動しているみたいですの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01a80",
+   "jp": "たしか勇者の祠を{nl}探していたようですが{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01ae9",
+   "jp": "勇者の祠だと！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01b11",
+   "jp": "はい。{nl}そのあと、皆さまが助けに現れて{nl}くださったというわけですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01b8e",
+   "jp": "でも、どうして魔物がそんなところに{nl}行きたがるのかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01bfd",
+   "jp": "まさかとは思うけ{esc:09}{esc:20}ど{esc:09}{esc:02}{nl}……星の記憶を狙ってる！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01c68",
+   "jp": "勇者様{esc:09}{esc:20}！{esc:09}{esc:02}{nl}事態は一刻を争います。{nl}急いで追いかけましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01cde",
+   "jp": "皆さん。お待ちくださいまし！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01d12",
+   "jp": "どうか、わたくしたちも連れて行って{esc:09}{esc:20}…{esc:09}{esc:02}{nl}と、この人も申しておりますわ～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01d95",
+   "jp": "…………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01db4",
+   "jp": "連れて行く",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01dc0",
+   "jp": "奥さんたちと協力をしない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01e0b",
+   "jp": "わかったわ。{nl}一緒に行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01e65",
+   "jp": "ティオ、勝手に決めるな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01e99",
+   "jp": "ふふん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この{esc:05}坑道{esc:01}に一番詳しいのは誰？{nl}タンゴさんに、道案内できるかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01f05",
+   "jp": "ぐっ…{esc:09}{esc:20}。{esc:09}{esc:02}こ、{esc:05}坑道{esc:01}に詳しいのは{nl}間違いなく、ドワーフ族だろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01f68",
+   "jp": "その通り{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だったら案内してもらうべきよ。{nl}文句はないでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:01fe7",
+   "jp": "今日のティオちゃんは、{nl}案外さえてるね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:02044",
+   "jp": "まぁいい、今回はキミの意見に従おう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、同行する以上、彼らにも{nl}多少の危険は覚悟してもらいたい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:020e4",
+   "jp": "わたくしも族長の妻。{nl}その程度の危険は、覚悟の上ですわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:02133",
+   "jp": "それにいざとなれば、この人が{nl}守ってくださいますもの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:021a1",
+   "jp": "…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:021c9",
+   "jp": "ああは言ってるものの、{nl}本当に大丈夫なのかしら…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0223b",
+   "jp": "残念だが、連れてはいけない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:02290",
+   "jp": "そうよ{esc:09}{esc:20}。{esc:09}{esc:02}ここから先は、わたしみたいな{nl}熟練のソルシィエだけが進める{nl}イバラの道。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0231c",
+   "jp": "冗談はともかく、勇者様と俺だけでは{nl}これ以上、誰かを守ることは不可能だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0236e",
+   "jp": "先に進むことが難しくなる選択を{nl}するわけにはいかない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:023dd",
+   "jp": "あらあら{esc:09}{esc:20}。{esc:09}{esc:02}でも、複雑な{esc:05}坑道{esc:01}を{nl}知り尽くしているのは、{nl}わたくしたちだけですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:02470",
+   "jp": "ちょっと待って{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたしたちだけじゃ、祠まで{nl}つけないかもしれないってこと？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:024da",
+   "jp": "いえいえ～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ただ、時間を無駄にすることに{nl}なるかもしれませんわね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:02562",
+   "jp": "そっか。{nl}じゃあ、一緒に行こうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0259b",
+   "jp": "でも、お連れの方が{nl}反対されているようですが、{nl}本当によろしいのでしょうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0261e",
+   "jp": "いや、勇者様がそうおっしゃるなら、{nl}俺に異存はない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0268e",
+   "jp": "決まりだね！{nl}それじゃ、二人ともよろしく。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:026cf",
+   "jp": "皆さま{esc:02}ありがとうございます{esc:01}{esc:09}{esc:20}。{esc:09}{esc:02}{nl}本当に感謝しておりますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:0276a",
+   "jp": "ともかく、これで話はまとまったな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}坑道{esc:01}の案内、よろしく頼む。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:027e9",
+   "jp": "それじゃ、まずは準備{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それができたら、{esc:05}坑道{esc:01}に出発だね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/03:02868",
+   "jp": "ドランコが{nl}仲間になった！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Town/Town01/Talk/Talk.dat/Chara00No04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No04:0004b",
+   "jp": "ここから南に行くと{nl}{esc:05}恵みの森{esc:01}があるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

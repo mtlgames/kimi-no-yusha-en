@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Town/Town11/Talk/Talk.dat/Chara00No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara00No01:00038",
+   "jp": "今日も星の神様に{nl}お祈りでもしようかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

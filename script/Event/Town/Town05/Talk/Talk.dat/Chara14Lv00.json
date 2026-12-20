@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara14Lv00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:0004d",
+   "jp": "すいませーーん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お弁当届けに来たんだけど{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:000b2",
+   "jp": "ちょっとー、遅いわよ。{nl}いつまで待たせるのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:000f7",
+   "jp": "ごめんね。{nl}はい、どうぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:00128",
+   "jp": "これこれ…。{nl}このコロッケがたまらないのよねー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっそくいただくわぁ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:0018e",
+   "jp": "モグモグ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}最{esc:09}{esc:20}っ{esc:09}{esc:02}高ーーー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:001e2",
+   "jp": "ねえ、そんなに急いで食べると{nl}のどに詰まっちゃうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}飲み物も一緒に飲みなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:0027a",
+   "jp": "そんな、どーでもいいアドバイスなんて{nl}しなくていいわよ。{nl}次に行くわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:00321",
+   "jp": "ああ{esc:09}{esc:20}…{esc:09}{esc:02}もう１個{nl}頼んでおけばよかったわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ねぇ{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:003b3",
+   "jp": "って、あら{esc:09}{esc:20}？{esc:09}{esc:02}　いないわね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}せっかく追加で頼もうと思ったのに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara14Lv00:0041c",
+   "jp": "まぁいいわ。{nl}明日も届くんだし{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ、明日が楽しみだわー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

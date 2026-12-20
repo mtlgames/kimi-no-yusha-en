@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/01:00058",
+   "jp": "この魔物ね！！{nl}ソルシィエの実力、思い知りなさい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

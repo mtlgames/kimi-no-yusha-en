@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Town/Town06/Talk/Talk.dat/Chara01No04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No04:00048",
+   "jp": "フィジェ。{nl}調子はどうだい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No04:0006c",
+   "jp": "いい",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No04:00072",
+   "jp": "悪い",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No04:00091",
+   "jp": "そうかいそうかい。{nl}そりゃあ、いいことだねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No04:000ea",
+   "jp": "そりゃあ、いけないねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちゃんと、体を労わらないと。{nl}ムリは禁物だよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

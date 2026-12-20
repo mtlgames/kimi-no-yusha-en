@@ -1,0 +1,328 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:000ad",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:000ce",
+   "jp": "（なんだろう…{esc:09}{esc:20}。{esc:09}{esc:02}この感じ…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:0010a",
+   "jp": "ワンダさん…？{nl}どうかしたの…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00141",
+   "jp": "うん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この洞窟…すごく嫌な感じがする…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:0018c",
+   "jp": "嫌な感じ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ど、どういうこと？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:001cb",
+   "jp": "それだけじゃないんだ。{nl}誰かが、ボクを呼んでいる…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…行かなくちゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00222",
+   "jp": "誰かがって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダさん…変なこと言うのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:0026f",
+   "jp": "ティオちゃん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あそこ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:0029d",
+   "jp": "ど、どうしたって言うのよ？{nl}お、脅かさないでよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:002d9",
+   "jp": "この感じ{esc:09}{esc:20}…{esc:09}{esc:02}懐かしい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こっちに来るよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:0032e",
+   "jp": "{esc:09}{esc:09}………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:0035e",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　ウソ…。ウソでしょう…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんで…ここに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:003df",
+   "jp": "………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:0041b",
+   "jp": "グレイ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}キミは…グレイなの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:0044b",
+   "jp": "{esc:09}{esc:09}………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…この奥に…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00479",
+   "jp": "この奥に、古代王朝が生み出した{nl}禍々しい遺産が眠っている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:004bd",
+   "jp": "あれは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}復活させてはならないものだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00504",
+   "jp": "オレたちにできることは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}一つだけだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…ワンダ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:0055c",
+   "jp": "オレの…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…力を…貸してやる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:0059b",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}グレイ…キ、キミは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:005e6",
+   "jp": "グレイ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ありがとう……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00614",
+   "jp": "わ、わかってるよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミの言いたいことは…！{nl}だから…",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00668",
+   "jp": "だから、今は{nl}ボクたちにキミの力を貸して！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00702",
+   "jp": "ねぇ、あなた本当にグレイさん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}偽物じゃないわよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00757",
+   "jp": "{esc:09}{esc:09}………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:007a0",
+   "jp": "その様子じゃ、本物みたいだけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いつにも増して暗いわねぇ。{nl}せっかくの再会だっていうのに。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:0081c",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}オレにはまだ、{nl}やり残したことがある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00887",
+   "jp": "古代王朝の遺産と言っていたな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}グレイ、キミは一体{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なにをやり残したというのだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00901",
+   "jp": "話しているヒマはない{esc:09}{esc:20}…{esc:09}{esc:02}{nl}オレは行くぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00946",
+   "jp": "地上に現れる前に止めなくては{esc:09}{esc:20}…{esc:09}{esc:02}{nl}この洞窟の封印を解く！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:009d7",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あ！　グレイさん、待って！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00a66",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00ab3",
+   "jp": "え？　なに{esc:09}{esc:20}？{esc:09}{esc:02}{nl}二人とも急に黙って…{nl}ねぇ、どうしたの…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00b32",
+   "jp": "…黙っていろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00b4b",
+   "jp": "ティオちゃん、静かに。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00b6c",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00b8d",
+   "jp": "この感じは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00bc0",
+   "jp": "星鍵が{esc:09}{esc:20}…{esc:09}{esc:02}反応してる…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00caa",
+   "jp": "…封印が解けたか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00cfd",
+   "jp": "あ！　グレイ、待って！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00d2b",
+   "jp": "グレイは、力を貸してくれるって{nl}いったよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}でも…バラバラは嫌だ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00d8d",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00db9",
+   "jp": "{esc:09}{esc:09}………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一緒に…力を合わせて、戦おう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00df7",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}ふん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレの邪魔だけはするなよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00e4c",
+   "jp": "グレイ…{esc:09}{esc:20}！{esc:09}{esc:02}　ありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/01:00e98",
+   "jp": "グレイが{nl}仲間になった！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

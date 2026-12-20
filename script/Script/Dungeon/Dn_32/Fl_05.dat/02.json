@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_32/Fl_05.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_32/Fl_05.dat/02:00023",
+   "jp": "これ、ワタシの{nl}探してるものと違いマス。{nl}他の場所、探しましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

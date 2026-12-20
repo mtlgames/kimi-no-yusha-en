@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara00No05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:00057",
+   "jp": "あの黒い雲…雷鳴るのかな…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}やだなぁ{esc:09}{esc:20}…{esc:09}{esc:02}早くお家に帰ろう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:000ad",
+   "jp": "あ、でも、今日はママが{nl}お仕事でいないんだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうしよう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:00109",
+   "jp": "あ、ねぇ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おにいちゃんとおねえちゃんたち、{nl}今日、ぼくの家に泊まりに来てよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:00166",
+   "jp": "いいわよ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:00170",
+   "jp": "遠慮するわ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:00195",
+   "jp": "よかったぁ！{nl}それじゃ、行こう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:00219",
+   "jp": "とっても楽しかったぁ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}また今度、泊まりに来てね！{nl}じゃあね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:0027c",
+   "jp": "そっかぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ママが帰ってくるまで待とう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:002ff",
+   "jp": "あの黒い雲{esc:09}{esc:20}…{esc:09}{esc:02}{nl}どっかに行ってくれないかなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No05:0033f",
+   "jp": "あの雲、消えないなら{esc:09}{esc:20}…{esc:09}{esc:02}{nl}お外に出るのやめようかなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

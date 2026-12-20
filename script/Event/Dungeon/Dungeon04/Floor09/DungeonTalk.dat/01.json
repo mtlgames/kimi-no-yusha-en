@@ -1,0 +1,97 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00044",
+   "jp": "ねぇ、そろそろ休憩しない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00089",
+   "jp": "そうだね。大分歩いたし、{nl}いったん、ここで休もう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:0011f",
+   "jp": "ハイム様がいないのに{nl}それはマズイでげすよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00162",
+   "jp": "なにいってるキー。{nl}いないからこそチャンスなのキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:001a0",
+   "jp": "ど、どういうことでげす？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:001c3",
+   "jp": "ハイム様がいない間に{nl}勇者を倒せば、ボクたちは{nl}ハイム様に認められるキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00216",
+   "jp": "そ、そうでげすかね…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00244",
+   "jp": "そうキー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それにハイム様、{nl}とっても喜ぶと思うキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:0028b",
+   "jp": "ハイム様が…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}な、ならさっそく{nl}勇者たちを倒しにいくでげすよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00312",
+   "jp": "（ニヤリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00327",
+   "jp": "（これでヒマ潰しができるキー！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:003cd",
+   "jp": "勇者様…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この奥です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor09/DungeonTalk.dat/01:00417",
+   "jp": "じゃあ、みんな、行ってみよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

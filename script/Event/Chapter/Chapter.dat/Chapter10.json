@@ -1,0 +1,475 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter10.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00047",
+   "jp": "シルクとともに、神殿を占拠していた{nl}フォイヴォスを倒し、奥の部屋で{nl}グレイと再会したワンダたち。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:000b0",
+   "jp": "黒雲の発生がとまっていることに{nl}気づき、グレイに感謝した一行は{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0010b",
+   "jp": "ひとまず、{nl}バシャーンへと戻るのだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00196",
+   "jp": "フォイヴォスもやられたか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:001df",
+   "jp": "だが、やつの死さえも{nl}魔王様復活の糧となろうというもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00221",
+   "jp": "さて、つまらぬ小競り合いにも{nl}いささか飽きたのでな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0028e",
+   "jp": "これより我が力と軍勢をもって{nl}人の砦、城、街{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ことごとく灰塵と化し…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:002e7",
+   "jp": "より多くの命を捧げてみせましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00314",
+   "jp": "全ては、魔王様のために！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0033a",
+   "jp": "{esc:09}{esc:09}………………………………{nl}………………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:003d1",
+   "jp": "ん～～～っ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}久しぶりに、よく眠れたね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0042d",
+   "jp": "マー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0044b",
+   "jp": "マ！　マママー。マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0049a",
+   "jp": "ふふっ。マーもよく眠れたって{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そうよね。ここのところ、{nl}ずぅ～っと戦い続きだったものね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00538",
+   "jp": "ケッ！　遠い目なんかしやがって、{nl}まーったく、{nl}いちいち年寄りくさいやつだぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0058f",
+   "jp": "オレを見習いやがれっての！{nl}どうだい、この目のカガヤキは。{nl}おっと、見惚れるんじゃねーぞ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00601",
+   "jp": "うるさいわねー。{nl}死んだ魚みたいな目をしたあんたに{nl}そんなこと言われたくないわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00688",
+   "jp": "（ウズウズ……）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:006c6",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なぁに、あなた？{nl}わたしたちになにか用？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00707",
+   "jp": "お姉ちゃんたちなんでしょ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あの黒い雲、止めたの。{nl}ね、ね。神殿の魔物も退治したの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00779",
+   "jp": "え、ええ。{nl}そうだけど……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0079f",
+   "jp": "すごいや！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:007e4",
+   "jp": "ほぉ～{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やっぱり、本当だったのか。{nl}まだ子供なのに、大したもんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00839",
+   "jp": "とにかく、礼を言わせてもらうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00892",
+   "jp": "別に、お礼なんかいいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:008e3",
+   "jp": "そんなこと言わないの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなたたちが町を助けたっていうのは、{nl}本当なんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00942",
+   "jp": "町中、その噂で{nl}持ちきりなんだから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:009a1",
+   "jp": "お主ら、なにをしておる。{nl}これはなんの騒ぎなのじゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:009ec",
+   "jp": "あ、シルク。おはよう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00a3b",
+   "jp": "に、人魚……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…ってことは{esc:09}{esc:20}…{esc:09}{esc:02}黒雲を止めるのに{nl}人魚族も協力してたってのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00ad1",
+   "jp": "ええ、その通りよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかったら、少しは人魚族を{nl}見直してあげてちょうだい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00b2c",
+   "jp": "あ、ああ、そうだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00b79",
+   "jp": "うん、いいよ。{nl}だって僕、人魚の人たち好きだもん。{nl}町を助けてくれて、ありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00c02",
+   "jp": "礼にはおよばぬ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}我らの不始末を{nl}片付けただけのことじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00c5a",
+   "jp": "それに、解決と言うには{nl}まだ、気が早すぎるようだしの…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00cca",
+   "jp": "そうだな。{nl}発生を止めれば黒雲も消えると{nl}思っていたが、甘かったようだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00d28",
+   "jp": "あの頃より、範囲も広がっている{esc:09}{esc:20}。{esc:09}{esc:02}{nl}雲の下の魔物が凶暴化すると言う話が{nl}本当なら、放ってはおけないな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00dcb",
+   "jp": "そうね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、風でも動かない雲なんて{nl}どうやって消せって言うのよ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00e54",
+   "jp": "んなこた、テメーで考えろっての{esc:09}{esc:20}！{esc:09}{esc:02}{nl}魔法的な雲っていうなら、{nl}魔法でなんとかしてみやがれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00eca",
+   "jp": "情けねー魔法使いだけどな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオ{esc:09}{esc:20}！{esc:09}{esc:02}　ここにいる魔法使いは、{nl}おまえさんだけなんだからよぉ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00f70",
+   "jp": "待て！{esc:09}{esc:20}？{esc:09}{esc:02}　今、何と言った？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00faa",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　テメーで考えろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:00fe0",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}情けない魔法使い。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0100f",
+   "jp": "違う{esc:09}{esc:20}！{esc:09}{esc:02}{nl}魔法{esc:09}{esc:20}…{esc:09}{esc:02}そう、魔法だ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:01052",
+   "jp": "相手は魔法で作られた雲。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:01082",
+   "jp": "ただの風では無理だったとしても、{nl}魔法で作られた風ならば、あるいは…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:01103",
+   "jp": "でも、そんな風{esc:09}{esc:20}…{esc:09}{esc:02}{nl}わたしには起こせないわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0114e",
+   "jp": "元より期待はしていない。{nl}風使いたちに、協力を頼もうと思う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:011c2",
+   "jp": "ほぅ{esc:09}{esc:20}…{esc:09}{esc:02}風使いか。{nl}そなた、また、随分と古いものを{nl}知っておるものじゃな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0124c",
+   "jp": "風使い？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0126c",
+   "jp": "伝説では風に乗り、嵐を起こし、{nl}天候さえも自由に変えたとされる{nl}一族です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:012bf",
+   "jp": "今は、その血を引く者たちが、{nl}{esc:05}ティアンディリー{esc:01}北西の山に住んで{nl}いると言われています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0132f",
+   "jp": "じゃあ、その人たちに{nl}黒い雲を消してくれって頼むんだね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:013a2",
+   "jp": "ふん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}どうせ、わたしにはムリですよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:013e7",
+   "jp": "魔法使いとはいえ、{nl}苦手な魔法もあるだろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}気にすることはない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:01447",
+   "jp": "…まぁ、キミの場合{esc:09}{esc:20}。{esc:09}{esc:02}{nl}得意な魔法があるのかも疑問だが。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0149c",
+   "jp": "あなたね。{nl}なぐさめるのか、バカにするのか{nl}ハッキリしなさいよ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:0151a",
+   "jp": "ティオちゃん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:01542",
+   "jp": "な、なによ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:01566",
+   "jp": "あんまり怒ってると、{nl}顔の怖いバッタになるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:015ab",
+   "jp": "ならないわよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:015d3",
+   "jp": "わ！{esc:09}{esc:20}？{esc:09}{esc:02}　バッタが怒った。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:01624",
+   "jp": "待ちなさい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:01672",
+   "jp": "やれやれ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:01696",
+   "jp": "（さて、それでは風使いの村{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　{esc:05}フローディア{esc:01}を目指すとするか）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:01726",
+   "jp": "信じられねぇな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}本当にこいつらが{nl}町を救ってくれたのか……？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter10:01775",
+   "jp": "（まったく、同感じゃ…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

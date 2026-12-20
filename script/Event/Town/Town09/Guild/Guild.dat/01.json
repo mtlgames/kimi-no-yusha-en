@@ -1,0 +1,97 @@
+{
+ "source": "data/_Data/Event/Town/Town09/Guild/Guild.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town09/Guild/Guild.dat/01:0004f",
+   "jp": "よう、おかえり。なぁ、おまえら{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ちょっと聞きたいんだけどよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Guild/Guild.dat/01:000ae",
+   "jp": "なぁに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Guild/Guild.dat/01:000ce",
+   "jp": "おまえら平原に行ったじゃねぇか？{nl}そこで、少年を見なかったか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Guild/Guild.dat/01:00123",
+   "jp": "少年{esc:09}{esc:20}？{esc:09}{esc:02}　見てないわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Guild/Guild.dat/01:00159",
+   "jp": "そうか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Guild/Guild.dat/01:0019f",
+   "jp": "ねぇ、どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Guild/Guild.dat/01:001c9",
+   "jp": "その少年がな、平原に行ったっきり{nl}帰って来ねぇんだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}で、心配になった親が捜してるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Guild/Guild.dat/01:00270",
+   "jp": "は、はぅっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そ、それはたたた大変ですっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Guild/Guild.dat/01:002ae",
+   "jp": "早く見つけないと。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Guild/Guild.dat/01:002f9",
+   "jp": "うむ。魔物も出るし、あぶないからの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Guild/Guild.dat/01:00353",
+   "jp": "勇者様、急ぎましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Guild/Guild.dat/01:0039f",
+   "jp": "うん。ティオちゃん、行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Guild/Guild.dat/01:003f2",
+   "jp": "おまえら{esc:09}{esc:20}…{esc:09}{esc:02}申し訳ねぇが頼んだぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

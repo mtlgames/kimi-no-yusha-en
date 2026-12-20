@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/01:00054",
+   "jp": "あ！　出口…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ワンダさんの言う通り、{nl}穴が開いてるわっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/01:000ac",
+   "jp": "で、でも！　外にはなにもないわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}真っ白よ！{nl}ど、ど、どうするの！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/01:0010e",
+   "jp": "生き埋めになるよりかはマシだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/01:00169",
+   "jp": "みんな！{nl}飛び込むよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

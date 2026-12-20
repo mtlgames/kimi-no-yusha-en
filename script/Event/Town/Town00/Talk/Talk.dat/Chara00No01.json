@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara00No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:00057",
+   "jp": "お、ティオお嬢様。{nl}こんな話は聞いたことありやすか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:000a2",
+   "jp": "なんでも今、{esc:05}ディンク{esc:01}の飛空船が{nl}出てないらしいんですよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:000f5",
+   "jp": "こっちは幸い、大陸に行くって{nl}やつぁ、少ないからいいですけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:0013f",
+   "jp": "ティオお嬢様は{nl}大陸に行かれるんですよねぇ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:00182",
+   "jp": "早く飛行再開するように{nl}祈ってますぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:001e2",
+   "jp": "勇者様よ、ティオお嬢様を{nl}護ってあげてくだせぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:00229",
+   "jp": "うん。もちろんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:00284",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No01:002a2",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　ああ、ティオちゃんが{nl}捜してるんだね。わかった。{nl}じゃあ、行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

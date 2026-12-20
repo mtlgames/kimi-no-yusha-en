@@ -1,0 +1,104 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_008/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:00052",
+   "jp": "これはな、この街の住人からの依頼で、{nl}行方不明になった家族を捜して欲しい{nl}そうなんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:000be",
+   "jp": "た…大変じゃない！{nl}その子の特徴は？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:000f9",
+   "jp": "名前はメル{esc:09}{esc:20}。{esc:09}{esc:02}５歳の女の子だ。{nl}一緒に{esc:05}恵みの森{esc:01}に出かけたときに{nl}はぐれたらしいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:0016d",
+   "jp": "{esc:05}恵みの森{esc:01}…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ねぇ、それっておかしくない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:001ba",
+   "jp": "{esc:05}恵みの森{esc:01}で行方不明になったなら、{nl}{esc:05}ディンク{esc:01}や{esc:05}リバーヒル{esc:01}のギルドに{nl}お願いするほうが普通じゃない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:0022f",
+   "jp": "ああ…。それはそうなんだが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}依頼人がな…混乱して、つい、ここに{nl}駆け込んできちまったんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:002a9",
+   "jp": "大変ね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すぐに見つけてあげなきゃ。{nl}それじゃ、早く行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:0033a",
+   "jp": "うん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:00358",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:003d2",
+   "jp": "…って、おい！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}行っちまったか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:00415",
+   "jp": "すいません、別の者を{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:00438",
+   "jp": "いや、いい。{nl}今からなら、追いつく。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:00466",
+   "jp": "し、しかし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_008/EventQuest.dat/Entry:0047f",
+   "jp": "では、行ってくるとするかのぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

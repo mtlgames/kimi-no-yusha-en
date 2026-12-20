@@ -1,0 +1,97 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_022/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_022/EventQuest.dat/Clear:00057",
+   "jp": "お、おかえり。{nl}どうだった{esc:09}{esc:20}？{esc:09}{esc:02}　お宝はあったのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_022/EventQuest.dat/Clear:000a6",
+   "jp": "なかったわ。ガセネタよ。{nl}ま、こういうこともあるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_022/EventQuest.dat/Clear:00115",
+   "jp": "今回は…これでいい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_022/EventQuest.dat/Clear:00143",
+   "jp": "ま、まぁ、これでウマいもんでも{nl}食って、元気出せや。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_022/EventQuest.dat/Clear:00192",
+   "jp": "{esc:03}１６００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_022/EventQuest.dat/Clear:001c2",
+   "jp": "{esc:03}獣撃・妹の助力{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_022/EventQuest.dat/Clear:0021b",
+   "jp": "ふふ。ありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何を食べようかしら？　セラ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_022/EventQuest.dat/Clear:0028e",
+   "jp": "私は{esc:09}{esc:20}…{esc:09}{esc:02}別に…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_022/EventQuest.dat/Clear:002bc",
+   "jp": "セラは遠慮深いな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}オレはおまえにますます惚れたぜ！{nl}イイ女だ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_022/EventQuest.dat/Clear:0031a",
+   "jp": "よし{esc:09}{esc:20}！{esc:09}{esc:02}　このトム様に任せろ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}この金で名物料理のフルコースを{nl}ゴチソウしてやるぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_022/EventQuest.dat/Clear:003b6",
+   "jp": "トム{esc:09}{esc:20}！{esc:09}{esc:02}　勝手なことをしないでよね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そもそも、これは{nl}みんなの報酬でしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_022/EventQuest.dat/Clear:00455",
+   "jp": "ティオちゃん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}完全にトムに人格があると{nl}思っちゃってるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_022/EventQuest.dat/Clear:004b1",
+   "jp": "あはははっ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

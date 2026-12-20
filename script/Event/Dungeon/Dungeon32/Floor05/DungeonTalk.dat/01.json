@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/01:00040",
+   "jp": "ああ{esc:09}{esc:20}！{esc:09}{esc:02}　これデス！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これデスヨ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/01:000a1",
+   "jp": "見つかってよかったね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/01:000c2",
+   "jp": "はい！{nl}さっそく採って帰りましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/01:0014d",
+   "jp": "あぶない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

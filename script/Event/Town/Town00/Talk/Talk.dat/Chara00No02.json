@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara00No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No02:00048",
+   "jp": "ティオお嬢様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}ディンク{esc:01}で飛空船の運行が再開{nl}されたそうじゃないですか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No02:000a5",
+   "jp": "これで大陸とも行き来できますね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}がんばってくだせぇ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

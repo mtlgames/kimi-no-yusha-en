@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town06/Talk/Talk.dat/Chara01No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No02:00048",
+   "jp": "フィジェ。{nl}モウスィムの風みたいで{nl}かっこよかったよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No02:00094",
+   "jp": "でも、旅に出ちゃうんだねぇ。{nl}残念だよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No02:000d5",
+   "jp": "早く旅なんて終わらせて、{nl}帰っておいでね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

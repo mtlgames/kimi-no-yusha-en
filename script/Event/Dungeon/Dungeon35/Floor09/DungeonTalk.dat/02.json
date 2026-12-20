@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon35/Floor09/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor09/DungeonTalk.dat/02:0004b",
+   "jp": "ビ、ビックリしたわぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor09/DungeonTalk.dat/02:0007b",
+   "jp": "大丈夫{esc:09}{esc:20}？{esc:09}{esc:02}　ケガはない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor09/DungeonTalk.dat/02:000e0",
+   "jp": "ありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクは大丈夫…だけど…花が…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor09/DungeonTalk.dat/02:0012b",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ごめん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちがここで戦ったから…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor09/DungeonTalk.dat/02:0017c",
+   "jp": "一つだけ残ってる！{nl}これで充分だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

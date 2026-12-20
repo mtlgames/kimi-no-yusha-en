@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_036/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:0004f",
+   "jp": "ボウズ、どうだ？{nl}飛べるようになったか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:0008e",
+   "jp": "うん{esc:09}{esc:20}！{esc:09}{esc:02}　おねえちゃんたちが、{nl}教えてくれたからね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:000df",
+   "jp": "そうかそうか、{nl}そりゃ、よかったな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:0010d",
+   "jp": "うん！{nl}それじゃ、ボク、おうちに帰るね！{nl}もっと練習するんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:00154",
+   "jp": "おう{esc:09}{esc:20}！{esc:09}{esc:02}　気をつけて帰れよ～。{nl}寄り道はいかんぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:00196",
+   "jp": "わかってるよ！{esc:09}{esc:20}！{esc:09}{esc:02}　じゃあね！{nl}おねえちゃんたちもありがとう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:00219",
+   "jp": "おつかれさん。ボウズも喜んでるし{nl}おまえら、うまくやったんだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:00286",
+   "jp": "どう？{nl}こういうことなら{nl}わたしたちに任せてよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:002bf",
+   "jp": "ほら、報酬だ。また次も頼むぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_036/EventQuest.dat/Clear:002f4",
+   "jp": "{esc:03}魔法・オールオーバ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

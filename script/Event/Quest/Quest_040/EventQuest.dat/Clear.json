@@ -1,0 +1,370 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_040/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0004f",
+   "jp": "よう、おまえら。{nl}外、出歩いて大丈夫だったか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}とくにそこの人魚のネーちゃんは。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:000bd",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:000ff",
+   "jp": "どういうことじゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0011c",
+   "jp": "戦乙女が決まったって、{nl}街中、その噂で持ちきりだぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0015a",
+   "jp": "しかも、人魚族の子だっていう話が{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00196",
+   "jp": "ど、どういうことじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:001c4",
+   "jp": "おいおい、落ち着けって。{nl}ほら、こんなのが配られてるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00215",
+   "jp": "っ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00254",
+   "jp": "えーと、なになに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0029e",
+   "jp": "ねぇ、なにが書いてあるの！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:002d5",
+   "jp": "人魚の戦乙女現る！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}美人で勇敢なその少女は{nl}魔物をいとも簡単に倒すっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0032e",
+   "jp": "その可憐な姿はまさに戦乙女の再来！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0036b",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}すごいね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:003b5",
+   "jp": "な、なんなのじゃ、これは！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00405",
+   "jp": "はは、おまえらすっかり有名人だぜ。{nl}お、そうだ、忘れてた。{nl}ほれ、報酬を受け取ってくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0046f",
+   "jp": "{esc:03}放撃・大波{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:004a7",
+   "jp": "おまえら、しばらくはまともに{nl}外も歩けないだろうが{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まぁ、がんばれよ{esc:09}{esc:20}！{esc:09}{esc:02}　ははっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0051f",
+   "jp": "…はぁ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00538",
+   "jp": "あ、いた！　キミっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00591",
+   "jp": "そなたはあのときの…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わらわになにか用か？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:005cf",
+   "jp": "ああ！　これ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}このティアラを{nl}キミに受け取ってもらいたいんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0062f",
+   "jp": "なっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00670",
+   "jp": "あらあら{esc:09}{esc:20}…{esc:09}{esc:02}どういうことかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:006cf",
+   "jp": "説明してくれる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:006ea",
+   "jp": "ああ。{nl}彼女の戦う姿を見て思ったんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0071a",
+   "jp": "彼女こそ、{nl}戦乙女に最も相応しい者だって！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0074e",
+   "jp": "シルクさんが{esc:09}{esc:20}…{esc:09}{esc:02}戦乙女…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00779",
+   "jp": "だから、これをキミに！{nl}忙しくて渡しそびれてしまってね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:007eb",
+   "jp": "…そ{esc:09}{esc:20}、{esc:09}{esc:02}そのようなもの{esc:09}{esc:20}…{esc:09}{esc:02}もらえん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00851",
+   "jp": "ねぇ、ちょうどいいんじゃない？{nl}人魚族の{esc:09}{esc:20}…{esc:09}{esc:02}戦士長だし…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:008c9",
+   "jp": "そうだね。そのティアラ、{nl}シルクにとっても似合いそうだし！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0091a",
+   "jp": "た、戯れはよすのじゃ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:0096e",
+   "jp": "キミ以上に{nl}戦乙女に相応しい者がいない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:009a0",
+   "jp": "だから、これを{nl}キミに受け取ってもらいたい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:009e3",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}わ、わかったのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00a1c",
+   "jp": "{esc:03}戦乙女のティアラ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00a5b",
+   "jp": "それじゃ、失礼するよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00ad2",
+   "jp": "いーなー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしもあれ欲しかったなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00b21",
+   "jp": "あんなのなくても、{nl}ティオちゃんはそのままで充分だよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00b72",
+   "jp": "ちょっと、それ、どういう意味{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさか、わたしにはあんなキレイなもの{nl}相応しくないって言ってるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00bf2",
+   "jp": "ち、違うよ！{nl}ティオちゃんは普通でも{nl}見れる感じだって{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00c44",
+   "jp": "わたしが普通、平凡な娘だから{nl}そんなもんつけたら{nl}見れたもんじゃないですって？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00cd4",
+   "jp": "わ、わあっ！{nl}タ、タンゴ…{esc:09}{esc:20}！{esc:09}{esc:02}　逃げるよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00d34",
+   "jp": "お、俺もですかっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00d85",
+   "jp": "こーらー、待ちなさーい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00ded",
+   "jp": "さて、わらわたちも追いかけるのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00e1c",
+   "jp": "ふふ、そうね。{nl}本当に面白い人たちね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00e99",
+   "jp": "くぅ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今回は負けたけど{esc:09}{esc:20}…{esc:09}{esc:02}次こそはぁ…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00f15",
+   "jp": "ハ、ハイム様～…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00f32",
+   "jp": "セバス、ハイム様をしばらく{nl}一人にさせてあげるキー。{nl}邪魔だキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:00fe8",
+   "jp": "ベ、ベージュコウモリ、{nl}痛いでげす～…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Clear:01043",
+   "jp": "ふふふ…！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}次{esc:09}{esc:20}…{esc:09}{esc:02}次こそはぁ…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

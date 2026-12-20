@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:0004f",
+   "jp": "さて{esc:09}{esc:20}…{esc:09}{esc:02}それじゃ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:000a2",
+   "jp": "どこに魔物が潜んでいるか、{nl}わかりません{esc:09}{esc:20}。{esc:09}{esc:02}危険ですから、{nl}俺たちから離れないでください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:00118",
+   "jp": "ええ。{nl}魔物が出たときはお願いしますね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:00157",
+   "jp": "はい。{nl}勇者様の従者として{nl}あなたを全力でお守りします。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:001c9",
+   "jp": "ちょっと！{nl}人のセリフとらないでよっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:001ff",
+   "jp": "二人ともー！　おいてっちゃうよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon34/Floor00/DungeonTalk.dat/01:00249",
+   "jp": "ちょ、ちょっと待って～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

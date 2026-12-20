@@ -1,0 +1,48 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/05:0007a",
+   "jp": "あっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…グレイ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/05:000ab",
+   "jp": "ふふふふふ。{nl}キサマか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}首を長くして、待っていたぞ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/05:00101",
+   "jp": "グレイ。また、ボクたちに{nl}協力してくれるんだね。{nl}うれしいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/05:00155",
+   "jp": "ふふ、その通りだ。{nl}まあ、おしゃべりはここまでだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そろそろ、中に入るぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/05:001bd",
+   "jp": "うん、そうだね。{nl}一緒に頑張ろう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/05:0020a",
+   "jp": "グレイが{nl}仲間になった！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

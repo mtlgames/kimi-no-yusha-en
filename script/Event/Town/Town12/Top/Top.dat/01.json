@@ -1,0 +1,650 @@
+{
+ "source": "data/_Data/Event/Town/Town12/Top/Top.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0003d",
+   "jp": "銀のふもと{nl}ヴィンジー村",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00080",
+   "jp": "ここねー。結構人がいるじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:000ce",
+   "jp": "小さな村なのに、{nl}こんなに人が集まるとはな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00113",
+   "jp": "それだけ人気なんでしょー。{nl}さ、早く会場に行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00155",
+   "jp": "グズグズしてたら{nl}田舎者だと思われちゃうわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:001c0",
+   "jp": "へぇ、ここが会場ねー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:001f0",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}なんなのよ、これ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0023c",
+   "jp": "ただの広場だが、{nl}なにか問題でもあったか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0027d",
+   "jp": "ただの広場じゃない。{nl}なんのセットもなく{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ただ、木箱がおいてあるだけって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:002e9",
+   "jp": "全然、雰囲気出てないじゃないー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やる気がそがれちゃうわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00342",
+   "jp": "ティオ。{nl}俺たちは、ギルドから依頼を受けて{nl}いるということを忘れるな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0039e",
+   "jp": "タンゴさんに言われなくても{nl}そんなことわかってるわよ！{nl}もう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00411",
+   "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　ねぇ、二人とも{esc:09}{esc:20}！{esc:09}{esc:02}{nl}始まるみたいだよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00481",
+   "jp": "皆様～～～！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ようこそ、おいでくださいました！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:004c3",
+   "jp": "第３０回ヴィンジー村、ハニィ像{nl}争奪じゃんけん大会を～～～～！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}開催します～～～～～っ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0054d",
+   "jp": "わぁぁぁぁぁ{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0059f",
+   "jp": "今回こそは優勝するぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:005e0",
+   "jp": "オレだって負けねぇぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0062c",
+   "jp": "がんばりましょうね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00674",
+   "jp": "ねぇ{esc:09}{esc:20}…{esc:09}{esc:02}みんな気合入ってるわねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:006c9",
+   "jp": "そうだね{esc:09}{esc:20}！{esc:09}{esc:02}　なんだか{nl}ワクワクしてきちゃったよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00734",
+   "jp": "では、行くぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0074d",
+   "jp": "{esc:09}{esc:09}じゃーんけー{esc:09}{esc:02}ん{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0079b",
+   "jp": "グー",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:007a1",
+   "jp": "チョキ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:007a9",
+   "jp": "パー",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:007c9",
+   "jp": "ここはっ！{nl}グーよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:007fc",
+   "jp": "でやあ！{nl}チョキよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0082f",
+   "jp": "ええーいっ！{nl}パーよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00864",
+   "jp": "きゃあ{esc:09}{esc:20}！{esc:09}{esc:02}　勝ったわ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}見て！　わたし、勝ったわ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:008d5",
+   "jp": "よかったね、ティオちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00907",
+   "jp": "ええ！{nl}この次も勝たなきゃ{esc:0F}{esc:0E}{esc:10}ってあら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}タンゴさん…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00983",
+   "jp": "な、なんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:009a7",
+   "jp": "もしかして、負けたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:009d5",
+   "jp": "し、仕方がないだろっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}か、確率論が、心理戦が…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まだまだ未熟者だということか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00a7e",
+   "jp": "残念だけど、{nl}アタシたちも負けちゃったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00ab2",
+   "jp": "…{esc:09}{esc:20}…{esc:09}{esc:02}…くやしい……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00b15",
+   "jp": "は、はぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あたしも負けてしまいました…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00b53",
+   "jp": "く…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}戦いなら遅れはとらぬのじゃが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00bb9",
+   "jp": "こうなったら、{nl}タンゴさんがダメダメな今…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00c12",
+   "jp": "ダ、ダメ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}うう…っ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00c49",
+   "jp": "みんな負けちゃったのね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしたちでなんとかするしかないわ！{nl}ワンダさん！　がんばりましょう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00cec",
+   "jp": "うん。{nl}がんばろう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00d38",
+   "jp": "ティオさん。{nl}何とか勝ち抜いてくださいね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00d79",
+   "jp": "じゃあ、いくわよー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00dcf",
+   "jp": "もう残り少なくなってきましたね。{nl}では{esc:09}{esc:20}…{esc:09}{esc:02}１５回戦目を始めます！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00e5b",
+   "jp": "ティオちゃん。{nl}す、すごいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00e90",
+   "jp": "ふふっ{esc:09}{esc:20}！{esc:09}{esc:02}　じゃんけんだったら{nl}子供の頃から負けたことないのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ここまで来たら{esc:09}{esc:20}…{esc:09}{esc:02}優勝を狙うわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00f3b",
+   "jp": "（まさかここまで勝ちつづけられるとは{nl}　思わなかったな…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00fb9",
+   "jp": "{esc:09}{esc:09}じゃーんけー{esc:09}{esc:02}ん{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00fe2",
+   "jp": "グー",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00fe8",
+   "jp": "チョキ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:00ff0",
+   "jp": "パー",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01012",
+   "jp": "てえやああああぁ！！{nl}グー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01038",
+   "jp": "チョキ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0105a",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01080",
+   "jp": "たあーーーっ！！{nl}チョキ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:010a4",
+   "jp": "グー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:010c4",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:010e0",
+   "jp": "はい。{nl}チョキの人はさがってください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0113e",
+   "jp": "そんなぁ…{esc:09}{esc:20}。{esc:09}{esc:02}こんなところで{nl}負けちゃうなんて…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}くやしいわーーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:011c0",
+   "jp": "ティオ、あまり騒ぐな。{nl}まわりに迷惑だろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01203",
+   "jp": "で、でも{esc:09}{esc:20}…{esc:09}{esc:02}依頼が…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01237",
+   "jp": "キミが負けても、勇者様がいる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者様なら、きっとやってくれる。{nl}あとは、みんなで祈ろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:012ce",
+   "jp": "おぉーーっと！{esc:09}{esc:20}！{esc:09}{esc:02}　これはこれは！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今ので二人まで絞られたーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0134a",
+   "jp": "えへへ…。{nl}ここまで来ちゃった…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:013a4",
+   "jp": "絶対に負けねぇぜ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:013f3",
+   "jp": "では、最後の大勝負でーす{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いきますよ～～～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01435",
+   "jp": "{esc:09}{esc:09}じゃーんけー{esc:09}{esc:02}ん{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01486",
+   "jp": "（ワンダさんっ！！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:014cb",
+   "jp": "ぽい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:014de",
+   "jp": "さぁ{esc:09}{esc:20}！{esc:09}{esc:02}　なにが出た！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なにが出たのでしょう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0155e",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。{nl}{esc:09}{esc:20}…{esc:09}{esc:02}ボクの{esc:09}{esc:20}…{esc:09}{esc:02}勝ちだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:015a6",
+   "jp": "あああぁぁぁ…。{nl}くっそぉぉぉぉお！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01606",
+   "jp": "やったわ{esc:09}{esc:20}！{esc:09}{esc:02}　ワンダさん！{nl}さすがだわーーーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0166e",
+   "jp": "第３０回ヴィンジー村、ハニィ像{nl}争奪じゃんけん大会、優勝者は{nl}ワンダ氏に決定しました～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:016d7",
+   "jp": "では、優勝者にはハニィ像を{nl}贈呈いたします。おめでとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01748",
+   "jp": "わぁ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}この像、かわいいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01796",
+   "jp": "そう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ポカンと口開けてるし{esc:09}{esc:20}…{esc:09}{esc:02}{nl}変な像じゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:017df",
+   "jp": "ワンダさんの趣味は{nl}わからないわぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:0181c",
+   "jp": "しかし、ワンダさんは運が強いのね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ま、像も手に入れたことだし、{nl}ギルドに戻りましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:018a6",
+   "jp": "だああーーーっ！{nl}パー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:018c8",
+   "jp": "グー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:018e8",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01929",
+   "jp": "うわぁぁぁぁ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あと少しだったのにぃぃぃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01995",
+   "jp": "わぁ{esc:09}{esc:20}！{esc:09}{esc:02}　ティオちゃん！{nl}おめでとう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:019d1",
+   "jp": "え{esc:09}{esc:20}…{esc:09}{esc:02}わたし{esc:09}{esc:20}…{esc:09}{esc:02}勝ったの…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01a11",
+   "jp": "そうだよ！　ティオちゃんが優勝だよ！{nl}おめでとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01a8f",
+   "jp": "第３０回ヴィンジー村、ハニィ像{nl}争奪じゃんけん大会、優勝者は{nl}ティオ氏に決定しました～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01af8",
+   "jp": "では、優勝者にはハニィ像を{nl}贈呈いたします。おめでとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01b74",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}なんだか、ちょっと変わった像ね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/01:01ba9",
+   "jp": "かわいいと思うけどなあ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあ、ギルドに行こう。{nl}おじさんも待ってると思うし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

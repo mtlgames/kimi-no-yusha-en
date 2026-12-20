@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town02/Talk/Talk.dat/Chara02No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No01:00048",
+   "jp": "魔王が倒されたみたいね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっぱり勇者様は勇者様なのね。{nl}すごいわ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No01:000a1",
+   "jp": "私たちにまだ生きる道を{nl}与えてくれた勇者様に感謝しなきゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

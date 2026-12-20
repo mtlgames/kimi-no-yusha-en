@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town01/Talk/Talk.dat/Chara00No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No01:00038",
+   "jp": "ああ、やっぱりこの街はこんなふうに{nl}賑やかじゃないとね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No01:00087",
+   "jp": "でも、一体、誰が魔物を…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}うーん{esc:09}{esc:20}…{esc:09}{esc:02}気になるなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:0003c",
+   "jp": "{esc:05}従者の証{esc:01}{esc:09}{esc:20}！{esc:09}{esc:02}{nl}つ、ついに見つけたわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:00081",
+   "jp": "これで試験も合格！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:000ab",
+   "jp": "ついに念願の{esc:05}ソルシィエ{esc:01}{nl}になれるのね～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:000f0",
+   "jp": "世界を救う勇者さまのソルシィエなんて{nl}魔法学校のみんなも{nl}きっと、うらやましがるはずだわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:00186",
+   "jp": "ピキキキキ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:001ac",
+   "jp": "…はっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:001ce",
+   "jp": "…………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（{esc:09}{esc:09}じーーーーーー{esc:09}{esc:02}っ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:0021f",
+   "jp": "なーんだ、またスライム。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:0024f",
+   "jp": "ふふ～ん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それで{esc:05}従者の証{esc:01}を守ってるつもり？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:0029e",
+   "jp": "さっきは油断したけれど{nl}今度は容赦しないわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:002da",
+   "jp": "グルルルルルル{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ビキィイイイ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:00319",
+   "jp": "ちょ{esc:09}{esc:20}…{esc:09}{esc:02}ちょっと、なにこれ？{nl}さっきのスライムと{nl}全然違うじゃないっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:00370",
+   "jp": "それに{esc:09}{esc:20}…{esc:09}{esc:02}凶暴！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:003a0",
+   "jp": "で、でもっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor03/DungeonTalk.dat/01:003c6",
+   "jp": "えぇえええい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

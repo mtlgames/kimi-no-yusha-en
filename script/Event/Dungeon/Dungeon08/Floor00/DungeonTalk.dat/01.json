@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/01:00044",
+   "jp": "んー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんだかドタバタして、忘れていたけど{nl}わたし、初めて見るのよね…{esc:09}{esc:20}…{esc:09}{esc:02}海。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/01:000cb",
+   "jp": "俺もだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}話には聞いていたが、{nl}あらためて見るとすごいな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/01:00141",
+   "jp": "アタシたちは、なれちゃったけど、{nl}初めて見て、絶句しちゃう人も{nl}いるらしいわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/01:001c5",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/01:00213",
+   "jp": "あんな雲、なければいいのにね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/01:0026a",
+   "jp": "まぁね。{nl}でも、それをなんとかするためにも{nl}人魚たちを助けに行くんでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/01:002cc",
+   "jp": "うん。{nl}ノンビリなんかしてられないね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

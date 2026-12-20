@@ -1,0 +1,104 @@
+{
+ "source": "data/_Data/Event/Town/Town02/Talk/Talk.dat/Chara02No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:00048",
+   "jp": "ねぇ、こんな話、知ってる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:0006b",
+   "jp": "知ってる",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:00075",
+   "jp": "知らない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:0008b",
+   "jp": "あら、そう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:000b1",
+   "jp": "魔王が復活だなんて…言われてるけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}復活したらどうなっちゃうのかな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}みんな、滅ぼされちゃうのかな…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:00134",
+   "jp": "まぁ、でも、勇者様がいるし、{nl}万が一ダメでも、後悔しないように{nl}生きなきゃね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:0018b",
+   "jp": "あなたたちも、この世界が終わるまで{esc:09}{esc:20}…{esc:09}{esc:02}{nl}精一杯生きてね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:001dc",
+   "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}じゃあ、話させてもらうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:0020f",
+   "jp": "この前、魔王が復活するとかって{nl}聞いたのよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}で、調べてみたんだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:00275",
+   "jp": "超強いみたいじゃない{esc:09}{esc:20}？{esc:09}{esc:02}{nl}だからさ{esc:09}{esc:20}…{esc:09}{esc:02}これから{nl}どうなっちゃうのかなぁって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:002e5",
+   "jp": "でもね、なんと、そんなとき、{nl}勇者様が現れたの！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:00321",
+   "jp": "あ、この話は確かな情報よ。{nl}誰が勇者だかはわからないけどね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:00374",
+   "jp": "だから、私、期待してるの{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者様がこの世界を悪の魔の手から{nl}救ってくれるって！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara02No00:003e2",
+   "jp": "あ、話は以上よ。{nl}それじゃあね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/01:0003c",
+   "jp": "ククククク…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/01:00075",
+   "jp": "バカな！？{nl}キサマは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/01:000d3",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}クズ魔族。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/01:000fa",
+   "jp": "いつかの、高額賞金首！{nl}生きていたのね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/01:0013b",
+   "jp": "ということは、{nl}倒せば、また賞金がもらえるのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/01:001a7",
+   "jp": "そういう問題じゃないでしょ！{nl}真剣に戦いなさいよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/01:001f2",
+   "jp": "でもまぁ、一度は倒してる相手だし{nl}今のわたしたちなら、きっと楽勝ね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/01:0026b",
+   "jp": "待って！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/01:0028b",
+   "jp": "この魔族、前とは少し気配が違う。{nl}みんな、気をつけて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/01:002f7",
+   "jp": "今こそ…復讐の時！！{nl}ここで死ぬがよいわ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

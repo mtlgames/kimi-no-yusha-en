@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:0003c",
+   "jp": "結構上がってきたんじゃない{esc:09}{esc:20}？{esc:09}{esc:02}{nl}外はどうなってるのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:0009a",
+   "jp": "みんな、外見て！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:000ed",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:000fc",
+   "jp": "これは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:00111",
+   "jp": "うん{esc:09}{esc:20}…{esc:09}{esc:02}なにも…ない{esc:09}{esc:20}…{esc:09}{esc:02}ね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:00144",
+   "jp": "見渡す限り白…。{nl}おかしいな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:0019f",
+   "jp": "ど{esc:09}{esc:20}…{esc:09}{esc:02}どういうことなの…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:001db",
+   "jp": "…最上階まで行こう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}上から見ればなにか、{nl}見えるかもしれない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:00239",
+   "jp": "そ、そうね。{nl}じゃあ、急ぎましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

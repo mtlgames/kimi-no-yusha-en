@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town06/Talk/Talk.dat/Chara00No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No02:00048",
+   "jp": "フィジェ、疲れたら{nl}いつでも帰って来て{nl}いいんだからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No02:00089",
+   "jp": "それじゃ、気をつけてね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}無事に旅が終わることを{nl}祈ってるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

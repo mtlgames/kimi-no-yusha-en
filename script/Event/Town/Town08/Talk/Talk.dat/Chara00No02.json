@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Town/Town08/Talk/Talk.dat/Chara00No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:0005a",
+   "jp": "勇者様に従者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よろしければ、{nl}これをお持ちください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:000a3",
+   "jp": "いいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:000b6",
+   "jp": "はい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者様たちに、お会いしたら{nl}渡そうと思っていた物ですから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:00116",
+   "jp": "わかったわ。{nl}それじゃ、いただくわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:00150",
+   "jp": "{esc:03}まじかる草{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:00192",
+   "jp": "ときには退くことも{nl}大事ですからあまりごムリを{nl}なさらないでくださいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:00234",
+   "jp": "勇者様に従者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}強力な魔物が出てきたら{nl}ムリしないでください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No02:00285",
+   "jp": "ときには退くことも{nl}大事ですから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

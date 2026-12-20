@@ -1,0 +1,986 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_025/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0004f",
+   "jp": "よう、今回の依頼はちょっと{nl}変わっていてな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00085",
+   "jp": "バスターズ！{nl}って知ってるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:000ad",
+   "jp": "…バスターズ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}何か聞いたことがあるわねえ。{nl}確か、小説だったかしら…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00137",
+   "jp": "…そ、そうです{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あたしも愛読してる{nl}人気ノベルなんです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0018f",
+   "jp": "その小説の外伝に当たる本{esc:09}{esc:20}、{esc:09}{esc:02}{nl}バスターズ！　まーべらす！　外伝{nl}超・勇者伝説旅立ちの章・暗黒編。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0020b",
+   "jp": "…を、探して欲しいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0025f",
+   "jp": "まーべ{esc:09}{esc:20}…{esc:09}{esc:02}超{esc:09}{esc:20}…{esc:09}{esc:02}何とか伝説…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あー、わかりにくいわねえ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:002e8",
+   "jp": "あたし、知ってます！！{nl}が、ががが外伝ですかっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00324",
+   "jp": "あ、ああ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}限定販売されてな、依頼人は{nl}手に入れられなかったそうなんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0038c",
+   "jp": "あ、あたしも持ってないですっ！！{nl}す、すごい{esc:09}{esc:20}…{esc:09}{esc:02}読んでみたい…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:003eb",
+   "jp": "お嬢ちゃん、興奮してるな。{nl}そんなに面白いのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00432",
+   "jp": "あ、あれは、{nl}本編では書かれなかった部分が{nl}書かれている貴重な本ですっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00483",
+   "jp": "確か、主人公のネル・サンダースが{nl}勇者を捜して旅をする途中で{nl}暗黒面に捕らわれて、体が機械に…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:004f9",
+   "jp": "あ、あたしも色々と{nl}手を尽くしたんですけど{nl}手に入らなくって…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00542",
+   "jp": "ぜ、全然わからねえが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ま、まぁ、今回はあくまでも{nl}ギルドの依頼だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00599",
+   "jp": "いずれ自分の物として{nl}手に入れた時にでも読んでみな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあ、がんばってくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00605",
+   "jp": "は、はいっ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もちろん…見ませんっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}では、行ってきますっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:006a6",
+   "jp": "ねぇ、リュネートさん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:006ec",
+   "jp": "は、はいっ{esc:09}{esc:20}！{esc:09}{esc:02}　なんでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00728",
+   "jp": "どうやって、その本見つけるの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}限定販売されてて、{nl}今はもう、どこにもないんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0079a",
+   "jp": "{esc:09}{esc:09}……………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:007ce",
+   "jp": "は、はぅっ！！{nl}ど、どどどどどどうしましょうっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00817",
+   "jp": "はぁー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0085d",
+   "jp": "ここは古書店なんてどうでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:008b9",
+   "jp": "そうだな。それがいい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0090b",
+   "jp": "そ、そうね{esc:09}{esc:20}！{esc:09}{esc:02}　もしかして{nl}もう売りに出されてるかも{nl}しれないしね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0098f",
+   "jp": "で、では、行ってみましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:009f3",
+   "jp": "なんなのよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00a0c",
+   "jp": "は、はぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00a30",
+   "jp": "なんであんなに高いのよーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00a66",
+   "jp": "あぅ{esc:09}{esc:20}！{esc:09}{esc:02}　ごめんなさい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00a9e",
+   "jp": "なんであなたがあやまるのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00ac5",
+   "jp": "はぅ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00ae5",
+   "jp": "もー{esc:09}{esc:20}…{esc:09}{esc:02}あんな値段じゃ{nl}買えないじゃないー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00b54",
+   "jp": "あの高値から察するに、{nl}相当な人気がある本なんだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00b9f",
+   "jp": "そ、そうですっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00bba",
+   "jp": "あの本は外伝なのに{nl}バスターズ！　シリーズの最高傑作！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00bfc",
+   "jp": "と、呼ばれるくらいに名作です{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ネルの新しい側面が見れたと{nl}大評判なんです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00c8a",
+   "jp": "リュネートさん、{nl}あなた、読んだことないんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00cd3",
+   "jp": "はううぅぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そ、そうでした…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…はあぁ…読みたいなあ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00d5b",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}なるほどな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00db3",
+   "jp": "困ったわねー…{esc:09}{esc:20}。{esc:09}{esc:02}どうしましょう。{nl}どこを探しても、売ってないし、{nl}売ってても、高いし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00e29",
+   "jp": "は、はぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00e84",
+   "jp": "あ…！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00ec2",
+   "jp": "大丈夫？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00ef5",
+   "jp": "は、はい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00f3a",
+   "jp": "あ、あぅあぅ…{esc:09}{esc:20}。{esc:09}{esc:02}あの、これ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00f6b",
+   "jp": "あ、ありがとうございます。{nl}すいません、拾って頂いて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00fab",
+   "jp": "い、いいえ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:00fcf",
+   "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}よかったらこれ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}お礼に、どうぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0101e",
+   "jp": "い、いえっ{esc:09}{esc:20}！{esc:09}{esc:02}　いただけませんっ！{nl}ひ、ひひひひ拾っただけですからっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01074",
+   "jp": "今日、少し多く買ってしまったんで{nl}気にしないでください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:010c3",
+   "jp": "は、はぅ…{esc:09}{esc:20}。{esc:09}{esc:02}わかりました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:010f8",
+   "jp": "{esc:03}果物{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01137",
+   "jp": "では、失礼しますね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01156",
+   "jp": "は、はいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:011a3",
+   "jp": "こ、これ{esc:09}{esc:20}…{esc:09}{esc:02}どうしましょう…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:011f2",
+   "jp": "どうって{esc:09}{esc:20}…{esc:09}{esc:02}宿に戻ったときにでも{nl}食べたらいいんじゃないかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01253",
+   "jp": "さ、それよりも早く、本探しを{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:012b5",
+   "jp": "き、君たち{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そ、その果物をくれないか…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}は…腹が減って死にそうなんだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01327",
+   "jp": "あ、あぅ…{esc:09}{esc:20}。{esc:09}{esc:02}こ、これですか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01358",
+   "jp": "あ、ああ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0136f",
+   "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}ど、どうぞ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0139e",
+   "jp": "{esc:03}果物{esc:01}を{nl}手渡した！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:013de",
+   "jp": "{esc:09}{esc:01}もぐもぐもぐもぐもぐもぐもぐもぐもぐ{nl}もぐもぐもぐもぐもぐもぐもぐもぐもぐ{nl}もぐもぐもぐもぐもぐもぐもぐっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01487",
+   "jp": "す、すごい勢いで食べるわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:014de",
+   "jp": "は、はぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01504",
+   "jp": "ぷはぁ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あー…生き返ったぁ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}感謝するよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0154f",
+   "jp": "助けてくれたお礼に、これやるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01587",
+   "jp": "え、えええっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:015af",
+   "jp": "これ、前に行った街で貰ったんだが、{nl}使い道がなくてな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:015f1",
+   "jp": "あんた女の子だし、貰ってくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0161a",
+   "jp": "は、はい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01639",
+   "jp": "{esc:03}キレイな石{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0166e",
+   "jp": "オレは行くぜ。じゃあな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:016d6",
+   "jp": "キレイな石ねー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あとでネックレスやブレスレットに{nl}加工してもらったらいいんじゃない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0173d",
+   "jp": "そ、そうですね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0177b",
+   "jp": "まぁ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:017b4",
+   "jp": "まぁまぁまぁまぁ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:017ff",
+   "jp": "は、はぅっ！！{nl}な、なんですか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0183a",
+   "jp": "ねぇあなた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その石、ちょっとわたくしに{nl}見せていただけないかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0189e",
+   "jp": "こ、これですかっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:018cc",
+   "jp": "ええ。わたくし、キレイなものや{nl}珍しいものを集めるのが趣味でして。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01927",
+   "jp": "か、構わないですけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01952",
+   "jp": "{esc:03}キレイな石{esc:01}を{nl}手渡した！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01995",
+   "jp": "キレイねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:019bb",
+   "jp": "…ところで、あなた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この石を譲っていただけないかしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もちろん、お礼はちゃんとしますわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01a30",
+   "jp": "何か欲しいものはなくて？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01a53",
+   "jp": "あ、あぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01a77",
+   "jp": "なんでもいいわよ？{nl}さぁ、言いなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01ab4",
+   "jp": "は、はい…{esc:09}{esc:20}。{esc:09}{esc:02}じゃ、じゃあ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}バスターズ！　まーべらす！　外伝{nl}超・勇者伝説旅立ちの章・暗黒編",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01b36",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}なんて…ありませんか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01b92",
+   "jp": "あるわけないでしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01be2",
+   "jp": "バスターズ　！まーべらす！　外伝{nl}超・勇者伝説旅立ちの章・暗黒{esc:09}{esc:20}編{esc:09}{esc:02}{nl}…なら、ありますわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01c58",
+   "jp": "で、では！！　そ、それでっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01c8e",
+   "jp": "でも、あんなものでいいのかしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ただの本よ{esc:09}{esc:20}？{esc:09}{esc:02}　もっと貴金属とか{nl}欲しいって言っていいのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01d10",
+   "jp": "そんな、貴金属なんていりません！{nl}そ、その本がいいんですっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01d65",
+   "jp": "そう。変わった子ね。{nl}何冊欲しいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01da0",
+   "jp": "な、何冊ですかっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01dcc",
+   "jp": "ええ。２０冊くらいあるから{nl}好きなだけいいわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01e13",
+   "jp": "で、では、６冊お願いしますっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01e3e",
+   "jp": "わかったわ。{nl}それじゃ、ここで待っていて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01e7f",
+   "jp": "は、はいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01eda",
+   "jp": "ね、ねぇ、リュネートさん。{nl}なんで６冊なの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01f1d",
+   "jp": "は、はいっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}えっと、依頼人さん用と…{esc:09}{esc:09}…{nl}…{esc:09}{esc:20}…{esc:09}{esc:02}あたし用です！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01f76",
+   "jp": "２冊でいいんじゃないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01fa6",
+   "jp": "いいえっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}保存用に鑑賞用、布教用です{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だから６冊なんですよっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0200e",
+   "jp": "そ、そう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02056",
+   "jp": "リュネートはこだわり派なんだね。{nl}ティオちゃん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0209d",
+   "jp": "そ、そうね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:020fb",
+   "jp": "お待たせしてごめんなさい。はい{esc:09}{esc:20}、{esc:09}{esc:02}{nl}バスターズ！　まーべらす！　外伝{nl}超・勇者伝説旅立ちの章・暗黒編よ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0217f",
+   "jp": "あ、ありがとうございますっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…こ{esc:09}{esc:20}、{esc:09}{esc:02}これが…あの本っ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:021dd",
+   "jp": "{esc:03}勇者伝説の本{esc:01}を{nl}６冊手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02228",
+   "jp": "変わってるわね、{nl}こんな本で喜ぶなんて{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、わたくしは失礼するわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02290",
+   "jp": "は、はいっ！{nl}ありがとうございましたっ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:022fc",
+   "jp": "は、はあ～…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この本が読めるなんて幸せですっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}一生家宝にしますっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0237b",
+   "jp": "そ、そう…{esc:09}{esc:20}。{esc:09}{esc:02}よかったわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:023d6",
+   "jp": "ねぇ、リュネート。{nl}それって、どんな内容なの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0241b",
+   "jp": "あ、あたしもまだ読んでないんで{nl}内容はわからないんですけど、{nl}本編のバスターズ！　はっ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0248b",
+   "jp": "{esc:09}{esc:01}まるでその本の中の世界に入ったような{nl}錯覚を起こすほど、リアルかつ緻密に{nl}作られた世界観が、読み手を虜にし、",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02504",
+   "jp": "{esc:09}{esc:01}あたかも、自分が勇者だという感覚に{nl}襲われるんですっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02548",
+   "jp": "{esc:09}{esc:01}そして、これは旅立ち編の外伝ですが{nl}本編は涙なくしては語れないほどの{nl}感動作で{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:025ab",
+   "jp": "{esc:09}{esc:01}これを読んで泣かない人は{nl}いないと言われているんですよっ{esc:09}{esc:20}！{esc:09}{esc:01}{nl}それくらい魅力的な本なんですっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0262b",
+   "jp": "へぇ{esc:09}{esc:20}！{esc:09}{esc:02}　とっても面白そうだね！{nl}読んだらボクにも見せてくれるかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0267f",
+   "jp": "は、はいっ{esc:09}{esc:20}！{esc:09}{esc:02}　もちろんです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:026ea",
+   "jp": "す、すごい、しゃべるわね{esc:09}{esc:20}…{esc:09}{esc:02}{nl}リュネートさん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0272a",
+   "jp": "自分の好きな分野だからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0275c",
+   "jp": "さて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:027b6",
+   "jp": "リュネート。{nl}そろそろギルドに戻るぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:027e6",
+   "jp": "{esc:09}{esc:09}…………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02818",
+   "jp": "おい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:0285c",
+   "jp": "リュネート、本に夢中みたいだから{nl}しばらく、待ってあげようよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:028b1",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}わかりました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02900",
+   "jp": "はあぁぁ～…{esc:09}{esc:20}。{esc:09}{esc:02}すごいっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ネルがこんな機械の体になって…。{nl}こ、この先大丈夫なのでしょうか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02998",
+   "jp": "うぅ…！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ああ{esc:09}{esc:20}…{esc:09}{esc:02}うう……あんな結末に…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ナルド…テリア…なぜ裏切ったの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02a3b",
+   "jp": "な、泣いてる…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02a56",
+   "jp": "余程感動出来るものなんだろうな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02ac8",
+   "jp": "リュネートそろそろ、行くぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02aef",
+   "jp": "ぐずっ…ぐずっ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}は、はいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02b55",
+   "jp": "挿絵の機械ネル、かっこいいな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今度はあの衣装を作らなきゃ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あ、でも、その前に武器を{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

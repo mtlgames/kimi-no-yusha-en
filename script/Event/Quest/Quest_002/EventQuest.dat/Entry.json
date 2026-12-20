@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_002/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Entry:0004d",
+   "jp": "この依頼はな、{nl}ある婆さんからの頼みだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Entry:0007f",
+   "jp": "どんな頼みなの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Entry:0009a",
+   "jp": "ある物を作るために、{nl}材料が足りないらしいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Entry:000d4",
+   "jp": "詳しくは大通りにいる{nl}ロヴィッサっていう婆さんに{nl}聞いてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Entry:00128",
+   "jp": "わかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

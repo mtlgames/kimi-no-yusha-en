@@ -1,0 +1,1707 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_026/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0004f",
+   "jp": "今回の依頼はな、新しく{nl}この街にできた店の手伝いだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0008d",
+   "jp": "詳しいことは、店に行ってから{nl}依頼人に聞いてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:000d6",
+   "jp": "わかったわ。それじゃ、{nl}その店に行ってみましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00169",
+   "jp": "あ、あった。ここよ、ここ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:001b3",
+   "jp": "あれ？{nl}誰もいないみたいだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:001e8",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　すいませーん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00219",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0024b",
+   "jp": "いないなんて、おかしいわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00281",
+   "jp": "中に入って待ってましょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もしかしたら、ちょっと{nl}出かけてるのかもしれないし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:002ef",
+   "jp": "そうだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0034d",
+   "jp": "それにしても、{nl}この店{esc:09}{esc:20}…{esc:09}{esc:02}なんの店なのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:003ae",
+   "jp": "ちょっと変わったお店よねぇ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00406",
+   "jp": "変な匂い…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0042a",
+   "jp": "おうおうおうおう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}変な匂いだぜ、まったく！{nl}鼻にくるっての！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00488",
+   "jp": "人形のアンタに鼻なんて{nl}あるわけないでしょうが！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:004cf",
+   "jp": "ちっちぇえなぁ、お嬢ちゃん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こういうのは気持ちだ！{nl}フィーリングなんだよっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00561",
+   "jp": "相も変わらず{nl}あきれた連中じゃのう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:005c8",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　これは{esc:09}{esc:20}…{esc:09}{esc:02}スパイスか？{nl}もしかして、スパイス屋か…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0063d",
+   "jp": "違うわ。おまんじゅう屋よ。{nl}こっちにおまんじゅうがおいてあるし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00694",
+   "jp": "この棚を見てみろ。{nl}どう見ても、スパイス屋だろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:006dd",
+   "jp": "ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}　目腐ってんの！{nl}このおまんじゅうが目に入らない！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00759",
+   "jp": "お二人とも{nl}ケンカしてはダメですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:007ac",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:007fd",
+   "jp": "スパイス屋だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00816",
+   "jp": "おまんじゅう屋よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00864",
+   "jp": "カレーまんじゅうだよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00894",
+   "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　カレーまんじゅう…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:008ce",
+   "jp": "うん。{nl}ほら、これ、この店のチラシ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0092d",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この店はカレーまんじゅう屋か…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:009a5",
+   "jp": "ねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:009b8",
+   "jp": "ああ。カレーまんじゅうとはなんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:009f2",
+   "jp": "なんだか、まずそうな響きよねー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00a50",
+   "jp": "そんなことないよ{esc:09}{esc:20}！{esc:09}{esc:02}　カレーと{nl}おまんじゅうだよ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}一つにしたら、もっとおいしいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00aca",
+   "jp": "ワ、ワンダさん…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ど{esc:09}{esc:20}…{esc:09}{esc:02}どうしたの…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00b17",
+   "jp": "ボク、おまんじゅうと{nl}カレーが大好きなんだっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00b5c",
+   "jp": "そうだったの。{nl}でも、カレーまんじゅうって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00bcb",
+   "jp": "おい、あんたら、{nl}なに人の店で騒いで{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00c0a",
+   "jp": "あ、あんたたちは{esc:09}{esc:20}…{esc:09}{esc:02}あのときの…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00c60",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00ca2",
+   "jp": "ねぇ、前に{esc:05}試しの遺跡{esc:01}で{nl}会ったことあるよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00ce9",
+   "jp": "おう{esc:09}{esc:20}！{esc:09}{esc:02}　そうだぜ！{nl}あんたらに助けてもらったんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00d5e",
+   "jp": "あー！{esc:09}{esc:20}！{esc:09}{esc:02}　思い出したわ！{nl}あのときの人ね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00d9a",
+   "jp": "そうそう{esc:09}{esc:20}。{esc:09}{esc:02}まさか、あんたらが{nl}今回の請負人だとは思わなかったぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}世界って狭いんだな、ハハ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00e1c",
+   "jp": "と、ところであなた…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここで、なにしてるの…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00e6b",
+   "jp": "あん{esc:09}{esc:20}？{esc:09}{esc:02}　オレは今、流れに流れて{nl}この街にたどり着き、{nl}この店を始めたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00ec6",
+   "jp": "思い切ったことするわねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00ef8",
+   "jp": "ああ。店作ったはいいが、{nl}ゴロツキ共が現れてショバ代払えって{nl}脅して来るんだよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00f84",
+   "jp": "なるほど。店の手伝いをする以外にも{nl}そいつらが来たら追い返せ、{nl}ということか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:00fe8",
+   "jp": "話が早くて助かるぜ。{nl}んじゃ、そういうことで{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01060",
+   "jp": "よろしく頼むよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0109e",
+   "jp": "うん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:010e0",
+   "jp": "チラシを配るのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0112e",
+   "jp": "アタシもこれを配ればいいのね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01157",
+   "jp": "おう！{nl}ネーちゃんキレイだから頼んだぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:011b5",
+   "jp": "ふむ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:011eb",
+   "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}そこのメガネ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01225",
+   "jp": "な、メ、メガネ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01242",
+   "jp": "そんな無愛想な顔じゃ{nl}客が逃げちまうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もっと、笑顔になれねぇか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:012c3",
+   "jp": "（あら{esc:09}{esc:20}？{esc:09}{esc:02}　タンゴさん…{nl}　なんだか、がんばってるわね…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01308",
+   "jp": "お手本を見せる",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01318",
+   "jp": "からかう",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01322",
+   "jp": "様子を見る",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01344",
+   "jp": "タンゴさん！{nl}わたしがお手本を見せてあげるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:013a3",
+   "jp": "………………………………………………{nl}{esc:09}{esc:09}………………………………………………{nl}{esc:09}{esc:0C}…………………………{esc:09}{esc:20}…{esc:09}{esc:02}見せてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01437",
+   "jp": "笑顔ってのはね、こうやってやるのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:014b7",
+   "jp": "ふふ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:014f9",
+   "jp": "お、お嬢ちゃん、いいお手本だな！{nl}ありがとよ{esc:09}{esc:20}！{esc:09}{esc:02}　いい笑顔だ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01547",
+   "jp": "仲間のためを思って{nl}自ら手本を見せるとは…！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}仲間ってのはぁ、いいねぇ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:015d5",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0160b",
+   "jp": "さ、タンゴさん、やってみて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01683",
+   "jp": "タンゴさん{esc:09}{esc:20}…{esc:09}{esc:02}笑顔も作れないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:016d7",
+   "jp": "なっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:016f7",
+   "jp": "ソルシィエなのに、それくらいも{nl}できないなんて{esc:09}{esc:20}…{esc:09}{esc:02}情けないわー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01756",
+   "jp": "で{esc:09}{esc:20}…{esc:09}{esc:02}出来る…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01784",
+   "jp": "それじゃ、やって見せてくれる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:017fe",
+   "jp": "（様子を見ましょう…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0185b",
+   "jp": "ほら、やってみろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0187a",
+   "jp": "こ、こうか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01924",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01954",
+   "jp": "ダメか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01995",
+   "jp": "（ダメね…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:019e8",
+   "jp": "仕方ねぇ、あんたは中で{nl}オレの手伝いだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01a4b",
+   "jp": "笑顔のタンゴさんって{esc:09}{esc:20}…{esc:09}{esc:02}{nl}考えるだけで、ちょっと不気味かも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01aca",
+   "jp": "そうだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01b10",
+   "jp": "お嬢ちゃんたちは、このまま{nl}チラシを配っていてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01b4e",
+   "jp": "残りのやつらはみんなオレの{nl}手伝いだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01b8b",
+   "jp": "さ、始めようぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01bf8",
+   "jp": "カレーまんじゅうはどうですかー？{nl}おいしいですよー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01c78",
+   "jp": "あ、これ、どうぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01ca4",
+   "jp": "いらないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01cf4",
+   "jp": "……態度悪いわねぇ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01d39",
+   "jp": "ふぅむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なかなか、売れねぇなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01d94",
+   "jp": "お、落ち込まないでよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01de6",
+   "jp": "そうだよ。まだ売れないと{nl}決まったわけじゃないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01e22",
+   "jp": "だがなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01e78",
+   "jp": "おうおうおう{esc:09}{esc:20}！{esc:09}{esc:02}　今日こそは{nl}ショバ代払ってもらうぜえぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01ee5",
+   "jp": "なに、あの時代遅れは…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01f08",
+   "jp": "時代遅れって言うな！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01f5a",
+   "jp": "…痛い。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01f7a",
+   "jp": "おうおうおう！{nl}おまえの口の悪さには呆れるぜ！{nl}さっさとここから消えなっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:01fcd",
+   "jp": "な、なんだとおっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02028",
+   "jp": "あれが、例のゴロツキか？{nl}どうしようもないやつだな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02068",
+   "jp": "そうだ。{nl}じゃあ、そういうことだから{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:020a7",
+   "jp": "頼んだぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:020e2",
+   "jp": "あっ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…ゆ、勇者様…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02131",
+   "jp": "まぁまぁ、任されたんだし、{nl}ボクたちだけでやろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02199",
+   "jp": "おい！{esc:09}{esc:20}！{esc:09}{esc:02}　払うのか、{nl}払わねぇのか、ハッキリしやがれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02204",
+   "jp": "もちろん、払わないよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02225",
+   "jp": "んだと！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そうか…なら{esc:09}{esc:20}、{esc:09}{esc:02}こうしてやるっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:022b1",
+   "jp": "わぁ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02312",
+   "jp": "ワンダさん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0235a",
+   "jp": "勇者様！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:023ad",
+   "jp": "うへへ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}オレ様の言うことを聞かないからだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:024d4",
+   "jp": "あぁ！{esc:09}{esc:20}！{esc:09}{esc:02}　店が…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0251c",
+   "jp": "へへへ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0257e",
+   "jp": "カ、カレーまんじゅうが…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:025da",
+   "jp": "ひどい…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0262d",
+   "jp": "せっかく{esc:09}{esc:20}…{esc:09}{esc:02}せっかく、{nl}おじさんが作ったのに…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0266d",
+   "jp": "勇者様に手を上げただけでなく、{nl}食べ物を粗末にするなんて{nl}許せん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:026e9",
+   "jp": "ちょっと、これは{nl}いただけないわねぇ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02762",
+   "jp": "…ボク{esc:09}{esc:20}、{esc:09}{esc:02}怒ったよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02794",
+   "jp": "な、なんだ、やるのか{esc:09}{esc:20}？{esc:09}{esc:02}　ガキ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:027d4",
+   "jp": "てぇぇぇぇい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02840",
+   "jp": "うぐっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0287a",
+   "jp": "く…くそ…{esc:09}{esc:20}！{esc:09}{esc:02}　覚えてろっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:028ed",
+   "jp": "まったく{esc:09}{esc:20}…{esc:09}{esc:02}ひどい人だったわね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0292b",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02959",
+   "jp": "ワンダさん…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02972",
+   "jp": "お店{esc:09}{esc:20}…{esc:09}{esc:02}グチャグチャ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:029cc",
+   "jp": "協力して片付けましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02a20",
+   "jp": "おう{esc:09}{esc:20}！{esc:09}{esc:02}　これだけいりゃ、{nl}すぐに終わるだろ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02a8f",
+   "jp": "今までどこにいたのよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02ae3",
+   "jp": "おじさん{esc:09}{esc:20}…{esc:09}{esc:02}ごめんね。{nl}カレーまんじゅう{esc:09}{esc:20}…{esc:09}{esc:02}潰されちゃった…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02b44",
+   "jp": "ああ{esc:09}{esc:20}？{esc:09}{esc:02}　気にしてねぇぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02b7c",
+   "jp": "でも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02b8f",
+   "jp": "もったいないことはしたが、{nl}また作ればいいしな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほれ、今は店を片付けるほうが先だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02c01",
+   "jp": "うん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02c21",
+   "jp": "じゃあ、あんたはあっちで、{nl}そこのお嬢ちゃんは向こう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}メガネはそこを頼むぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02cb1",
+   "jp": "わかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02cf9",
+   "jp": "メガネ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02d59",
+   "jp": "大体片付いたな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02d9f",
+   "jp": "ええ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02dd7",
+   "jp": "{esc:09}{esc:04}グーーー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02dfa",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02e1c",
+   "jp": "なんだぁ{esc:09}{esc:20}？{esc:09}{esc:02}　お嬢ちゃん{nl}腹減ったのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02e61",
+   "jp": "い、今のはわたしじゃないわよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02ebd",
+   "jp": "俺でもない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02f10",
+   "jp": "アタシたちでもないわよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ねえ、セラ、フィジェさん、奥さん、{nl}ドランコさん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02f99",
+   "jp": "じゃ…じゃあ{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:02fd9",
+   "jp": "えへへ{esc:09}{esc:20}…{esc:09}{esc:02}ボクだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0302f",
+   "jp": "しゃぁねぇな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今、まんじゅう作ってやるから{nl}待ってろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03085",
+   "jp": "え！{esc:09}{esc:20}？{esc:09}{esc:02}　いいの！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:030b7",
+   "jp": "ああ。礼さ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:030db",
+   "jp": "カレーまんじゅう…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:030fa",
+   "jp": "ちょっと待ってろな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03126",
+   "jp": "うん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0319d",
+   "jp": "ほら、できたぜ。{nl}遠慮なく、食ってくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:031dc",
+   "jp": "うわぁ{esc:09}{esc:20}！{esc:09}{esc:02}　おいしそう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03247",
+   "jp": "あ{esc:09}{esc:20}…{esc:09}{esc:02}怪しい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03268",
+   "jp": "これは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:032b9",
+   "jp": "なかなか変わった匂いがしますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:032e6",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03337",
+   "jp": "アタシたち{esc:09}{esc:20}…{esc:09}{esc:02}長く旅をしてきたけど{nl}これは{esc:09}{esc:20}…{esc:09}{esc:02}初めてだわ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03389",
+   "jp": "まずそう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:033da",
+   "jp": "で、でも、こういうのほど{nl}おいしいって言いますし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03418",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}本当に食べられるのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03478",
+   "jp": "{esc:09}{esc:09}…………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:034ce",
+   "jp": "どうした{esc:09}{esc:20}？{esc:09}{esc:02}　食べていいんだぞ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0350c",
+   "jp": "えっと{esc:09}{esc:20}…{esc:09}{esc:02}その…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03560",
+   "jp": "いただきまーす！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0358c",
+   "jp": "もぐもぐ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:035e2",
+   "jp": "うぅ…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03628",
+   "jp": "ワ、ワンダさん！{esc:09}{esc:20}？{esc:09}{esc:02}　だ…大丈夫っ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03670",
+   "jp": "お、おいしい～～～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0369e",
+   "jp": "へ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:036af",
+   "jp": "これ、すっごくおいしいよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03707",
+   "jp": "そうか、そうか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そう言われるとうれしいぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03773",
+   "jp": "おいしーい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:037af",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}そ、そんなにおいしいのかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03811",
+   "jp": "ふむ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03831",
+   "jp": "もぐもぐ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03858",
+   "jp": "これは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0387a",
+   "jp": "ど、どう…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03891",
+   "jp": "もちっとした皮とスパイスの効いた具が{nl}なんともいえないハーモニーを{nl}生み出している…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:038f0",
+   "jp": "…どうなの{esc:09}{esc:20}？{esc:09}{esc:02}　おいしいの？{nl}おいしくないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0393b",
+   "jp": "キミも食べてみるといい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0396b",
+   "jp": "えー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:039c5",
+   "jp": "ねぇ、もう１個、食べてもいい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:039fb",
+   "jp": "ああ、いいぜ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そんなにうまそうに食ってくれるんだ。{nl}まんじゅうも喜んでるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03a67",
+   "jp": "もぐもぐ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03a8b",
+   "jp": "おいしい…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03ae0",
+   "jp": "{esc:09}{esc:09}…………………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03b0c",
+   "jp": "ちょっとだけ食べる",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03b20",
+   "jp": "食べない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03b2a",
+   "jp": "覚悟を決めて食べる",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03b4d",
+   "jp": "（{esc:09}{esc:20}…{esc:09}{esc:02}ちょ、ちょっとだけ、{nl}　食べてみよう…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03b95",
+   "jp": "（さすがに{esc:09}{esc:20}…{esc:09}{esc:02}ちょっと怖いしね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　食べなくていっか…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03bf4",
+   "jp": "ほら、お嬢ちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにしてんだ。{nl}遠慮せずに食えって！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03c4a",
+   "jp": "で、でも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03c61",
+   "jp": "ほら、遠慮はいいからさ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03c84",
+   "jp": "（仕方ないわね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　少しだけ食べてみましょう…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03cdf",
+   "jp": "（覚悟{esc:09}{esc:20}…{esc:09}{esc:02}決めたわ…！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03d15",
+   "jp": "ほら、お嬢ちゃんも食べな。{nl}こいつに全部食われちまうぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03d57",
+   "jp": "ええ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03d79",
+   "jp": "もぐ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03d99",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03dc7",
+   "jp": "どうだ？　うまいだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03df5",
+   "jp": "ええ、意外とイケるわ。{nl}もう一ついただいてもいい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03e3e",
+   "jp": "ああ、いいぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03e64",
+   "jp": "もぐもぐ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03eac",
+   "jp": "もぐもぐ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03ee3",
+   "jp": "ん～～～～！{esc:09}{esc:20}！{esc:09}{esc:02}　おいしい～～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03f5f",
+   "jp": "ママー、あれ、おいしそうー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}買ってー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:03fa8",
+   "jp": "そうねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}わかったわ。{nl}すいませーん、二ついただける？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:04023",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　お、おぉ！！{nl}二つだな、あいよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0408e",
+   "jp": "わー！！{nl}いただきまーす！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0410a",
+   "jp": "おいしーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:04154",
+   "jp": "あらあら{esc:09}{esc:20}…{esc:09}{esc:02}こんなにおいしいなんて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:041bc",
+   "jp": "お、おれにも一つくれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:04226",
+   "jp": "こっちに三つ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0424c",
+   "jp": "こっちには七つ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0427c",
+   "jp": "へ、へい！{esc:09}{esc:20}！{esc:09}{esc:02}　おい！　あんたら、{nl}手伝ってくれ{esc:09}{esc:20}！{esc:09}{esc:02}　オレ一人じゃ、{nl}ムリそうだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0431a",
+   "jp": "うん！{esc:09}{esc:20}！{esc:09}{esc:02}　みんな、がんばろう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0436e",
+   "jp": "ええ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:043c6",
+   "jp": "ふー…{esc:09}{esc:20}。{esc:09}{esc:02}ひと段落ついたな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:04418",
+   "jp": "もうクタクタよー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:04468",
+   "jp": "すっかり人気商品に{nl}なっちゃったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:044a3",
+   "jp": "そうだな。これも全部、{nl}あんたらのおかげだぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0450c",
+   "jp": "{esc:09}{esc:09}………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0453c",
+   "jp": "おう、そこのメガネどうした？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:04563",
+   "jp": "カ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:04581",
+   "jp": "カ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0459f",
+   "jp": "カ、カレーまんじゅうの作り方を{nl}教えてもらえるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:045e8",
+   "jp": "おう、いいぜ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんだぁ？{nl}この小僧に作ってやるのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0463c",
+   "jp": "勇者様のためならば。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0468c",
+   "jp": "えぇ！{esc:09}{esc:20}？{esc:09}{esc:02}　タンゴさんが料理！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:046ca",
+   "jp": "なんだ{esc:09}{esc:20}？{esc:09}{esc:02}　なにか問題でもあるのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0470c",
+   "jp": "ないけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0475f",
+   "jp": "これ本当においしいや…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:04782",
+   "jp": "いい食べっぷりだな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さ、今回の依頼はこれで終わりだ。{nl}もう帰っていいぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:0480e",
+   "jp": "わかったわ。それじゃ、{nl}ワンダさん、行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:048a0",
+   "jp": "うぐっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_026/EventQuest.dat/Entry:048e3",
+   "jp": "ちょ、ちょっと、ワンダさん！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}み、水{esc:09}{esc:20}…{esc:09}{esc:02}水ーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

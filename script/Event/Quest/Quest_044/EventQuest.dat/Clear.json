@@ -1,0 +1,104 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_044/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0004f",
+   "jp": "よう、おかえり。その様子じゃ、{nl}うまくいったみたいだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0009e",
+   "jp": "ええ。はい、キロク{esc:0F}{esc:10}{nl}って、キロク取り忘れたーーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:00111",
+   "jp": "マスター、これを。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0012e",
+   "jp": "ふむふむ。{nl}ん…{esc:09}{esc:20}？{esc:09}{esc:02}　ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふむふむ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0017e",
+   "jp": "よし、わかった。ほらよ、報酬だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:001b5",
+   "jp": "{esc:03}ラベンダーのしおり{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:001ff",
+   "jp": "ああ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0023e",
+   "jp": "ちょ、ちょっと、タンゴさん！{nl}いつキロクなんて取ったのよ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:00291",
+   "jp": "やれやれ{esc:09}{esc:20}…{esc:09}{esc:02}そんなことにも{nl}気がつかないとはな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:002e0",
+   "jp": "な、なによ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:00306",
+   "jp": "さ、勇者様。{nl}半人前はおいて行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:0036d",
+   "jp": "ちょっと、{esc:09}{esc:09}ターンーゴーさー{esc:09}{esc:02}ん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:003c8",
+   "jp": "やれやれ…{esc:09}{esc:20}。{esc:09}{esc:02}依頼主からの話じゃ、{nl}助けた少女がすごい魔法使いだった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}って言ってたそうだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_044/EventQuest.dat/Clear:00441",
+   "jp": "どう見たら、{nl}そう見えるんだろうなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

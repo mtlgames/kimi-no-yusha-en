@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:00044",
+   "jp": "ここを越えれば街はすぐそこね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ…ノドがかわいたー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お風呂入りたいぃぃ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:000d0",
+   "jp": "マー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:000f0",
+   "jp": "マーもノドが渇いたの？　わたしもよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ、早く次の街に着かないかしら…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:0017d",
+   "jp": "ねぇ、ティオちゃん？{nl}なにかな、あれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:001bc",
+   "jp": "なによ………！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}オ、オ、オアシスぅっ！！？？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:00222",
+   "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　ティオちゃん！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:002b9",
+   "jp": "あれ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…なにもないじゃない！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:0030b",
+   "jp": "蜃気楼{esc:0F}{esc:10}{nl}街の幻だったみたいだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:00380",
+   "jp": "はぁ…{esc:09}{esc:20}…{esc:09}{esc:02}なにもかもが幻{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうせ、ここに見える魔物も{nl}幻かなにかなんでしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:0040e",
+   "jp": "それは、多分本物じゃないかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/01:00486",
+   "jp": "えぇぇぇえええ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

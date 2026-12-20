@@ -1,0 +1,870 @@
+{
+ "source": "data/_Data/System/ItemData/WeaponParam.dat",
+ "format": "param",
+ "entries": [
+  {
+   "id": "System/ItemData/WeaponParam:000",
+   "jp": "ウッドステッキ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:001",
+   "jp": "マジックスティック",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:002",
+   "jp": "マジカルメイス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:003",
+   "jp": "ルーンスタッフ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:004",
+   "jp": "仙人掌の杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:005",
+   "jp": "メイジスタッフ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:006",
+   "jp": "スピリットステッキ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:007",
+   "jp": "チョコロッド",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:008",
+   "jp": "パワーロッド",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:009",
+   "jp": "シールドロッド",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:010",
+   "jp": "星海錫杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:011",
+   "jp": "精霊の杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:012",
+   "jp": "フォーススタッフ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:013",
+   "jp": "仕込み杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:014",
+   "jp": "バトルワンド",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:015",
+   "jp": "聖者の杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:016",
+   "jp": "語り部の杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:017",
+   "jp": "水晶のロッド",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:018",
+   "jp": "ケーリュケイオン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:019",
+   "jp": "死神のパラソル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:020",
+   "jp": "ユニコーンの角",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:021",
+   "jp": "ファイナルセプター",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:022",
+   "jp": "ユグドラシル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:023",
+   "jp": "リビングブルーム",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:024",
+   "jp": "ショートソード",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:025",
+   "jp": "ロングソード",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:026",
+   "jp": "カットラス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:027",
+   "jp": "ブロードソード",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:028",
+   "jp": "スコーピオン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:029",
+   "jp": "パーリイングダガー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:030",
+   "jp": "蒼鉛石の剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:031",
+   "jp": "紅鉛石の剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:032",
+   "jp": "グラディウス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:033",
+   "jp": "サーペントエッジ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:034",
+   "jp": "メイルブレイカー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:035",
+   "jp": "カマイタチ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:036",
+   "jp": "スティレット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:037",
+   "jp": "エスパダ・ロペラ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:038",
+   "jp": "カッツバルゲル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:039",
+   "jp": "インペリアルソード",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:040",
+   "jp": "クリスタルエッジ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:041",
+   "jp": "グラムドリング",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:042",
+   "jp": "ソウルイーター",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:043",
+   "jp": "星の剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:044",
+   "jp": "千鳥",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:045",
+   "jp": "スターブリンガー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:046",
+   "jp": "ハンドガン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:047",
+   "jp": "シングルショット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:048",
+   "jp": "スリープバレット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:049",
+   "jp": "スナイプシルバー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:050",
+   "jp": "スナップハンス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:051",
+   "jp": "メイジシューター",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:052",
+   "jp": "鯨撃銃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:053",
+   "jp": "マリンバレル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:054",
+   "jp": "クイックエア",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:055",
+   "jp": "デリンジャー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:056",
+   "jp": "ホットロード",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:057",
+   "jp": "火竜の咆哮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:058",
+   "jp": "サードアイ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:059",
+   "jp": "ボルテクストリガー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:060",
+   "jp": "フォトンバレット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:061",
+   "jp": "退魔の銃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:062",
+   "jp": "キラーマズル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:063",
+   "jp": "錬銀銃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:064",
+   "jp": "ラストショット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:065",
+   "jp": "黒のベルトルド",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:066",
+   "jp": "バスタードソード",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:067",
+   "jp": "フランベルジュ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:068",
+   "jp": "ティルヴィング",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:069",
+   "jp": "フラガラッハ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:070",
+   "jp": "クラウ・ソラス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:071",
+   "jp": "ダーインスレイヴ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:072",
+   "jp": "ドワーフの斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:073",
+   "jp": "砕岩斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:074",
+   "jp": "翠鉛石の斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:075",
+   "jp": "大紅鉛石の斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:076",
+   "jp": "フランキスカ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:077",
+   "jp": "マリンアンカー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:078",
+   "jp": "ハリケーンアクス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:079",
+   "jp": "マインドアクス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:080",
+   "jp": "火山岩の槌",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:081",
+   "jp": "ミスティックアクス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:082",
+   "jp": "煌石斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:083",
+   "jp": "ダリルアクス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:084",
+   "jp": "歪んだ魔斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:085",
+   "jp": "閃光の戦斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:086",
+   "jp": "オニゴロシ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:087",
+   "jp": "ミョルニル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:088",
+   "jp": "覇王の斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:089",
+   "jp": "ショートクロウ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:090",
+   "jp": "バグ・ナウ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:091",
+   "jp": "カタール",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:092",
+   "jp": "クラブクロウ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:093",
+   "jp": "アイアンカッター",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:094",
+   "jp": "風読みの爪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:095",
+   "jp": "アサシンカタール",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:096",
+   "jp": "クリムゾンフィスト",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:097",
+   "jp": "獣王の爪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:098",
+   "jp": "ベルセルク",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:099",
+   "jp": "ストレイキャット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:100",
+   "jp": "鳳凰の爪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:101",
+   "jp": "風爪・ハヤテ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:102",
+   "jp": "双牙",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:103",
+   "jp": "ケルベロス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:104",
+   "jp": "ブーメラン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:105",
+   "jp": "カスタムブーメラン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:106",
+   "jp": "星鮫のヒレ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:107",
+   "jp": "テンペストソーサー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:108",
+   "jp": "ハンターウィング",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:109",
+   "jp": "カイリー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:110",
+   "jp": "サラマンドジャイロ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:111",
+   "jp": "棘のブーメラン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:112",
+   "jp": "ミカヅキ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:113",
+   "jp": "クリスタルソーサー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:114",
+   "jp": "神木のブーメラン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:115",
+   "jp": "フルムーン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:116",
+   "jp": "シンゲツ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:117",
+   "jp": "ウロボロス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:118",
+   "jp": "風の魔導書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:119",
+   "jp": "雪の魔導書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:120",
+   "jp": "空の魔導書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:121",
+   "jp": "百科事典",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:122",
+   "jp": "影の異本",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:123",
+   "jp": "英知の書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:124",
+   "jp": "ルルイエの写本",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:125",
+   "jp": "光の魔導書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:126",
+   "jp": "天地創造の書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:127",
+   "jp": "黄衣の王書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:128",
+   "jp": "予言の書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:129",
+   "jp": "異界録書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:130",
+   "jp": "ルルイエの異本",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:131",
+   "jp": "ショートボウ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:132",
+   "jp": "ロングボウ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:133",
+   "jp": "エルフィンボウ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:134",
+   "jp": "シャインアーク",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:135",
+   "jp": "破魔弓",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:136",
+   "jp": "雷哭弓",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:137",
+   "jp": "天使の弓",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:138",
+   "jp": "梓弓",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:139",
+   "jp": "ウェイク",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:140",
+   "jp": "暗黒の牙",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:141",
+   "jp": "混沌の牙",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:142",
+   "jp": "ヴァンパイアの牙",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponParam:143",
+   "jp": "宵闇の牙",
+   "en": "",
+   "max": 65535
+  }
+ ]
+}

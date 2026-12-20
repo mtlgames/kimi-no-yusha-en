@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:0004f",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:00076",
+   "jp": "うー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:0009a",
+   "jp": "なんだ、ティオ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}最初からだから、{nl}別に気にしなくていいんだぞ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:000f8",
+   "jp": "これでハズレる確率が減った{nl}というわけだから、次は{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:00149",
+   "jp": "なによ{esc:09}{esc:20}！{esc:09}{esc:02}　もう！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ちょーっと、間違ったくらいで{nl}グチグチ言わないでよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:001ac",
+   "jp": "次は正解するわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ほら、行きま{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:0021a",
+   "jp": "ま、魔物っ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor09/DungeonTalk.dat/02:00240",
+   "jp": "来るぞっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

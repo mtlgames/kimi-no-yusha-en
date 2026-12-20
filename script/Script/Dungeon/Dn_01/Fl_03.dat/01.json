@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_01/Fl_03.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_01/Fl_03.dat/01:0000d",
+   "jp": "この先、暗闇注意！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

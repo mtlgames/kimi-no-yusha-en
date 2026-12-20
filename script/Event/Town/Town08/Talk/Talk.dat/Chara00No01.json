@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town08/Talk/Talk.dat/Chara00No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No01:00048",
+   "jp": "勇者様に従者様。戦況は前より{nl}楽になりましたが{esc:09}{esc:20}…{esc:09}{esc:02}まだまだ{nl}予断を許さない状況です…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No01:000ba",
+   "jp": "正直、勇者様たちのお力をお借りしたい{nl}ところですが、いつまでも{nl}甘えているわけにはいきません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No01:0012e",
+   "jp": "兵士の意地、みせてやります！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Top/Top.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/01:0004f",
+   "jp": "それにしても、{nl}さっきの揺れはすごかったな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/01:00085",
+   "jp": "ああ、いきなりだろ？{nl}寿命が百年縮んだぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/01:000c6",
+   "jp": "おまえ…{nl}いくら地震がめずらしいからって{nl}それは言いすぎだろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/01:0014b",
+   "jp": "…良かった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやら、{nl}地上のみんなは無事みたいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/01:001a1",
+   "jp": "ひどい被害が出なくて、{nl}本当によかったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/01:001e2",
+   "jp": "ええ、仕事のできはともかく、{nl}いい判断ができたはずよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/01:0022f",
+   "jp": "それじゃ、あとは報告ね。{nl}さぁ、ギルドに行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

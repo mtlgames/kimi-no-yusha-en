@@ -1,0 +1,118 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_040/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:0004f",
+   "jp": "かつて、どこからともなく、{nl}白銀のティアラを身につけた女戦士が{nl}現れ…",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:0009e",
+   "jp": "そのすさまじい力で、{nl}魔物たちから街を救ったという。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:000dc",
+   "jp": "それが{esc:05}ファルコン{esc:01}に伝わる{nl}戦乙女の伝説だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:00114",
+   "jp": "その伝説をなぞらえて{nl}執り行われるのが、{nl}今度の祭りのミスコンってわけだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:00176",
+   "jp": "唐突な話じゃが…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}戦乙女か{esc:09}{esc:20}…{esc:09}{esc:02}興味深いものじゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:001c2",
+   "jp": "して、依頼となんの関係があるのじゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:001fe",
+   "jp": "ここからが本題だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:00228",
+   "jp": "そのミスコンの優勝者に与えられる、{nl}強い力を秘めると言われる{nl}ティアラがあってな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:00285",
+   "jp": "それを狙って魔物が街に{nl}潜伏しているらしい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:002c8",
+   "jp": "中止にはできないのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:002f6",
+   "jp": "それはムリだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}貴族も来訪する祭りのため{nl}中止にはできない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:00350",
+   "jp": "巧妙に隠れた魔物は{nl}いつ襲ってくるかもわからない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:0038c",
+   "jp": "そこで今回の依頼は、{nl}由緒正しいティアラを守って欲しい{nl}とのことだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:003e6",
+   "jp": "うむ。{esc:05}ファルコン{esc:01}だったな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:0040f",
+   "jp": "ああ。気をつけろ。{nl}いつ襲ってくるかわからないからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_040/EventQuest.dat/Entry:0047d",
+   "jp": "わかったわ。{nl}みんな、とにかく行ってみましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Town/Town04/Talk/Talk.dat/Chara00No04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara00No04:00048",
+   "jp": "族長に奥方様。お気をつけて{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワシらはいつでも、{nl}お二人のことを応援しております。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

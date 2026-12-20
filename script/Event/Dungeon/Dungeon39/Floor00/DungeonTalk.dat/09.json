@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/09.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/09:00052",
+   "jp": "うーーーん！{nl}やっぱり外はいいわねー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/09:00082",
+   "jp": "オレの手伝いは、ここまでだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:09}{esc:09}…………………………。{esc:09}{esc:02}{nl}限界だな。もう行くぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/09:000f4",
+   "jp": "グレイさん、ありがとう。{nl}わたしたちと戦ってくれて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/09:0013f",
+   "jp": "それは、全く問題ない。{nl}力がまた溜まったら、{nl}いつでも手伝ってやる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/09:00199",
+   "jp": "じゃあな。{nl}また会おう、魔法使いよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/09:001ff",
+   "jp": "魔法使いって…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あ！　待ちなさいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/09:00244",
+   "jp": "…って。{nl}中に入って行っちゃったわよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}何なの？　あいつ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/09:002bf",
+   "jp": "{esc:09}{esc:09}………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクのために、ありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/09:002f9",
+   "jp": "キミ！　ありがとう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}また会おうね～！{nl}約束だよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/09:00349",
+   "jp": "…へ、変なワンダさん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/09:00387",
+   "jp": "グレイと別れた",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

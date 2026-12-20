@@ -1,0 +1,258 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_015/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0004f",
+   "jp": "これはな、引退した冒険者からの依頼で{nl}ある場所まで護衛して欲しいって話だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:000b0",
+   "jp": "ふぅん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}冒険者なのに、一人で行けないなんて{nl}なんだか、情けないわねぇー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0011a",
+   "jp": "おいおい、{esc:05}元{esc:01}冒険者だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今となっちゃ、{nl}ただの非力なじーさんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:001a2",
+   "jp": "ただのじーさんとは失礼な。{nl}ワシャ、まだまだ現役じゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:001ef",
+   "jp": "な、なんだ、いたのか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00212",
+   "jp": "ふん…{esc:09}{esc:20}。{esc:09}{esc:02}ワシャ、{nl}まだまだ、若い者には負けん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0025f",
+   "jp": "と、言いたいところじゃが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}老いのせいか、どうにもうまく体が{nl}動かんのじゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:002c0",
+   "jp": "だったら、{nl}大人しく寝てりゃいいのに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:002ff",
+   "jp": "ワシを年寄り扱いするでな{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00351",
+   "jp": "ぐぉ！{esc:09}{esc:20}？{esc:09}{esc:02}　こ、腰が…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00389",
+   "jp": "おいおい、じーさん大丈夫かよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:003eb",
+   "jp": "なんなのよ、一体…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0042a",
+   "jp": "マー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0046c",
+   "jp": "おじいさん、どういうふうに{nl}扱ってもらいたいのかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:004d8",
+   "jp": "…老人扱いせず、{nl}常に気を配ればいいかと思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00542",
+   "jp": "めんどくさいわねぇー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:005a0",
+   "jp": "おい、じーさん、あいつらが今回の{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:005dc",
+   "jp": "おぉ{esc:09}{esc:20}！{esc:09}{esc:02}　あのガキどもか！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00633",
+   "jp": "なっ！{esc:09}{esc:20}？{esc:09}{esc:02}　ガキって…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0067e",
+   "jp": "ティオちゃん、落ち着いて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:006db",
+   "jp": "そうですわ～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}最初からケンカごしでは{nl}ダメですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0074d",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00790",
+   "jp": "ほう、小僧、おまえが今回、{nl}護衛をしてくれるのか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:007ff",
+   "jp": "うん、ワンダっていうんだ。{nl}よろしくね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00862",
+   "jp": "わたしは{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00879",
+   "jp": "ふん。別に名乗らんでもいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうせ、一回限りの依頼じゃからな。{nl}二度と会わぬ人間の名など…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:008f5",
+   "jp": "…ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんなのよ、その言い方！{nl}さっきっから黙って聞いてれば{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:0098f",
+   "jp": "ティオ、黙れ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:009b5",
+   "jp": "連れが失礼した。{nl}さっそくだが、目的地はどこだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:009ef",
+   "jp": "ふん。なんじゃ、{nl}話のわかるやつがおるではないか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00a2b",
+   "jp": "ワシャ、遺跡に行きたいんじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}荒廃の遺跡{esc:01}の奥にいる魔物に{nl}ちょいと用事があってな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00ac7",
+   "jp": "遺跡の魔物…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}また…なんで…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00af9",
+   "jp": "お主らには関係のないことじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほれ、さっさと連れて行ってくれ。{nl}ワシャ、夜、出歩きたくないんでな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00b7b",
+   "jp": "はいはい、わかりました！{nl}じゃあ、行くわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00be2",
+   "jp": "おう。{nl}ちょっと厄介なじーさんだけどよ、{nl}頼んだぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_015/EventQuest.dat/Entry:00c2c",
+   "jp": "厄介すぎて困るわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

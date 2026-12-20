@@ -1,0 +1,160 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara00No03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:00057",
+   "jp": "雲が晴れても{esc:09}{esc:20}…{esc:09}{esc:02}{nl}人魚たちのしたことは{nl}許せねぇよなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:000a0",
+   "jp": "オレたちの仲間が{nl}何人もあいつらにやられてるしな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今更、仲良くなんて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:000fd",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:00122",
+   "jp": "なぁ、あんたらはどう思う？{nl}ちょいと意見を聞かせてくれるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:00166",
+   "jp": "歩み寄ることも大事",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:0017a",
+   "jp": "忘れろとは言わない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:0019d",
+   "jp": "歩みよる…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:001c1",
+   "jp": "ええ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お互い、誤解したままじゃ、{nl}気分が悪いでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:0023b",
+   "jp": "お互いがお互いを知り合わないと{nl}なにも見えてこないと思うよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:0028e",
+   "jp": "そう…か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}歩みよる…か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかった{esc:09}{esc:20}…{esc:09}{esc:02}がんばってみるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:002f8",
+   "jp": "いい結果が出るといいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:00332",
+   "jp": "忘れろとは言わないわ。{nl}でも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:0035c",
+   "jp": "でも…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:0036f",
+   "jp": "少しは、人魚たちの気持ちも{nl}考えてあげて欲しいわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:003dc",
+   "jp": "そうだね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}彼女たちも望んで魔物たちに{nl}手を貸していたわけではないからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:00437",
+   "jp": "そ、そうだな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:0045f",
+   "jp": "少し{esc:09}{esc:20}…{esc:09}{esc:02}考えてみるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:00493",
+   "jp": "がんばってね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:004b0",
+   "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}助言{esc:09}{esc:20}…{esc:09}{esc:02}ありがとな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:004e4",
+   "jp": "それじゃあな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:0052d",
+   "jp": "人魚たち{esc:09}{esc:20}…{esc:09}{esc:02}オレたち人間のこと{nl}どう思ってんだろうな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No03:00575",
+   "jp": "歩み寄ったり、{nl}理解し合ったり{nl}できるんだろうか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "source": "data/_Data/Event/Town/Town09/Talk/Talk.dat/Chara12Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara12Lv01:0004b",
+   "jp": "ねぇねぇ、この前ね、{nl}{esc:05}魔境{esc:01}に行ってみたんだけど、{nl}すごくいいところ見つけたの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara12Lv01:000a6",
+   "jp": "お花のある十字路でね、{nl}東、北{esc:09}{esc:20}…{esc:09}{esc:02}行って{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara12Lv01:000f1",
+   "jp": "あと、なんだったっけ、{nl}忘れちゃった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara12Lv01:0012e",
+   "jp": "そうやって行くとね、{nl}いつもと違うところに{nl}出られるんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara12Lv01:00180",
+   "jp": "そこがね、とっても静かで{nl}動物もたくさんいて、{nl}いいところなんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara12Lv01:001cb",
+   "jp": "おねえちゃんたちも{nl}行きたくなったら行ってみてね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}じゃあね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

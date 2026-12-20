@@ -1,0 +1,209 @@
+{
+ "source": "data/_Data/Event/Town/Town12/Talk/Talk.dat/Chara05No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:00048",
+   "jp": "この村のこと、ご案内しますよ！{nl}なんでも聞いてください！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:0008a",
+   "jp": "この村について",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:0009a",
+   "jp": "この辺りのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:000aa",
+   "jp": "あなたのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:000d1",
+   "jp": "えーと、この村はですねー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:0010b",
+   "jp": "どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:0012f",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}いえ、あまりにも{nl}説明できるようなものがなくて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:00182",
+   "jp": "そ、そう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:001a6",
+   "jp": "なんでもいいわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:001d0",
+   "jp": "えーと{esc:09}{esc:20}…{esc:09}{esc:02}それじゃあ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:00206",
+   "jp": "ここって、山のふもとじゃない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:0022f",
+   "jp": "で、上に{esc:05}コーンパル{esc:01}があるから、{nl}そこへ行く途中にここに寄る人が{nl}たまにいるわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:0028c",
+   "jp": "それと{esc:09}{esc:20}…{esc:09}{esc:02}ああ、あとたまに{nl}ドワーフたちも来るわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:002ce",
+   "jp": "ほかには{esc:09}{esc:20}…{esc:09}{esc:02}まぁ、こんな田舎だし、{nl}農業はもちろん畜産業をやってる{nl}人たちが多いわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:00340",
+   "jp": "あ、ここで育てられている{nl}ヴィンジー牛だけど、{nl}結構評判いいのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:0038b",
+   "jp": "機会があったら、食べていってね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:003ca",
+   "jp": "そうねぇ。{nl}あるとしたらあの山くらい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:003fa",
+   "jp": "ほかには{esc:09}{esc:20}…{esc:09}{esc:02}向こうのほうにある{nl}畑とか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:00441",
+   "jp": "本当、ここって、{nl}悲しいくらい、なにもないわ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:0048f",
+   "jp": "そうねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}私、早くこの村を出たいと{nl}思ってるの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:004e1",
+   "jp": "だって、世界は広いのよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}こぉんな、小さな村にいちゃ、{nl}なにも見えないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:00549",
+   "jp": "だから、私、ある程度お金がたまったら{nl}村を出て、都会に行くの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:0059e",
+   "jp": "そこで、新しい生活を始めたいと{nl}思ってるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:005e3",
+   "jp": "と、まぁ、大体こんなものかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:0060c",
+   "jp": "ほかにもなにか、聞きたいことある？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:0063a",
+   "jp": "ある",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:00640",
+   "jp": "特にない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:00666",
+   "jp": "聞きたいことがあれば、{nl}その辺にいるから聞いてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara05No00:006a2",
+   "jp": "それじゃあね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

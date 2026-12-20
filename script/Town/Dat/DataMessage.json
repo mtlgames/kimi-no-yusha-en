@@ -1,0 +1,216 @@
+{
+ "source": "data/_Data/Town/Dat/DataMessage.dat",
+ "format": "datamessage",
+ "entries": [
+  {
+   "id": "Town/Dat/DataMessage:00",
+   "jp": "本当にその依頼でいいんだな？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:01",
+   "jp": "残念だったな。{nl}あんたらが受けていた依頼は{nl}期限切れ、任務失敗だ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:02",
+   "jp": "今、受けている依頼はやめて{nl}新しい依頼を受けるんだな？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:03",
+   "jp": "今、受けている依頼を中止するぞ。{nl}本当にいいんだな？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:04",
+   "jp": "ご利用なさいますか？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:05",
+   "jp": "料金が足りないようですが…？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:06",
+   "jp": "ごゆっくりお休みください。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:07",
+   "jp": "おはようございます。{nl}ゆうべは、よく眠れましたか？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:08",
+   "jp": "いらっしゃいませ。{nl}冒険者の店、ギルドＩＮＮにようこそ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:09",
+   "jp": "おう、また来てくれ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:10",
+   "jp": "また、いらしてくださいね。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:11",
+   "jp": "宿のご利用ですか？{nl}病気やケガの治療も、サービスさせて{nl}いただいております。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:12",
+   "jp": "ギルドからの依頼を紹介してやるよ。{nl}仕事が欲しけりゃ、オレに任せな。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:13",
+   "jp": "新しい依頼がきているぜ。{nl}ぜひとも挑戦してみてくれ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:14",
+   "jp": "あんたらが受けていた依頼、{nl}期限が過ぎちまってるぜ？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:15",
+   "jp": "悪いな、今のところ{nl}新しい依頼は入ってねぇんだ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:16",
+   "jp": "そろそろ出発されますか？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:17",
+   "jp": "いらっしゃいませ～！{nl}お探しの道具は何かな？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:18",
+   "jp": "いらっしゃいませ～！{nl}新商品、ぞくぞく入荷。{nl}見てみて、寄って、買っていってよ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:19",
+   "jp": "またのご来店をお待ちしていまーす！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:20",
+   "jp": "回復道具にアクセサリー、{nl}商品のことなら、{nl}何でも説明してあげる。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:21",
+   "jp": "いらない物があれば、{nl}ジャンジャン買い取るわよ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:22",
+   "jp": "はい、お帰りはあちらから～！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:23",
+   "jp": "いらっしゃい。{nl}装備品のことなら、ウチが一番だ！{nl}好きなだけ見ていってくれ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:24",
+   "jp": "おう、いらっしゃい。{nl}新しい装備が入ってるぜ。{nl}ゆっくり見ていってくれ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:25",
+   "jp": "まいどっ！{nl}また来てくれよな！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:26",
+   "jp": "武器と防具のことなら、まかせておけ。{nl}何でも教えてやる。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:27",
+   "jp": "なんでも買い取らせてもらおう。{nl}遠慮なく、言ってくれ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:28",
+   "jp": "そうか、もう行くのか。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:29",
+   "jp": "いらっしゃい。{nl}魔法と奥義の専門店、{nl}星技書店へようこそ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:30",
+   "jp": "あら、いらっしゃい。{nl}新しい星技書が入ってるわよ。{nl}ゆっくり見ていくといいわ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:31",
+   "jp": "また、いらっしゃい？{nl}待ってるわ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:32",
+   "jp": "星技書の購入かしら？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:33",
+   "jp": "不要な物があれば、{nl}買い取らせてもらうわね。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataMessage:34",
+   "jp": "あら、もう行っちゃうの？",
+   "en": "",
+   "max": 255
+  }
+ ]
+}

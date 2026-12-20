@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara05No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara05No00:0004b",
+   "jp": "この街の近くに、{esc:05}安らぎの草原{esc:01}といって{nl}丘からの景色がとても綺麗な{nl}場所があるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara05No00:000aa",
+   "jp": "その丘は、願いの丘と言われていて、{nl}そこで願いごとをすると叶うという{nl}ロマンチックな噂もあるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara05No00:00115",
+   "jp": "良かったら、行ってみてよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

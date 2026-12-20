@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/03:00042",
+   "jp": "本当だわ。{nl}あっけないほど、あっさり入れたわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/03:0009f",
+   "jp": "へ～。中はこうなってたんだ。{nl}すごいや！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/03:000de",
+   "jp": "ええと、確か目的は最上階だったわね。{nl}ほらほら、気合入れて登るわよー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

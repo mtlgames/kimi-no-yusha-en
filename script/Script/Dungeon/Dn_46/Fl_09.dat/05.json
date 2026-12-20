@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_46/Fl_09.dat/05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_46/Fl_09.dat/05:0000d",
+   "jp": "キミのたどった戦いの記憶{nl}と書かれている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

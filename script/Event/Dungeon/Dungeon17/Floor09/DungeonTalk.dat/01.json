@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/01:00044",
+   "jp": "ねぇ、やっぱりなにか変よ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あいつは、間違いなく倒したはずよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/01:000a1",
+   "jp": "星鍵と相打ちになった相手だもの。{nl}今でもハッキリ覚えてるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/01:00118",
+   "jp": "ボクも覚えてる…{esc:09}{esc:20}…{esc:09}{esc:02}ううん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}彼だけじゃない、どの魔族も{nl}ちゃんと倒したんだ。間違いないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/01:001b4",
+   "jp": "これは一体、{nl}どういうことなのでしょうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/01:001f5",
+   "jp": "わからない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも…今は、考えるよりも先に進もう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}魔界の門{esc:01}まで、たどり着くんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/01:0026a",
+   "jp": "フフ…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}残念ですが、そうはいきません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/01:002a4",
+   "jp": "アナタたちにはここで{nl}死んでいただくつもりなのですから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/01:0030e",
+   "jp": "何者だ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}姿を見せろ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/01:0033e",
+   "jp": "常に影にあり、本来なら{nl}姿を見せることはないのですが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}まぁ、いいでしょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

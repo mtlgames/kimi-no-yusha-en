@@ -1,0 +1,174 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_031/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:0004f",
+   "jp": "よう、おかえり{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:0007b",
+   "jp": "おおっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それは、ハニィ像じゃねぇか{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ということは、おまえら…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:000e3",
+   "jp": "もちろん優勝よ！{nl}わたしたちにかかればこんなもんよ！{nl}はい、これ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:0013b",
+   "jp": "そうかそうか。まぁ、なんにせよ、{nl}ブツを手に入れてきてくれたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00187",
+   "jp": "ほら、報酬だぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:001b3",
+   "jp": "{esc:03}４０００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:001e3",
+   "jp": "{esc:03}ラックストーン{esc:01}を{nl}３個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00223",
+   "jp": "よし、じゃあ、またこの次も頼んだぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:0025f",
+   "jp": "お料理大会だろうと{nl}あやとり大会だろうと、{nl}わたしたちに任せなさいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:002bb",
+   "jp": "いや…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふ、普通の依頼も頼むな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00334",
+   "jp": "カランカラン{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00376",
+   "jp": "よう、いらっしゃい。{nl}って、あんたは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:003a8",
+   "jp": "マスター…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:003bf",
+   "jp": "最後の最後に子供に負けちゃって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクのハニィ像、取られちゃった…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクは、運が悪いなあ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00438",
+   "jp": "ふふふ。{nl}ほらよ。この像だろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:0046d",
+   "jp": "マ、ママママママスター！！{nl}こ{esc:09}{esc:20}…{esc:09}{esc:02}ここここここ、これをどこでっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:004cc",
+   "jp": "どこっていわれてもなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:004fe",
+   "jp": "あんたと最後まで{nl}張り合ってた子供が多分、{nl}あんたの依頼を受けたやつらだぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00553",
+   "jp": "な、なにいいいぃぃぃっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00576",
+   "jp": "まぁ、あんまり怒らないでやってくれ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}向こうさんは、あんたの顔、{nl}知らなかったからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:005ea",
+   "jp": "それに、結局は勝とうが負けようが{nl}その像があんたの物になったんだから{nl}問題ないじゃねえか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:0065a",
+   "jp": "うーん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確かにそうだ{esc:09}{esc:20}！{esc:09}{esc:02}　その通りだ。{nl}運が良かったとも言える。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:006b5",
+   "jp": "帰ってこのかわいいハニィ像を{nl}堪能しようっと{esc:09}{esc:20}！{esc:09}{esc:02}{nl}じゃあね、マスター！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Clear:00740",
+   "jp": "し、しかし…。{nl}あの変な像のどこにそんな{nl}魅力があるんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

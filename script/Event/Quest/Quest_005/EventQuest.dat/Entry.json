@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_005/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:00052",
+   "jp": "おう、この依頼はな{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ズバリ、魔物退治だ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:0009b",
+   "jp": "場所は、{esc:05}恵みの森{esc:01}だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんでもここに{nl}強力な魔物が現れるって話だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:000f2",
+   "jp": "わかったわ。それじゃ、{nl}その魔物を倒してくればいいのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:00134",
+   "jp": "ああ。だが、相手は正体不明の魔物だ。{nl}しっかり、準備してから行ってくれよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:00195",
+   "jp": "それくらい、わかってるわよ！{nl}まるで、じいみたい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:00204",
+   "jp": "ティオちゃん、おっさんは{nl}心配して言ってくれてるんだよ？{nl}失礼じゃないか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:00264",
+   "jp": "失礼なのはワンダさんでしょ！{nl}せめて、おじさんと呼びなさい！{nl}まったくもう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_005/EventQuest.dat/Entry:002ea",
+   "jp": "（こいつらに任せて{nl}　本当に大丈夫なのかな…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

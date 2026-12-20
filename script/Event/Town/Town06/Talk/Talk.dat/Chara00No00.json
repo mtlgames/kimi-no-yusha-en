@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Town/Town06/Talk/Talk.dat/Chara00No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:0005a",
+   "jp": "よう、観光客かなにかか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:0008a",
+   "jp": "違うわ。{nl}あの黒い雲を払いたいから{nl}来たんだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:000d4",
+   "jp": "そ、そうか…{esc:09}{esc:20}。{esc:09}{esc:02}わ{esc:09}{esc:20}…{esc:09}{esc:02}悪いけど、{nl}協力はできないからな。{nl}じゃあなっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:00172",
+   "jp": "避けられてるな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:0019d",
+   "jp": "そうねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだか、嫌な感じねー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:001e4",
+   "jp": "そろそろ行こう。{nl}立ち止まっていても{nl}何も解決しない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:00223",
+   "jp": "ええ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:0028b",
+   "jp": "わ、悪いけど協力はできないからな。{nl}そこんとこ、理解してくれよな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:002e4",
+   "jp": "むー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No00:00304",
+   "jp": "わかったわよ。{nl}みんな、行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:0003e",
+   "jp": "この遺跡の魔物、予想以上に手強いな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:0008d",
+   "jp": "みんな、油断しないで行こう！{nl}ティオちゃんはとくにね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:000f8",
+   "jp": "うるさいわね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}一言余計なのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:0012e",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:00166",
+   "jp": "そんなことより、ワンダさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…あの人{esc:09}{esc:20}、{esc:09}{esc:02}ちょっと怪しくない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:001cc",
+   "jp": "あの人って誰のこと？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:001eb",
+   "jp": "グレイさんよ、グレイさん。{nl}わたしの女のカンが、そう言ってるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:00267",
+   "jp": "…おい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:00290",
+   "jp": "きゃあ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:002b9",
+   "jp": "いきなり、なによ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}脅かさないでよねー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:00305",
+   "jp": "口よりも足を動かせ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…遅れているぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:00376",
+   "jp": "な、なんなのよー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:003b3",
+   "jp": "まぁまぁ、ティオちゃん。{nl}ほら、早く先に進もう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor02/DungeonTalk.dat/01:0040a",
+   "jp": "わかってるわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

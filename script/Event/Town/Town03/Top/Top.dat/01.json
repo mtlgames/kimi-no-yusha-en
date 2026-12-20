@@ -1,0 +1,447 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Top/Top.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00066",
+   "jp": "おぉ、全員無事か！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…その様子じゃ、依頼の方も{nl}片付いたみたいだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:000dd",
+   "jp": "…フン{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレ一人でも充分、そう言ったはずだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:0014b",
+   "jp": "そんなことはどうでもいいの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}報酬{esc:09}{esc:20}、{esc:09}{esc:02}お金{esc:09}{esc:20}、{esc:09}{esc:02}ＴＩＭ{esc:09}{esc:20}、{esc:09}{esc:02}約束の物を、{nl}早く渡してちょうだい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:001d9",
+   "jp": "おぅおぅ、わかった。わかった。{nl}それで{esc:09}{esc:20}…{esc:09}{esc:02}疑うわけじゃねぇんだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:0025e",
+   "jp": "ああ。魔物退治のキロクだな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}わかっている、確認していただこう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:002bd",
+   "jp": "おお、あるのか！？{nl}キロクがあるんだな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:002fc",
+   "jp": "キロク用の装置を渡し忘れたときは{nl}どうしようかと思ったんだが、{nl}ホッとしたぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00353",
+   "jp": "それにしても…勇者日記か。{nl}また、随分と古い物を{nl}引っ張り出してきたもんだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:003e3",
+   "jp": "それ、わたしのじゃない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}でも{esc:09}{esc:20}…{esc:09}{esc:02}日記が魔物退治のキロクって、{nl}一体どういうこと？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:0045f",
+   "jp": "そんなことも知らないのか。{nl}キミは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:0049c",
+   "jp": "勇者日記には、旅や戦いのキロクを{nl}保管する機能がある{esc:09}{esc:20}。{esc:09}{esc:02}{nl}つまり{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:0051d",
+   "jp": "ギルド公認の魔法装置と同じ機能を{nl}持っている、立派な冒険の{nl}証拠品になるってわけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00587",
+   "jp": "知らなかった{esc:09}{esc:20}…{esc:09}{esc:02}{nl}結構便利な物だったのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:005f2",
+   "jp": "でも、それを日記としてまとめるのは{nl}ティオちゃんの仕事なんだよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}がんばって！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00660",
+   "jp": "そ、それくらいわかってるわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:006b7",
+   "jp": "なるほど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、あんたが{esc:05}リバーヒル{esc:01}の{nl}従者様だったってわけか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00710",
+   "jp": "どれ{esc:09}{esc:20}…{esc:09}{esc:02}ん～……………{esc:09}{esc:20}…{esc:09}{esc:02}ふむふむ……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:09}{esc:09}……………{esc:09}{esc:20}……{esc:09}{esc:02}おおっ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}大丈夫だ。問題ないぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:007a8",
+   "jp": "さて、これがお待ちかねの報酬だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんたらのこと信じて、{nl}ちゃんと用意しておいたんだぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00825",
+   "jp": "{esc:03}１０００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:0085e",
+   "jp": "{esc:03}５００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:008b0",
+   "jp": "それじゃ、さっそく報酬を分けるわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}グレイさんと{nl}わたしたちとで半分ずつ{esc:09}{esc:09}……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00922",
+   "jp": "ま、これは仕方ないわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00973",
+   "jp": "オレには必要ない。{nl}キサマらの好きにしろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:009b4",
+   "jp": "ええっ！？{nl}なんで、どうして{esc:09}{esc:20}？{esc:09}{esc:02}　わけわかんない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00a27",
+   "jp": "なるほど。{nl}報酬以外が目的だということか。{nl}しかし、一体何を？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00a7b",
+   "jp": "教える義理はない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00aa5",
+   "jp": "ぐっ………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00aed",
+   "jp": "別にいいよ。{nl}それより、少しは力になれたのかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00b34",
+   "jp": "フッ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえにはこれをやろう。{nl}あの遺跡で見つけた物だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00baf",
+   "jp": "なにこれ？{nl}薄汚いガラス珠ねー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00c07",
+   "jp": "ありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ねぇ、グレイが探してた物って{nl}この珠のこと？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00c5f",
+   "jp": "{esc:09}{esc:09}……………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00c87",
+   "jp": "いや{esc:09}{esc:09}……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレには関係のない物だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00cd7",
+   "jp": "{esc:03}白魔術師の記憶{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00d3b",
+   "jp": "ちょっと待ちなさいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00d69",
+   "jp": "もー！{nl}いけすかないわねー。{nl}一体、何なのよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00daf",
+   "jp": "そう怒るな。{nl}さっきの珠も、彼なりの{nl}礼のつもりなのだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00e22",
+   "jp": "うん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00e8b",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00ed2",
+   "jp": "{esc:09}{esc:08}こんな…こんなところで…{esc:09}{esc:20}。{esc:09}{esc:08}{nl}あと少しなのに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00f16",
+   "jp": "{esc:09}{esc:08}勇者として……責務を{esc:09}{esc:20}…{esc:09}{esc:08}{nl}全う…できない…とは…{esc:09}{esc:20}。{esc:09}{esc:08}{nl}これも…………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:00fb8",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:01004",
+   "jp": "な、何これ！{nl}今{esc:09}{esc:20}…{esc:09}{esc:02}勇者って言ったわよね！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:0106e",
+   "jp": "ああ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何かのキロク用の{nl}魔法装置のようだな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:010be",
+   "jp": "おそらく{esc:05}勇者{esc:01}に関係しているもの{nl}だとは思うが。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:01107",
+   "jp": "でも、そんな物があるなんて{nl}聞いたことないわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:0114e",
+   "jp": "だが今ここに、確かに存在している{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そしてそれは、同様の物が存在する{nl}可能性を示すものでもあるはずだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:011f3",
+   "jp": "勇者の記憶かぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もしかして、魔王の居場所を{nl}教えてくれる記憶もあるのかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:0127d",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:012be",
+   "jp": "可能性はあるでしょう。街で情報が{nl}得られなかった以上、それに頼る{nl}必要があるかもしれません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:01334",
+   "jp": "そ、そんなこと、わたしだって{nl}とっくに気づいていたわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:01374",
+   "jp": "さぁ、そうと決まったら、{nl}星の記憶探しの旅に出発よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:013e3",
+   "jp": "星の記憶？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:01405",
+   "jp": "もしかしたら、星の勇者さまの記憶かも{nl}しれないんでしょう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}だから、星の記憶よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:01497",
+   "jp": "それはいいが、手がかりもなしに{nl}どこに行くつもりだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:014e2",
+   "jp": "そ、それは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:01508",
+   "jp": "やれやれ……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:0152e",
+   "jp": "鉱山都市{esc:05}コーンパル{esc:01}{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ドワーフたちの住む鉱山に、{nl}勇者を祀る祠がある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:01589",
+   "jp": "勇者伝説の残る場所ならば、{nl}可能性は高いはずだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:015d0",
+   "jp": "そうね。{nl}どうせ、手がかりはなにもないんだし{nl}行ってみましょうよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:01628",
+   "jp": "ああ、その通りだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔王復活を防ぐためにも！{nl}さぁ勇者様、出発しましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:016b1",
+   "jp": "うん。それじゃ、行こう！{nl}目的地は、鉱山都市{esc:05}コーンパル{esc:01}！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Top/Top.dat/01:01712",
+   "jp": "グレイと別れた",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

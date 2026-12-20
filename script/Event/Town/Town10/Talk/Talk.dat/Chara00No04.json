@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town10/Talk/Talk.dat/Chara00No04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No04:0004c",
+   "jp": "勇者様に従者様。今度、{nl}手が空いたときで構いませんので、{nl}勇者様たちの技をご教授願いたい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No04:000af",
+   "jp": "少しでも、死者を出さないためにも、{nl}我らは強くなる必要がありますので。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

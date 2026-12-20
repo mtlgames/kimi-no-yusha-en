@@ -1,0 +1,132 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara12Lv00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:0004d",
+   "jp": "はぁ…はぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もう汗だくよ…。{nl}す、すいませーん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:000b5",
+   "jp": "お！　待ってたよ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やっぱ昼飯はオフクーロじゃなきゃな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:0012f",
+   "jp": "これからもオフクーロ屋を{nl}お願いします。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:0018f",
+   "jp": "ふふ。{nl}また、注文お願いね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:001c2",
+   "jp": "お、おう！　もちろんだぜっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}な…なぁ{esc:09}{esc:20}、{esc:09}{esc:02}おねえさん。{nl}ちょっとオレと遊ば{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:00238",
+   "jp": "ちょ、ちょっとやめなさいよ。{nl}お姉さん、怒っちゃうわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:0028f",
+   "jp": "いいじゃないか～。{nl}えっへっへっへっへ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:00322",
+   "jp": "おいおい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}アロマ姉さんに手を出すなんて{nl}ふてーヤローじゃねえか！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:00375",
+   "jp": "な、なんだぁ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}この人形は？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:003b0",
+   "jp": "この、トーヘンボクのコンコンチキが{esc:09}{esc:20}！{esc:09}{esc:02}{nl}オレたちの血で薄汚れた道を{nl}おまえにも辿らせてやろうかっ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:0044f",
+   "jp": "お兄さん、聞いて{esc:09}{esc:20}。{esc:09}{esc:02}{nl}実はあの赤いおねえちゃんなんて{nl}指名手配されてる極悪人なんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:004ef",
+   "jp": "ほら、目なんて血走ってるでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}誰か一人でも血祭りにあげたいって{nl}値踏みしてるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:00563",
+   "jp": "な、なに言ってるのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたしは疲れてこんな顔になっている{nl}だけ{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:005f3",
+   "jp": "な、何か気持ち悪い連中だな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お、俺はもう行くわ…。{nl}じゃあな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:00699",
+   "jp": "ふふっ…。{nl}助かったわ、勇者さん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:006f0",
+   "jp": "ティオもお手柄…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すごい顔が…役に立った…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:0075b",
+   "jp": "し、失礼ねっ！！{nl}何がすごい顔よっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:00798",
+   "jp": "もう！！　みんな、行きましょう！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}お弁当が冷めちゃうわっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

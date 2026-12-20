@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_99/Fl_00.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_99/Fl_00.dat/02:00006",
+   "jp": "ＢＧＭ変更",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/Dn_99/Fl_00.dat/02:00012",
+   "jp": "ＢＧＭ停止",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/Dn_99/Fl_00.dat/02:0001e",
+   "jp": "ＢＧＭ戻す",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  }
+ ]
+}

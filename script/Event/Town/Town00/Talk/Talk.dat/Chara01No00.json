@@ -1,0 +1,104 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara01No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:0005a",
+   "jp": "あら、ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}従者になったんだってね？{nl}おめでとう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:000a7",
+   "jp": "魔王を倒して、{nl}おばちゃんたちに{nl}平和をプレゼントしてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:000f7",
+   "jp": "え、ええ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:0011b",
+   "jp": "ああ、そうだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:00141",
+   "jp": "ほら、これ、お祝い。{nl}貰ってちょうだい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:0017f",
+   "jp": "{esc:03}やくそう{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:001b2",
+   "jp": "じゃあ、おばちゃんは{nl}忙しいから行くわね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}じゃあね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:00236",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　ティオちゃん。{nl}今日はどうしたんだい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:00274",
+   "jp": "噂話をしに来た",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:00284",
+   "jp": "顔を見に来た",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:002ab",
+   "jp": "ごめんねぇ。{nl}今はとくに噂話なんてないのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:002ee",
+   "jp": "それじゃあね。おばちゃん、{nl}忙しいからもう行くわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:00333",
+   "jp": "あらあら、うれしいこと{nl}言ってくれるわねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No00:00369",
+   "jp": "でも、おばちゃん、{nl}ちょっと忙しいからもう行くわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

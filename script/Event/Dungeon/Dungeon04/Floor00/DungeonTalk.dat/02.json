@@ -1,0 +1,111 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:00044",
+   "jp": "ハイム様、まだ会議から{nl}戻って来ねぇでげすね～…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}トホホでげす～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:000bc",
+   "jp": "セバス！{nl}おまえのトホホは聞き飽きたキー！{nl}これで何度目だと思ってるキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:0010f",
+   "jp": "９８回でげすか～？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:00167",
+   "jp": "１０１回目だキー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いい加減、このやり取りにも{nl}飽きてきたキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:001b8",
+   "jp": "い、痛いでげす～。{nl}殴らないでくれでげすよ～…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:001f2",
+   "jp": "うるさいキー。{nl}口ごたえするなキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:00220",
+   "jp": "うぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:00240",
+   "jp": "（そうだ…！　キー！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:00261",
+   "jp": "セバス、ちょっといいかキー？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:00288",
+   "jp": "な、なんでげすか～？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:002b4",
+   "jp": "ボクにいい考えがあるキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:002d9",
+   "jp": "いい考えでげすか～？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:002f8",
+   "jp": "そうだキー。耳貸すキー！{nl}その耳を早く貸すキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:00363",
+   "jp": "い、痛いでげす～。{nl}ひっぱらないでくれでげす～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor00/DungeonTalk.dat/02:0039f",
+   "jp": "{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

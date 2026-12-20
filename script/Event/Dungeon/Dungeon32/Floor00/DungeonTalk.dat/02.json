@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/02:00042",
+   "jp": "スライムがいるのは、{nl}跳ね橋のある辺り{nl}だったわね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/02:0007f",
+   "jp": "さーて、ちゃちゃっと{nl}片付けちゃいましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/02:000d5",
+   "jp": "マー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,594 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_024/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0004f",
+   "jp": "さて、おまえらの受けた依頼の説明だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}場所は{esc:05}妖精の森{esc:01}{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこに住み着いた盗賊退治だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:000c0",
+   "jp": "相手が盗賊だからって、{nl}くれぐれも油断だけは{nl}するんじゃねーぞ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00116",
+   "jp": "{esc:05}妖精の森{esc:01}に住み着くだなんて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}妖精たち、ひどい目にあってなければ{nl}いいんですが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:001ae",
+   "jp": "だーいじょうぶよ、フィジェさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしたちが行くんだもの。{nl}すぐに片付くわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00240",
+   "jp": "本当かぁ？{nl}小さなお嬢ちゃんもいるんだし、{nl}気をつけろよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:002bf",
+   "jp": "あらあら、セラ、{nl}言われちゃってるわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:002f1",
+   "jp": "………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00351",
+   "jp": "おう！　失礼だぜ、このモジャモジャ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}セラはこうみえてもベテラン冒険者だ！{nl}なめてもらっちゃあ困るなあ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:003db",
+   "jp": "なんて言い草だよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレは心配して言ってるんだぜ？{nl}まったく…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00468",
+   "jp": "さ、さぁ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}とにかく、気持ちを入れ替えて{nl}さっさと盗賊退治に行くわよー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:004c3",
+   "jp": "ほら、セラさんもトムも{nl}グズグズしてると置いてくわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00510",
+   "jp": "トム…{esc:09}{esc:20}…{esc:09}{esc:02}まだ怒ってる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00546",
+   "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　いつまで怒ってんのよ！{nl}いいから、早くこっちに来なさいって！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:005f2",
+   "jp": "はー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}余計な騒ぎのせいで、疲れちゃったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0063f",
+   "jp": "トム{esc:09}{esc:20}！{esc:09}{esc:02}　マスター相手にケンカなんか{nl}売ったらダメでしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00689",
+   "jp": "それと、{nl}セラさんも近くにいたんだから{nl}ちゃんと止めてよね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:006db",
+   "jp": "……………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:006ff",
+   "jp": "何言ってやがる、このポンコツ魔術師。{nl}それと、セラへの侮辱も許さねー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}自慢のこの足で蹴り飛ばすぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00781",
+   "jp": "なーに言ってるのよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんたに蹴る足なんてないでしょ！{nl}セラさんも何か言ってやってよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00819",
+   "jp": "ティ{esc:09}{esc:20}…{esc:09}{esc:02}ティオさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}トムはセラさんの腹話術で動く{nl}人形で{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0090c",
+   "jp": "うぉ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00942",
+   "jp": "あぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00962",
+   "jp": "ご、ごめんよ、急いでたんだ！{nl}じゃあな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:009e7",
+   "jp": "ひどい人ねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}セラさん、ケガはなかった？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00a32",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00aaf",
+   "jp": "セラさん…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00af4",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　セラ、人形はどうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00b34",
+   "jp": "姉さま…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00b56",
+   "jp": "もしかして、さっきの…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00b7d",
+   "jp": "{esc:09}{esc:09}………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00ba1",
+   "jp": "わかったわ。{nl}アタシが取り返してあげる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00c04",
+   "jp": "ねぇ、どういうこと…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00c32",
+   "jp": "セラの人形、さっきの人に{nl}盗られちゃったみたいなの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00c7d",
+   "jp": "えぇ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00cc1",
+   "jp": "それじゃあ、早く捜さないと！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00cf5",
+   "jp": "ええ。あの男の足取りを追いましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00d55",
+   "jp": "姉さま…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…うぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00d88",
+   "jp": "心配はいらないわ。{nl}アタシが必ず見つけ出すわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00dcd",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}うん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00e20",
+   "jp": "どうだった？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00e57",
+   "jp": "ええ、男の居場所{esc:09}{esc:20}…{esc:09}{esc:02}つかんだわ。{nl}大通りにある青い屋根の家だそうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00ed6",
+   "jp": "よーし。{nl}それじゃ、そこに行ってみよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00f34",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00f93",
+   "jp": "セラ、あの男よね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00fb0",
+   "jp": "…うん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:00fd0",
+   "jp": "それじゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01032",
+   "jp": "ねぇ、ちょっといいかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01074",
+   "jp": "な、なんだ{esc:09}{esc:20}？{esc:09}{esc:02}　オレになにか用か？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:010b4",
+   "jp": "ええ。あなたに大切な用があるの。{nl}さ、セラ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01134",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}トム…返して？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0116c",
+   "jp": "げほっ…がはっ……{nl}ト、トム…{esc:09}{esc:20}？{esc:09}{esc:02}　知らねぇな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:011e9",
+   "jp": "ウソ………！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0122e",
+   "jp": "なに言ってんのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなたが盗ったんでしょ！？{nl}あの変な人形、返しなさいよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:012bb",
+   "jp": "トム…{esc:09}{esc:20}…{esc:09}{esc:02}返して！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:012eb",
+   "jp": "だから、知らねぇって言ってんだよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01325",
+   "jp": "…ウソ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01347",
+   "jp": "ウ、ウソじゃねぇって。{nl}ほ{esc:09}{esc:20}…{esc:09}{esc:02}本当に知らねぇんだからっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0138f",
+   "jp": "……ウソつき。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:013b5",
+   "jp": "し、知らねぇっての！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01412",
+   "jp": "これじゃ、ラチがあかないわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0144a",
+   "jp": "ちょっと、耳貸してくれる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:014a7",
+   "jp": "{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01524",
+   "jp": "…返して。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01539",
+   "jp": "だーかーらー、しつこいってんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:015a0",
+   "jp": "あらぁ！{esc:09}{esc:20}？{esc:09}{esc:02}　こんなところに人形が！{nl}こ、これって、セラさんのじゃない！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:015fe",
+   "jp": "あら、それ、セラのだわ。{nl}どうしてこんなところに…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0166d",
+   "jp": "なんだと！{esc:09}{esc:20}？{esc:09}{esc:02}　あ、あれは{nl}確かにやつらに渡したはず{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:016c2",
+   "jp": "やつらって誰{esc:09}{esc:20}…{esc:09}{esc:02}かしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:016f8",
+   "jp": "し、しまったああぁぁっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0171b",
+   "jp": "さぁて…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}知ってることは全部、{nl}洗いざらい吐いてもらおうかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:0176e",
+   "jp": "は{esc:09}{esc:20}…{esc:09}{esc:02}はい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:017cf",
+   "jp": "オ、オレたち{esc:09}{esc:20}…{esc:09}{esc:02}この街の人間は{nl}盗賊に脅されてて…それで{esc:09}{esc:20}…{esc:09}{esc:02}{nl}貢物を要求されて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01836",
+   "jp": "お嬢ちゃんが大切そうにしてるから{esc:09}{esc:20}…{esc:09}{esc:02}{nl}つい、価値のあるもんだと思って{nl}やつらに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01897",
+   "jp": "ふぅん。{nl}それで人形はその盗賊にねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:018fa",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}姉さま。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01924",
+   "jp": "アタシたちは賞金稼ぎよ？{nl}盗られたら盗り返さなきゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01993",
+   "jp": "じゃ、じゃあ、オレはこれで…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:019fd",
+   "jp": "待て。その盗賊はどこにいる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01a31",
+   "jp": "よ、{esc:05}妖精の森{esc:01}です…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01a85",
+   "jp": "あら？{nl}どこかで聞いたような話ね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01abe",
+   "jp": "ああ。{nl}俺たちが退治する予定の盗賊だな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01b21",
+   "jp": "あ、あんたらが退治…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ムリムリ{esc:09}{esc:20}！{esc:09}{esc:02}　あいつらは強いぜ？{nl}命がいくらあっても足りねぇ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01bbf",
+   "jp": "ボクたちは大丈夫だよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ以上、被害を出さないためにも、{nl}みんな、{esc:05}妖精の森{esc:01}に行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Entry:01c5d",
+   "jp": "おい{esc:09}{esc:20}！{esc:09}{esc:02}　って…。行っちまったか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレ、知らねぇぞ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

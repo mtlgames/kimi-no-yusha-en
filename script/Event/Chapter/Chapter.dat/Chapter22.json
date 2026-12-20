@@ -1,0 +1,1035 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter22.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00040",
+   "jp": "神の塔でグレイと再会し、{nl}彼の本心を知ったワンダたち。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00080",
+   "jp": "世界を滅ぼそうとするグレイを{nl}止めるため、一人戦うワンダ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:000c4",
+   "jp": "だが、ワンダはグレイに{nl}打ちのめされてしまうのだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00197",
+   "jp": "ワ、ワンダさんの星鍵が！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ウソよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:001dc",
+   "jp": "…タンゴさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}グレイさん{esc:0F}{esc:0E}{esc:10}{nl}いいえ、あの人って何者なの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0024e",
+   "jp": "一介の戦士にしては、{nl}強過ぎる力の持ち主だと{nl}思っていたが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:002a2",
+   "jp": "勇者様の星鍵を破壊した、あの力{esc:09}{esc:20}。{esc:09}{esc:02}{nl}未だに信じられない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ま、まさか…！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00310",
+   "jp": "ちょっと、タンゴさん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00331",
+   "jp": "ショックなのはわかるけど、星鍵が{nl}壊されたのは初めてじゃないのよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんなに驚かなくても…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:003ab",
+   "jp": "そうではない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そもそも、それがあり得ない話なのだ。{nl}星鍵が壊れるはずがないのだから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0041f",
+   "jp": "文献を調べ直してわかったことだが、{nl}{esc:05}星の鍵{esc:01}は、オリハルコンで{nl}作られていると記述されていた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00495",
+   "jp": "オリハルコン？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:004bb",
+   "jp": "神の世界にのみ存在すると言われる{nl}永久不滅の絶対金属だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}地上の武器では破壊不可能のはずだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00535",
+   "jp": "い、いい加減なこと言わないで{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だったらどうして、ワンダさんの{nl}星鍵が何度も壊されちゃうのよ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:005b3",
+   "jp": "ちゃんと説明してみせなさいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:005e9",
+   "jp": "破壊された勇者様の星鍵{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それを破壊したグレイの武器。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0063e",
+   "jp": "この事実から考えられる可能性は、{nl}ただ一つ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者様の星鍵は{esc:09}{esc:20}…{esc:09}{esc:02}本物ではない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:006b0",
+   "jp": "あんなにすごい力を持ってるのに{nl}ニセモノだって言うの！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そんなワケないでしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0071e",
+   "jp": "大体ね、あの星鍵がニセモノだって{nl}いうなら、本物の星鍵は{nl}どこにあるっていうのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00786",
+   "jp": "よく考えてみろ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その{esc:05}すごい力を持つ{esc:01}勇者様の星鍵を{nl}破壊したのは誰だ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:007ee",
+   "jp": "そして{esc:09}{esc:20}…{esc:09}{esc:02}グレイの持つ武器の形状{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あれは一体、何に見える？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00873",
+   "jp": "うむ、{nl}あれはやはり、カギ…{esc:09}{esc:20}…{esc:09}{esc:02}じゃろうな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:008bc",
+   "jp": "そう、巨大なカギ{esc:09}{esc:20}…{esc:09}{esc:02}星鍵だ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0091a",
+   "jp": "本物の星鍵を持つ者{esc:09}{esc:20}…{esc:09}{esc:02}まさか{nl}グレイさんが、{nl}本物の勇者さまだっていうの！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00982",
+   "jp": "信じがたいことだがな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あの力、そしてより強力な星獣…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もはや、疑う余地はないだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00a02",
+   "jp": "だ、だからって{esc:09}{esc:20}…{esc:09}{esc:02}{nl}そんなこと急に言われても……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00a51",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワ…ワンダさんは…。{nl}本物の勇者じゃ{esc:09}{esc:20}…{esc:09}{esc:02}ない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00ada",
+   "jp": "そ、それに{esc:09}{esc:20}…{esc:09}{esc:02}勇者さんが、グレイさんと{nl}戦っていたということは、{nl}あたしたちの敵なんですよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00b54",
+   "jp": "勇者さんがニセモノで、{nl}本物の勇者さんは、あたしたちの敵！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00ba5",
+   "jp": "はぅ{esc:09}{esc:20}…{esc:09}{esc:02}よくわからなくなってきました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00c0a",
+   "jp": "落ち着いて、リュネート{esc:09}{esc:20}？{esc:09}{esc:02}{nl}この際、敵か味方かなんて{nl}どうだっていいの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00c6e",
+   "jp": "問題なのは、その勇者様が、{nl}この世界を滅ぼそうとしていることと、{nl}それを、どうするのかってことよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00cd9",
+   "jp": "相手が勇者ってことなら、{nl}アタシとしては、まずは従者さんたちの{nl}意見を聞いてみたいところだけど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00d73",
+   "jp": "わたしたちの…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00d9b",
+   "jp": "別にイジワルで聞くんじゃないのよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ただ、こんなことに{nl}なっちゃったでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00dfa",
+   "jp": "アタシたち一人一人にとって{nl}なにが大切なのか、ハッキリさせて{nl}おきたいと思ったの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00e83",
+   "jp": "そうだな。{nl}ありきたりな従者の使命を{nl}話すことになるが…",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00ed1",
+   "jp": "グレイが本物の勇者様ならば、{nl}俺は、その意思に従うことこそが、{nl}従者の本道なのだと思う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00f63",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}でも{esc:09}{esc:20}…{esc:09}{esc:02}それは世界の敵。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00fab",
+   "jp": "{esc:09}{esc:09}………………{esc:09}{esc:20}…{esc:09}{esc:02}魔王以下ね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:00fe9",
+   "jp": "くっ……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0102c",
+   "jp": "別にいいわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちょっと残念だけど…それは{nl}タンゴが自分で選んだ道だもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01094",
+   "jp": "それで、ティオ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたはどうするつもり？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01101",
+   "jp": "どうするって、そんな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}本物の勇者さまに従うかどうかなんて{nl}急に聞かれても、決められない…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0117b",
+   "jp": "聞き方がマズかったかしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…ティオ{esc:09}{esc:20}、{esc:09}{esc:02}あなたはどうしたいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:011de",
+   "jp": "（えっ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　どうしたいのかって、それは……）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0122f",
+   "jp": "わたしは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01259",
+   "jp": "わたしは、ワンダさんを助けたい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01291",
+   "jp": "誰が勇者かなんて、関係ないの。{nl}だって、わたしは{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:012dc",
+   "jp": "勇者さまだから強い。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:012fb",
+   "jp": "勇者さまだからがんばれる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01320",
+   "jp": "勇者さまだからあたりまえ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01345",
+   "jp": "ワンダさんは、{nl}勇者さまだから特別なんだって{nl}わたし{esc:09}{esc:20}…{esc:09}{esc:02}ずっとそう思ってた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:013ad",
+   "jp": "でも、ワンダは{nl}勇者なんかじゃなかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:013ec",
+   "jp": "そうよ{esc:09}{esc:20}！{esc:09}{esc:02}　だけど、ワンダさんは{nl}わたしたちを{esc:09}{esc:20}…{esc:09}{esc:02}この世界を守るために、{nl}ずっと戦ってくれた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0146c",
+   "jp": "勇者じゃないのに…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}逃げ出したって構わないのに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:014b2",
+   "jp": "だから、だから…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ワンダさんは{esc:09}{esc:20}…{esc:09}{esc:02}ひぐっ{nl}ワンダさんは{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}ううっ{esc:09}{esc:09}……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01530",
+   "jp": "わたしの本当の勇者さまなの！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01587",
+   "jp": "（ティオ{esc:09}{esc:09}……）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:015d5",
+   "jp": "ティオさん、ボクたちにだって{nl}まだ、できることはあるはずです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一緒にワンダさんを助けましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01653",
+   "jp": "だから、もう泣かないでください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0168b",
+   "jp": "うん…そうね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今度は、わたしたちがワンダさんを{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:016de",
+   "jp": "わたしたちの勇者さまを{nl}助ける番だもの！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01740",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}私たちの{esc:09}{esc:20}…{esc:09}{esc:02}勇者…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01784",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}それなら{esc:09}{esc:20}…{esc:09}{esc:02}手伝う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:017e9",
+   "jp": "そうね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あの子と一緒に、ずっとみんなで{nl}なんとか乗り越えて来たんだもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01851",
+   "jp": "ワンダがいれば、なんとかなる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いつだって、そんな気にさせてくれる。{nl}本当に不思議な子だわ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:018ee",
+   "jp": "その点については、ほかの者たちも{nl}同感のようじゃぞ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0192c",
+   "jp": "それに元々、{nl}わらわたちは従者ではないのでな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}せいぜい逆らわせてもらうとしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:019bd",
+   "jp": "なるほど{esc:09}{esc:20}…{esc:09}{esc:02}つまりキミたちは、{nl}揃いも揃って、本物の勇者様に{nl}敵対しようということか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01a50",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01a93",
+   "jp": "わたくしも主人と全く同じ気持ち{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダ様を救い、この世界も救う{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そう考えておりますわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01b34",
+   "jp": "はい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}グレイさんの気持ちも、{nl}少しだけわかる気がしますけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01b92",
+   "jp": "でも{esc:09}{esc:20}…{esc:09}{esc:02}この世界でも、がんばって{nl}生きている人たちがいるんです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんな勝手な話、認められません！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01c39",
+   "jp": "止めたって無駄よ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}たとえ神様が相手だったとしても{nl}わたしは、ワンダさんを助けに行く！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01cad",
+   "jp": "そうしようって{esc:09}{esc:20}…{esc:09}{esc:02}{nl}自分で決めたことだから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01d1a",
+   "jp": "やれやれ…{esc:09}{esc:20}。{esc:09}{esc:02}人の話を聞かない{nl}ところだけは、まったく成長{nl}しないようだな、キミは。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01d8a",
+   "jp": "誰が、止めると言った？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01db8",
+   "jp": "えっ！？　タンゴさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさか、それじゃ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01e03",
+   "jp": "旅の仲間を見捨てられるものか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いくら俺でも、{nl}そう簡単に割り切れるものではない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01e73",
+   "jp": "それに、道を誤った勇者様を{nl}止めることも、従者の務めだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01ee3",
+   "jp": "そうでなくっちゃウソなんです{esc:09}{esc:20}！{esc:09}{esc:02}{nl}タンゴさんなら、そう言ってくれるって{nl}あたし、信じてました。感激です！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:01f8c",
+   "jp": "話もまとまったようで、結構じゃが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}まずは、わらわたちが動けるように{nl}ならねば、話にならぬ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02006",
+   "jp": "誰ぞ、動ける者はおらぬのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02085",
+   "jp": "マー！？{nl}あなた、いないと思ったら…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:020c2",
+   "jp": "ううん{esc:09}{esc:20}…{esc:09}{esc:02}そんなことより、{nl}どうしてこの子だけ動けるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02130",
+   "jp": "さぁな{esc:09}{esc:20}。{esc:09}{esc:02}だが、このドラゴンには{nl}勇者様の力に影響されない何かが{nl}あるのかもしれない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02195",
+   "jp": "それさえわかれば…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:021e5",
+   "jp": "マー？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02203",
+   "jp": "マー。{nl}よく聞いて？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0222e",
+   "jp": "わたしたちを動けるようにして{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダさんを助けたいの！{nl}お願い、わたしたちに力を貸して！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:022a8",
+   "jp": "マーマーマーマー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:022d4",
+   "jp": "（本当に通じてるのかしら…？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0230a",
+   "jp": "マー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02350",
+   "jp": "ちょっと…マー！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どこに行くのよ、{nl}そっちは出口じゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0239d",
+   "jp": "マ～{esc:09}{esc:20}…{esc:09}{esc:02}マ～～～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:023c2",
+   "jp": "いたっ{esc:09}{esc:20}…{esc:09}{esc:02}痛い！{nl}こ、こら{esc:09}{esc:20}…{esc:09}{esc:02}羽根をひっぱるなぁ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02417",
+   "jp": "だ{esc:09}{esc:20}…{esc:09}{esc:02}誰！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0246d",
+   "jp": "くっそぅ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}気配は完全に消したはずなのに{nl}こんなやつにみつかるなんて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02500",
+   "jp": "あ、あなた{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ハイムさん！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0253b",
+   "jp": "一体どこから入ってきた！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}くっ、こんな時に……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:025b0",
+   "jp": "ふん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}心配しなくても、今のアンタたちと{nl}戦うつもりはないわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0260e",
+   "jp": "動けないやつらを相手にしても{nl}自慢にならないからねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0265b",
+   "jp": "ワタシの目的は、打倒勇者！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ただ、それだけよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:026aa",
+   "jp": "勇者…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ダメよ、ワンダさんはもう戦えないの！{nl}あなたの相手なら、わたしがするわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0271a",
+   "jp": "だから、ワンダさんには{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0274c",
+   "jp": "ふんっ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あいつとは、もう戦わないわよ。{nl}ニセモノなんかに用はないもの…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:027b6",
+   "jp": "そっか、よかった……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02808",
+   "jp": "マー！{nl}ママママママーーーッ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0285b",
+   "jp": "こ、こらっ、引っ張るな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっきから…もう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いい加減にしろ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:028f0",
+   "jp": "マー、何が言いたいの？{nl}あなた、一体どうしちゃったのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02932",
+   "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}ティオさん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そ、そこの魔族さんから、{nl}すごく強い魔力を感じるんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02997",
+   "jp": "…も{esc:09}{esc:20}、{esc:09}{esc:02}もしお知り合いなら{nl}その魔族さんに、助けてもらったり{nl}するわけには……？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02a03",
+   "jp": "ハイムさんの魔力{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}マーが伝えたいことって{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02a61",
+   "jp": "きっと、そうよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…ハイムさん、お願い。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02aa8",
+   "jp": "わたしたちを助けて、{nl}ここから動けるようにして欲しいの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02b1b",
+   "jp": "ア、アンタたちは、{nl}あの勇者の仲間だったんだろ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それを{esc:09}{esc:20}…{esc:09}{esc:02}ど、どうしてワタシが！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02b86",
+   "jp": "今は違うわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしは、グレイさんの{esc:0F}{esc:10}{nl}勇者の仲間じゃないわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02be4",
+   "jp": "{esc:09}{esc:09}………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02c2f",
+   "jp": "その通りじゃ。{nl}わらわも保証しよう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02c8b",
+   "jp": "それにわたくしたちは、あの勇者様と{nl}戦うつもりなのですから、言ってみれば{nl}ハイム様のお仲間ですわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02d26",
+   "jp": "仲間というのは、不本意だが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}まぁ、大筋ではそういうことだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02da5",
+   "jp": "お願い！{nl}ワンダさんを助けたいの！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02de0",
+   "jp": "ワンダ…。{nl}あいつを？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02e0d",
+   "jp": "こうなったら、ハイムさんの部下でも{nl}なんでもいいから、わたしたちも{nl}一緒に戦わせて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02e77",
+   "jp": "フンッ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そ、そこまで言うなら仕方ないわねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02eb9",
+   "jp": "力を貸してあげるわ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02f47",
+   "jp": "ふぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ始めるわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02f84",
+   "jp": "元に戻っちゃったけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}本当にその姿で、大丈夫なの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:02fd7",
+   "jp": "ふん{esc:09}{esc:20}…{esc:09}{esc:02}仕方ないでしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0300d",
+   "jp": "あの勇者野郎の術を解くには、{nl}これの力が必要なんだから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:03080",
+   "jp": "それは、星の記憶！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}何をするつもりだ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:030c9",
+   "jp": "そんなことも知らないの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}従者っていうのも、{nl}意外と勉強不足なんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0312b",
+   "jp": "こいつは元々、勇者の力だからね。{nl}うまく力を引き出せば{esc:09}{esc:20}…{esc:09}{esc:02}{nl}こういうことだってできる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:031cd",
+   "jp": "ちょっと、なに…この光{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ハイムさん、あなた一体なにを……！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0327c",
+   "jp": "あれ、ここは……？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:032a6",
+   "jp": "屋上じゃ{esc:09}{esc:20}…{esc:09}{esc:02}ない！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさか、下の階に戻ったの？{nl}どういうことよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0330c",
+   "jp": "うるさいわねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}星の記憶ってやつが、{nl}ちょっと誤作動しただけじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:03374",
+   "jp": "助けてやったことに{nl}変わりはないんだから、{nl}文句なんか言うな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:033ec",
+   "jp": "しかし、{nl}星の記憶にこんな力があったとは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0342f",
+   "jp": "まぁね。{nl}この塔に入る時にも{nl}随分と役に立ってもらったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0347f",
+   "jp": "なるほど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}改めて研究する必要がありそうだ。{nl}その前に{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:034d7",
+   "jp": "キミの持つ星の記憶、{nl}こちらに渡してもらおう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0351c",
+   "jp": "お断りよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そんなに欲しいっていうなら、{nl}力ずくで奪ってみなさい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0359f",
+   "jp": "二人とも、そんなこと言ってる場合じゃ{nl}ないでしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:035db",
+   "jp": "急いでワンダさんのところに戻るの{esc:09}{esc:20}…{esc:09}{esc:02}{nl}助けに行かなくっちゃ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter22:0364a",
+   "jp": "ハイムが{nl}仲間になった！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

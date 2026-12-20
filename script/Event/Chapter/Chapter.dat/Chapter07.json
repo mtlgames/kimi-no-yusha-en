@@ -1,0 +1,321 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter07.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00047",
+   "jp": "フェイスから、凶暴な魔物について話を{nl}聞き、その魔物のいる場所へ{nl}向かったワンダたち。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:000a6",
+   "jp": "見事、魔物を倒すことに{nl}成功した一行は{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:000e9",
+   "jp": "再度、ティアンディリーへ{nl}戻るのだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00170",
+   "jp": "う～～んっ{esc:09}{esc:20}！{esc:09}{esc:02}　やっと街に着いたわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:001b2",
+   "jp": "それで、これからどうするの？{nl}また、星の記憶の情報集め？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00217",
+   "jp": "いや。それも気になるが{nl}このまま後手にまわっていては、{nl}ラチがあかない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00275",
+   "jp": "それに、魔王復活の可能性がある今、{nl}こんなところで、グズグズしている{nl}ヒマはないだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:002e7",
+   "jp": "とはいえ、どうしたものか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:0031b",
+   "jp": "ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}　魔王復活なんて{nl}サラリと怖いこと言わないでよ。{nl}どうしてそんなことがわかるのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:0038c",
+   "jp": "塔で戦った魔族を覚えているか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あの力や組織力から考えれば{nl}おそらくは{esc:09}{esc:20}…{esc:09}{esc:02}上級魔族。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00404",
+   "jp": "魔王軍の一角をになう将軍という{nl}可能性さえある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:0043e",
+   "jp": "魔王のいない今、{nl}実質的にはトップクラスだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00483",
+   "jp": "ふんふん、なるほど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…ええっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:004c6",
+   "jp": "でも、あいつの目的は、{nl}自分が強くなることだけでしょう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}魔王復活には、結びつかないわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:0053e",
+   "jp": "いや、そうとも言えない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今はトップでも、魔王が復活すれば{nl}位の高さが意味を失う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:005d2",
+   "jp": "ようするに、意味がなくなる前に{nl}魔王より強くなろうとしていたって{nl}ことかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00634",
+   "jp": "大筋は、そんなところでしょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そして、その計画を実行に移さなくては{nl}ならない理由ができた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:006d2",
+   "jp": "それが、魔王復活って言うわけね？{nl}一応、つじつまは{esc:09}{esc:20}…{esc:09}{esc:02}合うのかしら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00733",
+   "jp": "あくまで、俺の推測だがな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00769",
+   "jp": "逆に、あの行動は単なる先走りで{nl}魔王復活はまだまだ先、あせる必要は{nl}ないのかもしれないがな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00803",
+   "jp": "今さら、そんなフォローされても{nl}信じられるわけないでしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00854",
+   "jp": "それで、どうすんのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00882",
+   "jp": "魔王軍との最前線…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}東に向かおうと思う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:008ec",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}ムリね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00942",
+   "jp": "ああ、そっか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}東の街道って、戦の準備とか言って、{nl}今は止められているはずよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:009ae",
+   "jp": "今、通れるのはきっと{nl}ファミル軍の関係者くらいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:009f7",
+   "jp": "傭兵として紛れこめれば、{nl}話は早いのだが。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00a5c",
+   "jp": "それなら、依頼をお受けになれば{nl}よろしいですわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00aa3",
+   "jp": "まさか、{nl}あるのか{esc:09}{esc:20}…{esc:09}{esc:02}依頼が！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00ae0",
+   "jp": "はい{esc:09}{esc:20}。{esc:09}{esc:02}先日もギルドのマスター様が{nl}ネコの手も借りたいほど、人手が{nl}足りないと申しておりましたわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00b60",
+   "jp": "うかつだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もっと早く気づくべきだった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者様！　ギルドに急ぎましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00c16",
+   "jp": "それで、依頼を受けようってわけか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}賞金稼ぎの次は、傭兵かよ。{nl}まったく、忙しいやつらだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00c90",
+   "jp": "ま、オレの方は大歓迎だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんたらのウデなら、自信を持って{nl}紹介できるってもんだからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00d06",
+   "jp": "では、紹介状を頼めるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00d36",
+   "jp": "任せときなって{esc:09}{esc:20}…………{esc:09}{esc:02}ほらよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こいつがあれば、{esc:05}ファルコン{esc:01}までは{nl}通れるはずだぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00dd6",
+   "jp": "{esc:05}ファルコン{esc:01}までですって{esc:09}{esc:20}？{esc:09}{esc:02}{nl}わたしたちが行きたいのは、もっと先{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一体、どうしろっていうのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00e5c",
+   "jp": "それは、あんたらのがんばり次第だ。{nl}がんばって、軍に認められてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00eb7",
+   "jp": "魔王軍の本拠地に攻勢をかけるなんて{nl}噂もあるくらいだからな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}活躍場所には困らねえだろうさ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00f52",
+   "jp": "本拠地って言うなら、{nl}魔王はそこにいるんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:00fb8",
+   "jp": "おそらくそうだと思いますが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やはり、復活される前に、{nl}つきとめる必要があるか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:01049",
+   "jp": "ちょっと待って{esc:09}{esc:20}！{esc:09}{esc:02}{nl}{esc:05}ファルコン{esc:01}に向かうってことは{nl}樹海を通るのよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:010ce",
+   "jp": "{esc:05}漆黒の森{esc:01}の{esc:05}迷い道{esc:01}ね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それなら、進む前に情報を{nl}集めたほうがよさそうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:0115d",
+   "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}準備はしっかりしておけ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何が起きてもいいように備えてこそ{nl}一流の従者というものだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:011fe",
+   "jp": "もう行くのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それじゃ、がんばって来いよ！{nl}道中も、せいぜい気をつけてな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter07:01289",
+   "jp": "うん{esc:09}{esc:20}！{esc:09}{esc:02}　行ってきます！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

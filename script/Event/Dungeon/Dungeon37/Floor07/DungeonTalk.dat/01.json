@@ -1,0 +1,167 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0003c",
+   "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　ねぇ！　これ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00086",
+   "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:000bc",
+   "jp": "ちょっと！　グレイさん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}先に見つけたのはわたしよ！{nl}横取りしないでちょうだい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0012a",
+   "jp": "…ちっ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0016e",
+   "jp": "グレイ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0018f",
+   "jp": "{esc:03}癒しの石{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:001d3",
+   "jp": "これ{esc:09}{esc:20}…{esc:09}{esc:02}星の記憶じゃない…ね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00230",
+   "jp": "星の記憶だと思ったのですが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}残念です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00277",
+   "jp": "気にしないで。{nl}誰にでも間違いはあるし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:002da",
+   "jp": "さ、あとは、やくそうだけね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0030e",
+   "jp": "うん。どこにあるのかな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}奥まできたけど、{nl}それっぽいの、ないよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0039f",
+   "jp": "ええ…{esc:09}{esc:20}。{esc:09}{esc:02}今のところは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:003ca",
+   "jp": "あそこ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00441",
+   "jp": "！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0045d",
+   "jp": "あ、ありました{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やくそう{esc:09}{esc:20}…{esc:09}{esc:02}ここに！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:004c7",
+   "jp": "よかった{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それじゃ、それを{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00522",
+   "jp": "わぁ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0055e",
+   "jp": "ちょ、ちょっと～～{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんなのよ、この揺れは～～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:005b3",
+   "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　岩が！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あぶない！　逃げて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00620",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:00656",
+   "jp": "あ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:0068d",
+   "jp": "{esc:09}{esc:09}………………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/01:006c7",
+   "jp": "来るぞッ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

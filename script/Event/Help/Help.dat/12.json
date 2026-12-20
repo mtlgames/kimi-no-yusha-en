@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Help/Help.dat/12.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Help/Help.dat/12:0002e",
+   "jp": "ダンジョンを攻略すると、{nl}特定の場所に転送してくれる魔方陣が{nl}利用可能になることがあります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/12:00093",
+   "jp": "ダンジョンの深いところにある宝箱を{nl}取り逃してしまった場合や、",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/12:000db",
+   "jp": "依頼で再度そのダンジョンを{nl}訪れることになった場合などに{nl}利用すると便利です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

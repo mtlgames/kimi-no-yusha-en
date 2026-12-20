@@ -1,0 +1,160 @@
+{
+ "source": "data/_Data/Event/Town/Town02/Talk/Talk.dat/Chara01No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:00048",
+   "jp": "ようこそ、{esc:05}アルシス{esc:01}へ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今、ヒマなんだけどさ、{nl}なにか聞きたいことがあるのかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:000ad",
+   "jp": "この街のこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:000bb",
+   "jp": "この辺りのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:000cb",
+   "jp": "あなたのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:000e8",
+   "jp": "そうだなぁ{esc:09}{esc:20}。{esc:09}{esc:02}この街は砂漠に近く、{nl}砂漠越えをする人たちからは、{nl}憩いの街、なんて呼ばれてるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:00166",
+   "jp": "あの暑い砂漠地帯と、{nl}この街とを比べたら、{nl}はるかに涼しいからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:001be",
+   "jp": "それに、まぁ、この街自体が{nl}暑いと言えば暑いが、こんなの{nl}しばらくいたらなれるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:00219",
+   "jp": "砂漠越えをするなら、この街である程度{nl}暑さになれてから行くといい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:0026f",
+   "jp": "そうだなぁ。{nl}この辺りと言えば、やっぱり砂漠だな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:002b8",
+   "jp": "お、そうそう、おまえら、{nl}砂漠を甘くみるなよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:002f0",
+   "jp": "砂漠は広いし、暑いし、{nl}なにより、水場がねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:00335",
+   "jp": "気をつけなきゃ、{nl}あっと言う間に干上がってお陀仏だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:00380",
+   "jp": "そうなりたくなかったら、{nl}気をつけるんだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:003c0",
+   "jp": "俺か{esc:09}{esc:20}？{esc:09}{esc:02}　俺はハンス。{nl}生まれも育ちも{esc:05}アルシス{esc:01}だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:00413",
+   "jp": "今日は仕事が休みでな、{nl}ヒマしてたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:00452",
+   "jp": "家にいたら、母ちゃんに{nl}家事手伝えってどやされるから{nl}こうしてブラブラしてんのさ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:004bc",
+   "jp": "と、まぁ、ざっとこんなもんかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:004f4",
+   "jp": "わかったわ。感謝するわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:00524",
+   "jp": "ほかに聞きたいことはあるかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:0054e",
+   "jp": "ある",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:00554",
+   "jp": "特にない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara01No01:00577",
+   "jp": "またなにか、聞きたいことがあれば{nl}聞いてくれよな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

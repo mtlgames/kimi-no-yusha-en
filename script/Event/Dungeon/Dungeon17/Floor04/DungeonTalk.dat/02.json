@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:0003a",
+   "jp": "勝つには勝ったが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}勇者様のおっしゃる通りだ。{nl}確かに前よりも強くなっていた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:000a8",
+   "jp": "いや、それ以前に確実に倒したはずの{nl}魔族がなぜ生きている{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…気になるな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:00130",
+   "jp": "どっちにしたって、{nl}わたしたちの敵じゃなかったわね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:0017b",
+   "jp": "今度は、ちゃんとトドメを{nl}さしたんだし、結果は一緒よ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:001cb",
+   "jp": "それはそうだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:001e8",
+   "jp": "相変わらず、いい加減というか、{nl}単純というか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まったく、キミというやつは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:00275",
+   "jp": "それがティオちゃんのいいところだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:002b4",
+   "jp": "はいはい。{nl}別にそんなこと、どうでもいいわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:002f9",
+   "jp": "くだらないことばかり言ってないで、{nl}先を急ぎましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

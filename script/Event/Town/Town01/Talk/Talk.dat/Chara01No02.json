@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town01/Talk/Talk.dat/Chara01No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No02:00048",
+   "jp": "魔王が倒れるとは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}生きていてよかったわい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No02:00088",
+   "jp": "文献にあったような恐怖体験を{nl}しなくてよかったのは幸いじゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:00056",
+   "jp": "シルク、大丈夫？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:00081",
+   "jp": "おお、そなたたちか！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:000d1",
+   "jp": "約束通り、洞窟のほうは{nl}なんとか片付いたわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:00116",
+   "jp": "こちらも、たった今{nl}終わったところじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:00179",
+   "jp": "それから、族長さんも{nl}ちゃんと助けたから安心して。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:001c2",
+   "jp": "そうか……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お主たちには本当に世話になったの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:00235",
+   "jp": "気にする必要はない。{nl}俺たちの目的のためにしたことだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:00282",
+   "jp": "相変わらず、ひとこと多い男じゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:002e0",
+   "jp": "でも、タンゴさんの言うように{nl}これで神殿に行けるのよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:0032f",
+   "jp": "その通りじゃ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もはや、魔物に協力する必要はない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:00380",
+   "jp": "同族たちも、神殿から引き上げておるし{nl}海の道に邪魔は入らぬじゃろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:003ff",
+   "jp": "これで、港町の人たちとも{nl}また仲良くできるね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:00444",
+   "jp": "そうあってくれれば、よいのじゃが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:004a4",
+   "jp": "大丈夫よ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}町の人には、ちゃんと説明しに{nl}行ってるんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:004fe",
+   "jp": "そんなことよりも{esc:09}{esc:20}…{esc:09}{esc:02}じゃ！{nl}そもそもの原因の解決が先決じゃろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:0055f",
+   "jp": "ちゃんと覚えてるわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今度こそ魔物を倒して{nl}雲を止めてみせるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:005c3",
+   "jp": "それじゃあ、神殿の魔物退治に出発よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:00623",
+   "jp": "ティオ、慌てすぎだ。{nl}戦いの準備を忘れているぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:0066a",
+   "jp": "わかってるわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}まずは町、それから神殿{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これでいいんでしょ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/04:006d2",
+   "jp": "ホントしまらないわね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とにかく出発、さっさと行くわよー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00073",
+   "jp": "？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:0008d",
+   "jp": "みんな、どうしたの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ほらほら、止まってないで{nl}先に進むわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:0010a",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}いる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:0014d",
+   "jp": "う～ん{esc:09}{esc:20}…{esc:09}{esc:02}そこそこの大物ね。{nl}結構強そうな相手だわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:001bf",
+   "jp": "は、はい{esc:09}{esc:20}…{esc:09}{esc:02}あたしにもわかります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00220",
+   "jp": "とは言っても、ここまで来て{nl}引き返すわけにはいかぬじゃろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00271",
+   "jp": "それに、魔王を相手にしようという{nl}わらわたちが、闇の中の獣ごときを{nl}恐れるわけにはいかぬのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00308",
+   "jp": "そうだね。{nl}シルクの言う通りだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}みんな、行こうよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:003c5",
+   "jp": "相手にとって不足はない。{nl}本番前の肩慣らしだ…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}一気に仕留めてみせる！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00493",
+   "jp": "とりあえず魔物は倒したけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダさん。星鍵の調子はどう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00503",
+   "jp": "うん、なんともないよ。{nl}絶好調！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:0053d",
+   "jp": "本当かしら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだか軽すぎて、{nl}イマイチ信用できないのよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:005bc",
+   "jp": "あら、でもそれは旅をする上では{nl}すごい長所だと思うわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お姉さんの経験上は…ね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:0064d",
+   "jp": "そうそうそう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}その点、アロマなんかは完全合格だ。{nl}この中じゃ、あとはセラくらいだな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:006c1",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}どうも。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:006f6",
+   "jp": "どうして、いつもそうなるのよ！？{nl}あんた、ヒイキしてるんじゃないの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00772",
+   "jp": "あ、あの{esc:09}{esc:20}…{esc:09}{esc:02}ティオさん。{nl}それって、に、人形ですよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:007c8",
+   "jp": "言われなくたって、{nl}それくらい、わかってるわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00802",
+   "jp": "でも、いくら人形だからって、{nl}言っていいことと{nl}悪いことがあるでしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00861",
+   "jp": "はぅっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ご、ごめんなさい{esc:09}{esc:0C}！{esc:09}{esc:02}　ごめんなさい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:008d5",
+   "jp": "マー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00911",
+   "jp": "さて、あの連中は放っておくとして{nl}出口を探さなくてはな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00975",
+   "jp": "そうですわね～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、ここは行き止まりのようですし、{nl}道を間違えたのかもしれませんわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00a0e",
+   "jp": "{esc:09}{esc:09}…………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00a59",
+   "jp": "フィジェ、どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00a8a",
+   "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}かすかにですが、{nl}風を感じます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00af0",
+   "jp": "気のせいではないのか？{nl}俺は、なにも感じないが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00b3c",
+   "jp": "いいえ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あ{esc:09}{esc:20}…{esc:09}{esc:02}いえ、間違いありません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00ba8",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00bed",
+   "jp": "カベが新しい。岩がくずれて{nl}出口がふさがれた可能性が高い{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人が申しておりますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00c88",
+   "jp": "岩か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうだ、砕けそうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00cd9",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00d1c",
+   "jp": "皆さま、{nl}この人が岩を砕くそうですわ～{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さがってくださいまし～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00e35",
+   "jp": "開きましたわ～。{nl}さぁ、皆さま外へ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00e93",
+   "jp": "うわぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すごいや、さすがドランコだね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00f06",
+   "jp": "あら？　なに、どうしたの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}出口じゃない！？{nl}いつの間に…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00f73",
+   "jp": "ま、お主たちが、じゃれている間にも{nl}しっかりと仕事をしていた者が、{nl}おるということじゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:01001",
+   "jp": "話はあとだ。{nl}とにかく、一度外に出るぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:01085",
+   "jp": "ここが、{esc:05}死の大地{esc:01}…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔王のいる場所。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:010e1",
+   "jp": "なにもないところね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんな誰も来ないところじゃ{nl}見つからないわけだわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:0116a",
+   "jp": "ああ。{nl}だが、ついに探し当てた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここまで来れば、あと一息だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:011c9",
+   "jp": "うん、行こうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちは、{nl}そのために旅をしてきたんだから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

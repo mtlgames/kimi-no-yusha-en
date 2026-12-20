@@ -1,0 +1,104 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_006/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:0004f",
+   "jp": "よう、おかえり{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その顔だと、上手くいったみたいだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:00097",
+   "jp": "まさか本当に解決するとは{nl}思ってなかったから驚きだぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}てっきり、逃げて帰ってくるかと…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:0010f",
+   "jp": "え？{nl}だ、だって呪われ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:00140",
+   "jp": "呪われるってのはウソだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:00170",
+   "jp": "え{esc:09}{esc:20}…{esc:09}{esc:02}えぇぇぇえ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:001a2",
+   "jp": "誰も引き受けてくれねぇから{nl}つい、ウソを{esc:09}{esc:20}…{esc:09}{esc:02}な…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すまんな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:00204",
+   "jp": "んもう{esc:09}{esc:20}！{esc:09}{esc:02}　ひどいわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:0023a",
+   "jp": "だから、謝ってるじゃねぇか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほら、これ報酬だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:0028a",
+   "jp": "{esc:03}浴衣{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:002b4",
+   "jp": "{esc:03}魔除けのお守り{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:002fa",
+   "jp": "まったく…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もうそんなハッタリは二度と{nl}言わないでちょうだい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:00376",
+   "jp": "そうそう。{nl}ウソをつくのは、よくないって{nl}マーも言ってるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:003e9",
+   "jp": "マー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_006/EventQuest.dat/Clear:00409",
+   "jp": "ははは…悪い悪い{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあ、この次も頼むぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

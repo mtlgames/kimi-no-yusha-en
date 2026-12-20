@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/SavePoint/SavePoint_00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_00:00042",
+   "jp": "ＨＰ・ＳＰ全回復！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:0004f",
+   "jp": "この奥がアジトね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:0006c",
+   "jp": "ああ。では、作戦を開始しよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:000de",
+   "jp": "なに{esc:09}{esc:20}？{esc:09}{esc:02}　あんたたち。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00105",
+   "jp": "ねぇ、わたしたちを{nl}あなたたちの仲間にしてくれない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00174",
+   "jp": "ボクたち、盗賊になりたくて来たんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:001a3",
+   "jp": "ふぅん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここまで来れたってことは{nl}かなりの腕の持ち主ね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:001f2",
+   "jp": "よし、お頭に会わせてあげる。{nl}ついてきなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:0026e",
+   "jp": "（うまくいったわね）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:0028d",
+   "jp": "（そうだね。でも油断しちゃダメだよ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:002bc",
+   "jp": "（わかってるわ！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00319",
+   "jp": "お頭{esc:09}{esc:20}！{esc:09}{esc:02}　入団希望者が来ました！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00357",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　どいつだい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:0037c",
+   "jp": "こいつらです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:003d3",
+   "jp": "えへへ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:003e6",
+   "jp": "あ、あはは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:0043b",
+   "jp": "この抜けたやつらか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:0045a",
+   "jp": "はい。ここまで来れたんですから{nl}それなりの腕は持っているかと。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:004a2",
+   "jp": "そうか。わかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:004fc",
+   "jp": "（あ、ワンダさん、あれ！！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:0056b",
+   "jp": "うぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:005b7",
+   "jp": "（捕まっちゃったみたいだね）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:005de",
+   "jp": "（そうね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　あれだけ大きな口叩いてたのに{nl}　情けないわね）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:0065c",
+   "jp": "で、あんたたち、{nl}なんで盗賊になりたいんだい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00694",
+   "jp": "え、えっと、住んでた村が魔物に{nl}襲われちゃって{esc:09}{esc:20}…{esc:09}{esc:02}{nl}それで行くところがなくて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:006f1",
+   "jp": "そうか。それは、災難だねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だけど、それにしちゃあ{nl}随分小奇麗な格好をしてるねぇ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00763",
+   "jp": "わ、わたし、キレイ好きだから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00799",
+   "jp": "（タンゴさんたち、{nl}　うまくやってるかしら？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00802",
+   "jp": "ふん。まぁいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それで、あんたは、{nl}なんで盗賊になりたいんだい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00855",
+   "jp": "ねぇ、ちょっと聞いてもいい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:0087c",
+   "jp": "あ…ああ、なんだい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:008a8",
+   "jp": "なんでキミは盗賊やってるの？{nl}人から奪って、苦しめて、楽しい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:008f0",
+   "jp": "……あんた、何者？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:0093e",
+   "jp": "ワンダさん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00962",
+   "jp": "大丈夫。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00982",
+   "jp": "ねぇ、なんで？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:009d0",
+   "jp": "{esc:09}{esc:09}………………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:009fd",
+   "jp": "{esc:09}{esc:0C}………………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00a56",
+   "jp": "（ワンダさん…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00a8c",
+   "jp": "ぐぁぁぁぁぁ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00ad3",
+   "jp": "お、おかしらーーー！！{nl}逃げてくだせぇ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00b25",
+   "jp": "ぐぁ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00b59",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00baf",
+   "jp": "お、おい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なに{esc:09}{esc:20}…{esc:09}{esc:02}なにが起こってるんだい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00c20",
+   "jp": "勇者様、ご無事ですかっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00c7b",
+   "jp": "うん。平気だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00c96",
+   "jp": "なんなのよ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なんなのよ…あんたたちっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/01:00cd2",
+   "jp": "くっ…{esc:09}{esc:20}！{esc:09}{esc:02}　こうなったら…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

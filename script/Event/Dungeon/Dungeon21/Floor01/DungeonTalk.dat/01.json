@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:0004f",
+   "jp": "すごい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}遺跡の中に{nl}こんな場所があるなんて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:0009f",
+   "jp": "でも、さすがよね。{nl}こんな場所を探し出してまで{nl}魔物退治をしようっていうんだから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:000fa",
+   "jp": "そんな勇者さまなら、{nl}旅の間もずっと頼りにできそうだわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:0015c",
+   "jp": "マー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:0017f",
+   "jp": "それにしても、勇者さまはどこ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もっと奥に行ったのかしら…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:001cd",
+   "jp": "マー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:001ed",
+   "jp": "なぁに、マー。どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:0021f",
+   "jp": "マッマッ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:00241",
+   "jp": "そんな所でじっとしてるなら{nl}おいて行くわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:00277",
+   "jp": "マー…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:00297",
+   "jp": "わたしは、早く勇者さまを捜さなくちゃ{nl}いけないんだから{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ほら、行くわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_00/Fl_01.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_00/Fl_01.dat/01:0001a",
+   "jp": "まずは試験に合格しなきゃ！{nl}でなきゃ、なんのために{nl}ここまで来たのか、わからないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

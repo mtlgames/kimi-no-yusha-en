@@ -1,0 +1,433 @@
+{
+ "source": "data/_Data/Event/Town/Town07/Top/Top.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00060",
+   "jp": "よう、あんたら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00098",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:0010d",
+   "jp": "フェイス！？{nl}ねぇ、どうしてこんなところにいるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00156",
+   "jp": "ああ、それか。{nl}あんたたちが樹海に行ったって{nl}聞いたんでな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:001a8",
+   "jp": "戻ってくれば、{nl}この街に寄るだろうと思って、{nl}待ってたってわけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:0022e",
+   "jp": "なるほどな。{nl}情報の出どころは、{nl}ジップ船長ということか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:0029f",
+   "jp": "船長さん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:002c1",
+   "jp": "よかった。{nl}ちゃんと無事に帰ってきてたのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00304",
+   "jp": "元気も元気、{nl}城のおエラ方から、飛空船の修理代を{nl}ぶんどって、帰っていったぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00368",
+   "jp": "…それで、{nl}あんたらのほうはどうなんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:003cb",
+   "jp": "どう…って、なにが？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:003ea",
+   "jp": "いや、なにがって…{nl}例の星鍵を直しに行ってたんだろ？{nl}そっちはどうなったんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00472",
+   "jp": "星鍵…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00492",
+   "jp": "そんなものは、{nl}とっくの昔に直してあるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:004d3",
+   "jp": "そいつは、よかった。{nl}ついでってわけでもないが、{nl}こっちにもいい報せがあるんだぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:0055f",
+   "jp": "？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00579",
+   "jp": "理由はわからねぇが、{nl}火山の先にいた魔軍が、{nl}また後退しはじめたって話だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:005cc",
+   "jp": "随分、数も減ったらしいし…{nl}このまま、戦争が終わってくれりゃ{nl}いいんだがな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:0062e",
+   "jp": "終わったよ。{nl}ね、ティオちゃん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00691",
+   "jp": "そうよねぇ…？{nl}…ふふ…ふふふふふふふふ……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:006d6",
+   "jp": "な、なんだ…？{nl}どうしたんだ、あんた？{nl}いきなり笑い出したりして。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:0072e",
+   "jp": "あのね…フェイスさん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:0075c",
+   "jp": "魔王は、も{esc:09}{esc:0C}・う・{esc:09}{esc:02}倒したの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00799",
+   "jp": "お…おい…。{nl}それは…本当の話なのか！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:007f9",
+   "jp": "うん、本当だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00842",
+   "jp": "簡単には信じられないだろうが、{nl}事実だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00881",
+   "jp": "魔王を倒し、{nl}死の大地にある魔界の門、{nl}確実に封印した。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:008cf",
+   "jp": "まさか、魔王まで倒してくるとはな。{nl}まったく…あんたらには{nl}驚かされっぱなしだぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00937",
+   "jp": "それで証拠は……いらねぇか。{nl}現に魔軍が退却してるっていうのが、{nl}なによりの証拠だろうからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:009ab",
+   "jp": "よし…！{nl}ちょっと待っててくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00a24",
+   "jp": "フェイスさん…{nl}急にどうしたのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00a77",
+   "jp": "悪かった。{nl}…随分、待たせちまったみたいだな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00abc",
+   "jp": "…一体、なにしてたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00add",
+   "jp": "ああ。{nl}早速、伝令を走らせてもらった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00b1a",
+   "jp": "勇者の凱旋。{nl}あと２、３日もすれば、{nl}大陸中に知れ渡るだろうぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00b94",
+   "jp": "うむ。{nl}よい報せが、早く届いて{nl}悪いことは一つもないのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00be6",
+   "jp": "おかげで、{nl}わらわたちが報せる手間も{nl}はぶけたわけじゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00c36",
+   "jp": "それで、あんたたちは{nl}これからどうする？{nl}ファミル城にでも、来るか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00cb1",
+   "jp": "お城？{nl}わたしたちの凱旋パーティーとか！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00d13",
+   "jp": "それに、魔王退治のご褒美…{nl}なんてこともあるかもしれないわね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00d68",
+   "jp": "あー…そのへんは多分、無理だな…。{nl}今度の戦いは、魔物相手の守り戦だ。{nl}領土もお宝も、手に入れてないだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00de8",
+   "jp": "ま…もらえたとして、{nl}いいとこ、小むずかしい名前の{nl}肩書きくらいじゃねぇのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00e6d",
+   "jp": "…それだけ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00eb2",
+   "jp": "いや、それだけではない。{nl}騎士以上の位を与えるとなれば{nl}儀礼や式の準備が必要だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00f18",
+   "jp": "礼儀作法の勉強や礼服の仕立て、{nl}しばらく身動きがとれなくなるはずだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00f73",
+   "jp": "そんなの冗談じゃないわ！{nl}わたしは、絶対に行かないわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:00fe3",
+   "jp": "あ～、そういうのはあたしもパス。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:01039",
+   "jp": "ま、経験者から言わせてもらえば、{nl}確かに、オススメはできねぇな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:010ae",
+   "jp": "と言うわけで、ティオちゃんは{nl}次の街に旅立つのでありました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:01122",
+   "jp": "ワンダさん…どうしてあなたが",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:01156",
+   "jp": "じゃあ、お城に行くの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:01184",
+   "jp": "行くわけないでしょ…そんなトコ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:011af",
+   "jp": "行くなら、{esc:05}ティアンディリー{esc:01}でしょ。{nl}お城とは反対方向よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:01226",
+   "jp": "さて…それじゃオレは、{nl}そろそろ「そんなトコ」に{nl}戻らせてもらうとするか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:01286",
+   "jp": "あれ…もう、戻っちゃうの？{nl}騎士っていうのも、大変なのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:012ca",
+   "jp": "まぁな。あんたたちも、{nl}近くまで来ることがあったら、{nl}顔くらいは見せてくれよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:0132e",
+   "jp": "元気でな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:01394",
+   "jp": "行っちゃったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:013dd",
+   "jp": "ええ。俺たちも、{nl}この街で一息ついたらすぐに出発です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:0142a",
+   "jp": "そのころには、わたしたちの活躍も{nl}知れ渡ってるだろうし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/01:0147b",
+   "jp": "{esc:05}ティアンディリー{esc:01}の街では、{nl}いよいよ、勇者さまの凱旋パレードね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

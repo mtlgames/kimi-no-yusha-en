@@ -1,0 +1,90 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/01:00047",
+   "jp": "こ、ここから先が{esc:05}魔境{esc:01}です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物も、かなり強くなるので{nl}その{esc:09}{esc:20}…{esc:09}{esc:02}気をつけてください！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/01:000d9",
+   "jp": "ふぅん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、木にふさがれてて{nl}これ以上、先には進めないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/01:00153",
+   "jp": "それに、この木{esc:09}{esc:20}。{esc:09}{esc:02}文字みたいなやつが{nl}書いてあって、なんだか怪しいわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/01:001d8",
+   "jp": "これは…{nl}文献にある勇者の術法式に似ているな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/01:0021d",
+   "jp": "ふむ。{nl}どうやら、結界のようだが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}これは、空間を閉じているのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/01:0029b",
+   "jp": "はぅ{esc:09}{esc:20}…{esc:09}{esc:02}わ、忘れてました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}結界を解除しないと、{nl}{esc:05}魔境{esc:01}には入れないんでした！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/01:00330",
+   "jp": "もう、しっかりしてよね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/01:00362",
+   "jp": "い、今すぐ結界を解除します！{nl}待っててください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/01:003cd",
+   "jp": "随分複雑な術法式のようだが、{nl}本当に解けるのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/01:00414",
+   "jp": "は、は、はい！{nl}では{esc:09}{esc:20}…{esc:09}{esc:02}はじめます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/01:00476",
+   "jp": "{esc:09}{esc:09}………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/01:004c2",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}イクストゥイ・ジェイハンエトゥィ・{nl}エイクセス・ジグニール・エツテッセ・{nl}アクゴウィセス{esc:0F}{esc:10}リネー{esc:09}{esc:20}ー{esc:09}{esc:02}ツェ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

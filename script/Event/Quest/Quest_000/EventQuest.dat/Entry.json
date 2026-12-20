@@ -1,0 +1,48 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_000/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_000/EventQuest.dat/Entry:00050",
+   "jp": "{esc:05}恵みの森{esc:01}に魔物が出たらしくてな。{nl}みんな、野草採りや狩りにも{nl}行けずに困ってんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_000/EventQuest.dat/Entry:000af",
+   "jp": "じゃあ、その魔物を倒せばいいのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_000/EventQuest.dat/Entry:000dc",
+   "jp": "ああ。{nl}とくにあそこに出てくる{esc:05}ゴブリン{esc:01}は{nl}凶暴だって話だぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_000/EventQuest.dat/Entry:00125",
+   "jp": "くれぐれも油断するなよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_000/EventQuest.dat/Entry:00155",
+   "jp": "ふふっ！　もちろんよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ソルシィエになったわたしの力、{nl}見せてあげるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_000/EventQuest.dat/Entry:001dc",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

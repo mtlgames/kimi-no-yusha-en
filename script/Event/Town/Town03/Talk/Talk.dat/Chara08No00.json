@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara08No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara08No00:00064",
+   "jp": "３匹の変な魔物たちが、{esc:05}暗紫の森{esc:01}で{nl}怪しいことをしていたそうだけど、{nl}いなくなったみたいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara08No00:000d8",
+   "jp": "私も聞いた話だから、よく知らないけど{nl}とてもユニークな魔物みたいよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara08No00:00142",
+   "jp": "その魔物たちがいなくなったおかげで、{nl}{esc:05}暗紫の森{esc:01}で、通れなかったところが{nl}通れるようになったそうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara08No00:001be",
+   "jp": "腕に自信があるのなら、お宝探しに{nl}行ってみてはどうかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

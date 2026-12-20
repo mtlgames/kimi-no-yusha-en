@@ -1,0 +1,48 @@
+{
+ "source": "data/_Data/Event/Town/Town07/Talk/Talk.dat/Chara01No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara01No01:00048",
+   "jp": "あら、アロマにセラ、それとトム。{nl}今日はどうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara01No01:00084",
+   "jp": "情報収集よ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara01No01:00090",
+   "jp": "休憩よ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara01No01:000b1",
+   "jp": "あら、なにかいい情報があったら{nl}私にも教えてね{esc:09}{esc:20}？{esc:09}{esc:02}　協力はするわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara01No01:00117",
+   "jp": "あら、そう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここの宿はわりといいから、{nl}しっかり休めると思うわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara01No01:00179",
+   "jp": "それじゃ、私は用があるから{nl}じゃあね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

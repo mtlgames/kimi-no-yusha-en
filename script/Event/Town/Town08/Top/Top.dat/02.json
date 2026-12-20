@@ -1,0 +1,1182 @@
+{
+ "source": "data/_Data/Event/Town/Town08/Top/Top.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00053",
+   "jp": "準備もできたし、これであとは{nl}魔物を待つばかりだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:000b1",
+   "jp": "…別に待たなくていいわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00104",
+   "jp": "それより、勇者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}先ほどの戦いで、東側の城壁に大きな{nl}被害が出ているようです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00172",
+   "jp": "魔王軍も東に移動しているようですし、{nl}俺たちも東側を守るべきかと。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:001cb",
+   "jp": "タンゴがそう言うなら、間違いないよ。{nl}ボクたちも、さっそく移動しよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00228",
+   "jp": "さっきの場所からじゃ、{nl}いざというとき{nl}間に合いそうもないもんね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00280",
+   "jp": "では、さっそく移動しましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:002e4",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:002f9",
+   "jp": "やば…{esc:09}{esc:20}…{esc:09}{esc:02}ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もう攻撃が始まっちゃってるみたいよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0036b",
+   "jp": "この方向、正門と宝物庫か{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どちらも放ってはおけないが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:003b5",
+   "jp": "正門を守る",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:003c1",
+   "jp": "宝物庫を守る",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00403",
+   "jp": "正門に行こう。{nl}こっちの魔物のほうが強い。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00444",
+   "jp": "敵の本隊というわけか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}了解しました。{nl}このまま正門に向かいましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:004c9",
+   "jp": "ま、待って…{nl}何か来るわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0053a",
+   "jp": "…魔物！{esc:09}{esc:20}？{esc:09}{esc:02}　正門を抜けてきたか。{nl}ちょうどいい、ここで食い止めてやる！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:005ec",
+   "jp": "正門なら、ちゃんと兵士さんが{nl}守ってるはず{esc:09}{esc:20}！{esc:09}{esc:02}　わたしたちは、{nl}宝物庫に行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0070b",
+   "jp": "み、味方か！？{nl}助かった…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0073e",
+   "jp": "ええい、{nl}魔物に渡すよりはマシだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00777",
+   "jp": "宝物庫の中の物は、好きに使え{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その代わり、なんとしてでも、{nl}ここを守りきってくれ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:007ec",
+   "jp": "{esc:03}マジックストーン{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0081e",
+   "jp": "{esc:03}まじかる粉{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0084a",
+   "jp": "{esc:03}エリクシル{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:008a7",
+   "jp": "ボクたちが来たからには大丈夫だよ。{nl}あぶないから、キミはさがってて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00984",
+   "jp": "この魔物で最後だよ。{nl}みんながんばって！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:009b8",
+   "jp": "任せといて。{nl}全力で相手をしてあげるわっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00a6b",
+   "jp": "この魔物で最後。{nl}みんな、一気に決着をつけるよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00aa7",
+   "jp": "さぁ、観念しなさい。{nl}従者の名において、成敗してあげるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00b1c",
+   "jp": "ティオ、前に出すぎるな！！{nl}キミの役目は勇者様のサポートだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00b6f",
+   "jp": "わ、わかってるわよっ！{nl}ええいっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00c1a",
+   "jp": "ふぅ…やっと終わった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ううん{esc:09}{esc:20}、{esc:09}{esc:02}本当に終わったのよね…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00c8f",
+   "jp": "は、はい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物たちも、{nl}完全に引き上げたと思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00ce5",
+   "jp": "ふ…ふふふふ{esc:09}{esc:20}。{esc:09}{esc:02}タンゴさん、どう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}これでわたしも、ちゃんとソルシィエ{nl}らしくなったって、認めて……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00da6",
+   "jp": "あ、あれ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}タンゴさんは？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00e0b",
+   "jp": "{esc:09}{esc:09}…………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00e4b",
+   "jp": "ちょっと、どこ行ってたのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00e7f",
+   "jp": "どうした。{nl}俺になにか用でもあるのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00ebc",
+   "jp": "う、ううん…なんでもないわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00ef2",
+   "jp": "それよりも、{nl}砦の兵士から、伝言をもらった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00f28",
+   "jp": "なんでも、{nl}この砦の指揮官から{nl}俺たちに話があるそうだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00f76",
+   "jp": "指揮官って{esc:09}{esc:20}、{esc:09}{esc:02}砦の一番偉い人でしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どうしてわたしたちに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:00ffd",
+   "jp": "わからないときは、聞いてみれば{nl}いいんだよ。行ってみよう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01077",
+   "jp": "あっ、ワンダさん。{nl}ちょっと待ってってば！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:010f2",
+   "jp": "よーう、おまえら！{nl}相変わらず、元気そうだな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01137",
+   "jp": "フェイスさん！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ここにいるってことは…まさか{nl}フェイスさんが砦の偉い人…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:011a1",
+   "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレがそんなガラかよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:011e4",
+   "jp": "砦のエライ人ってのはだな{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0121c",
+   "jp": "お、来た来た{esc:09}{esc:20}。{esc:09}{esc:02}{nl}このゲイリーさんのことだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01297",
+   "jp": "そう、キミたちを呼んだのはこの私だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:012d3",
+   "jp": "改めて自己紹介させてもらおう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とはいえ、キミたちに階級を誇る{nl}必要はあるまい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01334",
+   "jp": "ゲイリーだ。{nl}この砦の指揮官を務めている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0138b",
+   "jp": "それで{esc:09}{esc:20}、{esc:09}{esc:02}そのような方が{nl}俺たちに何の用ですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:013cb",
+   "jp": "キミたちが、かなりの使い手だと{nl}そこの彼から聞かされてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0141c",
+   "jp": "その、キミたちの目から見た{nl}意見を聞かせてもらいたいのだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01491",
+   "jp": "まぁ{esc:09}{esc:20}、{esc:09}{esc:02}なんだか知らないけど、{nl}わたしたちの意見でいいなら…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:014df",
+   "jp": "見ての通り、我々は今、{nl}魔王軍と戦い続けている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01519",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ええ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01534",
+   "jp": "だが、日ごとに力を強める魔王軍に{nl}対して、苦戦を強いられている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0157e",
+   "jp": "このまま戦いが続いたと仮定して{nl}我々は、いつまでこの砦を{nl}守り続けられるだろうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:015e6",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01639",
+   "jp": "先ほどと同じような{nl}大軍での攻撃が続けば、{nl}そう長くは持たないでしょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:016b8",
+   "jp": "わたしも、そう思う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:016e4",
+   "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}覚悟はしていたが、面と向かって{nl}言われるのは、厳しいものだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0173f",
+   "jp": "無論、そのことでキミたちを{nl}責めるつもりはない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:017aa",
+   "jp": "それで、どうするつもりだい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:017d1",
+   "jp": "まさか、そんな反省会のために{nl}オレたちを呼んだわけじゃないんだろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0181d",
+   "jp": "少し話がそれたようだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}では、本題に移らせてもらう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01870",
+   "jp": "勝ち目がないと言われても、{nl}我々は逃げ出すわけにはいかなくてな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:018ba",
+   "jp": "ならば、なんとしても勝つための戦い{esc:09}{esc:20}。{esc:09}{esc:02}{nl}敵の本拠地を落とすための戦いを{nl}しなくてはなるまい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01956",
+   "jp": "じゃが、本拠地を狙うとしても{nl}守りにまわられたらどうする{esc:09}{esc:20}？{esc:09}{esc:02}{nl}到底、攻めきれるものではあるまい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:019d2",
+   "jp": "確かに{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、もし{esc:09}{esc:20}…{esc:09}{esc:02}やつらの軍勢を{nl}外に誘い出せるとしたら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01a5a",
+   "jp": "そんなことできるの？{nl}でも、どうやって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01a9b",
+   "jp": "砦の全軍で野戦を仕掛ける{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさかやつらも、{nl}それが囮だとは思わぬだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01b03",
+   "jp": "しかも、やっかいな砦から{nl}ノコノコ出てきた人間を{nl}放っておくはずもない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01b54",
+   "jp": "この機を逃がしてなるものかと{nl}必ず、襲い掛かってくるはずだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01ba7",
+   "jp": "その隙をつく。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01bf1",
+   "jp": "囮か{esc:09}{esc:20}。{esc:09}{esc:02}{nl}しかし、砦の全軍を使うとは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01c29",
+   "jp": "砦を襲う魔物は、まるで誰かに操られて{nl}いるかのような統率力をみせている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01c7b",
+   "jp": "あるいは、有能な指揮官の存在か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どちらにしても、そいつを倒せば{nl}大きな混乱を与えることが出来る。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01cf0",
+   "jp": "混乱した魔王軍なら、撃退することも{nl}可能だろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}試すだけの価値はあるはずだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01d5c",
+   "jp": "だが、危険すぎる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}援軍は来ないのか？　合流できれば、{nl}犠牲を抑えることも{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01de9",
+   "jp": "ま、それが期待できるなら、{nl}こういう話には、ならねーだろうぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01e5c",
+   "jp": "確かに、大きな犠牲が出るだろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、このまま砦を守り続けるだけでは{nl}誰一人生き残ることはできまい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01ed3",
+   "jp": "兵たちを生かすための作戦だ。{nl}キミたちの力を貸してもらいたい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01f49",
+   "jp": "それで{esc:09}{esc:20}、{esc:09}{esc:02}{nl}ボクたちはなにをすればいいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01f83",
+   "jp": "キミたちには、別働隊として{nl}本拠地を攻める役を頼みたい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:01ff3",
+   "jp": "兵士たちだけではなく、{nl}世界の命運も…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}全てが俺たちにかかってくるわけか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0205d",
+   "jp": "…{esc:09}{esc:20}…{esc:09}{esc:02}重いな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:020ab",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02109",
+   "jp": "ワンダさん、どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0213d",
+   "jp": "うん{esc:09}{esc:20}…{esc:09}{esc:02}ボクは引き受けようと思う{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、そこは魔王がいるかもしれない{nl}ところだよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:021b7",
+   "jp": "だから、ここから先どうするかは{nl}みんなが、一人一人決めて欲しいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02236",
+   "jp": "そうですね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}元々、魔王を倒すため旅をしてきた{nl}者ばかりではありません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0229c",
+   "jp": "あまり時間はありませんが、{nl}一度よく、考えてもらいましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:022ef",
+   "jp": "そんなこと言う割に、タンゴさん…{nl}自分は数に入れてないのね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02342",
+   "jp": "俺が従者である以上、勇者様とともに{nl}進むのは当たり前のことだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02397",
+   "jp": "それよりティオ、キミはどうする{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ここから先、ついてこなくても{nl}恥ではないのだぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02407",
+   "jp": "（わたしはソルシィエだもの、{nl}　勇者様と一緒に{nl}　行くのがあたりまえだけど…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0245f",
+   "jp": "でも、兵士たちが気になる",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02479",
+   "jp": "迷うことはない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:024a2",
+   "jp": "ちょっと待って！{nl}別に行きたくないって、{nl}わけじゃないの…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:024f4",
+   "jp": "でもやっぱり、兵士さんたちを{nl}犠牲にはできないわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにか別の作戦のほうが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02581",
+   "jp": "ティオちゃん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:025a9",
+   "jp": "だって、みんな死んじゃうかも{nl}しれないんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:025f0",
+   "jp": "そんなの、背負えないわよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしにはムリ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02661",
+   "jp": "やれやれ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}また、随分と軽く見られたもんだぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:026b2",
+   "jp": "フェイスさん…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:026e0",
+   "jp": "この砦で命をはってる連中は、{nl}なにも命令だから、{nl}戦ってるってわけじゃねぇんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02739",
+   "jp": "人類の存亡とか、世界平和だとか、{nl}そんな大それたモンじゃねーけどな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02796",
+   "jp": "みんな守りたい物があるから、{nl}ふん張ってるんじゃねーか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:027e5",
+   "jp": "で、でも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0282d",
+   "jp": "ティオちゃん、ボクだって心配だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02867",
+   "jp": "でも今は、戦わなくちゃいけないときで{nl}こんなに味方してくれる人たちがいる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:028c8",
+   "jp": "だから、ボクはみんなを信じて、{nl}みんなに信じてもらえるように{nl}がんばろうと思うんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02932",
+   "jp": "ワンダさん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0297a",
+   "jp": "そういうこった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}誰だって、やっておけばよかった{nl}なんて後悔、したくはないだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:029e8",
+   "jp": "ま、本当に危険なのは、{nl}別働隊として本拠地に切り込む{nl}あんたたちのほうなんだがな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02a52",
+   "jp": "わかったわ。{nl}もう、なにも言わない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02a8d",
+   "jp": "わたしも、ワンダさんと一緒に戦う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02ae8",
+   "jp": "そうか、引き受けてくれるか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}兵たちへの優しさも含め、キミの気持ち{nl}ありがたく、受け取らせてもらおう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02b6c",
+   "jp": "心より{esc:02}感謝する{esc:01}{esc:09}{esc:20}。{esc:09}{esc:02}{nl}我々も、一人でも多く{nl}犠牲を減らせるよう、努力しよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02c02",
+   "jp": "わたしだってソルシィエだもの{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ついて行くわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02c51",
+   "jp": "あたりまえじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02c9b",
+   "jp": "ティオちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02ce2",
+   "jp": "ティオ、本当にいいのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02d05",
+   "jp": "キミのほかに何人かは、{nl}兵士たちのほうを、助けてもらおうと{nl}思っていたのだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02d6b",
+   "jp": "二手にわかれるってこと？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02d9b",
+   "jp": "でも、それじゃ戦力が{esc:09}{esc:20}…{esc:09}{esc:02}{nl}タンゴさんたちのほうが{nl}あぶなくなるじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02dff",
+   "jp": "だが、兵士たちを心配していては、{nl}勇者様も、力を出しきれない{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02e7c",
+   "jp": "おいおい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんたたち、あんまり{nl}オレたちのこと軽く見るなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02ed8",
+   "jp": "そんなつもりはないのだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02f0c",
+   "jp": "気持ちはありがたいんだがな、{nl}兵士たちにとってここは、{nl}自分たちの国なんだぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02f70",
+   "jp": "それを守ろうってときに、{nl}まともに協力もできないんじゃ、{nl}格好悪過ぎるだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:02ff6",
+   "jp": "それは、そうだけど！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03022",
+   "jp": "心配しなさんな。{nl}別に、死にに行こうって{nl}わけじゃねーんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03074",
+   "jp": "たまには、オレたちや兵士のことも{nl}信じてみろよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:030bb",
+   "jp": "う、うん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、フェイスさん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あとのことは、任せたわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03123",
+   "jp": "任せておけって言いたいところだが、{nl}正直、あんたたちが頼りなんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0317c",
+   "jp": "作戦が成功すれば、オレたちだって{nl}楽ができるんだからよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よろしく頼むぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03205",
+   "jp": "成功すれば{esc:09}{esc:20}…{esc:09}{esc:02}か。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03260",
+   "jp": "役に立つかはわからんが{nl}キミたちに、これを渡しておこう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:032ab",
+   "jp": "{esc:03}退魔の指輪{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:032f0",
+   "jp": "ボクたちに{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ありがとう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0331c",
+   "jp": "礼は無用だ。キミたちは兵士ではないが{nl}共に作戦の成功を望む者同士…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}そう、仲間なのだからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0338b",
+   "jp": "え？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:033a7",
+   "jp": "いや{esc:09}{esc:20}…{esc:09}{esc:02}いささか都合が良すぎたか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これは本来なら、我々兵士だけで{nl}解決すべき問題なのだからな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:0342d",
+   "jp": "ううん{esc:09}{esc:20}。{esc:09}{esc:02}ボクには使える力と、{nl}それを使うべき場所があった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03479",
+   "jp": "戦う理由なんて、{nl}それだけで充分だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:034b6",
+   "jp": "それに{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:034da",
+   "jp": "ボクたちは元々、この世界を守るために{nl}旅をしてるんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}気にしなくたっていいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03569",
+   "jp": "そういうこと{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから本拠地の攻撃は{nl}わたしたちに任せておいて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:035ec",
+   "jp": "そうすると、{nl}とりあえずティオは決まりか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03643",
+   "jp": "マ{esc:09}{esc:20}！{esc:09}{esc:02}　ママ{esc:09}{esc:20}！{esc:09}{esc:02}　マー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03681",
+   "jp": "ふ…{esc:09}{esc:20}。{esc:09}{esc:02}キミもだったな。{nl}わかっているさ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:036e9",
+   "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}ボクもご一緒させてください{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクは従者では、ありませんけど、{nl}皆さんのお役に立ちたいんです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03791",
+   "jp": "そういうことじゃな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わらわたちの旅の理由を考えれば{nl}当然の答えじゃろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03817",
+   "jp": "アタシたちの場合、{nl}危険な相手を倒すほど賞金の額が{nl}跳ね上がるでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03875",
+   "jp": "うふふっ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}同行する理由は、{nl}そんなところにしておいて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:038e9",
+   "jp": "うん。色々問題ある発言だけど、{nl}アロマさんらしいわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一応、正論っぽいし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03974",
+   "jp": "それにしても、アロマはともかく{nl}頼りねーメンツだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほっといたら全滅するんじゃねーか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:039ea",
+   "jp": "仕方ねーな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここは、セラにも同行を頼んでみるか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03a3b",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}わかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03a6f",
+   "jp": "お{esc:09}{esc:20}…{esc:09}{esc:02}即答か{esc:09}{esc:20}？{esc:09}{esc:02}　さすがはセラだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03ab5",
+   "jp": "仲間のために危険もかえりみねーとは、{nl}ますます、惚れなおしちまいそうだぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03b16",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}どうも。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03b48",
+   "jp": "…ええと{esc:09}{esc:20}、{esc:09}{esc:02}とにかく抜ける人はなし！{nl}全員作戦に参加ってことね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03ba5",
+   "jp": "それじゃ、急いで準備しましょう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}モタモタしてたら、また魔王軍が{nl}攻めてくるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/02:03c34",
+   "jp": "うん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}みんな…ありがとう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

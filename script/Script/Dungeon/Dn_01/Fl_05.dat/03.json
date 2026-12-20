@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_01/Fl_05.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_01/Fl_05.dat/03:0005c",
+   "jp": "まだ、指定された魔物を{nl}倒していないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

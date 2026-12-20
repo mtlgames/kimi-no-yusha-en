@@ -1,0 +1,97 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_024/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:00053",
+   "jp": "よう、おかえり。{nl}無事、盗賊を倒せたみてぇだな。{nl}感心感心。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:00098",
+   "jp": "ほらよ、報酬だ。{nl}また、この次も頼むぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:000da",
+   "jp": "{esc:03}盗賊のバンダナ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:0010a",
+   "jp": "{esc:03}スキルストーン{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:0015e",
+   "jp": "{esc:09}{esc:09}………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:001a1",
+   "jp": "あら？　セラ…{esc:09}{esc:20}？{esc:09}{esc:02}　どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:00213",
+   "jp": "とりあえず、まあな。{nl}おまえがバカには違いないが{esc:09}{esc:20}！{esc:09}{esc:02}{nl}助けてくれたことには感謝だ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:00281",
+   "jp": "トムがそう言うのなら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…{esc:09}{esc:20}…{esc:09}{esc:02}一応……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオ{esc:09}{esc:20}…{esc:09}{esc:02}ちょっとだけありがとう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:00303",
+   "jp": "二人とも、ぜーんぜん{nl}心がこもってないじゃないの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もっと感謝しなさーい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:0036d",
+   "jp": "うるせえ！　このトーヘンボク{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おまえなど、オレのローキックで{nl}痛めつけてやる{esc:09}{esc:20}！{esc:09}{esc:02}　ガハハハ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:003ef",
+   "jp": "キー！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}セラさんは許しても{nl}アンタは許せなーーい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:00443",
+   "jp": "{esc:09}{esc:09}………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_024/EventQuest.dat/Clear:00491",
+   "jp": "ふふっ。{nl}セラも素直じゃないのねえ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

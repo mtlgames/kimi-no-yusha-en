@@ -1,0 +1,671 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:0004f",
+   "jp": "あ、ティオちゃん、いたよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00074",
+   "jp": "あら、今練習してるのかしら…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:000c9",
+   "jp": "……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00106",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00138",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}なんで飛べないのかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00199",
+   "jp": "あらら。{nl}本当に飛べないみたいね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:001c7",
+   "jp": "がんばってはいるようだが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あれでは到底無理だな。{nl}魔力を上手く使いこなしていない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:0025c",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}だが、{nl}精一杯やろうとしているのは{nl}見てとれるな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:002d2",
+   "jp": "がんばればきっと飛べますよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00327",
+   "jp": "あっちに行ってみようよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00391",
+   "jp": "ねぇ、そこのあなた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:003bd",
+   "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　あ、もしかして{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:003f7",
+   "jp": "ええ{esc:09}{esc:20}。{esc:09}{esc:02}頼まれて、{nl}あなたの魔法の先生を{nl}することになったティオよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00457",
+   "jp": "ボク、ルイスっていうんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ねぇ、おねえちゃん、魔法、見せて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:004b4",
+   "jp": "ええ、いいわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、その前にあなたの魔法{nl}見せてくれる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00501",
+   "jp": "どれくらいのものか{nl}見ておきたいの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00540",
+   "jp": "う、うん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うまくできるかわからないけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:0058d",
+   "jp": "{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:005e5",
+   "jp": "……っ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00607",
+   "jp": "失敗しちゃった…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00631",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}今のままじゃ、飛べないわねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00664",
+   "jp": "うぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00688",
+   "jp": "え、あ…{esc:09}{esc:20}！{esc:09}{esc:02}　と{esc:09}{esc:20}…{esc:09}{esc:02}飛べるわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたしが教えるんだもの！{nl}だ、だからがんばりましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00744",
+   "jp": "また{esc:09}{esc:20}…{esc:09}{esc:02}失敗だ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00767",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:0078c",
+   "jp": "うぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:007cd",
+   "jp": "厳しいんじゃないか？{nl}今の彼には。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00824",
+   "jp": "そうねぇ。どんなにがんばっても{nl}報われないこともあるわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00893",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}あきらめが肝心。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:008e3",
+   "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}ね{esc:09}{esc:20}。{esc:09}{esc:02}でも、このわたしが{nl}教えてるんだから、飛べるわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00964",
+   "jp": "だが{esc:09}{esc:20}…{esc:09}{esc:02}かなりの時間、{nl}練習しているがこれでは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほかにもっといいやり方が{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:009fd",
+   "jp": "もういいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00a21",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00a30",
+   "jp": "ボクが、いくらやっても{nl}ダメなことくらい、わかってるよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00a72",
+   "jp": "もういい！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ボクには空を飛ぶことなんて{nl}ムリだったんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00aca",
+   "jp": "そんなことないわ。{nl}最初は難しい{esc:09}{esc:20}…{esc:09}{esc:02}かもしれないけど{nl}がんばればできるわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00b25",
+   "jp": "でも{esc:0F}{esc:10}！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00b88",
+   "jp": "…ほら{esc:09}{esc:20}、{esc:09}{esc:02}後ろに乗りなさい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたを乗せて、飛んであげるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00beb",
+   "jp": "う、うん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00c2a",
+   "jp": "じゃあ、行くわよ～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00cb5",
+   "jp": "…うわぁ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00cca",
+   "jp": "どう{esc:09}{esc:20}？{esc:09}{esc:02}　気持ちいいでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00cf7",
+   "jp": "うん！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}すごい、気持ちいいよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00d2b",
+   "jp": "風が心地いいわねー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00d4a",
+   "jp": "うん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00d6a",
+   "jp": "{esc:09}{esc:09}………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00d98",
+   "jp": "ルイス…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00dba",
+   "jp": "おねえちゃん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}飛ぶって、こんなに気持ちがいい{nl}ものだったんだね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00e0f",
+   "jp": "だからボク、がんばる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もう１度、自分でこの景色を{nl}見るためにがんばるよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00e77",
+   "jp": "その意気よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00ee6",
+   "jp": "わぁ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00ef9",
+   "jp": "か、風が…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00f12",
+   "jp": "お、落ちるぅ～～～～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00f35",
+   "jp": "うわぁ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00f81",
+   "jp": "ルイス！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}（ダメ、間に合わないっ！！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00fe3",
+   "jp": "ティオちゃん、大丈夫だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01015",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　ワンダさん…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01074",
+   "jp": "ほら、この子は無事だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01097",
+   "jp": "お、おねえちゃん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:010e2",
+   "jp": "よ、よかったぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01135",
+   "jp": "ねぇ、空を飛ぶのはいいけど、{nl}こういう危険なこともあるから{nl}気をつけようね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:0118a",
+   "jp": "うん…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:011aa",
+   "jp": "じゃあ、地上に降りよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:011f9",
+   "jp": "ええ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01262",
+   "jp": "まったく{esc:09}{esc:20}…{esc:09}{esc:02}{nl}キミは一体なにをしているんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:012ab",
+   "jp": "げ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:012bc",
+   "jp": "ホウキに乗せるなら乗せるで{nl}ちゃんと安全に{nl}配慮するのが義務だろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01309",
+   "jp": "もし、彼の身になにかあったら{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01360",
+   "jp": "おねえちゃん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}早く、教えてよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:013c8",
+   "jp": "そ、そうね{esc:09}{esc:20}！{esc:09}{esc:02}　わかったわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01402",
+   "jp": "待て。まだ話は終わって{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:0142d",
+   "jp": "おねえちゃん、早く早く！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01462",
+   "jp": "はーい！{esc:09}{esc:20}！{esc:09}{esc:02}　今、行くわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:014ad",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}これだから{nl}従者として半人前なんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01508",
+   "jp": "まぁまぁ。{nl}ティオちゃんもがんばってると思うよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:0154f",
+   "jp": "あんなに楽しそうにあの子の{nl}{esc:05}先生{esc:01}やってるし、{nl}今回はね、大目に見てあげて？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:015b3",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}…確かにそうですね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}たまには、こういうことがあっても{nl}いいと思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01654",
+   "jp": "じゃあ、さっきのことをもう一度…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01681",
+   "jp": "うん…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:016c4",
+   "jp": "{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:10}っ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:016ec",
+   "jp": "意識を集中して{esc:09}{esc:20}！{esc:09}{esc:02}　乱しちゃダメ！{nl}練習したんだから、いけるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01743",
+   "jp": "{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:10}！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01798",
+   "jp": "う、わぁ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:017c0",
+   "jp": "やったじゃない！{esc:09}{esc:20}！{esc:09}{esc:02}　飛べてるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01800",
+   "jp": "う、うん！！{nl}やったよ、おねえちゃん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01832",
+   "jp": "おねえちゃん、ボク、{nl}練習したらもっと上手くなるかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01872",
+   "jp": "ええ、もちろん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんたって、ソルシィエである{nl}このわたしが教えたんだもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:018cf",
+   "jp": "じゃあ、次、おねえちゃんたちに{nl}会うときまでには、びっくりするほど{nl}上達してみせるよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:0192f",
+   "jp": "楽しみにしているわ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01943",
+   "jp": "練習サボっちゃダメよ？",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:0196a",
+   "jp": "ええ、楽しみにしているわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:0198f",
+   "jp": "おねえちゃん、ありがとう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:019c0",
+   "jp": "練習サボっちゃダメよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:019e1",
+   "jp": "うん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:01a35",
+   "jp": "そろそろ日も暮れてくるから戻るぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

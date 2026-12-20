@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:00044",
+   "jp": "それにしても、随分長い洞窟ね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どこまで続いているのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:000a1",
+   "jp": "相変わらずジメジメしてて、{nl}気持ち悪いし{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うう、引き返したくなってきたわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:0011e",
+   "jp": "海の近くだからね。{nl}ジメジメは仕方ないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:0017d",
+   "jp": "帰りたければ、好きにするがいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}外から来た魔物と、挟み撃ちに{nl}されても構わないならな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:00218",
+   "jp": "…………？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:00256",
+   "jp": "ワンダさん、どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:00286",
+   "jp": "風だ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:002c7",
+   "jp": "これだけ長い洞窟です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もしかしたら、ほかにも地上へ通じる道{nl}があるのかもしれません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:0035c",
+   "jp": "それって、出口の話！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ほらほら、タンゴさん。{nl}さっさと奥に進むわよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor09/DungeonTalk.dat/01:003c2",
+   "jp": "まったく、ゲンキンなやつだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

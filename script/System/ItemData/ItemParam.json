@@ -1,0 +1,720 @@
+{
+ "source": "data/_Data/System/ItemData/ItemParam.dat",
+ "format": "param",
+ "entries": [
+  {
+   "id": "System/ItemData/ItemParam:000",
+   "jp": "やくそう",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:001",
+   "jp": "上やくそう",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:002",
+   "jp": "極上やくそう",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:003",
+   "jp": "エリクシル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:004",
+   "jp": "潤しの水",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:005",
+   "jp": "癒しの水",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:006",
+   "jp": "まじかる草",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:007",
+   "jp": "上まじかる草",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:008",
+   "jp": "極上まじかる草",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:009",
+   "jp": "まじかる粉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:010",
+   "jp": "まじかるスプレー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:011",
+   "jp": "解毒薬",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:012",
+   "jp": "目薬",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:013",
+   "jp": "星のミント",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:014",
+   "jp": "清めのおふだ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:015",
+   "jp": "精霊の粉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:016",
+   "jp": "万能薬",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:017",
+   "jp": "万能スプレー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:018",
+   "jp": "聖者の十字架",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:019",
+   "jp": "星の十字架",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:020",
+   "jp": "星の雫",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:021",
+   "jp": "ドローベル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:022",
+   "jp": "アウェイベル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:023",
+   "jp": "ライフストーン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:024",
+   "jp": "マジックストーン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:025",
+   "jp": "パワーストーン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:026",
+   "jp": "インテリストーン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:027",
+   "jp": "ディフェンストーン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:028",
+   "jp": "ハートフルストーン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:029",
+   "jp": "クイックストーン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:030",
+   "jp": "スキルストーン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:031",
+   "jp": "ラックストーン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:032",
+   "jp": "イセキノコ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:033",
+   "jp": "果実",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:034",
+   "jp": "カレーまんじゅう",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:035",
+   "jp": "ディンク鳥の塩漬け",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:036",
+   "jp": "砂イモのパン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:037",
+   "jp": "ディバコのチョコ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:038",
+   "jp": "イノシシの燻製",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:039",
+   "jp": "星貝",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:040",
+   "jp": "フローディアの実",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:041",
+   "jp": "星海フルーツの缶詰",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:042",
+   "jp": "盗賊ナベ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:043",
+   "jp": "コカトリスの涙",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:044",
+   "jp": "炎矢の玉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:045",
+   "jp": "炎魔の玉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:046",
+   "jp": "黒炎魔の玉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:047",
+   "jp": "氷矢の玉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:048",
+   "jp": "氷魔の玉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:049",
+   "jp": "黒氷魔の玉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:050",
+   "jp": "雷矢の玉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:051",
+   "jp": "雷魔の玉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:052",
+   "jp": "黒雷魔の玉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:053",
+   "jp": "風矢の玉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:054",
+   "jp": "風魔の玉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:055",
+   "jp": "黒風魔の玉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:056",
+   "jp": "エクスピル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:057",
+   "jp": "ティム草の根",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:058",
+   "jp": "スライム玉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:059",
+   "jp": "コウモリの心臓",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:060",
+   "jp": "スライムの雫",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:061",
+   "jp": "ゴブリンの肉",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:062",
+   "jp": "炎の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:063",
+   "jp": "氷の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:064",
+   "jp": "雷の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:065",
+   "jp": "風の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:066",
+   "jp": "相反の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:067",
+   "jp": "隕石の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:068",
+   "jp": "魔方陣の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:069",
+   "jp": "星の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:070",
+   "jp": "鳳凰の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:071",
+   "jp": "錬銀の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:072",
+   "jp": "剣帝の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:073",
+   "jp": "竜の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:074",
+   "jp": "獣拳の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:075",
+   "jp": "海の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:076",
+   "jp": "雪の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:077",
+   "jp": "光矢の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:078",
+   "jp": "重雷の覚醒書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:079",
+   "jp": "コカトリスタンプ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:080",
+   "jp": "ヴァーユの結晶",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:081",
+   "jp": "古い銀貨",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:082",
+   "jp": "キレイな石",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:083",
+   "jp": "勇者伝説の本",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:084",
+   "jp": "花束",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:085",
+   "jp": "幸運の女神像",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:086",
+   "jp": "キラキラ石",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:087",
+   "jp": "謎の宝珠",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:088",
+   "jp": "聖者の像",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:089",
+   "jp": "安らぎの石",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:090",
+   "jp": "癒しの石",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:091",
+   "jp": "不思議な鍵",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:092",
+   "jp": "時の石版",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:093",
+   "jp": "たいまつ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:094",
+   "jp": "潮騒の宝珠・赤",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:095",
+   "jp": "潮騒の宝珠・青",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:096",
+   "jp": "神の塔の宝珠・赤",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:097",
+   "jp": "煌きの宝珠・赤",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:098",
+   "jp": "煌きの宝珠・青",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:099",
+   "jp": "煌きの宝珠・黄",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:100",
+   "jp": "煌きの宝珠・緑",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:101",
+   "jp": "時の宝珠・赤",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:102",
+   "jp": "時の宝珠・青",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:103",
+   "jp": "時の宝珠・黄",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:104",
+   "jp": "時の宝珠・緑",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:105",
+   "jp": "凍てつく宝珠・赤",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:106",
+   "jp": "凍てつく宝珠・青",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:107",
+   "jp": "凍てつく宝珠・黄",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:108",
+   "jp": "凍てつく宝珠・緑",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:109",
+   "jp": "勲章・仁",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:110",
+   "jp": "勲章・知",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:111",
+   "jp": "勲章・義",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:112",
+   "jp": "勲章・礼",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:113",
+   "jp": "勲章・信",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:114",
+   "jp": "勲章・忠",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:115",
+   "jp": "勲章・孝",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:116",
+   "jp": "勲章・悌",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:117",
+   "jp": "勲章・勇",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ItemParam:118",
+   "jp": "勲章・和",
+   "en": "",
+   "max": 65535
+  }
+ ]
+}

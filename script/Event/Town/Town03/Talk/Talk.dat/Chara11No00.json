@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara11No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara11No00:00048",
+   "jp": "あんたたち、{nl}{esc:05}漆黒の森{esc:01}に行くなら気をつけろよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara11No00:00084",
+   "jp": "あそこは迷いやすいところがあって、{nl}順路を間違えると、{nl}なかなか出てこられなくなる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara11No00:000e1",
+   "jp": "もし行くなら、{nl}用心することだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

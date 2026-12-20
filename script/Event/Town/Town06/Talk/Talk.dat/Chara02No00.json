@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town06/Talk/Talk.dat/Chara02No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara02No00:00036",
+   "jp": "そういえば、久しく{esc:05}風の遺跡{esc:01}に{nl}行ってないわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara02No00:00074",
+   "jp": "あそこってさ、風が強いところが{nl}あるんだけど、ゆっくり進まないと{nl}飛ばされちゃうのよねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara02No00:000e4",
+   "jp": "昔はよく飛ばされたっけ…。{nl}ああ、懐かしいなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

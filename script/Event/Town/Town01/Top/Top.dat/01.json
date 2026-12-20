@@ -1,0 +1,489 @@
+{
+ "source": "data/_Data/Event/Town/Town01/Top/Top.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:0006b",
+   "jp": "はい、船長さん。{nl}探していた船の部品って、これでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}確かに渡したわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:000d3",
+   "jp": "おぉ！{esc:09}{esc:20}？{esc:09}{esc:02}　お{esc:09}{esc:20}…{esc:09}{esc:02}おい{nl}一体どこでこれを{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00126",
+   "jp": "う～ん。{nl}説明が面倒ね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00157",
+   "jp": "とにかく、魔物も退治してきたし{nl}事件は一件落着！{nl}それでいいじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:001d7",
+   "jp": "ねぇ、{nl}これで、船は飛べるんだよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00212",
+   "jp": "ああ、もちろんだとも！{nl}ちぃっとばかり、待っててくれや…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00281",
+   "jp": "野郎ども！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:002e1",
+   "jp": "へい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:002f4",
+   "jp": "出航だ{esc:09}{esc:20}！{esc:09}{esc:02}　船の準備をしろぃ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00327",
+   "jp": "合点でぃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00361",
+   "jp": "帆を揚げろ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}陸地のアカをそぎ落とせ！！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}寝てた分だけ気合を見せろ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:003f7",
+   "jp": "おおーーーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:0044d",
+   "jp": "す、すごい迫力ね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00479",
+   "jp": "なんだか楽しそうだね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}へい！　へい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:004b1",
+   "jp": "ちょっと、ワンダさん。{nl}恥ずかしいからやめてよね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:004fa",
+   "jp": "合点でぃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00515",
+   "jp": "なぁ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}君たちが魔物を退治して{nl}くれたんだって！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00599",
+   "jp": "ええ、そんなところかしら！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:005cb",
+   "jp": "強そうには見えないんだけどなぁ。{nl}いやはや、大したもんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00640",
+   "jp": "マ{esc:09}{esc:20}！{esc:09}{esc:02}　マ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:0066c",
+   "jp": "ああ、悪い悪い。{nl}キミも頑張ってくれたんだな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ははは。勇ましい限りじゃないか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:006cd",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:0070d",
+   "jp": "おい、そこ！{nl}サボってんじゃねぇ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00759",
+   "jp": "へい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:0077f",
+   "jp": "ったく、目を離すとすぐこれだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:007ca",
+   "jp": "お頭{esc:09}{esc:20}！{esc:09}{esc:02}　準備できました！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00815",
+   "jp": "おう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}待たせたな、客人。{nl}出航の準備ができたようだぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00881",
+   "jp": "え、なに？{nl}もう、乗っても平気なの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:008bc",
+   "jp": "おうよ。船の部品{esc:0F}{esc:0E}{esc:10}{nl}浮翼が戻る日を夢見て、{nl}整備だけは欠かさなかったからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00922",
+   "jp": "なんにしたって、{nl}みんなあんたらのおかげだぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00967",
+   "jp": "ふふ、当然よ！{nl}勇者さまとソルシィエの{nl}最強パーティーなんだから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:009bf",
+   "jp": "勇者様と{nl}ソルシィエねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:009f2",
+   "jp": "なによ{esc:09}{esc:20}？{esc:09}{esc:02}　助けてもらったくせに{nl}信じないつもり？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00a41",
+   "jp": "おいおい、悪気はねぇんだ。{nl}そんなに怒るなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00a86",
+   "jp": "この街にとって、あんたらが{nl}恩人ってことに変わりはねぇ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00ac8",
+   "jp": "誰がなんと言おうとあんたらは{esc:0F}{esc:0E}{esc:0E}{esc:10}{nl}オレたちを救ってくれた{nl}勇者様なんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00b2c",
+   "jp": "船長さん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00b5d",
+   "jp": "さぁて、お客人。{nl}出発の準備はお済みかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00b92",
+   "jp": "準備オーケー",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00ba0",
+   "jp": "買い物してから…",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00bcb",
+   "jp": "もちろんよ！{nl}それじゃ船長さん、よろしくね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00c51",
+   "jp": "よし、野郎ども、出航だーー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00c9a",
+   "jp": "合点でぃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00ce3",
+   "jp": "お！{esc:09}{esc:20}？{esc:09}{esc:02}　船長もようやく営業再開か。{nl}やっぱりこうでなくっちゃ、{nl}風港って気がしねぇぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00d6a",
+   "jp": "大陸横断、再開の第一便か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これでこの街もまた、{nl}にぎやかになりそうだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00dfb",
+   "jp": "ティオちゃん、本当によかったね。{nl}ほら、街の人たちも{nl}なんだかうれしそうだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00e50",
+   "jp": "ええ、同感だわ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00e60",
+   "jp": "前とあまり変わらない気が…",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00e95",
+   "jp": "ええ、そうね。{nl}やっぱり、勇者一行の旅立ちは{nl}こうでなくっちゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00f0c",
+   "jp": "…大げさかもしれねぇがな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今日まで、飛べなかった間のオレたちは{nl}半分死んでたようなもんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00f86",
+   "jp": "え？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:00fa2",
+   "jp": "あんたらには、本当に世話になった。{nl}改めて礼を言わせてもらうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…{esc:02}ありがとな{esc:01}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:01041",
+   "jp": "船長さん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:0106c",
+   "jp": "うーん{esc:09}{esc:20}…{esc:09}{esc:02}どうかしら？{nl}船が飛んだだけなんだし、{nl}そんなに変わらない気がするけど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:010fb",
+   "jp": "なんだ、まるで実感がわかないって{nl}顔をしてやがるな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:01139",
+   "jp": "それじゃ、そんなゲンキンなやつらに{esc:09}{esc:20}。{esc:09}{esc:02}{nl}形あるお礼ってやつを{nl}贈らせてもらうとするか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:011a7",
+   "jp": "{esc:03}聖者の十字架{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:011fe",
+   "jp": "もらえないよ。{nl}別にお礼が欲しくて、{nl}魔物退治をしたわけじゃないし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:01258",
+   "jp": "気にするなって。{nl}せめてもの気持ちなんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:0128c",
+   "jp": "受け取ってもらえねぇと、{nl}オレが困っちまう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:012f0",
+   "jp": "ほら、ワンダさん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}船長さんがそこまで言うんだから、{nl}もらっておきなさいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:01378",
+   "jp": "うん、それじゃあ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ありがとう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}大切に使わせてもらうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:01419",
+   "jp": "おっと、風向きが変わってきやがった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おい、野郎ども。追い風だ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}一気に進め、気合を入れなおせ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:01497",
+   "jp": "おおおおおおぉぉぉぉぉぉ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:014de",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:0151a",
+   "jp": "新しい大陸{esc:09}{esc:20}。{esc:09}{esc:02}{nl}新しい冒険{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふふっ{esc:09}{esc:20}…{esc:09}{esc:02}なにが起きるか楽しみだわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:015a4",
+   "jp": "{esc:09}{esc:09}………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:015e8",
+   "jp": "あん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まだ準備が済んでなかったのか。{nl}まぁ、そういうことなら仕方ねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Top/Top.dat/01:0164e",
+   "jp": "こっちは、いつでも出られるように{nl}しておくからよ。{nl}準備が出来たら声をかけてくれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

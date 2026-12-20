@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/02:00071",
+   "jp": "新しいエクサ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}やっぱり稼動してる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/02:000b4",
+   "jp": "守るべき物もなく戦う存在か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}兵器とはいえ、哀れだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/02:0012c",
+   "jp": "みんな。{nl}油断しないでいこう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

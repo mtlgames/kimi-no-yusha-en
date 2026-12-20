@@ -1,0 +1,244 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara03No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:0004b",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　どうした？{nl}なにか聞きたいことでもあるのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:0009c",
+   "jp": "そうねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:000b6",
+   "jp": "この街のこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:000c4",
+   "jp": "この辺りのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:000d4",
+   "jp": "あなたのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:000f1",
+   "jp": "そうだなぁ…{esc:09}{esc:20}。{esc:09}{esc:02}ティオ様もこの街に{nl}住んでるんだから、ここが魔法都市{nl}だってのはわかるよな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:0015c",
+   "jp": "魔法都市なだけに、{nl}結構、人の出入りは多いぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00194",
+   "jp": "大陸の方から、わざわざ魔法を{nl}学びに来るやつもいるし、{nl}大きな図書館もあるしな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:001fa",
+   "jp": "ここは、魔法を学ぶには{nl}かなりいい環境がそろってるぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00247",
+   "jp": "あとは{esc:09}{esc:20}…{esc:09}{esc:02}そうだな。{nl}名家のリッヂモンド家がある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00296",
+   "jp": "ふふ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:002a7",
+   "jp": "まぁ、そこのお嬢様は{nl}じゃじゃ馬だとか言う噂は{nl}あるが{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:002ee",
+   "jp": "所詮はただの噂だ。{nl}ティオ様は気にする必要はない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00337",
+   "jp": "そ、そう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:0035b",
+   "jp": "まぁ、大体こんなもんさ。{nl}どうだ{esc:09}{esc:20}？{esc:09}{esc:02}　わかったか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:003a4",
+   "jp": "そうだなぁ。{nl}この辺のこととなると…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:003d4",
+   "jp": "そうだそうだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}少し行ったところに、{nl}{esc:05}試しの遺跡{esc:01}があるな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00423",
+   "jp": "あそこは、いろんな試験とかで{nl}使われる遺跡さ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:0045b",
+   "jp": "構造もほかの遺跡よりかは{nl}わかりやすくなっているらしいぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:0049f",
+   "jp": "ああ、あと森な。{nl}この街には欠かせない大事な森。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:004d9",
+   "jp": "結構、いろんな食料が採れるんで{nl}重宝されてるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00515",
+   "jp": "でも、魔物も出るから気をつけなきゃ{nl}ダメだ{esc:09}{esc:20}。{esc:09}{esc:02}何人か森に入って、{nl}出てこなかったって話も聞いている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00595",
+   "jp": "と、まぁ、大体こんなもんさ。{nl}どうだ{esc:09}{esc:20}？{esc:09}{esc:02}　少しはわかったか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:005eb",
+   "jp": "俺{esc:09}{esc:20}？{esc:09}{esc:02}　俺のことって言っても{esc:09}{esc:20}…{esc:09}{esc:02}{nl}面白くねぇぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:0063e",
+   "jp": "構わないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00655",
+   "jp": "仕方ねぇな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかったよ、話してやるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00691",
+   "jp": "俺はラッド{esc:09}{esc:20}。{esc:09}{esc:02}えーと{esc:09}{esc:20}…{esc:09}{esc:02}まぁ、{nl}この街でいろんな観光客に対して、{nl}街の案内をしている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00709",
+   "jp": "なるほどねー。{nl}それで詳しいのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00742",
+   "jp": "まぁ、大体こんなもんさ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うまく説明できなくて悪いが{nl}これで勘弁してくれよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:007b4",
+   "jp": "ええ。わかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:007de",
+   "jp": "ほかに聞きたいことはあるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00806",
+   "jp": "ある",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:0080c",
+   "jp": "特にない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara03No00:00822",
+   "jp": "そっか。{nl}んじゃ、がんばれよ、ティオ様。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:0004b",
+   "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}はぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:0006c",
+   "jp": "よかった…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00090",
+   "jp": "ええ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}本当によかったぁー…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:000f5",
+   "jp": "ふむ。魔法が使えなくなったのは{nl}一過性のものだったようだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:0013f",
+   "jp": "これでまたワンダさんと一緒に{nl}旅ができるわぁ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:001aa",
+   "jp": "…あの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:001ca",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　あなた…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:001f1",
+   "jp": "…ごめんなさい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もう{esc:09}{esc:20}…{esc:09}{esc:02}こんなあぶないことはしないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:0024e",
+   "jp": "調子いいわね。そんなんで{nl}わたしのこの心についた傷は{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:002c1",
+   "jp": "ティオちゃん。{nl}魔法が戻ったんだから、{nl}もういいでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:0030f",
+   "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}わかったわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00365",
+   "jp": "お、お姉さん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:0038b",
+   "jp": "な、なに…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:003af",
+   "jp": "わたし、お姉さんみたいな{nl}魔法使いを目指すわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だから、色々と教えて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00437",
+   "jp": "よかったな、ティオ。{nl}気に入られたみたいだぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:0047c",
+   "jp": "えぇぇぇえ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:004c6",
+   "jp": "さて、それじゃ、街に戻ろう。{nl}そろそろ日も暮れてくるころだし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00560",
+   "jp": "ねぇねぇ、じゃあ、これは！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00587",
+   "jp": "えーと{esc:09}{esc:20}…{esc:09}{esc:02}それは{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:005ea",
+   "jp": "なんだかんだ言って、{nl}ティオちゃん楽しそうだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00624",
+   "jp": "ええ。ですが、質問されて{nl}答えられていないものもありますが。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00677",
+   "jp": "あはは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:006c8",
+   "jp": "じゃあこれは！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:006f0",
+   "jp": "そ、それは…{esc:09}{esc:20}。{esc:09}{esc:02}そうね{esc:09}{esc:20}…{esc:09}{esc:02}{nl}あそこにいるメガネの目つきの悪い{nl}お兄さんに聞いてみなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00789",
+   "jp": "なっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:007bc",
+   "jp": "お兄さん！{nl}これ、どうなってるかわかる！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00817",
+   "jp": "はー…{esc:09}{esc:20}。{esc:09}{esc:02}質問責めだなんて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}あー…頭が痛くなったわー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:0088c",
+   "jp": "ティオちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:008b2",
+   "jp": "あら？　なぁに{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさかワンダさんもなにか質問？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00901",
+   "jp": "違うよ。あのねタンゴが{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00955",
+   "jp": "な{esc:09}{esc:20}…{esc:09}{esc:02}な…っ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00976",
+   "jp": "じゃあ、そういうことだから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:009d0",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:009ff",
+   "jp": "それなりに戦力になるのに{nl}魔法が使えなくなるとはな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00a4c",
+   "jp": "痛い限りだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00a72",
+   "jp": "だが、ティオのことを思うならば、{nl}ここで故郷に帰すべきだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00ac7",
+   "jp": "キツイ言い方をしてしまったが、{nl}死なれてしまうよりは…な。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00b22",
+   "jp": "冗談でしょ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あのタンゴさんが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00b65",
+   "jp": "（口うるさくて堅いやつだけど、{nl}　意外といいやつじゃない）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00bdf",
+   "jp": "{esc:09}{esc:09}………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00c0f",
+   "jp": "なんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00c2f",
+   "jp": "なんでもないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00c57",
+   "jp": "おかしなやつだな。まさか{nl}先ほどの爆発で頭でも打ったか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00ca6",
+   "jp": "失礼ね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00cc6",
+   "jp": "{esc:09}{esc:09}………………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00cfc",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ふふ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00d24",
+   "jp": "（やはり、打ち所が悪かったのか…？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

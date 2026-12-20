@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara07No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara07No00:00092",
+   "jp": "ここから東にある{esc:05}恵みの森{esc:01}なんだけど、{nl}魔物の凶暴化で封鎖されていた{nl}ところがあったのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara07No00:00104",
+   "jp": "でも、最近、その辺りの魔物も{nl}大人しくなったから、封鎖されていた{nl}ところも、通れるようになったよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara07No00:00173",
+   "jp": "東にある{esc:05}恵みの森{esc:01}の魔物も{nl}最近は、大人しくなったわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara07No00:001c4",
+   "jp": "これでまた、果実の収穫ができるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Town/Town10/Top/Top.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town10/Top/Top.dat/02:00038",
+   "jp": "ふふ…！　集まったわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これで、あのおじさんを{nl}ギャフンと言わせてやるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_023/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_023/EventQuest.dat/Clear:00051",
+   "jp": "よう、おかえり。{nl}うまくやったみてぇじゃねぇか。{nl}依頼人大喜びだったぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_023/EventQuest.dat/Clear:000af",
+   "jp": "ほら、これは報酬だ。{nl}また次も頼むぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_023/EventQuest.dat/Clear:000eb",
+   "jp": "{esc:03}雪魔法・吹雪{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

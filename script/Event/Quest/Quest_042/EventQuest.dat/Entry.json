@@ -1,0 +1,139 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_042/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00053",
+   "jp": "おう、今回はな、{nl}美容のためのクスリの材料を{nl}取ってきてくれっていう依頼だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:000b5",
+   "jp": "美容のためのクスリ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんだか、いつもと違うわね。{nl}女の人の依頼かしら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:0013e",
+   "jp": "オンナとしては、いつまでも{nl}キレイでいたいですからね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:001ab",
+   "jp": "姉さま。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:001e9",
+   "jp": "わかってるわ。{nl}もし、値打ちものなら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふふっ、面白そうだわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00265",
+   "jp": "変な気を起こすでないぞ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これは依頼なんじゃからな。{nl}まったく…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:002f1",
+   "jp": "それで材料って{nl}どんなものがあるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:0032c",
+   "jp": "おう、ちょっと待ってろ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確かこの辺にメモが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:0037d",
+   "jp": "あったあった…{esc:09}{esc:20}。{esc:09}{esc:02}えーと…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:003b7",
+   "jp": "スライムが落とす、{nl}{esc:03}スライム玉{esc:01}を８個だそうだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00400",
+   "jp": "{esc:03}スライム玉{esc:01}？？{nl}そんなものがクスリになるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:0046b",
+   "jp": "そういう怪しいものほど、{nl}効くんじゃないのかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:004b2",
+   "jp": "ふぅん…。まぁ、いいわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:03}スライム玉{esc:01}を８個ね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}確かに引き受けたわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00543",
+   "jp": "おう、気をつけろよ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00592",
+   "jp": "ウフ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやら、受けてくれる子{esc:09}{esc:20}…{esc:09}{esc:02}{nl}見つかったみたいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:005f2",
+   "jp": "あ、ああ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00609",
+   "jp": "ねぇ、今度アタシとデートにでも{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:00643",
+   "jp": "さぁ、仕事だ仕事！{nl}かなりたまってるから{nl}片付けなきゃなぁ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_042/EventQuest.dat/Entry:006b0",
+   "jp": "アン{esc:09}{esc:20}…{esc:09}{esc:02}もう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}冷たいんだから…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

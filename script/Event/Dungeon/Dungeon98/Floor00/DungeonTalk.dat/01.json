@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon98/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon98/Floor00/DungeonTalk.dat/01:00028",
+   "jp": "チャプター００{nl}ストーリーピース００",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon98/Floor00/DungeonTalk.dat/01:0007d",
+   "jp": "チャプター００{nl}ストーリーピース０１",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon98/Floor00/DungeonTalk.dat/01:000d2",
+   "jp": "チャプター００{nl}ストーリーピース０２",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

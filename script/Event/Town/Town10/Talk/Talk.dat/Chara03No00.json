@@ -1,0 +1,237 @@
+{
+ "source": "data/_Data/Event/Town/Town10/Talk/Talk.dat/Chara03No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0004f",
+   "jp": "勇者様に従者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにか知りたいことがありましたら、{nl}遠慮なく、お聞きください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:000bd",
+   "jp": "そうねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:000d7",
+   "jp": "この城のこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:000e5",
+   "jp": "この辺りのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:000f5",
+   "jp": "あなたのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0011c",
+   "jp": "ここは、我々騎士たちで{nl}構成されております。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00152",
+   "jp": "ここでは、騎士としての{nl}礼節を重んじています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00197",
+   "jp": "ですので、礼節はキチンと{nl}お願いしますね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:001d8",
+   "jp": "それと、ここではやはり、{nl}大騎士フェイス様が圧倒的な{nl}支持を得ていますね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0022b",
+   "jp": "枠にとらわれた考えをしない{nl}自由なお方…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0026c",
+   "jp": "私の憧れです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00292",
+   "jp": "ここだけの話ですが、{nl}逆にフェイス様のことを{nl}悪く言う人たちもいます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:002e1",
+   "jp": "大騎士でありながら、{nl}取る行動は型外れ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00313",
+   "jp": "礼節、伝統を重んじるここでは、{nl}フェイス様の行動を{nl}理解できない人もいます…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00377",
+   "jp": "ですが、いざとなれば、{nl}皆、協力して戦いますので、{nl}悪い人たちではありません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:003e2",
+   "jp": "この辺りは特になにもありません。{nl}あるとすれば{esc:09}{esc:20}…{esc:09}{esc:02}そうですね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00432",
+   "jp": "{esc:05}ボスティック火山{esc:01}と、{esc:05}レイングレイ{esc:01}が{nl}近いことくらいでしょうか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00482",
+   "jp": "ああ、あと、しばらく行けば、{nl}星海を見ることができます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:004d1",
+   "jp": "空気の澄んだ夜に、{nl}星海に行くと、遠くに{esc:05}バシャーン{esc:01}の{nl}町の灯りが見えることがあります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00541",
+   "jp": "ただ、危険なので、{nl}あまりオススメはできません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00588",
+   "jp": "景色だけを楽しむのならば、{nl}平原などもよいかもしれません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:005e0",
+   "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}ですね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0060e",
+   "jp": "私はフェイス様に憧れて、{nl}ここに入ったんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00646",
+   "jp": "以前、フェイス様に{nl}助けていただいたことがあって、",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0068f",
+   "jp": "それで、フェイス様のお力になれれば、{nl}と思って、日々精進しています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:006df",
+   "jp": "ざっとですが、以上になります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00715",
+   "jp": "ご満足いただけましたか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0073b",
+   "jp": "ええ。感謝するわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00758",
+   "jp": "ほかに聞きたいことはございますか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00786",
+   "jp": "ある",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0078c",
+   "jp": "特にない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:007a5",
+   "jp": "また、なにか気になる点や、{nl}知りたいことなどがありましたら、{nl}遠慮なくお声がけください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00806",
+   "jp": "では、失礼します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

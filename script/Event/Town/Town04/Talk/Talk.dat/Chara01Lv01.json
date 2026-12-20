@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town04/Talk/Talk.dat/Chara01Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv01:00038",
+   "jp": "一体、自分に{nl}なにができるんだろうな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv01:0006a",
+   "jp": "待っててもダメなら、{nl}動くしかないよな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、なにをしたら…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

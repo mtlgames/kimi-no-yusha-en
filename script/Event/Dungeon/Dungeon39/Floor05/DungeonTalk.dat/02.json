@@ -1,0 +1,671 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00052",
+   "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}所詮はニセモノ。{nl}大したことなかったわね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00097",
+   "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}うぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あたまが痛いでし～{esc:09}{esc:20}！{esc:09}{esc:02}{nl}殴りすぎでしよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0011c",
+   "jp": "な、泣いてるわよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに変身とけてるし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0018a",
+   "jp": "ちょっと、アンタ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっきっから言おう言おうと{nl}思ってたけど！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:001e6",
+   "jp": "ワタシにまで攻撃してくるって{nl}どういうことよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}同じ魔族じゃないのよぉ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0023f",
+   "jp": "うぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0025f",
+   "jp": "んもう！{nl}なんとか言ったらどうなの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0028d",
+   "jp": "こんな{esc:09}{esc:20}…{esc:09}{esc:02}こんなやつらに負けるなんて{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あれだけやったのに…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ぼく{esc:09}{esc:20}…{esc:09}{esc:02}くやしいでし…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00317",
+   "jp": "…悔しいもなにも{esc:09}{esc:20}…{esc:09}{esc:02}こいつらは本物でも{nl}勝てなかった連中なのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00367",
+   "jp": "ニセモノのあんたが、{nl}勝てるわけないでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}命があるだけ、マシだと思いなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:003c8",
+   "jp": "本物……{esc:09}{esc:20}？{esc:09}{esc:02}　ま、魔王様をでしかっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0040c",
+   "jp": "そうそう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こいつらと一緒にいるワタシは{nl}ちょっと複雑な気持ちなんだけどね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0046c",
+   "jp": "ひ、ひぃぃぃぃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0051a",
+   "jp": "ははーーー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}すいませんでし！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00557",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00568",
+   "jp": "あなた様ご希望の歌、{nl}１曲歌わせていただきますでし！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:005b3",
+   "jp": "わぁ！　ありがとう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ボク、ずっと聴きたかったんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00625",
+   "jp": "（…{esc:09}{esc:20}…{esc:09}{esc:02}長いものには巻かれろ{esc:09}{esc:20}…{esc:09}{esc:02}か）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00697",
+   "jp": "ありがとう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}キミの歌は、聴いてると{nl}楽しくなってくるね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0070e",
+   "jp": "そ、そうかしら…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00761",
+   "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}うぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0078d",
+   "jp": "どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:007a4",
+   "jp": "ぼく{esc:09}{esc:20}…{esc:09}{esc:02}今までそんなこと{esc:09}{esc:20}…{esc:09}{esc:02}{nl}１回も言われたことなくて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}だから、うれしいでし…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00820",
+   "jp": "自信持てばいいと思うよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}練習すれば、さっきのスライム{nl}みたいにも歌えるはずだよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00883",
+   "jp": "な、なんとお優しい言葉でしか…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:008bb",
+   "jp": "ねぇ、キミ、ほかのものにも{nl}変身できたりするかな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あと、本当はどんな姿なの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0091a",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00929",
+   "jp": "そ、それは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0094f",
+   "jp": "どうかな…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00966",
+   "jp": "ごめんなさいでし…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ぼ、ぼくたち種族は、本当の姿を{nl}見せちゃいけないでし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:009c5",
+   "jp": "あと、変身でしが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}一部の特別な種族に関しては、{nl}好きな物になれるらしいでし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00a24",
+   "jp": "でも、ぼくがきちんと変身できるのは{nl}このスライムか、魔族の一部{nl}くらいなものでし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00a7f",
+   "jp": "本当はほかのものにも変身したい{nl}でしが、何度やってもダメでし…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}難しいでし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00ae0",
+   "jp": "ちょっと油断したり、驚いたりすると、{nl}すぐスライムになっちゃうでしし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00b3f",
+   "jp": "そうだったんだね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミも大変だと思うけど、{nl}がんばってね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00b8e",
+   "jp": "は、はいでし…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00bb6",
+   "jp": "あ、そうだ{esc:09}{esc:20}。{esc:09}{esc:02}キミ、最初にボクたちと{nl}戦ったとき、歌、歌ってなかったけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}歌わなくても変身できるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00c33",
+   "jp": "ぼく{esc:09}{esc:20}…{esc:09}{esc:02}ほかのものに変身できなくて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}仲間にバカにされるのが嫌で、必死に{nl}練習してたら{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}いつの間にか…",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00cbe",
+   "jp": "歌わなくても、{nl}変身できるようになってたでし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00d05",
+   "jp": "それってすごいね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00d22",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00d40",
+   "jp": "だって、歌わないと変身できないのに{nl}歌わなくてもできるんだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それって、すごいことだよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00dab",
+   "jp": "そ、そうでしか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00dd5",
+   "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}もっと誇っていいと思う{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに、キミ以外に、{nl}そんなことできる仲間っているの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00e44",
+   "jp": "いないでし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00e6a",
+   "jp": "それなら、もっと堂々としてたほうが、{nl}キミに似合うよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00eb7",
+   "jp": "歌わなくても変身できるのは{nl}キミの努力の結晶なんだから{esc:09}{esc:20}、{esc:09}{esc:02}ね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00f05",
+   "jp": "あ、ありがとうございますでし{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おまえ、いいやつでしな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そうだ。これあげるでし！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00f7d",
+   "jp": "これは…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:00f92",
+   "jp": "{esc:03}友情の証{esc:01}でし{esc:09}{esc:20}。{esc:09}{esc:02}ぼく、おまえとの間に{nl}友情を感じたでし。{nl}だから受け取るでし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01007",
+   "jp": "{esc:03}友情の証{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0104e",
+   "jp": "ありがとう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01065",
+   "jp": "おまえ、今度来たら、{nl}ぼくの相手をして欲しいでし{esc:09}{esc:20}。{esc:09}{esc:02}{nl}戦闘のスキルもあげたいでし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:010d3",
+   "jp": "うん、いいよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミがうまくなるなら{nl}ボクはいつでも協力するよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01124",
+   "jp": "本当にいいやつでしな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ありがとでし！{nl}じゃあ、ぼくは失礼するでしー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0118a",
+   "jp": "うん。バイバイ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01201",
+   "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}まさかこんな形で{nl}お宝が手に入るなんてね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01247",
+   "jp": "才能{esc:09}{esc:20}…{esc:09}{esc:02}あるかも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0129d",
+   "jp": "ねぇ、そろそろ行きましょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんな場所でグズグズしたくないわ。{nl}外に出て、休憩でもしたいわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0134d",
+   "jp": "ねぇ、さっきもらったお宝、{nl}見せてくれるかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01387",
+   "jp": "どれくらいの価値があるのか、{nl}見てみたいの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:013ca",
+   "jp": "うん。{nl}別にいいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:013f5",
+   "jp": "{esc:09}{esc:09}……………{esc:09}{esc:20}…{esc:09}{esc:02}ふぅん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なるほどね……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0146a",
+   "jp": "姉さま、これ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:014b6",
+   "jp": "結構すごいものなの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:014e2",
+   "jp": "残念だけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}お宝としての価値はゼロみたいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0152f",
+   "jp": "へえー。{nl}そうなんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0155c",
+   "jp": "普通の人には無価値ね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だけど、これはあなたにとって、{nl}とても、価値のあるものになるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:015d2",
+   "jp": "ボクにとっての、価値…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01602",
+   "jp": "友情を交わした二人には{nl}きっと、何よりも大切な{nl}{esc:05}お宝{esc:01}だと思うわ{esc:09}{esc:20}。{esc:09}{esc:02}そうよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0166e",
+   "jp": "うん…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:016b1",
+   "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}置き土産に、いい話を{nl}聞かせてもらった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01729",
+   "jp": "あ、グレイ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}も、もう行っちゃうの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0176c",
+   "jp": "…ああ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もうそろそろ、限界だからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:017b1",
+   "jp": "そっか。{nl}キミも元気でね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}また、どこかで会えるといいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01809",
+   "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレもキミと会えてうれしかった。{nl}じゃあ{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:0188b",
+   "jp": "{esc:0F}{esc:10}待ちなさぁい！{nl}アンタ、逃げる気でしょう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そうはいかないんだからぁ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:018e6",
+   "jp": "ワタシと勝負しなさぁい！{nl}今日こそは倒してやるんだからぁ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01937",
+   "jp": "ふふふ…面白いな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01963",
+   "jp": "とおりゃああああぁぁぁっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:019a6",
+   "jp": "うわわわっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:019ee",
+   "jp": "あれ{esc:09}{esc:20}？{esc:09}{esc:02}　どこも痛くない…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01a28",
+   "jp": "って{esc:09}{esc:20}…{esc:09}{esc:02}逃げられたぁぁぁああ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01a68",
+   "jp": "勇者めぇ！　バカにして！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}次こそは…次こそは、絶対に{nl}倒してやるんだからぁあああ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01af6",
+   "jp": "あははははっ！{nl}がんばってね！　ハイム。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01b40",
+   "jp": "{esc:09}{esc:06}………………{esc:09}{esc:20}…{nl}{esc:09}{esc:06}勇者よ…{esc:09}{esc:20}…{esc:09}{esc:06}勇者の子よ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01ba8",
+   "jp": "…はっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}キ、キミは？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01c07",
+   "jp": "{esc:09}{esc:06}私は、人の心の想いを映し出す{esc:09}{esc:20}。{nl}{esc:09}{esc:06}今のおまえの{esc:09}{esc:20}、{esc:09}{esc:06}一番強い願い…{esc:09}{esc:20}。{nl}{esc:09}{esc:06}それがこの{esc:09}{esc:20}…{esc:09}{esc:06}姿…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01ca7",
+   "jp": "あ、ありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクも、懐かしい声と顔が見れて{nl}うれしかったよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01d09",
+   "jp": "{esc:09}{esc:06}私は{esc:09}{esc:20}、{esc:09}{esc:06}この世に命あるものを{nl}{esc:09}{esc:06}一番強く{esc:09}{esc:20}、{esc:09}{esc:06}映し…出す…{esc:09}{esc:20}。{nl}{esc:09}{esc:06}安…する…よい{esc:09}{esc:20}…{esc:09}{esc:06}あの少年は…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01d91",
+   "jp": "{esc:09}{esc:06}ど…こ……で…{esc:09}{esc:20}。{nl}{esc:09}{esc:06}…{esc:09}{esc:20}…{esc:09}{esc:06}生……て…いる…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01df8",
+   "jp": "………グレイが！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01e22",
+   "jp": "{esc:09}{esc:06}力が{esc:09}{esc:20}…{esc:09}{esc:06}また戻ったら{esc:09}{esc:20}…{nl}{esc:09}{esc:06}ここで…いつでも、会わせ{esc:09}{esc:20}て{nl}{esc:09}{esc:06}…あげる…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01ea6",
+   "jp": "うん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}本当にありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01eef",
+   "jp": "グレイと別れた",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

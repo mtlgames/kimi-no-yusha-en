@@ -1,0 +1,132 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:0006a",
+   "jp": "そのようだな。{nl}よし、これを持ち帰るぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:000ca",
+   "jp": "わぁ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}とっても重そうだね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:0012b",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:00180",
+   "jp": "なんじゃ？　アロマ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なにがどうしたのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:001e9",
+   "jp": "………！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:0021b",
+   "jp": "{esc:09}{esc:0C}………………れ…………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:00246",
+   "jp": "{esc:09}{esc:0C}…………ち…………れ………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:00292",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　な、なに…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なにか変な音が…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:00315",
+   "jp": "…立ち去れ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:00380",
+   "jp": "は…はぁ{esc:09}{esc:20}…{esc:09}{esc:02}はぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}な…なんなのよー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:003e2",
+   "jp": "察するに、{esc:05}お宝の番人{esc:01}{nl}ってところかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:00446",
+   "jp": "宝には番人{esc:09}{esc:20}…{esc:09}{esc:02}定番中の…定番{esc:09}{esc:20}。{esc:09}{esc:02}{nl}油断するほうが…悪い。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:004a1",
+   "jp": "セラの言うとおりだっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}油断大敵怪我一生{esc:09}{esc:20}！{esc:09}{esc:02}{nl}オマエと一緒に死ぬのはゴメンだね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:00515",
+   "jp": "セラさんだけならまだしも！{nl}アンタに言われたくないわよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:00587",
+   "jp": "ティ{esc:09}{esc:20}…{esc:09}{esc:02}ティオさん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ト、トムさんはただの人形ですよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:0060f",
+   "jp": "興奮すると、忘れちゃう{nl}みたいだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:00668",
+   "jp": "ティオ、漫才はそこまでだ。{nl}これを持って、急いでココを出るぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon36/Floor14/DungeonTalk.dat/01:006bd",
+   "jp": "{esc:03}時の石版{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

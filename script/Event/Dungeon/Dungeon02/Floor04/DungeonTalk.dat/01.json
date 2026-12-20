@@ -1,0 +1,314 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:0003c",
+   "jp": "もう！　なんなのよーーー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}どこを見ても砂、砂、砂！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}塔なんて全然ないじゃないー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:000ce",
+   "jp": "…静かにしろ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物が寄ってくるだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00115",
+   "jp": "これが黙っていられる！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}暑いし、塔は見つからないし、{nl}口の中はザラザラじゃないのよ～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:0018b",
+   "jp": "砂漠なんだから当然だろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:001bd",
+   "jp": "うー{esc:09}{esc:20}…{esc:09}{esc:02}暑い{esc:09}{esc:20}…{esc:09}{esc:02}暑いー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:0021f",
+   "jp": "ティオちゃん、大丈夫…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:0024f",
+   "jp": "うー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00289",
+   "jp": "ティオちゃん！！{nl}あれを見て！　塔があったよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:002de",
+   "jp": "え！{esc:09}{esc:20}？{esc:09}{esc:02}　ど、どこに…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:0032a",
+   "jp": "あそこだよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あの大きいの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:003ae",
+   "jp": "ああ～～！{esc:09}{esc:20}！{esc:09}{esc:02}　涼しい～～～！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:003e1",
+   "jp": "そうだね。まるで別世界みたいだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:0043d",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00462",
+   "jp": "タンゴ、どうかしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00490",
+   "jp": "急にこの塔が{nl}現れたことが気になって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:004cf",
+   "jp": "そうだね。{nl}全然見つかんなかったのにね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:0052f",
+   "jp": "そんなことはどうでもいいじゃない。{nl}ねぇ、ここで少し休みましょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00588",
+   "jp": "探索は{nl}それからでも遅くはないはずだし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:005e5",
+   "jp": "そうだね。{nl}少し休んでいこう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:0064d",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00697",
+   "jp": "グレイ、どこ行くの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:006c3",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}キサマには関係ないだろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:006fd",
+   "jp": "でも、勝手に歩きまわるとあぶないよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00739",
+   "jp": "…………………。{nl}気にするな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:007b5",
+   "jp": "あんなやつ放っておきましょうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}愛想はないし、かわいくないわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00814",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:008a7",
+   "jp": "勇者様、そろそろ行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:008d0",
+   "jp": "そうだね。{nl}グレイも戻ってきたしね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00985",
+   "jp": "ふー{esc:09}{esc:20}…{esc:09}{esc:02}涼しいわぁー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:009bb",
+   "jp": "ティオちゃん、なんだかオヤジくさ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:009f9",
+   "jp": "なにか言った？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00a1f",
+   "jp": "う、ううん！{nl}なにも言ってないよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00a58",
+   "jp": "怪しいわねえ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まあ、涼しくて気持ちいいから{nl}怒る気もしないけど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00ad9",
+   "jp": "勇者様、そろそろ行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00b30",
+   "jp": "えー{esc:09}{esc:20}…{esc:09}{esc:02}もう少し休んでから{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00b6e",
+   "jp": "では、キミは一人で休んでいるといい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00baa",
+   "jp": "さ、勇者様、行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00bf6",
+   "jp": "ちょっと～～～！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もう！　おいてかないでよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00c66",
+   "jp": "ワ…ワンダさん！{nl}大変！　出口がないわ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00cbf",
+   "jp": "…本当だ。{nl}さっきまであったのに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00cfa",
+   "jp": "一体、どういうこと…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}出口がないってことは、{nl}これじゃ出られないってことよね…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00d6a",
+   "jp": "って、ことは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}わたしたち一生このままー！？{nl}そんなの嫌ーーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00dbd",
+   "jp": "ティオちゃん、落ち着いて。{nl}入ってこれたんだし、{nl}きっと出られるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor04/DungeonTalk.dat/01:00e17",
+   "jp": "まだここには見てない場所も{nl}あるみたいだし、{nl}とにかく、調べてみようよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Town/Town06/Talk/Talk.dat/Chara01No06.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No06:00048",
+   "jp": "不吉な予感がするから{esc:05}バリエダ{esc:01}地方の{nl}{esc:05}ボスティック火山{esc:01}には{nl}気をつけなさいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

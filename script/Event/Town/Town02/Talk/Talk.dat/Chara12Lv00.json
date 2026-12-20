@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Town/Town02/Talk/Talk.dat/Chara12Lv00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:00054",
+   "jp": "この辺で{nl}錬銀術を悪用している者を捜している{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにか、知ってるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:000b6",
+   "jp": "知ってるもなにも、錬銀術師なんて、{nl}いなくなっちまえばいいんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:0010f",
+   "jp": "ということは、なにか被害に…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:00138",
+   "jp": "その通りさ。{nl}あんなやつのことなんて{nl}思い出したくもないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:0018a",
+   "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}だが、特徴だけでも{nl}教えてくれないだろうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:001df",
+   "jp": "そうだねぇ、それくらいなら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そいつ{esc:09}{esc:20}…{esc:09}{esc:02}とにかく変な男だったよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:00246",
+   "jp": "変な男…{esc:09}{esc:20}。{esc:09}{esc:02}そうか。感謝する。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:00275",
+   "jp": "もういいね？{nl}悪いけど失礼するよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara12Lv00:002d7",
+   "jp": "これだけでは、わからないな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もう少し、聞き込む必要があるな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:00048",
+   "jp": "ぐ{esc:09}{esc:20}…{esc:09}{esc:02}うぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:000b6",
+   "jp": "やった{esc:09}{esc:20}！{esc:09}{esc:02}　頭が倒れたぞ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:000e3",
+   "jp": "こ、これで解放される！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そして、{esc:05}妖精の森{esc:01}も平和になるぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:0015f",
+   "jp": "{esc:09}{esc:09}………………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:001af",
+   "jp": "気は済んだかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:001cc",
+   "jp": "…済んだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:001ee",
+   "jp": "ふふ。それならよかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:0021e",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:00270",
+   "jp": "あーあー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}戻って来ちゃったのね、トム。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:002b9",
+   "jp": "せっかく、毒吐き人形が{nl}いなくなったと思って、せいせい{nl}してたのに。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:00313",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}毒吐き……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:00349",
+   "jp": "やいやい！　そこの{nl}ワガママバカアホトンマ法使い{esc:09}{esc:20}！{esc:09}{esc:02}{nl}言ってくれるじゃねえか！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:003b5",
+   "jp": "かちーん！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}な、なんですってっー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:003f8",
+   "jp": "セラ、オレが捕まってる最中に、{nl}この女にいじめられなかったか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}コイツは、顔も性格も悪いからなっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:00478",
+   "jp": "何言ってるのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あんただって、隙を見て自分で{nl}逃げればいいじゃないの！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:0050f",
+   "jp": "ティ、ティオさん。{nl}逃げれるわけ、ありませんよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:0054b",
+   "jp": "ティオちゃん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}またトムに人格があると{nl}思い込んじゃってる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/02:005c8",
+   "jp": "ア、アホらしい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺たちは街に戻りましょう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

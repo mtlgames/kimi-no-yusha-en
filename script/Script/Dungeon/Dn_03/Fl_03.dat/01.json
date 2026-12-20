@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_03/Fl_03.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_03/Fl_03.dat/01:00026",
+   "jp": "どこかで扉の開くような{nl}音がした。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

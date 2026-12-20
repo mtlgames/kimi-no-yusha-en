@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara13Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara13Lv01:00046",
+   "jp": "あら？　あれは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara13Lv01:0009f",
+   "jp": "ふふふふふ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara13Lv01:000b8",
+   "jp": "ふぉふぉふぉふぉ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara13Lv01:00108",
+   "jp": "…あ、あれ？{nl}おばあさん？{nl}どうして、元の姿に戻ってるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara13Lv01:0014b",
+   "jp": "あら、お嬢ちゃん。{nl}あの時は世話になったのう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara13Lv01:00190",
+   "jp": "…いやね、やはり若者とは{nl}話が合わないんじゃよ。{nl}世間話もできん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara13Lv01:001e8",
+   "jp": "年寄りは、年寄り同士が一番じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それにこのジュリアーノは{nl}なかなかの美男子じゃよ、ほほ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara13Lv01:00262",
+   "jp": "まあ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}人生ってわからないものねぇ…。{nl}でも、幸せそうで良かったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

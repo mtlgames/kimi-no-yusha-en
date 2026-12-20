@@ -1,0 +1,594 @@
+{
+ "source": "data/_Data/Event/Epilogue/Epilogue.dat/Chara08.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00055",
+   "jp": "いらっしゃいませー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ご注文お決まりでしたら{nl}お伺い致しまーす！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:000a6",
+   "jp": "ブラックコーヒーに{nl}ハニートースト。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:000e1",
+   "jp": "ブラックコーヒーに{nl}ハニートーストですね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}かしこまりました！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00177",
+   "jp": "３番テーブル、{nl}ブラックコーヒーに{nl}ハニートーストです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:001c5",
+   "jp": "はいでげす～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:001de",
+   "jp": "ベージュコウモリは{nl}あっちのテーブル片付けてきて{nl}ちょうだい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00253",
+   "jp": "了解しましたキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00299",
+   "jp": "おーい！{nl}こっち、注文まだか！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:002f6",
+   "jp": "はい{esc:09}{esc:20}！{esc:09}{esc:02}　ただいま！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0035f",
+   "jp": "ったく{esc:09}{esc:20}…{esc:09}{esc:02}遅ぇんだよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00399",
+   "jp": "（カチン）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:003bf",
+   "jp": "も、申し訳ゴザイマセンね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:003e6",
+   "jp": "ケッ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:003f9",
+   "jp": "コーヒーとチョコケ一つ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00429",
+   "jp": "はい…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0043c",
+   "jp": "チョコケだよ、知らねーのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}コーヒーとチョコレートケーキって{nl}頼んでんだろうがよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:004a1",
+   "jp": "ボケてねーで、{nl}さっさと持ってこいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:004de",
+   "jp": "は、はい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0053a",
+   "jp": "コーヒーと{nl}チョコレートケーキ入りまーす！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0056e",
+   "jp": "はいでげす～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:005b8",
+   "jp": "あ、ハイムちゃん{esc:09}{esc:20}、{esc:09}{esc:02}{nl}あの客{esc:09}{esc:20}…{esc:09}{esc:02}いつも、ああだから{nl}気にしちゃダメだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00622",
+   "jp": "え、ええ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかってますとも…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00665",
+   "jp": "{esc:09}{esc:09}…………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0068b",
+   "jp": "今はまだお客さんも少ないから、{nl}休憩して来るといいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:006d8",
+   "jp": "はーい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ありがとうございます！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00754",
+   "jp": "（ったく{esc:09}{esc:20}…{esc:09}{esc:02}なんなのよ、あの客！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}　態度悪すぎ！{nl}　ムカつくったらありゃしない！！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:007ce",
+   "jp": "（ふふ{esc:09}{esc:20}…{esc:09}{esc:02}でも、まぁいいわ…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0080a",
+   "jp": "（魔王軍団再結成の暁には、{nl}　ああいう根性の曲がったやつから{nl}　真っ先に成敗してやるんだから！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00880",
+   "jp": "（ふふふ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}　世の小悪人どもめ、{nl}　今に見てなさい！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:008d4",
+   "jp": "そのためにも、まずはお金よ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}世知辛い世の中だけど、負けない！{nl}ワタシは負けないわ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00998",
+   "jp": "マスター、戻りましたぁ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:009bb",
+   "jp": "はいよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それじゃ、さっそく５番テーブルの{nl}注文取ってきてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00a19",
+   "jp": "はーい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00a70",
+   "jp": "お待たせ致しました！{nl}ご注文は{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00ad7",
+   "jp": "あはははは！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00aee",
+   "jp": "うふふふ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00b03",
+   "jp": "ねぇ、なにが食べたい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00b24",
+   "jp": "そうだなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00b3d",
+   "jp": "キミが食べたいものでいいよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}キミはなにが食べたい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00b83",
+   "jp": "私{esc:09}{esc:20}？{esc:09}{esc:02}　私はあなたが{nl}食べたいと思うものが食べたいわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00bc9",
+   "jp": "ボクが食べたいもの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}{esc:09}{esc:0C}そ・れ・は、キ・{esc:09}{esc:02}ミ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00c0d",
+   "jp": "じゃあ～{esc:09}{esc:20}…{esc:09}{esc:0C}ワ・タ・シ・{esc:09}{esc:02}も{esc:09}{esc:20}！{esc:09}{esc:02}{nl}うふふふふふっ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00c59",
+   "jp": "こいつぅ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00c6e",
+   "jp": "うふふふ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00cbf",
+   "jp": "（く{esc:09}{esc:20}…{esc:09}{esc:02}イライラするわねぇ！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00cfb",
+   "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}ご注文は{nl}お決まりになりましたでしょうか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00d4c",
+   "jp": "まだだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あと、今、いいところなんだから{nl}邪魔しないでよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00db6",
+   "jp": "で{esc:09}{esc:20}…{esc:09}{esc:02}では{esc:09}{esc:20}、{esc:09}{esc:02}{nl}オ決マリニナリマシタラ{nl}オ呼ビクダサイ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00e12",
+   "jp": "（もう！{esc:09}{esc:20}！{esc:09}{esc:02}　なんなのよ、{nl}　あのバカップルは{esc:09}{esc:20}！{esc:09}{esc:02}{nl}　これだから人間わぁ！！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00e97",
+   "jp": "カランカラン{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00eec",
+   "jp": "いらっしゃいませぇ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00f0b",
+   "jp": "やぁ、ハイムちゃん。{nl}今日も元気そうでいいのぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00f52",
+   "jp": "まぁね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こーいう仕事は、元気じゃなきゃ{nl}やっていけませんから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00fa3",
+   "jp": "ほっほっほ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その元気そうな顔が見れて{nl}ワシは幸せじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:00fee",
+   "jp": "このところ、ハイムちゃんの顔を{nl}見るのが楽しみでのぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まるで、孫娘のような{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:01051",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}いやいや、忘れておくれ。{nl}これでは、グチになってしまうな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:010ac",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}おじいさん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:010da",
+   "jp": "はっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:010fa",
+   "jp": "そ、それでは、お席にご案内しまーす。{nl}ほら、早く座って座って！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0117c",
+   "jp": "こちらがメニューになります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:011a3",
+   "jp": "そうじゃな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今日はコーヒーと{nl}季節のケーキをもらおうかのぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:01201",
+   "jp": "かしこまりましたぁ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0122d",
+   "jp": "セバスチャン{esc:09}{esc:20}！{esc:09}{esc:02}{nl}コーヒーと季節のケーキよ！{nl}最速で{esc:09}{esc:20}！{esc:09}{esc:02}　命令だからね！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:012b8",
+   "jp": "はいでげす～！{nl}（人使いが荒すぎでげすな～…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:01326",
+   "jp": "セバス、うるさい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:01343",
+   "jp": "ハイムちゃんや。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0136b",
+   "jp": "はーい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0137e",
+   "jp": "キミに似合うかと思って{nl}これを持ってきたのじゃが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}受け取ってもらえんじゃろうか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:013f0",
+   "jp": "こ、これって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0140b",
+   "jp": "家内がな{esc:09}{esc:20}…{esc:09}{esc:02}ハイムちゃんのために{nl}編んだのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0144b",
+   "jp": "これから寒くなってくるからのぅ。{nl}ちょうどいいかと思うてな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0149e",
+   "jp": "で、でも{esc:09}{esc:20}…{esc:09}{esc:02}悪いわよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:014c7",
+   "jp": "いいんじゃよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ハイムちゃんの笑顔を見るのが{nl}ワシの日課じゃからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0151c",
+   "jp": "この店に来るようになってから、{nl}体の調子がよくなってな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ほれ、この通り！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:01577",
+   "jp": "家内のやつの機嫌もいいし{esc:09}{esc:20}…{esc:09}{esc:02}{nl}そうそう、今度は家内と一緒に{nl}寄らせてもらうでな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:015e3",
+   "jp": "おじいさん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:01609",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ありがとう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0162a",
+   "jp": "なぁに、お互い様じゃよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こちらこそ、いつもいい笑顔で{nl}いてくれて、ありがとうよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:016b9",
+   "jp": "（人間も{esc:09}{esc:20}…{esc:09}{esc:02}悪くはない{esc:09}{esc:20}…{esc:09}{esc:02}わね…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:01728",
+   "jp": "あはははは！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0173f",
+   "jp": "うふふふ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:01780",
+   "jp": "（こいつらは、滅んでしまえ…！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:017dd",
+   "jp": "ハイムちゃん、{nl}７番、注文はいってるよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara08:0180f",
+   "jp": "は、はーい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

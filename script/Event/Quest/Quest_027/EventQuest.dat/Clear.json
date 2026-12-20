@@ -1,0 +1,272 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_027/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0004f",
+   "jp": "お、おかえり。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00068",
+   "jp": "花束{esc:09}{esc:20}…{esc:09}{esc:02}墓標の前においてきたわ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:000a8",
+   "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}ありがとな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:000d1",
+   "jp": "あのお墓のこと{esc:09}{esc:20}…{esc:09}{esc:02}話してもらえる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00111",
+   "jp": "ああ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00128",
+   "jp": "昔、な…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレと一緒に旅してた{nl}ダチがいたんだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0017a",
+   "jp": "お互い、最高の相棒じゃないかって{nl}いうくらいに気があうやつでなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:001d5",
+   "jp": "それで…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:001f7",
+   "jp": "あの海岸で魔物に襲われてな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレをかばって{nl}命を落としてしまったんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0025f",
+   "jp": "そんな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00274",
+   "jp": "{esc:09}{esc:09}………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00298",
+   "jp": "黙祷を捧げる",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:002a6",
+   "jp": "会いに行かないの？",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:002d6",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00307",
+   "jp": "{esc:09}{esc:09}………{esc:09}{esc:20}…{esc:09}{esc:02}おまえ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレの相棒の為に、祈ってくれるのか。{nl}うれしいぜ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00373",
+   "jp": "会いに行かないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:003be",
+   "jp": "後悔はしないのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:003e8",
+   "jp": "ああ。行きたいが、仕事があるからな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに、おまえらが届けてくれた花に{nl}オレの想いをこめたから、大丈夫さ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00496",
+   "jp": "でも…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:004b6",
+   "jp": "オレの想いも、おまえらの想いも{nl}きっと伝わってるはずさ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だからいいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0051e",
+   "jp": "って、なに恥ずかしいこと{nl}言ってんだ、オレは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00589",
+   "jp": "恥ずかしくないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:005b3",
+   "jp": "おいおい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:005d5",
+   "jp": "恥ずかしくないよ。{nl}笑ったりしない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00634",
+   "jp": "そうね、きっと、{nl}そのお友達もわかってくれるわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんたって、親友同士なんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00697",
+   "jp": "ああ…{esc:09}{esc:20}！{esc:09}{esc:02}　ちっ{esc:09}{esc:20}…{esc:09}{esc:02}ガラにもなく、{nl}ジーンと来ちまったじゃねぇか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0072d",
+   "jp": "ちょっとあっち向いてろ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0078d",
+   "jp": "ふぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:007af",
+   "jp": "ほら、報酬だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:007d9",
+   "jp": "{esc:03}１６００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00809",
+   "jp": "{esc:03}星術・物質と精神{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00847",
+   "jp": "それじゃ、{nl}わたしたちは失礼するわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00884",
+   "jp": "あ、おい{esc:09}{esc:20}！{esc:09}{esc:02}　ちょっと待て！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:008be",
+   "jp": "なぁに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:008de",
+   "jp": "おまえたちは{esc:09}{esc:20}…{esc:09}{esc:02}死ぬなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:00916",
+   "jp": "死なないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0093a",
+   "jp": "そうか…。{nl}おまえらの無事を、祈ってるぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Clear:0099f",
+   "jp": "おじさん、ありがとう！{nl}ボクたち、絶対に死なないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

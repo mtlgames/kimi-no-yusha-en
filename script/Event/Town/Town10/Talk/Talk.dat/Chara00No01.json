@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Town/Town10/Talk/Talk.dat/Chara00No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:0005e",
+   "jp": "勇者様、従者様。{nl}皆さまのおかげで戦況は優勢です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}安心してお進みください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:000c8",
+   "jp": "あ、皆さま、よければ{nl}これをお持ちください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:0010b",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　なにかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:0013f",
+   "jp": "{esc:03}極上やくそう{esc:01}です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:0016d",
+   "jp": "数は少ないのですが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}勇者様たちのお役に立てるかと思い、{nl}ご用意いたしました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:001cc",
+   "jp": "大切に使わせてもらうわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:001fb",
+   "jp": "{esc:03}極上やくそう{esc:01}を{nl}２個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:00243",
+   "jp": "では、皆さまに星の神様の{nl}ご加護がありますように…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:002d6",
+   "jp": "勇者様、従者様。{nl}皆さまのおかげで戦況は優勢です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}安心してお進みください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:00333",
+   "jp": "なにかあっても、{nl}我ら騎士の誇りにかけて{nl}この地を守ります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

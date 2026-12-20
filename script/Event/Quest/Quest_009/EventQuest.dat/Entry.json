@@ -1,0 +1,132 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_009/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:0004f",
+   "jp": "おう！　おまえら、来たか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}んじゃ、ちょっと依頼人を{nl}呼んで来るから待ってな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:000d1",
+   "jp": "さ、どうぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:0010e",
+   "jp": "あなたたちが、{nl}護衛をしてくださる方々ね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}私は、エミリアと言います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:00165",
+   "jp": "私をここから北西にある{esc:05}安らぎの草原{esc:01}に{nl}連れて行っていただきたいのです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:001c6",
+   "jp": "草原？{nl}そこになにかあるのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:001f2",
+   "jp": "そこで彼と待ち合わせをしているの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:0022c",
+   "jp": "待ち合わせ{esc:09}{esc:20}？{esc:09}{esc:02}　魔物だって出るのに{esc:09}{esc:20}？{esc:09}{esc:02}{nl}待ち合わせをするなら、{nl}ほかの場所でもできると思うけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:002a3",
+   "jp": "それはその通りね。{nl}でも、そこじゃなきゃダメなのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:00312",
+   "jp": "ねぇ、なんでそこじゃなきゃダメなの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なにか特別な理由でもあるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:00366",
+   "jp": "その草原の奥にはね、{nl}小さな丘があるんだけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんて呼ばれているか知ってる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:003c7",
+   "jp": "…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:00407",
+   "jp": "確か…{esc:05}願いの丘{esc:01}？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:00433",
+   "jp": "そう、{esc:05}願いの丘{esc:01}{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこでお祈りをすると{nl}願いが叶うと言われているの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:004c8",
+   "jp": "わあ～っ！！{nl}ロマンチックねー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:00501",
+   "jp": "…ふん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:00521",
+   "jp": "ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}　その態度はなによ！{nl}夢がない人ねえ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:00594",
+   "jp": "まあまあ、ティオちゃん。{nl}とにかく、行ってみようよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Entry:005df",
+   "jp": "グレイさん{esc:09}{esc:20}！{esc:09}{esc:02}　あなたもその場所に{nl}行けば、きっと考えが変わって、夢が{nl}持てるかわいい性格になると思うわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_05/Fl_08.dat/07.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_05/Fl_08.dat/07:0000d",
+   "jp": "迷ったときは、柱を見るべし。{nl}それが目印だ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

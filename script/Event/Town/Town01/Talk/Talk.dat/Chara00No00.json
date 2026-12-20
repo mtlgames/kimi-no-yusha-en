@@ -1,0 +1,90 @@
+{
+ "source": "data/_Data/Event/Town/Town01/Talk/Talk.dat/Chara00No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:00057",
+   "jp": "ん？{nl}キミたち{esc:09}{esc:20}…{esc:09}{esc:02}見たことないけど…旅の人？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:00091",
+   "jp": "ええ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:00097",
+   "jp": "違うわ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:000b8",
+   "jp": "なら、今、大陸に渡るのは{nl}あきらめたほうがいいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:000f4",
+   "jp": "今、飛空船が出てないことは{nl}知ってるよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:00128",
+   "jp": "魔物たちの仕業で船、{nl}出てないらしいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:0015c",
+   "jp": "魔物たちが相手じゃ{nl}僕たちは待つしかない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:0019d",
+   "jp": "再開される見込みもないし、{nl}しばらくはどこかで観光でも{nl}してるといいよ{esc:09}{esc:20}。{esc:09}{esc:02}じゃあね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:00207",
+   "jp": "ふぅん。遊びに来ただけ、かな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:0023d",
+   "jp": "でも、今、ここでは飛空船が{nl}飛んでないし、退屈なだけだよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:0028e",
+   "jp": "家に帰って遊ぶことを{nl}オススメするよ。じゃあね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No00:002d3",
+   "jp": "ああ、やっぱりこの街には{nl}あの飛空船がなくちゃダメだよな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

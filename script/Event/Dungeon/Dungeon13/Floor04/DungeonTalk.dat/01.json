@@ -1,0 +1,167 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:00054",
+   "jp": "{esc:0F}{esc:0E}{esc:10}以上です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}敵魔王軍は、現在も進軍中。{nl}接触は、およそ一刻後になります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:000c3",
+   "jp": "ご苦労。ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}我々の軍の五倍強といったところか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:00137",
+   "jp": "あんたの予想通りの数だな。{nl}そうすると、本拠地はガラ空き。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:00188",
+   "jp": "どうやら、オレたちの役目は{nl}果たせたみてぇだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:001d2",
+   "jp": "さて、それで{esc:09}{esc:20}…{esc:09}{esc:02}ここから先、{nl}どうなさるおつもりですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:00227",
+   "jp": "本当のところ、傭兵として戦ったほうが{nl}気が楽だし、性にあってるんだけどよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:00288",
+   "jp": "ご冗談を…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}軍神{esc:01}の異名を持つあなたの采配、{nl}兵たちも皆、期待しております。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:002f6",
+   "jp": "ま、{nl}やるだけのことは、やってみるけどよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:00337",
+   "jp": "あんまり期待するんじゃねーぞ。{nl}なるようにしかならねーんだからさ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:00383",
+   "jp": "月並みな言葉で、すまねぇけどな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あとは、一人でも多く助かるように{nl}{esc:05}がんばる{esc:01}だけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:003fb",
+   "jp": "その言葉だけで充分です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いいでしょう。私も最後まで{nl}つきあわせていただきますよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:0046b",
+   "jp": "はじめましょう。{nl}それでは、号令を！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:004a6",
+   "jp": "よし………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:004f1",
+   "jp": "全員騎乗！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}別命あるまで待機！{nl}陣は崩すなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:0053f",
+   "jp": "砲兵隊は前に！{nl}撃てばあたる、射角は深めにとれ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:00588",
+   "jp": "（ぼちぼち始めますか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　…そっちは頼んだぜ勇者殿）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:0061d",
+   "jp": "………？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:00650",
+   "jp": "どうしたの、ティオちゃん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:00685",
+   "jp": "さっきから揺れてるみたいだけど、{nl}なんなのかしら…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:006f4",
+   "jp": "火山では、珍しくない現象だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…いや、それにしては{nl}少し多すぎる気もするな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:0075e",
+   "jp": "ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたしたちがここにいる間に{nl}噴火なんてしないわよね！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:007be",
+   "jp": "そこまで長居するつもりはない。{nl}急ぐぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor04/DungeonTalk.dat/01:007fd",
+   "jp": "（噴火か…まさかな）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

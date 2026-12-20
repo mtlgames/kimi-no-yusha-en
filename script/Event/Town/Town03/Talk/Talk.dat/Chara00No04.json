@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara00No04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:00048",
+   "jp": "お外で遊びたいなぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、ママの言ってたこと、{nl}守んないと怒られちゃうし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:000a7",
+   "jp": "言いつけは守りましょう",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:000bf",
+   "jp": "心配して言ってるんだよ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:000e3",
+   "jp": "うん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、我慢するよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:0012c",
+   "jp": "心配…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:0014c",
+   "jp": "ええ、そうよ。{nl}心配してるんだから{nl}そういうふうに言うのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:00191",
+   "jp": "そっか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかったよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}言いつけ守るね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:001d6",
+   "jp": "偉いわね。{nl}それじゃ、わたしたちは行くわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No04:00219",
+   "jp": "うん。バイバイ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

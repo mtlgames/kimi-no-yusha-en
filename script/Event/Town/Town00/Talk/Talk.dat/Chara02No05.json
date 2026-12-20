@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara02No05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No05:00048",
+   "jp": "お嬢様に勇者様方…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よくがんばりましたな。{nl}ダンナ様もきっとお喜びになります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No05:000a9",
+   "jp": "長い戦い、お疲れ様です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これで、旅も終わるかと思うと{nl}爺はうれしく思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00040",
+   "jp": "グレイとともに依頼をこなし、{nl}別れたワンダたち。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:0007a",
+   "jp": "グレイからもらった星の記憶が、{nl}勇者や魔王に関わるものだと踏んだ{nl}一行は、勇者に関する情報を求め{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00124",
+   "jp": "勇者を祀る祠がある、{nl}鉱山都市コーンパルへ向かうのだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:001e4",
+   "jp": "ふ～ん。{nl}そんな物を調べてたんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}強い力の結晶体か…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:0023a",
+   "jp": "ようするにそいつが{nl}{esc:05}コーンパル{esc:01}の鉱山にあるってワケね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:0028b",
+   "jp": "でもって、{nl}それを手に入れれば、勇者打倒も{nl}カンタンだって言うんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:002ff",
+   "jp": "そういうことになる…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00320",
+   "jp": "{esc:05}坑道{esc:01}の奥深く{esc:09}{esc:20}…{esc:09}{esc:02}{nl}勇者の祠と呼ばれる場所を{nl}探すがいい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:0036b",
+   "jp": "街はすでに、ワシが押さえておる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ドワーフどもが出しゃばることも{nl}あるまいて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:003d7",
+   "jp": "至れりつくせりってわけね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どういうつもりか知らないけど、{nl}その話、乗ってあげようじゃないの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00446",
+   "jp": "でも、アンタが{nl}こんな情報を教えてくれるなんて、{nl}どういう風の吹きまわし？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:004a6",
+   "jp": "魔王様の復活が近づいたんで、{nl}心を入れ替える気にでもなった？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:004ec",
+   "jp": "心の弱い者が、あれを手にすれば{nl}なにが起こるか予測がつかぬのだ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっさと去ねぃ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:0055e",
+   "jp": "フン{esc:09}{esc:20}。{esc:09}{esc:02}{nl}言われなくたって、行くわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:005d8",
+   "jp": "さーてと…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}悪くない情報も手に入ったし、{nl}あとは行動あるのみ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00629",
+   "jp": "力を手に入れて、勇者を倒す{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そうすれば一族は安泰！！{nl}なーんだ。結構、カンタンじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:006a1",
+   "jp": "それじゃ行っくわよー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}総員、出撃ーーーっ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00719",
+   "jp": "了解だキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00730",
+   "jp": "任せるでげす！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:007a6",
+   "jp": "{esc:05}コーンパル{esc:01}まであと少しだ。{nl}ティオ、ペースを乱すな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:007f5",
+   "jp": "うっるさいわねぇー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00821",
+   "jp": "はーはー{esc:09}{esc:20}…{esc:09}{esc:02}なぁんで、わたしが、{nl}わざわざ、山登りなんてしなきゃ、{nl}ならないのよー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:008b7",
+   "jp": "マーマー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:008cc",
+   "jp": "マーはいいわよね。{nl}飛んでるだけだし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:0090b",
+   "jp": "マー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:0091e",
+   "jp": "はーはー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うぅ、まだ着かないのー？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00984",
+   "jp": "ティオちゃん、疲れた？{nl}また、休憩しようか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:009e5",
+   "jp": "勇者様{esc:09}{esc:20}！{esc:09}{esc:02}{nl}甘やかしてはいけません。{nl}こういう時こそ、厳しくすべきです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00a49",
+   "jp": "それに、俺たちには時間がありません{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔王復活を防ぐのならば、{nl}なおさらです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00ad6",
+   "jp": "あぁぁぁぁああ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00b00",
+   "jp": "大げさなやつだ。{nl}だが、大声を出す元気はあるようだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00b4d",
+   "jp": "違うわよっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そうじゃなくて、あそこ。{nl}もしかして、あれが{esc:05}コーンパル{esc:01}！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00bb7",
+   "jp": "恐らく、そうだろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}情報によれば、多くのドワーフたちが{nl}暮らすにぎやかな{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00c27",
+   "jp": "{esc:09}{esc:09}………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00c55",
+   "jp": "どうしたのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00c7f",
+   "jp": "…様子がおかしい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00ccd",
+   "jp": "なんだろう？{nl}嫌な気配がする。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00d02",
+   "jp": "急ぎましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter04:00d67",
+   "jp": "え？　あ、ちょっとー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

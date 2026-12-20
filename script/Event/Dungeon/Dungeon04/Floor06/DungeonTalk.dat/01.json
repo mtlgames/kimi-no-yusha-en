@@ -1,0 +1,209 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00044",
+   "jp": "あ、ここです！{nl}ここで星の鉱石が採れるんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0009c",
+   "jp": "わかったわ。{nl}それじゃ掘りましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:000f5",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0014a",
+   "jp": "あなた…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0015f",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:001bb",
+   "jp": "ドランコも奥さんも掘ろうよ！{nl}結構楽しいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00211",
+   "jp": "はい～。{nl}あなた、行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00269",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:002b6",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ないわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:002f8",
+   "jp": "それらしいものはあるが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}これでは使い物にならないな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00373",
+   "jp": "困りましたわね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:003c1",
+   "jp": "このままじゃ{esc:09}{esc:20}…{esc:09}{esc:02}ボクは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:003f9",
+   "jp": "あきらめるのは、まだ早いですわ～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオ様、タンゴ様、{nl}あちらも掘ってみましょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0048c",
+   "jp": "じゃあ、ワンダさんとドランコさんは{nl}こっちをお願いね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:004fa",
+   "jp": "では、向こうに行ってみるか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00564",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:005bf",
+   "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0060b",
+   "jp": "{esc:09}{esc:09}………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00628",
+   "jp": "試されているのはなんじゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0065a",
+   "jp": "ぞ、族長！{esc:09}{esc:20}？{esc:09}{esc:02}　しゃ、しゃべって{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0068f",
+   "jp": "どうすれば一人前になれる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:006c1",
+   "jp": "さ、最高の武器を作ることです…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そのために、星の鉱石が{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0071e",
+   "jp": "ふむ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}では、いい鉱物で作った武器こそ{nl}最高の武器か？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00765",
+   "jp": "いい鉱物で作ったからといって{nl}お主の持っている技術が{nl}認められるのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:007c1",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:007dd",
+   "jp": "族長…{esc:09}{esc:20}。{esc:09}{esc:02}もう、戻りましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0084c",
+   "jp": "ねぇ、みんな{esc:09}{esc:20}！{esc:09}{esc:02}　戻るよー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:0089b",
+   "jp": "え{esc:09}{esc:09}？{esc:09}{esc:02}　なに{esc:09}{esc:20}？{esc:09}{esc:02}　もう鉱石見つけたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor06/DungeonTalk.dat/01:00906",
+   "jp": "はい{esc:09}{esc:20}。{esc:09}{esc:02}これで依頼は終了です。{nl}街に{esc:09}{esc:20}…{esc:09}{esc:02}戻りましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

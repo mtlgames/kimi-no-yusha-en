@@ -1,0 +1,132 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_047/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00055",
+   "jp": "おう、今回はな、{nl}偉大なる魔法使い{nl}バルア様からの依頼だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:000a5",
+   "jp": "バルア様ですって！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:000f5",
+   "jp": "ねぇ、ティオちゃん。{nl}バルア様って？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00130",
+   "jp": "バルア様も知らないのっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00162",
+   "jp": "いい{esc:09}{esc:20}？{esc:09}{esc:02}　バルア様ってのはね、{nl}魔法使いの間では有名な{nl}偉大なる魔法使いなのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:001ce",
+   "jp": "あの方の伝説は数知れず…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00224",
+   "jp": "それなら俺も聞いたことあるな。{nl}確か{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00265",
+   "jp": "各地で数え切れないほどの、{nl}凶悪な魔物たちを倒し、{nl}転々としている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:002b2",
+   "jp": "また、戦地で傷ついた兵士たちを{nl}見つければ、癒し、元気づけ、{nl}再度戦地へと送り出した{esc:09}{esc:20}…{esc:09}{esc:02}だな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:0032c",
+   "jp": "もちろん、魔法だけじゃなくて、{nl}占い師としての腕もすごいんだから{esc:09}{esc:20}！{esc:09}{esc:02}{nl}全マジックドライバーの憧れよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:003d0",
+   "jp": "そうなんだ。{nl}ちょっと会ってみたいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:0040d",
+   "jp": "そうねぇ。{nl}わたしも会ってみたいわー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:0044a",
+   "jp": "それで、{nl}バルア様からの依頼って、なに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:004ad",
+   "jp": "なんでもな、{nl}{esc:05}コナ{esc:01}地方にある{esc:05}謎の迷宮{esc:01}のどこかに{nl}{esc:03}聖者の像{esc:01}ってもんがあるらしいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00521",
+   "jp": "で、それを見つけて{nl}持ち帰って欲しいんだとよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:00566",
+   "jp": "わかったわ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:0058c",
+   "jp": "運がよければ、{nl}本人自身が取りに来るかもな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Entry:005cf",
+   "jp": "本当！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そんなことになったら、うれしいわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さぁ、行きましょう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

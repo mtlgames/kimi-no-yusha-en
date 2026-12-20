@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_003/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Entry:0004f",
+   "jp": "{esc:05}試しの遺跡{esc:01}にいる魔物を{nl}退治してきて欲しいっつー依頼だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}主に、{esc:05}ゴブリン{esc:01}と{esc:05}コウモリ{esc:01}たちだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Entry:000c6",
+   "jp": "なーるほど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Entry:000ec",
+   "jp": "そんな場所が魔物だらけじゃ{nl}いつ誰が襲われるか{nl}わからないものね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Entry:00144",
+   "jp": "よーし！{nl}さっさとやっつけてくるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Entry:001a3",
+   "jp": "待って、ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どれくらい倒すとか{nl}おじさんに聞かなくていいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Entry:00209",
+   "jp": "全部倒すのはさすがにムリだろうし{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どれくらい退治すればいいのか{nl}聞いてみようよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Entry:00279",
+   "jp": "ど、どれくらい倒せばいいの！？{nl}数を教えてちょうだい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Entry:002f7",
+   "jp": "そうだな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほかの冒険者にも依頼してあるから、{nl}それぞれ３匹ずつ倒せば充分だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Entry:00365",
+   "jp": "{esc:05}ゴブリン{esc:01}と{esc:05}コウモリ{esc:01}を３匹ずつね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}よーし！　やってみるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Entry:003e7",
+   "jp": "マー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

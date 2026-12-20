@@ -1,0 +1,570 @@
+{
+ "source": "data/_Data/System/ItemData/ArmorInfo.dat",
+ "format": "u16seq",
+ "entries": [
+  {
+   "id": "System/ItemData/ArmorInfo:000",
+   "jp": "精神を強化する緑色の鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:001",
+   "jp": "コーンパルで採れる鉛石を使った鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:002",
+   "jp": "金属板で構成された上半身鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:003",
+   "jp": "星海の力が身につける者を守る",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:004",
+   "jp": "風の力で装備者を外部から守る",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:005",
+   "jp": "全身を覆うプレートアーマー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:006",
+   "jp": "重量を無視して頑丈さを追求",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:007",
+   "jp": "伝説の不死鳥を模様した鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:008",
+   "jp": "皇帝の側近が使用している鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:009",
+   "jp": "身にまとう者に魔力を宿す力がある",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:010",
+   "jp": "クリスタルで作られた綺麗な鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:011",
+   "jp": "月が生み出す影のもとで作られる鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:012",
+   "jp": "幸運の女神の名を冠する鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:013",
+   "jp": "魔に魅入られた呪われた防具",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:014",
+   "jp": "中央に丸い目が描かれた鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:015",
+   "jp": "竜の紋章が刻印された鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:016",
+   "jp": "頑丈な皮を使った胸部鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:017",
+   "jp": "鎖を編んだ鎧。高い柔軟性を持つ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:018",
+   "jp": "ウロコ状の金属を張り合わせた鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:019",
+   "jp": "硬い骨をつなぎ合わせた軽量鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:020",
+   "jp": "金属のリングをつないだ鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:021",
+   "jp": "魔力を増幅する青色の胸当て",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:022",
+   "jp": "胸部を防御する赤色の胸当て",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:023",
+   "jp": "盗賊が好んで着用する鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:024",
+   "jp": "海竜の鱗を利用した鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:025",
+   "jp": "とても軽く、動き易い鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:026",
+   "jp": "胴体のみを守るハーフアーマー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:027",
+   "jp": "火山の熱を利用して強化した鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:028",
+   "jp": "白く細い金属が編み込まれている",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:029",
+   "jp": "動き易さを重視した鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:030",
+   "jp": "魔法への抵抗を強化した胴鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:031",
+   "jp": "血が染み込んだような色をしている",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:032",
+   "jp": "昼と夜の合間に生きる者の鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:033",
+   "jp": "俊足の獣が刻印された軽鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:034",
+   "jp": "地獄の竜をかたどった鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:035",
+   "jp": "統治者の証を兼ねた鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:036",
+   "jp": "皮の服よりも少しお洒落",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:037",
+   "jp": "セレブのステイタス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:038",
+   "jp": "魔法攻撃の耐性があるドレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:039",
+   "jp": "舞踏会に出るならこれ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:040",
+   "jp": "暗い色調で細身のスタイル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:041",
+   "jp": "エルフ族の儀式用の服装",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:042",
+   "jp": "すごく煌びやかなドレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:043",
+   "jp": "お祭り気分で元気いっぱい",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:044",
+   "jp": "蜃気楼で相手を惑わし先手を取る",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:045",
+   "jp": "闇の力が働き、魔力を回復する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:046",
+   "jp": "癒しの光に包まれた不思議なドレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:047",
+   "jp": "マジックドライバー初心者用防具",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:048",
+   "jp": "艶やかな生地でできたガウン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:049",
+   "jp": "魔力を込めた糸で編まれたローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:050",
+   "jp": "カシミア素材のやわらかなローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:051",
+   "jp": "爽やかな青を基調としたガウン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:052",
+   "jp": "精霊の力が宿ったローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:053",
+   "jp": "高位の司祭が着用するガウン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:054",
+   "jp": "闘争本能を刺激する真紅の衣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:055",
+   "jp": "賢者たちが愛用しているローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:056",
+   "jp": "エルフ族がまとう衣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:057",
+   "jp": "邪念を払い心を清らかにする法衣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:058",
+   "jp": "偉大な魔術師のローブを模したもの",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:059",
+   "jp": "天使の羽を使って織った衣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:060",
+   "jp": "装備者の心を蝕む闇の衣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:061",
+   "jp": "ミディアリアスの力を感じるローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:062",
+   "jp": "真紅に染められた鮮やかなローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:063",
+   "jp": "厚手の皮を使用した一般的な服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:064",
+   "jp": "安全な船旅を祈って作られた服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:065",
+   "jp": "流れる水の模様の服。暑さを忘れる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:066",
+   "jp": "綿を使ったゆるやかな服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:067",
+   "jp": "もこもこしたコートで動きにくい",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:068",
+   "jp": "縫い込んだ古代文字が魔力を高める",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:069",
+   "jp": "少し湿っている…",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:070",
+   "jp": "風のように軽やかなコート",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:071",
+   "jp": "モンスターの特性を生かした硬い服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:072",
+   "jp": "裏地にお守りが縫いこまれている",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:073",
+   "jp": "炎の竜のバックプリント",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:074",
+   "jp": "知識を追い続ける者に与えられる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:075",
+   "jp": "聖なる力に守られた外套",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:076",
+   "jp": "眩い光を放つ服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:077",
+   "jp": "目立たない色の動き易い服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:078",
+   "jp": "ラタトスクをモチーフにした服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:079",
+   "jp": "冒険家のために作られた服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:080",
+   "jp": "誰でも可愛らしい姿に変身！",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:081",
+   "jp": "貴族などが愛用しているドレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:082",
+   "jp": "錬銀術師が一般的に着用する衣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:083",
+   "jp": "ドワーフ族の一般的な鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:084",
+   "jp": "盗賊にとっては動き易い服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:085",
+   "jp": "リュネート自作の服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:086",
+   "jp": "厚手の服で寒さを凌いでくれる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:087",
+   "jp": "港町では愛用されている水着",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:088",
+   "jp": "魔界では一般的で魔力も含む服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:089",
+   "jp": "ミディアリアスの力を感じる鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:090",
+   "jp": "騎士隊で採用されている儀式服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:091",
+   "jp": "風を操る者のみが着用を許される",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:092",
+   "jp": "勇者をモチーフにした服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorInfo:093",
+   "jp": "人魚族のために作られた水着",
+   "en": "",
+   "max": 65535
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara00No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No02:00048",
+   "jp": "あの塔…なんか変だな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おにいちゃん…おねえちゃん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}行くなら気をつけてね…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

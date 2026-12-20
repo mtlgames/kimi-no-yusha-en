@@ -1,0 +1,125 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_004/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:00052",
+   "jp": "お、感謝するぜ。この依頼は{nl}受けてくれるやつが、なかなか{nl}いなくて困ってたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:000b8",
+   "jp": "あら、そうなの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:00104",
+   "jp": "ねぇ、なんで？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0012a",
+   "jp": "この依頼はな、依頼人を連れて{nl}{esc:05}恵みの森{esc:01}で特殊なやくそうを{nl}探すことなんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0018e",
+   "jp": "で、そのやくそうなんだが、{nl}結構な高値で売れるらしい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:001db",
+   "jp": "だから、護衛よりも自分で探したい{nl}ってやつが多いんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0022a",
+   "jp": "そうなんだ。{nl}なんか悲しいね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:00254",
+   "jp": "そうだな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0026b",
+   "jp": "とまあ、そういうわけだ。{nl}ギルドの信用もかかってるし、{nl}頼んだぜ、おまえら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:002cd",
+   "jp": "うん。わかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:00319",
+   "jp": "話はまとまったみたいデスね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:00340",
+   "jp": "ワタシは行商を営んでおります{nl}{esc:05}フィンレイ{esc:01}デス{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よろしくお願いしマス。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0039b",
+   "jp": "ボクはワンダ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}で、こっちがティオちゃん。{nl}よろしくね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:00415",
+   "jp": "よろしく、フィンレイさん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0043a",
+   "jp": "ハイ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0044b",
+   "jp": "ワタシ、とてもうれしいデス！{nl}ずっと、森に行ってくれる人、{nl}待ってタ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Entry:0049a",
+   "jp": "では、{esc:05}恵みの森{esc:01}での護衛{nl}よろしくお願いしマス！{nl}さぁ、行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "source": "data/_Data/Event/Town/Town11/Talk/Talk.dat/Chara05Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:0005d",
+   "jp": "すまないが、あの{esc:05}神の塔{esc:01}について{nl}少々話を聞かせていただきたい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:000a9",
+   "jp": "ああ、あなたも巡礼の方ですね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}塔の中には立ち入れませんが、{nl}外から眺めるだけでも充分です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00123",
+   "jp": "神の威厳を存分に{nl}感じ取っていかれるといいでしょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:0016e",
+   "jp": "ええ、そのつもりです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そういえば、旅の途中に塔から放たれた{nl}光を見たのですが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:001de",
+   "jp": "そのことですか。{nl}東の大地を焼いたなどと言われますが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}それは、神を信じない人たちの悪言。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00256",
+   "jp": "もし本当だとしても{esc:09}{esc:20}…{esc:09}{esc:02}それは{nl}魔物だけが棲む土地を焼き払う善行。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:002a6",
+   "jp": "神の威光を損なうものではありません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:002e2",
+   "jp": "そのことについて…神はなんと{esc:09}{esc:20}？{esc:09}{esc:02}{nl}塔に存在しているのならば、なにか{nl}伝えて来られたのではないですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00362",
+   "jp": "先ほどもお話しましたが、塔の中には{nl}神に選ばれた者しか入ることは{nl}できないのです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:003ca",
+   "jp": "それに、全ては神のお考えによるもの{esc:09}{esc:20}。{esc:09}{esc:02}{nl}万が一、それが裁きであるならば、{nl}私たちはそれを受け入れるだけ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00450",
+   "jp": "そうですか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00476",
+   "jp": "そういえば{esc:09}{esc:20}…{esc:09}{esc:02}しばらく前、塔の中に{nl}入っていった方がいましたね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}きっと神に選ばれたのでしょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:004ed",
+   "jp": "その方が、神のお言葉を{nl}持ち帰ってくれるはず…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}私たちはそれを信じて待つのみです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:0055f",
+   "jp": "{esc:05}神の塔{esc:01}に入ったというのですか！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}一体、どのような人物が…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:005b1",
+   "jp": "白い髪の剣士で、少年のようでした{esc:09}{esc:20}。{esc:09}{esc:02}{nl}凄まじい気迫を感じたので、遠目に{nl}見ていただけなのですが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:0062f",
+   "jp": "まさか！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}いえ…なるほど、わかりました。{nl}貴重なお話ありがとうございます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00699",
+   "jp": "お役に立てたのならばなにより{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それでは、私はそろそろ{nl}失礼させてもらいましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00750",
+   "jp": "なんだか、{nl}おかしなことになってきたわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00791",
+   "jp": "白い髪をした、少年みたいな剣士…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}話の雰囲気から言って、どう考えても{nl}グレイさんよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:0081d",
+   "jp": "恐らくな。{nl}特徴から考えても、他人のそら似{nl}ということはないだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00877",
+   "jp": "でも、塔の扉は開かないって言うのに、{nl}グレイさんは、どうやって入ったの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それと、さっきの光の話！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:008f7",
+   "jp": "東の大地を焼き払う{esc:09}{esc:20}…{esc:09}{esc:02}か。{nl}フィジェからの情報とも一致するな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00952",
+   "jp": "どうやら、{esc:05}神の塔{esc:01}で何かが起こって{nl}いるのは間違いなさそうだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:009a9",
+   "jp": "グレイさんは、一体なんのために{nl}{esc:05}神の塔{esc:01}なんかに行ったのかしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさか…あの光に関係が！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00a49",
+   "jp": "確かめに行こうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}本当にグレイが来てるのか。{nl}いるなら、なにをしてるのか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00ab3",
+   "jp": "それと、塔の光の真実を！{nl}ボクたちは、そのために{nl}ここに来たんだから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00b0f",
+   "jp": "ええ。それでもって、あいつがなにか{nl}悪いことをしてるなら、わたしたちが{nl}止めてあげないとね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00b81",
+   "jp": "みんな、急ぎましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00bd0",
+   "jp": "慌てるな。{nl}グレイが入ったと言われる{esc:05}神の塔{esc:01}には{nl}カギがかけられている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00c4e",
+   "jp": "確か、神に選ばれた者だけが{nl}通れるとか言う話じゃったな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00cbb",
+   "jp": "神に選ばれた者ねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ということは、その扉にかけられたのは{nl}当然、魔法的なカギになるのよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00d37",
+   "jp": "フィジェのときみたいに{nl}血筋とか儀式が必要な仕掛けになると、{nl}ちょっと厄介かも？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00dc9",
+   "jp": "それなら、話は簡単よ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}神に選ばれた者と言えば、答えは一つ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者さまに決まってるじゃない！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00e4d",
+   "jp": "そして、なんといっても、{nl}こっちには、ワンダさん{esc:0F}{esc:10}{nl}星の勇者さまがいるんだから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00ed9",
+   "jp": "まぁ、普通に考えれば{nl}ティオの言う通りなのだがな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00f48",
+   "jp": "ええ。ただそれだと、{nl}グレイさんが塔に入ることができた{nl}理由がわからなくなりますね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00fb2",
+   "jp": "もー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ごちゃごちゃ言ってないで、{nl}とにかく塔に向かうわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:0100c",
+   "jp": "どうすれば扉が開くかなんて後回し{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いざとなったら、{nl}壊しちゃえばいいのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:0109a",
+   "jp": "そんな{esc:09}{esc:20}…{esc:09}{esc:02}ティオさん。{nl}そ、それは、ちょっと乱暴すぎます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:010f1",
+   "jp": "仕方ないでしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:01119",
+   "jp": "ここで考えてわからないなら、{nl}行って試してみるしかないじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:01194",
+   "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオちゃんの言ってることは{nl}乱暴だけど{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:011e8",
+   "jp": "間違いじゃないと思う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:01216",
+   "jp": "誰も入ったことのない塔なら{nl}このまま街にいたって、{nl}なんの解決にもならないでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:0127e",
+   "jp": "そうそう！{nl}ワンダさんがそう言うんだから{nl}これで決まり。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:012cc",
+   "jp": "決まれば、すぐに出発よ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そう{esc:09}{esc:20}！{esc:09}{esc:02}　いつも通りにね！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:0004f",
+   "jp": "どこにいるのかしら…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:00070",
+   "jp": "考えても仕方ないよ。{nl}今は、とにかく捜そう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:000b3",
+   "jp": "そうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:000c6",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:00115",
+   "jp": "あなたもお願いね。{nl}見つけたらすぐに教えるのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:0015c",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:0017a",
+   "jp": "じゃあ、行きましょ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:001a1",
+   "jp": "ちょっと待つんじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:001d0",
+   "jp": "え？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:00229",
+   "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}はぁ{esc:09}{esc:20}…{esc:09}{esc:02}やっと追いついた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:00262",
+   "jp": "あなたは…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:00279",
+   "jp": "ワシか{esc:09}{esc:20}？{esc:09}{esc:02}　ワシはこの件の依頼人じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワシがいないとメルかどうか判断{nl}できないからのぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:002ea",
+   "jp": "マスターとも話して{nl}同行するつもりじゃったんだが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お主ら行動に移すのが早すぎじゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:00384",
+   "jp": "早く見つけてあげなきゃって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}きっと、その子は寂しい思いを{nl}していると思ったんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:003e9",
+   "jp": "その気持ち、感謝するぞい。{nl}さぁ、捜しに行くのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

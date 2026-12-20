@@ -1,0 +1,97 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:00042",
+   "jp": "こ、ここが{esc:05}漆黒の森{esc:01}ね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにかブキミな怪物でも{nl}出そうな雰囲気だわ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:000bd",
+   "jp": "ティオちゃん、どうしたの？{nl}大丈夫？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:000fb",
+   "jp": "へ、平気よ、これくらいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:0012d",
+   "jp": "ふぅん{esc:09}{esc:09}………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:00185",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:001a7",
+   "jp": "な、なんなのよ、その手は？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:001db",
+   "jp": "誰かと手をつないだら、{nl}元気が出るかなって思ったんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:0022a",
+   "jp": "ワンダさん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:00250",
+   "jp": "ふふっ{esc:09}{esc:20}。{esc:09}{esc:02}おせっかいなワンダさん。{nl}でも、もう大丈夫。暗くて嫌な森だけど{nl}わたし一人きりじゃないもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:002f6",
+   "jp": "マ{esc:09}{esc:20}！{esc:09}{esc:02}　マママママ{esc:09}{esc:20}！{esc:09}{esc:02}　マ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:0032b",
+   "jp": "ね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:0036b",
+   "jp": "そっか{esc:09}{esc:20}…{esc:09}{esc:02}そうだね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:0039f",
+   "jp": "ええ。なんだか、余計なことで{nl}足止めさせちゃったみたいだわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、あらためて出発よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

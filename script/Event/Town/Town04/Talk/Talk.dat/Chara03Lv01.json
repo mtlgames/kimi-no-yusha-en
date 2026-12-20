@@ -1,0 +1,153 @@
+{
+ "source": "data/_Data/Event/Town/Town04/Talk/Talk.dat/Chara03Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00054",
+   "jp": "あ、また会いましたネ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00082",
+   "jp": "ええ。よく会うわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今回もまた、もうどっかの街に{nl}行く直前だったりするの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:000ec",
+   "jp": "ハイ{esc:09}{esc:20}！{esc:09}{esc:02}　ちょうど、{nl}売り切れたところなので、{nl}キリがいいと思いまして。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00171",
+   "jp": "ふむ。道中、魔物も出るから{nl}気をつけろよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:001a8",
+   "jp": "ご忠告ありがとうございます。{nl}では、これで失礼しまス。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:001f5",
+   "jp": "ああ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00213",
+   "jp": "あ、そうでしタ！{nl}これ{esc:09}{esc:20}…{esc:09}{esc:02}よかったらどうぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:0025c",
+   "jp": "ん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:0026b",
+   "jp": "先ほど、ドワーフたちから{nl}親愛の証にたくさん、{nl}いただいたんデス。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:002b6",
+   "jp": "持ちきれないので、{nl}もらってください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:002f3",
+   "jp": "しかし、親愛の証じゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00323",
+   "jp": "大丈夫デス。{nl}彼らとちゃんと話をしたら{nl}わかってくれましタ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00375",
+   "jp": "ふむ。ならばいいが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00396",
+   "jp": "どうぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:003b5",
+   "jp": "{esc:03}上やくそう{esc:01}を{nl}３個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:003fe",
+   "jp": "ああ。すまないな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00428",
+   "jp": "いいえ。皆さんが{nl}ワタシにしてくれたことに比べたら、{nl}これくらい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:004a1",
+   "jp": "そんな大したことしてないんだけどね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:004e0",
+   "jp": "ワタシにとっては{nl}大したことだったのデス！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00521",
+   "jp": "あっ、時間ですので失礼しますネ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00559",
+   "jp": "またお会いできることを願ってマス！{nl}では！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

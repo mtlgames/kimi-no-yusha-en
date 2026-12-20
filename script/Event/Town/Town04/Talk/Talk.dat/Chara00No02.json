@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Town/Town04/Talk/Talk.dat/Chara00No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara00No02:00057",
+   "jp": "族長に奥方様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}強い魔物が出ると聞きます。{nl}お気をつけください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara00No02:000b5",
+   "jp": "それと、これをお持ちください{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お二人の旅に、{nl}きっと役に立つと思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara00No02:00119",
+   "jp": "{esc:03}まじかる草{esc:01}を{nl}３個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara00No02:00152",
+   "jp": "まぁまぁ～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}気を遣わせてしまって{nl}申し訳ないですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara00No02:0019e",
+   "jp": "いえ、お気になさらずに。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara00No02:001fc",
+   "jp": "勇者様たちも、どうか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}族長と奥方様をよろしくお願いします。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara00No02:0029d",
+   "jp": "族長、奥方様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}星の神様のご加護がありますように。{nl}と、常に願っております。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara00No02:00307",
+   "jp": "勇者様たちも、ご武運を。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

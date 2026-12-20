@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_04/Fl_14.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_04/Fl_14.dat/02:0001a",
+   "jp": "この先は、見通しも悪くて{nl}危なそうだから、いかないほうが{nl}いいわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

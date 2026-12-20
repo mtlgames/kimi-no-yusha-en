@@ -1,0 +1,97 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_021/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Entry:0004f",
+   "jp": "今回の依頼は魔物退治だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}妖精の森{esc:01}へ行って、{esc:05}トレント{esc:01}を{nl}４匹倒してきてくれるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Entry:000c5",
+   "jp": "わかったわ。それくらいなら{nl}わたしの魔法でチョチョイのチョイよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Entry:0010f",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえらの実力は知ってるが…{nl}あんまり油断すんなよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Entry:00160",
+   "jp": "舐めてかかると、痛い目にあうからな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Entry:0019c",
+   "jp": "だーいじょうぶよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Entry:001f5",
+   "jp": "また、お主の悪い癖が{nl}出ておるの…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Entry:00230",
+   "jp": "そうよね。ボンヤリしてると{nl}背後からグサッ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Entry:00273",
+   "jp": "なんて{esc:09}{esc:20}…{esc:09}{esc:02}ね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Entry:002c0",
+   "jp": "トム{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…何か言いたいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Entry:002f9",
+   "jp": "おうおう！　ティオ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おまえが足を引っ張ると{nl}こっちまで迷惑がかかるんだっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Entry:00381",
+   "jp": "引っ張る足もない{nl}アンタに言われたくないわよっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}キーーーーーッ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Entry:00401",
+   "jp": "やれやれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_021/EventQuest.dat/Entry:00416",
+   "jp": "とにかく{esc:09}{esc:20}…{esc:09}{esc:02}用心するに{nl}こしたことはないな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

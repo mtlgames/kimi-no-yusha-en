@@ -1,0 +1,356 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_019/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:0005e",
+   "jp": "よう、早いおかえりだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00081",
+   "jp": "ギルドマスター、実は{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:000db",
+   "jp": "うーん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえらなら、この程度の仕事で失敗{nl}するわけがないと思ったんだがな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00165",
+   "jp": "ごめんなさい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:001ae",
+   "jp": "で、でも…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あ、あの人も悪いのよ！{nl}いきなりぶつかってくるんだもの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00212",
+   "jp": "まったく残念だ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…だがな、オレはうれしいぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00261",
+   "jp": "え？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:0027d",
+   "jp": "ここ最近な{esc:09}{esc:20}…{esc:09}{esc:02}依頼を完了したと{nl}ウソの報告をして、{nl}報酬をくすねるやつが増えててな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:002ed",
+   "jp": "だが、おまえたちは{nl}正直に話してくれた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレはそれだけでうれしいぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00351",
+   "jp": "ギルドマスター…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:0037f",
+   "jp": "で、早速だがおまえら、{nl}これ、配達して来てくれないか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:003cc",
+   "jp": "え？　お弁当…{esc:09}{esc:20}？{esc:09}{esc:02}　なんで…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:003fb",
+   "jp": "こういうことは度々あるらしくて、{nl}依頼人が予備の弁当を{nl}用意してくれてたのさ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:0045f",
+   "jp": "じゃ、今度こそ頼んだぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:0048f",
+   "jp": "ええ！{nl}今度こそ、しくじらないわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ワンダさん、マー、行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00520",
+   "jp": "うん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00531",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00580",
+   "jp": "おかえり。その顔は…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやら大丈夫みたいだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:005c4",
+   "jp": "ふふっ。{nl}しっかり、届けてきたわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすがに二度はやらないわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00622",
+   "jp": "これからは気をつけるんだぜ？{nl}ほら、報酬だ。{nl}また次も頼むぜ、おまえら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00684",
+   "jp": "{esc:03}１２００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:006b4",
+   "jp": "{esc:03}エクスピル{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:006e9",
+   "jp": "ありがとう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}お弁当運び、なかなか{nl}楽しかったわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00788",
+   "jp": "ど、どうかしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}依頼なら一応…終わらせたけど？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:007d7",
+   "jp": "ふん、終わってねぇだろ。{nl}なんでウソつくんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00820",
+   "jp": "ど、どきぃっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00848",
+   "jp": "客から突っ込まれたんだよ。{nl}オフクーロの弁当じゃねぇってよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:0088e",
+   "jp": "どういうことだか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}説明してくれるよなぁ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00904",
+   "jp": "と、いうわけよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}し、仕方がなかったのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:0094f",
+   "jp": "なるほどな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だがな、なんでそんないい加減な{nl}仕事をするんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:009a0",
+   "jp": "正直に話してくれても{nl}いいんじゃねぇのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:009e1",
+   "jp": "……お{esc:09}{esc:20}、{esc:09}{esc:02}怒られると思ったからよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00a14",
+   "jp": "ご…ごめんなさい。{nl}本当にごめんなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00a57",
+   "jp": "もういい。説教はここまでだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえたちには、失敗の穴埋めを{nl}してもらわなきゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00abe",
+   "jp": "で、早速だがおまえら、{nl}これ、配達して来てくれないか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00b0b",
+   "jp": "え？　お弁当…{esc:09}{esc:20}？{esc:09}{esc:02}　なんで…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00b3a",
+   "jp": "こういうことは度々あるらしくて、{nl}依頼人が予備の弁当を{nl}用意してくれてたのさ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00b9e",
+   "jp": "じゃ、今度こそ頼んだぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00bce",
+   "jp": "ええ！{nl}今度こそ、しくじらないわ！{nl}ワンダさん、マー、行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00c57",
+   "jp": "うん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00c68",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00cb7",
+   "jp": "おかえり。その顔は…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやら大丈夫みたいだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00cfb",
+   "jp": "ふふっ。{nl}しっかり、届けてきたわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすがに二度はやらないわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00d4c",
+   "jp": "これからは気をつけるんだぜ？{nl}ほら、報酬だ。{nl}また次も頼むぜ、おまえら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00dae",
+   "jp": "{esc:03}１２００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00dde",
+   "jp": "{esc:03}エクスピル{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00e23",
+   "jp": "あと、言い忘れていたんだが{nl}おまえらの配った違う弁当も{nl}かなり評判良かったぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00e87",
+   "jp": "え、そ…そうだったの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}でも、ギルドマスターは{nl}苦情が来たって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00ee7",
+   "jp": "違う弁当だと{nl}突っ込まれたとは言ったが、{nl}苦情が来たとは言ってねえよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_019/EventQuest.dat/Clear:00f43",
+   "jp": "そうなんだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちょっと安心したわ。{nl}ありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

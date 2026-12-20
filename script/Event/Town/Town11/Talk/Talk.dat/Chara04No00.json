@@ -1,0 +1,188 @@
+{
+ "source": "data/_Data/Event/Town/Town11/Talk/Talk.dat/Chara04No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:0004b",
+   "jp": "あら、あなたたち、{nl}この辺の子じゃないわよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:00083",
+   "jp": "ええ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:00094",
+   "jp": "じゃあ、この辺のことは{nl}なにも知らないのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:000d7",
+   "jp": "わかったわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}このあたしがなんでも答えてあげるわ！{nl}さ、なにが知りたいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:00135",
+   "jp": "この街のこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:00143",
+   "jp": "この辺りのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:00153",
+   "jp": "あなたのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:0017a",
+   "jp": "この街って、神様の塔が近いから、{nl}お祈りしに来る人が結構いるのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:001d3",
+   "jp": "あと、移住して来る人もいるわね。{nl}魔物に襲われて{esc:09}{esc:20}…{esc:09}{esc:02}とか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:0022c",
+   "jp": "ほら、ここって、言うなれば、{nl}神様のお膝元ってやつじゃない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:00272",
+   "jp": "だから、加護を求めて{nl}やってくるみたいなの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:002b5",
+   "jp": "いろんな街の人たちが{nl}ここにはいるから、{nl}みんなと話してみるのもいいかもね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:00321",
+   "jp": "この辺と言えば、{nl}やっぱり神様の塔かな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:00353",
+   "jp": "まぁ、あそこは有名だし、{nl}説明しなくていいかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:0038d",
+   "jp": "ほかにあるとすれば、{nl}{esc:05}煌きの森{esc:01}かな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:003cc",
+   "jp": "神様の塔に行く途中にある森で、{nl}昔は魔物が出ないんじゃないか{nl}っていうくらい静かだったらしいわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:00442",
+   "jp": "今では、魔物も出没するように{nl}なって、危険になったけどね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:0049c",
+   "jp": "あたし{esc:09}{esc:20}？{esc:09}{esc:02}　そうねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:004c5",
+   "jp": "特にないかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:004eb",
+   "jp": "あ、あるとしたら、{nl}{esc:05}リバーヒル{esc:01}の魔法学校に行きたいと{nl}思ってるくらいかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:00542",
+   "jp": "魔法使いになって、{nl}色々とやってみたいのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:00587",
+   "jp": "大体こんな感じね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほかに聞きたいこと、あるかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:005ce",
+   "jp": "ある",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:005d4",
+   "jp": "特にない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:005f7",
+   "jp": "また聞きたいことがあったら、{nl}その辺にいるから聞いてちょうだい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara04No00:00641",
+   "jp": "それじゃあね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

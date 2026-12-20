@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara01No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No02:00048",
+   "jp": "そういえば、{nl}{esc:05}アルシス{esc:01}の近くにある砂漠に{nl}魔物が出るって話だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No02:00095",
+   "jp": "結構強いらしいから、行くなら、{nl}ちゃんと準備してから行くんだよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

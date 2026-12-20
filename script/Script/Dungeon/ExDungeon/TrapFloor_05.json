@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/ExDungeon/TrapFloor_05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/ExDungeon/TrapFloor_05:0000f",
+   "jp": "{esc:05}フロアボーナス！{esc:01}{nl}獲得経験値増加",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

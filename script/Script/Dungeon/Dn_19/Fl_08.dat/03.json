@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_19/Fl_08.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_19/Fl_08.dat/03:0001f",
+   "jp": "（ダメよ…。{nl}　ワンダさんを置いてはいけない。{nl}　…早く戻らなきゃ！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

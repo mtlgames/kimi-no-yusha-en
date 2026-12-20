@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_028/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:0005e",
+   "jp": "ああ、この依頼を受けてくれるんだな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まぁ、早い話が泥棒退治だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:000b0",
+   "jp": "{esc:05}ヴィンジー村{esc:01}を中心に荒らしまわる{nl}やつらがいてな{esc:09}{esc:20}。{esc:09}{esc:02}困った住人たちが{nl}依頼を出したって寸法だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:00121",
+   "jp": "たかが泥棒でしょ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物退治に比べたら全然楽勝だわ。{nl}それで、犯人の特徴は？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:0018b",
+   "jp": "ここに、被害者たちの目撃情報を{nl}元に作った似顔絵がある{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんな連中だ。獣人族だな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:001fd",
+   "jp": "{esc:09}{esc:09}………………{esc:09}{esc:02}。{esc:09}{esc:02}{nl}なにか、どこかで見たことがある{nl}顔ねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:00259",
+   "jp": "あっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:00298",
+   "jp": "あら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}アタシたちにそっくり。{nl}どういうことかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:0030d",
+   "jp": "{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}トムはどう思う？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:00345",
+   "jp": "おおっ！　こいつはたまんねーな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さしずめ絶世の美女姉妹ってところか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:0039d",
+   "jp": "まぁ、強いて言うなら小さいほうなんか{nl}オレの好みでビビッとくるぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_028/EventQuest.dat/Entry:003f6",
+   "jp": "さぁさ、早く行こうぜ！{nl}かけ足だっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

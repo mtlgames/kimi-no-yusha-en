@@ -1,0 +1,188 @@
+{
+ "source": "data/_Data/Event/Town/Town02/Top/Top.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:00052",
+   "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:0007b",
+   "jp": "色々な人に聞いてみたけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}男ってこと以外、{nl}わかんなかったわねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:000d2",
+   "jp": "そうだな。{nl}仕方ない、もう一度{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:0012f",
+   "jp": "そ、そんな大金払えるわけ{nl}ないじゃろう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:00174",
+   "jp": "…行ってみよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:001cf",
+   "jp": "おいおい、そりゃないだろう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}正当な対価だ。{nl}払ってもらおうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:00220",
+   "jp": "そんな大金、あるわけないじゃろう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:00284",
+   "jp": "ね、ねぇ、もしかして、あれ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:002cd",
+   "jp": "そうだね。{nl}たぶん、あれが悪徳錬銀術師だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:00331",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:00382",
+   "jp": "あ、タンゴ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:003f7",
+   "jp": "あん{esc:09}{esc:20}？{esc:09}{esc:02}　なんだぁ{esc:09}{esc:20}？{esc:09}{esc:02}　てめぇ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:0042e",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}錬銀術師か？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:0044f",
+   "jp": "ああん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:0046f",
+   "jp": "錬銀術師かと聞いている！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:0049f",
+   "jp": "ひ！{esc:09}{esc:20}！{esc:09}{esc:02}　ひぃ～～～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:004fb",
+   "jp": "待てっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:00549",
+   "jp": "タンゴ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:0057e",
+   "jp": "わたしたちも、追いかけましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:005d6",
+   "jp": "…くそっ！{esc:09}{esc:20}！{esc:09}{esc:02}　見失ったか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:00628",
+   "jp": "タンゴ、一人で先走っちゃダメだよ。{nl}それに、タンゴらしくないよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:0067f",
+   "jp": "勇者様{esc:09}{esc:20}…{esc:09}{esc:02}すいません。{nl}錬銀術師として{esc:09}{esc:20}…{esc:09}{esc:02}誤った道に{nl}行く者を許せなくて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:006ed",
+   "jp": "わかってるよ。でも、{nl}これからは気をつけようね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:00758",
+   "jp": "ねぇ{esc:09}{esc:20}！{esc:09}{esc:02}　{esc:05}街道{esc:01}に向かって{nl}走って行くのを見たって人がいたわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:007b5",
+   "jp": "本当か！？　ティオ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Top/Top.dat/02:007e1",
+   "jp": "ええ{esc:09}{esc:20}！{esc:09}{esc:02}　さ、行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

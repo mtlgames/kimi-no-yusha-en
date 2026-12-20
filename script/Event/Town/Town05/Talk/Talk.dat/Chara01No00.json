@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara01No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara01No00:0004b",
+   "jp": "ダメだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔王が復活するなら{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なにやってもダメだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara01No00:0009c",
+   "jp": "全て無駄になるんだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}復活したら、みんな死ぬんだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}はは{esc:09}{esc:20}…{esc:09}{esc:02}はは{esc:09}{esc:09}…{esc:09}{esc:02}はは…………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara01No00:00124",
+   "jp": "（あ{esc:09}{esc:20}…{esc:09}{esc:02}あぶない人ね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　近づかないほうが身のためね…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

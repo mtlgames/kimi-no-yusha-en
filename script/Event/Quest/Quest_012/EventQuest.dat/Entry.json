@@ -1,0 +1,398 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_012/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0004c",
+   "jp": "今回は{esc:05}街外れの洞窟{esc:01}{esc:09}{esc:20}…{esc:09}{esc:02}{nl}その奥を根城にしている、{nl}盗賊たちを退治する依頼だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:000b8",
+   "jp": "…この依頼を受けたやつらは、{nl}みんな返り討ちにあっている…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、油断だけはするなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0014c",
+   "jp": "よし、策を練ってから行くぞ。{nl}無策のまま、突っ込むのは自殺行為だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:001b8",
+   "jp": "そうだね。{nl}どうするか、考えよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0020f",
+   "jp": "ふん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}来るものは全て斬ればいいものを…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00284",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}無駄に労力を使っても仕方ないな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:002c0",
+   "jp": "ねぇ、ここはさ、{nl}真正面から行ってみない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00301",
+   "jp": "し、しかし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0034b",
+   "jp": "ワンダさん、なにか考えがあるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00383",
+   "jp": "うん。ボクたち、{nl}盗賊になればいいんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:003c4",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　ど、どういうこと…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:003f3",
+   "jp": "盗賊になるフリをして、{nl}反乱を起こすんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00434",
+   "jp": "そうすれば、みんなビックリして{nl}統率が乱れるんじゃない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00483",
+   "jp": "そ、そうだけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}失敗したら危険よ！{nl}囲まれちゃうものっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00503",
+   "jp": "大胆な作戦ですね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…勇者様のお考えは、確かに{nl}危険を伴うかもしれません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0056b",
+   "jp": "しかし、うまくいけば、{nl}正面から攻めるよりも容易く{nl}崩すことができる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:005cb",
+   "jp": "そ、そうね。{nl}それじゃ行きま{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00635",
+   "jp": "おいおい{esc:09}{esc:20}！{esc:09}{esc:02}　ガキどもに{nl}あの盗賊団が潰せるかよっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00679",
+   "jp": "そうそう{esc:09}{esc:20}！{esc:09}{esc:02}　ガキはおとなしく{nl}家で遊んでろっての。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:006f9",
+   "jp": "なぁに{esc:09}{esc:20}？{esc:09}{esc:02}　あの人たち、失礼ね。{nl}ちょっと、言って{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0073f",
+   "jp": "ティオ、やめておけ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんなのは相手にするな。{nl}ややこしくなるだけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:007a3",
+   "jp": "わ、わかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:007ef",
+   "jp": "…ふん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0080f",
+   "jp": "では、行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00864",
+   "jp": "おいおい！　無視かよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00892",
+   "jp": "どうせ行ったって退治なんて{nl}できねぇっての{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんな{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0091a",
+   "jp": "頭のかたそうなメガネに{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00973",
+   "jp": "ワガママそうなお嬢ちゃんに{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:009d0",
+   "jp": "スカしたガキに{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00a23",
+   "jp": "ボケたガキになにができるんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00a85",
+   "jp": "な、なんですってーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00aa8",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺のことはいいとして…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00aed",
+   "jp": "勇者様を愚弄するのは見過ごせない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00b48",
+   "jp": "…………くだらん連中だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00b96",
+   "jp": "ふ、二人とも落ち着いて{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この人たち、きっと、{nl}悪気があって言ったんじゃないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00c04",
+   "jp": "あぶないから気をつけろって、{nl}言ってるんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00c49",
+   "jp": "この人たちも、{nl}盗賊を退治しようと思って、{nl}逆にやられちゃった人だと思うし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00cca",
+   "jp": "やられてねぇ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なにカン違いしてんだよ！{nl}どんだけボケてんだ、おい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00d46",
+   "jp": "勇者様に暴言を吐くなっ！{nl}それ以上、愚弄するなら許さん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00d88",
+   "jp": "ケッ。なに言ってんだ。{nl}誰も許してくれなんて{nl}言ってねぇっての。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00dff",
+   "jp": "そうそう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00e21",
+   "jp": "それに、実力行使に出たって、{nl}てめぇらみてぇなガキに{nl}オレたちは倒せねぇぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00ea1",
+   "jp": "やってみなきゃわからないわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00ef6",
+   "jp": "へぇ{esc:09}{esc:20}…{esc:09}{esc:02}じゃあ、どっちが早く{nl}盗賊団を壊滅させられるか{nl}競争しねぇか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00f58",
+   "jp": "いいわ。やってやろうじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:00fad",
+   "jp": "ティ、ティオちゃん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:01002",
+   "jp": "こういう賭け事は好まないが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:01038",
+   "jp": "俺たちが勝利したら、{nl}勇者様に言った言葉を{nl}取り消してもらおう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:01081",
+   "jp": "へ、構わねぇぜ。{nl}あとでやっぱ勝負はなし{nl}ってのはナシだぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:010f7",
+   "jp": "ええ{esc:09}{esc:20}！{esc:09}{esc:02}　負けないわっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:01120",
+   "jp": "よし、相棒、行くぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:0116d",
+   "jp": "おう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:011a2",
+   "jp": "絶対に負けないんだからっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:011eb",
+   "jp": "ああ。この勝負だけは{nl}負けられないな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:01254",
+   "jp": "うーん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}二人とも大丈夫かな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_012/EventQuest.dat/Entry:01288",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

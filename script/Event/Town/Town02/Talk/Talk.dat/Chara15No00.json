@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Town/Town02/Talk/Talk.dat/Chara15No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara15No00:00049",
+   "jp": "よう、あんたたち！　ちょっと{nl}アタシの話を聞いていきなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara15No00:0009a",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　なにかしら？{nl}わたしたちは先を急いでるんだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara15No00:000f3",
+   "jp": "冒険者のこのアタシが言うんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}聞いておいて損はないって。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara15No00:0014c",
+   "jp": "それじゃ、話してちょうだい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara15No00:00180",
+   "jp": "{esc:05}紅鏡の砂漠{esc:01}だけど{esc:09}{esc:20}、{esc:09}{esc:02}{nl}あそこにはアリ地獄があるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara15No00:001d5",
+   "jp": "そこに引き込まれると、{nl}魔物が待ち構えていることが{nl}あるから気をつけなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara15No00:00235",
+   "jp": "でもね、隠し通路に{nl}なっている場合もあって、{nl}トレジャーハンターの中には",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara15No00:00286",
+   "jp": "競って飛び込むやつだって{nl}いるらしいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara15No00:002c5",
+   "jp": "まあ、勇気があるなら{nl}アンタたちも飛び込んでみたら{nl}いいんじゃない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara15No00:0031f",
+   "jp": "なるほどね。感謝するわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara15No00:00342",
+   "jp": "いいってこと、{nl}じゃあね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

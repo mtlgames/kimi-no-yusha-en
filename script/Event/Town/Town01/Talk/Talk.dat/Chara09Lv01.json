@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Town/Town01/Talk/Talk.dat/Chara09Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara09Lv01:00050",
+   "jp": "なんだ、もういいのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}出発の準備は出来たんだな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara09Lv01:00092",
+   "jp": "ええ、バッチリよ！",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara09Lv01:000a6",
+   "jp": "もうちょっと待って！",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara09Lv01:000ef",
+   "jp": "あん{esc:09}{esc:20}？{esc:09}{esc:02}　なんだなんだ。{nl}まだ、準備が終わってねぇのに{nl}ウロウロしてるのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara09Lv01:00157",
+   "jp": "仕方ねぇな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほれ、待っててやるから{nl}さっさと準備して来いよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

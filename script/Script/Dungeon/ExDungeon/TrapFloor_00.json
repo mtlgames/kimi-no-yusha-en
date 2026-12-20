@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/ExDungeon/TrapFloor_00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/ExDungeon/TrapFloor_00:0000f",
+   "jp": "{esc:02}フロアトラップ！{esc:01}{nl}星技使用禁止",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

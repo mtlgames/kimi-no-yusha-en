@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Battle/Enemy/Enemy_66_00.dat",
+ "format": "enemy_ai",
+ "entries": [
+  {
+   "id": "Battle/Enemy/Enemy_66_00:088c",
+   "jp": "タイプチェンジ",
+   "en": "",
+   "max": 19,
+   "op": "battle_msg"
+  },
+  {
+   "id": "Battle/Enemy/Enemy_66_00:0914",
+   "jp": "タイプチェンジ",
+   "en": "",
+   "max": 19,
+   "op": "battle_msg"
+  },
+  {
+   "id": "Battle/Enemy/Enemy_66_00:099c",
+   "jp": "タイプチェンジ",
+   "en": "",
+   "max": 19,
+   "op": "battle_msg"
+  },
+  {
+   "id": "Battle/Enemy/Enemy_66_00:0a24",
+   "jp": "タイプチェンジ",
+   "en": "",
+   "max": 19,
+   "op": "battle_msg"
+  }
+ ]
+}

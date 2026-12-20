@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Help/Help.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Help/Help.dat/03:0002e",
+   "jp": "星書を装備することで{nl}星技が使えるようになります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/03:0006a",
+   "jp": "星技はＳＰを消費してしまいますが、{nl}その分、通常の攻撃よりも{nl}強力なものも多くあります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/03:000cb",
+   "jp": "星技には、誰でも扱える星術、{nl}格闘系のみ扱える格闘術、{nl}魔法系のみ扱える魔導術、",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/03:00124",
+   "jp": "そして、特定のキャラクターのみが{nl}扱うことのできる{nl}固有の星技が存在します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/03:00179",
+   "jp": "星書は三つまで装備できるので、{nl}状況に合わせて星書を換えて{nl}戦いを有利にしていきましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

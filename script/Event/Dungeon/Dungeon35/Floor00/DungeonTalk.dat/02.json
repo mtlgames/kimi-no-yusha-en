@@ -1,0 +1,258 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0004f",
+   "jp": "一人でこんなところに来るなんて、{nl}どんな神経してるのかしら{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あぶないのに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:000bb",
+   "jp": "うん{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:000dd",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:000f9",
+   "jp": "どうかした？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00121",
+   "jp": "…なにかいる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00147",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさか、魔物っ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:001a4",
+   "jp": "マー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:001c4",
+   "jp": "わかんないけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:001ee",
+   "jp": "そこにいるのは誰{esc:09}{esc:20}！{esc:09}{esc:02}　出てきて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00253",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0029a",
+   "jp": "よかった{esc:09}{esc:20}…{esc:09}{esc:02}魔物じゃなかった…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:002ee",
+   "jp": "それはこっちのセリフよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなた、こんなところでなにしてるの？{nl}あぶないわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0035a",
+   "jp": "ボク、花を採りに来たんだ。{nl}今日、友達の誕生日だから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:003a7",
+   "jp": "花{esc:09}{esc:20}？{esc:09}{esc:02}　そんなの店で買えるじゃない。{nl}なんでわざわざこんなところに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0040a",
+   "jp": "ボ、ボク{esc:09}{esc:20}…{esc:09}{esc:02}お、お金がなくて…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから{esc:09}{esc:20}…{esc:09}{esc:02}花を採りに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0046f",
+   "jp": "そうだったの…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00497",
+   "jp": "ボク、もう行くね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:004e5",
+   "jp": "ティオちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0050b",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0055e",
+   "jp": "じゃあ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00599",
+   "jp": "ちょっと待ちなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:005e1",
+   "jp": "な、なに…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00605",
+   "jp": "あぶないの、わかってるわよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0063b",
+   "jp": "う、うん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}で、でも、ボク、{nl}花を見つけるまで帰らないから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00697",
+   "jp": "それは構わないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:006c1",
+   "jp": "え？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:006dd",
+   "jp": "さ、行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00707",
+   "jp": "お姉さん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:0072b",
+   "jp": "なにボサッとしてんのよ。{nl}行くわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00766",
+   "jp": "うん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:007aa",
+   "jp": "どんな花が欲しいのじゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:007da",
+   "jp": "え、えっと…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00824",
+   "jp": "キレイな花ですか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それともかわいい花ですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00871",
+   "jp": "うんっと…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どっちも！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:008cc",
+   "jp": "それじゃ、一旦奥まで行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/02:00906",
+   "jp": "うん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

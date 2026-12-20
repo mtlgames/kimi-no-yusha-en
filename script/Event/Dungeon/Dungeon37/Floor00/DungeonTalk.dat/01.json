@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:00051",
+   "jp": "ふーん。{esc:05}謎の迷宮{esc:01}ってだけあって、{nl}ちょっと不気味ねー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:000b5",
+   "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:00109",
+   "jp": "グレイ{esc:09}{esc:20}？{esc:09}{esc:02}　どうかしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:0016d",
+   "jp": "ワンダさん、グレイさんがああなのって{nl}いつものことじゃない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}放っておきましょうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:001df",
+   "jp": "うーん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:00225",
+   "jp": "勇者様。一つ気になることがあります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:00261",
+   "jp": "なに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:0027f",
+   "jp": "ここにある石ですが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}俺は星の記憶ではないか、{nl}と考えています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:002d0",
+   "jp": "人を癒す石…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}星の記憶は誰にでも力を与えます。{nl}その力がたまたま癒しの力だった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:00340",
+   "jp": "ということは考えられませんか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/01:00376",
+   "jp": "そうだね{esc:09}{esc:20}。{esc:09}{esc:02}それじゃ、{nl}一刻も早く見つけよう。{nl}魔物も狙ってるかもしれないし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_16/Fl_01.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_16/Fl_01.dat/01:00033",
+   "jp": "あら、この不思議な鍵で{nl}扉が開きそうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_16/Fl_01.dat/01:00070",
+   "jp": "鍵穴もピッタリだわ！{nl}それじゃ、開けてみましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_16/Fl_01.dat/01:000c8",
+   "jp": "扉は硬く閉ざされている。{nl}なにかの鍵で開くようだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

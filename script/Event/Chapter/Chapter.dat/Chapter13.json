@@ -1,0 +1,97 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter13.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter13:00040",
+   "jp": "レイングレイを魔物の手から守り、{nl}その後、フェイスと再会した{nl}ワンダたち。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter13:00093",
+   "jp": "指揮官からの頼みで、別働隊として、{nl}行動することになった一行は{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter13:000f7",
+   "jp": "魔王軍の本拠地とされる、{nl}ボスティック火山へと向かうのだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter13:00195",
+   "jp": "よう、もう準備は済んだのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なにか必要なものがあるなら、{nl}こっちで用意させてもらうぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter13:00221",
+   "jp": "別にいいよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}兵士の人たちも準備で忙しいんだし、{nl}そう言ってくれるだけで充分だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter13:00291",
+   "jp": "まぁ、実はこっちも{nl}結構バタバタしててな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そう言ってもらえて、助かったぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter13:002fb",
+   "jp": "そうだと思った{esc:09}{esc:20}。{esc:09}{esc:02}{nl}フェイスの顔見てたら、{nl}なんとなく、そんな気がしたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter13:00363",
+   "jp": "やれやれ、そこまでバレてるとはね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…ま、そんなおまえらに任せておけば、{nl}作戦は成功間違いなしだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter13:003d8",
+   "jp": "いいな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ちゃーんと、生きて帰って来るんだぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter13:00425",
+   "jp": "ありがとう。{nl}フェイスたちも気をつけてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter13:00466",
+   "jp": "それじゃ、行ってくる！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter13:004c3",
+   "jp": "さてと{esc:09}{esc:20}…{esc:09}{esc:02}{nl}これで、ひとまずこっちは{nl}オレたち次第ってことか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter13:0051d",
+   "jp": "ま、死なない程度にがんばりますか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

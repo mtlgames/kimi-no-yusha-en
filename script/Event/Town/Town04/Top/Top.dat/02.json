@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Town/Town04/Top/Top.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/02:0004c",
+   "jp": "やはり、{nl}目ぼしい情報は得られなかったか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/02:000a2",
+   "jp": "そうすると、{nl}あとは、ドランコさんが言ってた{nl}その鍛冶師さんだけが頼りね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/02:00120",
+   "jp": "その人って、この前行ったところよりも{nl}ずっと奥に住んでるんでしょ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/02:0016c",
+   "jp": "ちゃんと準備していったほうが{nl}いいのかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/02:001cb",
+   "jp": "おっしゃる通りですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/02:001fb",
+   "jp": "主人も入ったことのない、{nl}{esc:05}坑道{esc:01}の一番奥ですもの、{nl}気をつけておいて損はありませんわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Top/Top.dat/02:00287",
+   "jp": "それなら決まりね。{nl}準備ができ次第、街を出発よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

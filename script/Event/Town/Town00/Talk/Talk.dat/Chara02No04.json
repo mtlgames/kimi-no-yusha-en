@@ -1,0 +1,174 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara02No04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:0005a",
+   "jp": "お嬢様。{nl}今はお勉強のお時間ですぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00095",
+   "jp": "え！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:000b3",
+   "jp": "ああ、これは、失礼しました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:000da",
+   "jp": "今は旅をしているんでしたね。{nl}少々、カン違いをしてしまいました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00131",
+   "jp": "そ、そう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（じい、大丈夫かしら…？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00197",
+   "jp": "（あら{esc:09}{esc:20}？{esc:09}{esc:02}　あれはじい？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:001f8",
+   "jp": "あいよ。じゃあ、明日までに{nl}１００個届けりゃいいんだね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:0023a",
+   "jp": "ええ。そのようにお願いします。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00270",
+   "jp": "わかった。いつもありがとね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00297",
+   "jp": "いえ。{nl}あなたのところの物でないと{nl}ダメなだけです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:002d4",
+   "jp": "いいこと言ってくれるねぇ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}よっし、それじゃ、１０個！{nl}サービスしておくよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00333",
+   "jp": "ありがとうございます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00380",
+   "jp": "（{esc:09}{esc:09}…………………………{esc:09}{esc:02}）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:003ab",
+   "jp": "（じい、意外と買い物上手なのね）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:003f9",
+   "jp": "ティオちゃん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:0041f",
+   "jp": "きゃあ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00441",
+   "jp": "あ、ごめん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00465",
+   "jp": "ビックリするじゃないの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00495",
+   "jp": "ごめんね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:004db",
+   "jp": "そろそろ行きませんか？{nl}あまり時間を無駄にしたくありません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:0052e",
+   "jp": "わかった。{nl}それじゃ、行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:00586",
+   "jp": "そうですね。{nl}それじゃあ、追加で{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:005b4",
+   "jp": "はいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No04:005f3",
+   "jp": "（お仕事の邪魔しちゃ悪いわよね）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

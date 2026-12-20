@@ -1,0 +1,90 @@
+{
+ "source": "data/_Data/Event/Help/Help.dat/00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Help/Help.dat/00:0002e",
+   "jp": "メニューから{nl}現在のパーティーの状態を{nl}見ることができます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/00:00073",
+   "jp": "ここでキャラクターの{nl}パラメーターや状態、装備品などを{nl}確認することができます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/00:000e2",
+   "jp": "【ＨＰ】{nl}この値が０になると{nl}戦闘不能になります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/00:0011d",
+   "jp": "【ＳＰ】{nl}この値を消費して、星技を使用します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/00:00155",
+   "jp": "【ちから】{nl}通常攻撃や、近接系の星技の{nl}威力に影響します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/00:00198",
+   "jp": "【ちえ】{nl}魔法系の星技の威力に影響します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/00:001cc",
+   "jp": "【まもり】{nl}近接系の攻撃に対する防御力です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/00:00202",
+   "jp": "【こころ】{nl}魔法系の攻撃に対する防御力です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/00:00238",
+   "jp": "【すばやさ】{nl}行動順、逃走成功率、攻撃の命中率や{nl}回避率などに影響します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/00:0028b",
+   "jp": "【きようさ】{nl}攻撃の命中率や回避率、{nl}ダメージ幅の安定度に影響します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/00:002da",
+   "jp": "【うん】{nl}クリティカル率や逃走成功率など、{nl}運の絡む様々な行動に影響します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/00:0032f",
+   "jp": "これらの値はレベルが上がるごとに{nl}上昇します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

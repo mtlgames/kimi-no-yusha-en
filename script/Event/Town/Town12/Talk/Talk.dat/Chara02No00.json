@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town12/Talk/Talk.dat/Chara02No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara02No00:00038",
+   "jp": "魔王復活ねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ただの噂だといいんだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara02No00:00078",
+   "jp": "もし、あれが復活したら、{nl}あたしら人は終わりだよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara02No00:000b6",
+   "jp": "今のうちに、やり残したことでも{nl}やっておいたほうがいいのかねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

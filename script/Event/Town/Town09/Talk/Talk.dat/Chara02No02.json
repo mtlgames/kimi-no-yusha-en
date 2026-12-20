@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town09/Talk/Talk.dat/Chara02No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No02:00048",
+   "jp": "リュネートちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔王を倒すなんて、すごいねぇ。{nl}立派に育ったもんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No02:000b0",
+   "jp": "まだ帰ってこないんだろう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なら、もうひと踏ん張りするんだよ。{nl}じゃあね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

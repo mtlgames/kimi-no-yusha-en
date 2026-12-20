@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:00042",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:00084",
+   "jp": "グレイ…。{nl}もう{esc:05}行く{esc:01}んだよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:000bd",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ああ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:000e7",
+   "jp": "グレイ…ありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:0014b",
+   "jp": "オレは…{nl}{esc:09}{esc:09}…いつまでもおまえと{nl}ともにいる…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:001ba",
+   "jp": "グレイ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:001cf",
+   "jp": "…ボクは信じてる。{nl}キミにまた会える事を。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:00223",
+   "jp": "グレイと別れた",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

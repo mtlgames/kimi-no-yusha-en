@@ -1,0 +1,104 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara02No06.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:0005a",
+   "jp": "シルク様、{nl}魔王を倒したそうですね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:00095",
+   "jp": "うむ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:000b3",
+   "jp": "同じ人魚族として誇りに思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:000eb",
+   "jp": "それと、これを…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:00115",
+   "jp": "なんじゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:00137",
+   "jp": "魔王を倒したといえど、{nl}まだまだ魔物はおりますわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに、シルク様はまだ戦われる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:001a9",
+   "jp": "うむ、そうじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:001d1",
+   "jp": "だから、これをお使いください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:00207",
+   "jp": "いつもすまぬな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:0022e",
+   "jp": "{esc:03}人魚族の水着{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:00265",
+   "jp": "いいえ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}シルク様も大変だと思いますが{nl}がんばってくださいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:002b4",
+   "jp": "それでは、失礼しますわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:00328",
+   "jp": "わたし、シルク様のこと、{nl}心の底から誇りに思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No06:00366",
+   "jp": "これからも大変だと思いますが{nl}がんばってくださいね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いつでも応援しています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

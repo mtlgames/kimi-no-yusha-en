@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town11/Talk/Talk.dat/Chara00No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara00No00:00048",
+   "jp": "おい、見たか？　あの塔を{esc:09}{esc:20}。{esc:09}{esc:02}{nl}神様が戻られたらしいぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara00No00:0008e",
+   "jp": "おまえらも、ここに来たんだったら、{nl}ちゃんと祈って挨拶しろよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

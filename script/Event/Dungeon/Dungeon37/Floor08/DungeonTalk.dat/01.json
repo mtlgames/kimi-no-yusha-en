@@ -1,0 +1,321 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:0002d",
+   "jp": "{esc:03}聖者の像{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00076",
+   "jp": "ふふっ！{nl}さ、像は手に入れたわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}街に戻りましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:000ff",
+   "jp": "あら…{esc:09}{esc:20}？{esc:09}{esc:02}　あれは…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00149",
+   "jp": "そなたたちが、{nl}私の依頼を受けた者たちじゃな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:0018e",
+   "jp": "私の依頼って、{nl}もしかして{esc:09}{esc:20}…{esc:09}{esc:02}{nl}偉大なる魔道師バルア様っ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:001dd",
+   "jp": "いかにも。{nl}さぁ、聖者の像をこちらに…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ククク…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:0022f",
+   "jp": "は、はいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:0025b",
+   "jp": "{esc:03}聖者の像{esc:01}を{nl}手渡した！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:002b7",
+   "jp": "ふむ。あれが、バルア様か…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:002de",
+   "jp": "なんだか、{nl}ちょっと雰囲気が変だね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:0033f",
+   "jp": "ちょっと、バルア様に失礼よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00396",
+   "jp": "ククク…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:003ce",
+   "jp": "バルア様…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:003f6",
+   "jp": "力が{esc:09}{esc:20}…{esc:09}{esc:02}力がみなぎってくるわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これで{esc:09}{esc:20}…{esc:09}{esc:02}これで世界は私の物…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}どりゃっ{esc:09}{esc:20}！{esc:09}{esc:02}　試し撃ちじゃあ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:0048e",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:004dd",
+   "jp": "ティオちゃん、あぶない！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00504",
+   "jp": "きゃあ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:005f8",
+   "jp": "ちっ{esc:09}{esc:20}…{esc:09}{esc:02}外したか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}邪魔をしおって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、効力はまぁまぁだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00693",
+   "jp": "バルア{esc:09}{esc:20}…{esc:09}{esc:02}様…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:006c3",
+   "jp": "ティオちゃん、大丈夫っ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:006f5",
+   "jp": "え、ええ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00753",
+   "jp": "なにをするの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ティオちゃん、キミに会うの{nl}楽しみにしてたんだよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:007a6",
+   "jp": "そんなことは、知らぬわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}クックックックッ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:007f1",
+   "jp": "この世の支配者になる私が、{nl}{esc:05}所有物{esc:01}を消してなにが悪い{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ファッファッファッッ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00887",
+   "jp": "し、は{esc:09}{esc:20}…{esc:09}{esc:02}いしゃ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:008dd",
+   "jp": "世を支配するとは{esc:09}{esc:20}…{esc:09}{esc:02}どういうことだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00912",
+   "jp": "冥土への土産に教えてやろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00946",
+   "jp": "この像{esc:09}{esc:20}…{esc:09}{esc:02}聖者の像はな、{nl}魔法力を上げることができる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}私の魔力もかつてない程増大したわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:009c4",
+   "jp": "あ、あなたは、魔法使いとして{nl}皆に慕われていたはずだ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…なぜ、そんなことを？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00a30",
+   "jp": "聖者の像を使い{esc:09}{esc:20}…{esc:09}{esc:02}私が{nl}この世界を支配する…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00a7b",
+   "jp": "私が世界の神になれば、魔物にも怯えず{nl}平和に暮らすことが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}夢の世界を創ることができる！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00b15",
+   "jp": "この世界は…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この世界は、誰の物でもない！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00b91",
+   "jp": "ワンダさん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00be6",
+   "jp": "それに、人は物じゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00c16",
+   "jp": "確かに、魔物にも怯えず、{nl}平和な暮らしができるのはいいと思う{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だけど{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00c80",
+   "jp": "キミにそれができるとは思えない。{nl}人を物扱いするキミに。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00cf3",
+   "jp": "バ、バルア様{esc:09}{esc:20}！{esc:09}{esc:02}{nl}見損なったわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00d30",
+   "jp": "バルア様は{esc:09}{esc:20}…{esc:09}{esc:02}バルア様は{esc:09}{esc:20}…{esc:09}{esc:02}気高くて、{nl}誇りを持って{esc:09}{esc:20}…{esc:09}{esc:02}それでいて強くて{nl}格好いい魔法使いだったのに！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00db3",
+   "jp": "なら、止めてみせるがいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もっとも、ただの子供に{nl}なにができるのかは、わからんがな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00e1a",
+   "jp": "バルア様…{esc:09}{esc:20}。{esc:09}{esc:02}いえ、バルア{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなたをここで止めてみせるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00e7b",
+   "jp": "ふん…{esc:09}{esc:20}。{esc:09}{esc:02}やれるものならなっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00ecd",
+   "jp": "聖者の像を使って…！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00f29",
+   "jp": "{esc:09}{esc:0C}おぉ…。{nl}力が…力が…みなぎってくる…{esc:09}{esc:02}！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:00fbb",
+   "jp": "{esc:09}{esc:0C}オォォォォ{esc:09}{esc:02}{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor08/DungeonTalk.dat/01:01010",
+   "jp": "グワハハハハハハッッッ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}私にできないことなど何もない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}邪魔者は消してやるわッ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

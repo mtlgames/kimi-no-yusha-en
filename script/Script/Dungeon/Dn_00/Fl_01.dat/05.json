@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_00/Fl_01.dat/05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_00/Fl_01.dat/05:0000d",
+   "jp": "この奥、ゴブリン多し！{nl}注意されたし！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

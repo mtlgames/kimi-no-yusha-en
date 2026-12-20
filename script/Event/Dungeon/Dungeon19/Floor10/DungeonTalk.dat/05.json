@@ -1,0 +1,307 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00049",
+   "jp": "なるほど…………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あくまで、逆らおうというのだな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}愚か者どもよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:000a6",
+   "jp": "今のおまえたちには、{nl}魔王を倒した時のような{nl}勇者の力添えなどないのだぞ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:000f9",
+   "jp": "それで、勝てると思っているのか！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00124",
+   "jp": "いつまで、しゃべっているつもり{esc:09}{esc:20}？{esc:09}{esc:02}{nl}本当に戦う気があるなら、{nl}早くかかってきなよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00185",
+   "jp": "キサマッ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}この私を侮辱するつもりかっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:001c3",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}グレイなら、こう言ったかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:001f4",
+   "jp": "ふふふっ{esc:09}{esc:20}…{esc:09}{esc:02}そうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00219",
+   "jp": "おのれ{esc:09}{esc:20}…{esc:09}{esc:02}神をも恐れぬ愚か者どもめ。{nl}よかろう、おまえたちには絶望を！{nl}圧倒的な力の差{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00284",
+   "jp": "このプロキオンの本当の力{esc:09}{esc:20}…{esc:09}{esc:02}{nl}思い知らせてくれよう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:002c8",
+   "jp": "さぁゆけ、プロキオンよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}神々をも超えると{nl}伝えられるおまえの力。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:0031b",
+   "jp": "今こそ、この私に示せ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:0033e",
+   "jp": "願ってもない展開だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさか、プロキオンを{nl}前面に押し立ててくれるとは！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00397",
+   "jp": "あれだけの自信があるからには{nl}ただの砲台じゃないみたいね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}タンゴさん、油断は禁物よ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00400",
+   "jp": "フッ{esc:09}{esc:20}…{esc:09}{esc:02}そのセリフを{nl}まさか、キミに言われるとはな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00444",
+   "jp": "（グレイ、聞こえる{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　あの旅と同じ、みんなの声が。{nl}　ボクたちは{esc:09}{esc:20}…{esc:09}{esc:02}いつも一緒だよ！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:004b3",
+   "jp": "行こう、みんな。{nl}ボクたちの世界を守るために！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00510",
+   "jp": "（かならず帰って来て…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　この世界を愛してくれた{esc:09}{esc:20}、{esc:09}{esc:02}{nl}　誰よりもステキな勇者様たち…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00664",
+   "jp": "プロキオンが止まった！？{nl}終わったの…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:006b9",
+   "jp": "まだだよ。{nl}まだ強い力を感じる！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:006f2",
+   "jp": "それに{esc:09}{esc:20}…{esc:09}{esc:02}神様も{nl}あきらめていないみたいだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00767",
+   "jp": "その通り{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この私のプロキオンは{nl}誰にも止められはしない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:007e9",
+   "jp": "姿が{esc:09}{esc:20}…{esc:09}{esc:02}変わる…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どういうこと！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:0084b",
+   "jp": "プロキオンの能力だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}相手に合わせて{nl}力を進化させているのだよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:008ab",
+   "jp": "さぁ、おまえたちのために{nl}用意された力{esc:09}{esc:20}。{esc:09}{esc:02}{nl}存分に味わうがいい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:008fc",
+   "jp": "ゆけっ{esc:09}{esc:20}！{esc:09}{esc:02}　プロキオン！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00a1d",
+   "jp": "しつこいわね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これで終わりなさい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00a78",
+   "jp": "（まだだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　プロキオンは力を残している{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　でも、その力…{esc:09}{esc:20}…{esc:09}{esc:02}どこから？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00b1e",
+   "jp": "フハハハハハハハ…。{nl}終わるものか！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00b4c",
+   "jp": "この塔にある限り、プロキオンは無敵！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00ba1",
+   "jp": "そうか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}やっぱり、そういうことだったんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00c02",
+   "jp": "ほんと、面倒な相手ね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃこっちも{nl}とっておき、出しちゃおうかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00c6a",
+   "jp": "セラ、大判振る舞いよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}例のアイテム、お願い。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00cd6",
+   "jp": "………わかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00cfe",
+   "jp": "エリキシル{esc:09}{esc:20}・{esc:09}{esc:02}ミスト……！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00dd0",
+   "jp": "全回復か{esc:09}{esc:20}…{esc:09}{esc:02}ありがたい。{nl}これならば、俺たちもまだ戦える！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00e43",
+   "jp": "ほぅ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}苦しみを長引かせる道を選ぶとは…{nl}愚かなことを。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00e99",
+   "jp": "よかろう！{nl}ならば……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00ec8",
+   "jp": "神に逆らったおまえたちの罪、{nl}永劫の苦しみの末に{nl}晴らされるものと知れ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00f1b",
+   "jp": "ゆけ、プロキオン{esc:09}{esc:20}。{esc:09}{esc:02}{nl}愚かなる者たちの罪、{nl}その身体もろとも浄化するのだ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:00ffc",
+   "jp": "…そうはさせないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ以上、プロキオンは復活させない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}その力の源、閉ざさせてもらう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:0107e",
+   "jp": "星鍵の勇者を相手にしたのは{nl}失敗だったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:010bf",
+   "jp": "これが{esc:09}{esc:20}…{esc:09}{esc:02}最後の勝負だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/05:010f5",
+   "jp": "いっけぇぇぇぇえーーー！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

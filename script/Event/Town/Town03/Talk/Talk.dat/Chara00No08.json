@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara00No08.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No08:00048",
+   "jp": "ここから南西に行くと{nl}塔と古い遺跡があるらしいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_037/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:0005a",
+   "jp": "お、おかえり{esc:09}{esc:20}！{esc:09}{esc:02}　どうだ？{nl}み、見つかったか！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:000a7",
+   "jp": "ふふっ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほら！　これを見て{esc:09}{esc:20}！{esc:09}{esc:02}{nl}この石に間違いないわよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00106",
+   "jp": "{esc:03}キラキラ石{esc:01}を{nl}手渡した！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:0013c",
+   "jp": "おぉ！　これこれ、これだ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これで、凄い武器が作れるぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00186",
+   "jp": "おまえたちには本当に感謝してるぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}礼ならあとでギルドに届けておく。{nl}楽しみにしててくれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00243",
+   "jp": "お、帰ったか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやら無事に鉱石、{nl}見つけたみてぇだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:0029b",
+   "jp": "ええ。{nl}武器屋のおじさんにも{nl}喜んでもらえたわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:002e1",
+   "jp": "ほらよ、報酬だ。{nl}また次も頼んだぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00324",
+   "jp": "{esc:03}５５００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00354",
+   "jp": "{esc:03}天使の羽衣{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:003a9",
+   "jp": "お、おまえら！{nl}まだここにいたか。{nl}良かったぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:003ef",
+   "jp": "あら。{nl}噂をすれば…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:0040f",
+   "jp": "ほらよ、これがあの石の成果だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}傑作だぜ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}大事に使ってくれよな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00476",
+   "jp": "{esc:03}閃光の戦斧{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:004bb",
+   "jp": "ありがとう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:004d2",
+   "jp": "じゃあ、またなんかあったら{nl}よろしく頼むぜ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}おまえたちは頼りになるやつらだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Clear:00531",
+   "jp": "もちろんよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おじさんこそ、これからも{nl}いい武器を作ってね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,433 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_033/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00057",
+   "jp": "お、来たな？{nl}で、首尾はどうだった？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00092",
+   "jp": "ふふっ！{nl}バッチリ、見つけてきたわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:000f3",
+   "jp": "ふん。なんだ？{nl}手に入れられなくて戻って来たか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:0013a",
+   "jp": "失礼ね{esc:09}{esc:20}！{esc:09}{esc:02}　ちゃんと持って来たわ！{nl}さ、確認してちょうだい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:0019a",
+   "jp": "{esc:03}コウモリの心臓{esc:01}を{nl}３個手渡した！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:001cc",
+   "jp": "{esc:03}スライムの雫{esc:01}を{nl}３個手渡した！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:001fc",
+   "jp": "{esc:03}ゴブリンの肉{esc:01}を{nl}３個手渡した！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00245",
+   "jp": "ぐ…{esc:09}{esc:20}。{esc:09}{esc:02}こ、これは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00279",
+   "jp": "どう{esc:09}{esc:20}？{esc:09}{esc:02}　これでわたしたちの腕、{nl}わかってもらえたかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:002d0",
+   "jp": "ぐ{esc:09}{esc:20}…{esc:09}{esc:02}ぐぅ…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:002f1",
+   "jp": "（こんな子供に…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}　こ、このままでは私の面子が…！{nl}　こうなったら…！！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:0035f",
+   "jp": "ふん{esc:09}{esc:20}！{esc:09}{esc:02}　認めない！　認めないぞっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こ…こんなのはどうせ、そこら辺で{nl}買ってきたんだろっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:003e1",
+   "jp": "なっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:003f4",
+   "jp": "どうせ、偽物だろっ！{nl}大人を騙すんじゃない！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00439",
+   "jp": "偽物じゃないわ！{nl}ちゃんと見なさいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00497",
+   "jp": "そうだよ。これは本物だよ。{nl}ボクたち、取ってきたんだから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00508",
+   "jp": "イーターさんよ、それはちと、{nl}ねぇんじゃねぇか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00542",
+   "jp": "こいつらは、ちゃんとあんたの{nl}依頼に従って、取ってきたんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}誰が見ても、本物だしな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:005c9",
+   "jp": "マスターまでも、{nl}このウソツキどもの肩を持つのか…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00607",
+   "jp": "まったく…なんなんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}私は呆れたよ！　マスターといい、{nl}小便臭いガキどもといい…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:006a2",
+   "jp": "また小便臭いって…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もう！　あったまにきたわ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00742",
+   "jp": "あなた{esc:09}{esc:20}…{esc:09}{esc:02}確か{nl}{esc:05}イーター{esc:01}って言ったわよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00780",
+   "jp": "様をつけんか！　無礼者め{esc:09}{esc:20}！{esc:09}{esc:02}{nl}誰に口を聞いてると思ってるんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:007ce",
+   "jp": "私は貴族だぞ！{nl}おまえみたいな小娘が{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:0080d",
+   "jp": "あなたの悪行はおとうさま{esc:0F}{esc:0E}{esc:10}{nl}{esc:05}ウィルソン＝リッヂモンド{esc:01}{nl}に言いつけてあげるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:0086e",
+   "jp": "キサマみたいな{nl}小娘になにができるって{esc:0F}{esc:0E}{esc:10}！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}リ…リッヂモンド！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:008d2",
+   "jp": "ま、まさか{esc:09}{esc:20}…{esc:09}{esc:02}あ、あなた様は…！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなた様のお名前は…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00931",
+   "jp": "ウィルソンの娘の{nl}ティオ＝リッヂモンドよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00965",
+   "jp": "あ、あの…！{nl}リッヂモンド卿の一人娘の！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ははあぁぁぁ～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:009b4",
+   "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}ティ、ティオ様…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}このことは…その…{nl}お父上にはその…内密に…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00a22",
+   "jp": "さぁ{esc:09}{esc:20}？{esc:09}{esc:02}　どうしようかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00a4f",
+   "jp": "ど、どうかご勘弁を～～{esc:09}{esc:20}！{esc:09}{esc:02}{nl}か…改心しますのでご勘弁を～～！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}お父様には、ご内密にぃ～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00acd",
+   "jp": "そんなにあやまるなら最初から{nl}あんな態度取らなきゃいいのに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00b15",
+   "jp": "ど、どうか、ご勘弁を～～～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00b4b",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}反省した？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00b6a",
+   "jp": "しました…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00b85",
+   "jp": "ならいいわ。このことは{nl}おとうさまには黙っててあげるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00bd4",
+   "jp": "あ、ありがとうございます！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00c37",
+   "jp": "依頼品はこれで完璧！　素晴らしいっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だ、だから、このガキ…じゃなかった{esc:09}{esc:20}、{esc:09}{esc:02}{nl}ティオ様とその御一行様に報酬を…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00cbe",
+   "jp": "あ、ああ…{esc:09}{esc:20}。{esc:09}{esc:02}わかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00d15",
+   "jp": "ほらよ、報酬だ。{nl}オレもスッキリしたぜ、お嬢ちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00d61",
+   "jp": "{esc:03}４２００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00d91",
+   "jp": "{esc:03}ケーリュケイオン{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00dec",
+   "jp": "で、では、私はこれで…。{nl}ひぃ、ひぃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00e2b",
+   "jp": "はははっ。{nl}今後ともごひいきにな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00ead",
+   "jp": "権力って{esc:09}{esc:20}…{esc:09}{esc:02}嫌ね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00ed2",
+   "jp": "そうだね。あんなふうに{nl}おごっちゃうなんて、ダメだと思う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00f23",
+   "jp": "そうね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっきのわたし、そうだったわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00f70",
+   "jp": "ティオちゃん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00f96",
+   "jp": "家の力を使って黙らせるなんて{nl}本当はやりたくなかったわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだか、自己嫌悪だわ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:01008",
+   "jp": "わたし…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}絶対にあんな大人にはならないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:01053",
+   "jp": "ティオちゃんならきっと大丈夫だよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっきだって、ボクたちのことを{nl}想って、言ってくれたんだよね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:010d3",
+   "jp": "ありがとう、ワンダさん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:01132",
+   "jp": "その{esc:09}{esc:20}…{esc:09}{esc:02}今回は{nl}かなり嫌な思いをさせちまって{nl}すまなかったな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:0118c",
+   "jp": "もう、全然気にしてないわ。{nl}すっきりしたしね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:011c4",
+   "jp": "悪い人じゃねぇんだが、{nl}一度ああなると{nl}手がつけられねぇんだよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:01240",
+   "jp": "ふうーん。{nl}おじさんも大変なんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:0127b",
+   "jp": "おぉ、そうなんだよ。{nl}でな、この前来た依頼人ってのが{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:012f9",
+   "jp": "ワンダさん、話が長くなりそうだから{nl}行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:01342",
+   "jp": "はは…。{nl}そ、そうだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:013b0",
+   "jp": "で、その依頼人が{nl}無茶なことを言ってだな{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,498 @@
+{
+ "source": "data/_Data/System/MagicData/MagicData.dat",
+ "format": "fixed",
+ "entries": [
+  {
+   "id": "System/MagicData/MagicData:000",
+   "jp": "キュア",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:001",
+   "jp": "キュアラ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:002",
+   "jp": "キュアラス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:003",
+   "jp": "キュアオール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:004",
+   "jp": "キュアラスオール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:005",
+   "jp": "リザレクト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:006",
+   "jp": "フルリザレクト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:007",
+   "jp": "リザレクトオール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:008",
+   "jp": "アンチドート",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:009",
+   "jp": "アイクリア",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:010",
+   "jp": "スリープレス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:011",
+   "jp": "シールブレイク",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:012",
+   "jp": "バインドクリア",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:013",
+   "jp": "ホーリィブレス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:014",
+   "jp": "ホーリィティルト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:015",
+   "jp": "フレアアロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:016",
+   "jp": "フレアガッシュ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:017",
+   "jp": "フレアブラスト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:018",
+   "jp": "フレアスプレッド",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:019",
+   "jp": "フレアスレイブ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:020",
+   "jp": "フリーズアロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:021",
+   "jp": "フリーズガッシュ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:022",
+   "jp": "フリーズブラスト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:023",
+   "jp": "フリーズスプレッド",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:024",
+   "jp": "フリーズスレイブ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:025",
+   "jp": "エアロアロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:026",
+   "jp": "エアロガッシュ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:027",
+   "jp": "エアロブラスト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:028",
+   "jp": "エアロスプレッド",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:029",
+   "jp": "エアロスレイブ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:030",
+   "jp": "ヴォルトアロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:031",
+   "jp": "ヴォルトガッシュ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:032",
+   "jp": "ヴォルトブラスト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:033",
+   "jp": "ヴォルトスプレッド",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:034",
+   "jp": "ヴォルトスレイブ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:035",
+   "jp": "グロースマイト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:036",
+   "jp": "グロースアーマー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:037",
+   "jp": "グロースマジック",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:038",
+   "jp": "グロースマインド",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:039",
+   "jp": "グローススピード",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:040",
+   "jp": "マイトオール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:041",
+   "jp": "アーマーオール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:042",
+   "jp": "マジックオール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:043",
+   "jp": "マインドオール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:044",
+   "jp": "スピードオール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:045",
+   "jp": "リグレスマイト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:046",
+   "jp": "リグレスアーマー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:047",
+   "jp": "リグレスマジック",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:048",
+   "jp": "リグレスマインド",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:049",
+   "jp": "リグレススピード",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:050",
+   "jp": "ポイズン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:051",
+   "jp": "ダークミスト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:052",
+   "jp": "ナイトメア",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:053",
+   "jp": "シール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:054",
+   "jp": "パラライズ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:055",
+   "jp": "フレアエクサ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:056",
+   "jp": "フリーズエクサ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:057",
+   "jp": "ヴォルトエクサ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:058",
+   "jp": "エアロエクサ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:059",
+   "jp": "ポイズンオール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:060",
+   "jp": "スリープオール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:061",
+   "jp": "シールオール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:062",
+   "jp": "ダークミストオール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:063",
+   "jp": "パラライズオール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:064",
+   "jp": "フラグメントボム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:065",
+   "jp": "スタークラスター",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:066",
+   "jp": "ディバインサークル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:067",
+   "jp": "フレアアロー改",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:068",
+   "jp": "フレアガッシュ改",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:069",
+   "jp": "フレアブラスト改",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:070",
+   "jp": "フリーズアロー改",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:071",
+   "jp": "フリーズガッシュ改",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:072",
+   "jp": "フリーズブラスト改",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:073",
+   "jp": "ヴォルトアロー改",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:074",
+   "jp": "ヴォルトガッシュ改",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:075",
+   "jp": "ヴォルトブラスト改",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:076",
+   "jp": "エアロアロー改",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:077",
+   "jp": "エアロガッシュ改",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:078",
+   "jp": "エアロブラスト改",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:079",
+   "jp": "ポイズン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:080",
+   "jp": "ダークミスト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/MagicData/MagicData:081",
+   "jp": "ナイトメア",
+   "en": "",
+   "max": 18
+  }
+ ]
+}

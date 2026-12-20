@@ -1,0 +1,615 @@
+{
+ "source": "data/_Data/StoryPiece/ChapterName.dat",
+ "format": "chaptername",
+ "entries": [
+  {
+   "id": "StoryPiece/ChapterName:00.0",
+   "jp": "第一話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:00.1",
+   "jp": "従者の忠告",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:00.2",
+   "jp": "ほっとけないの！",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:00.3",
+   "jp": "その手を取って…",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:01.0",
+   "jp": "第二話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:01.1",
+   "jp": "小さな案内者",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:01.2",
+   "jp": "ひかえおろう！",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:02.0",
+   "jp": "第三話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:02.1",
+   "jp": "気に食わないけど…",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:02.2",
+   "jp": "ボクが守る！",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:03.0",
+   "jp": "第四話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:03.1",
+   "jp": "一刀両断！",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:03.2",
+   "jp": "スタンドプレイ",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:04.0",
+   "jp": "第五話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:04.1",
+   "jp": "穿て！銀の流星！！",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:04.2",
+   "jp": "怪力ドランコ",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:05.0",
+   "jp": "第六話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:05.1",
+   "jp": "お・し・え・て？",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:05.2",
+   "jp": "か、かわいいっ！？",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:06.0",
+   "jp": "第七話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:06.1",
+   "jp": "獣人族の本領",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:06.2",
+   "jp": "従者の真価",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:07.0",
+   "jp": "第八話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:07.1",
+   "jp": "アステルの背で",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:07.2",
+   "jp": "みんな、行くよ！",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:08.0",
+   "jp": "第九話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:08.1",
+   "jp": "人魚族の試練",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:08.2",
+   "jp": "潮騒の逃避行",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:08.3",
+   "jp": "戦士長の本分",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:09.0",
+   "jp": "第十話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:09.1",
+   "jp": "灰色の討伐者",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:09.2",
+   "jp": "闇転炉緊急停止！！",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:10.0",
+   "jp": "第十一話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:10.1",
+   "jp": "おさえきれぬ思い",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:10.2",
+   "jp": "大空からの探し物",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:11.0",
+   "jp": "第十二話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:11.1",
+   "jp": "仲間意識",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:11.2",
+   "jp": "共犯関係！？",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:11.3",
+   "jp": "星と踊る者たち",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:12.0",
+   "jp": "第十三話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:12.1",
+   "jp": "雪よ！風よ！",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:12.2",
+   "jp": "兵卒勇者様",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:13.0",
+   "jp": "第十四話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:13.1",
+   "jp": "かさねられた力",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:13.2",
+   "jp": "脱出口を切り開け！",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:13.3",
+   "jp": "脱出！滅びの大火山",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:14.0",
+   "jp": "第十五話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:14.1",
+   "jp": "触れ合う想い",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:14.2",
+   "jp": "夜明けに墜ちる星",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:15.0",
+   "jp": "第十六話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:15.1",
+   "jp": "大撃沈！？ハイムの強襲",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:15.2",
+   "jp": "闇を照らす道しるべ",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:16.0",
+   "jp": "第十七話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:16.1",
+   "jp": "巨獣大激戦！？",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:16.2",
+   "jp": "結界解除！魔境へ続く道",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:17.0",
+   "jp": "第十八話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:17.1",
+   "jp": "星々の追憶",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:17.2",
+   "jp": "星鍵復活！！",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:18.0",
+   "jp": "第十九話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:18.1",
+   "jp": "戦鬼…再び",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:18.2",
+   "jp": "頼もしき救世主",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:19.0",
+   "jp": "第二十話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:19.1",
+   "jp": "よみがえる大暗黒",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:19.2",
+   "jp": "剣閃は夜明けを告げる",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:19.3",
+   "jp": "紡がれた心",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:20.0",
+   "jp": "第二十一話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:20.1",
+   "jp": "勇者凱旋",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:20.2",
+   "jp": "空を裂く凶兆",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:21.0",
+   "jp": "第二十二話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:21.1",
+   "jp": "ぶつかり合う星たち",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:21.2",
+   "jp": "真実を告げる鍵",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:21.3",
+   "jp": "砕かれた星鍵",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:21.4",
+   "jp": "圧倒的ちから",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:22.0",
+   "jp": "第二十三話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:22.1",
+   "jp": "今のわたしに出来ること",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:22.2",
+   "jp": "勇者のために！",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:23.0",
+   "jp": "第二十四話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:23.1",
+   "jp": "最後の戦い！？",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:23.2",
+   "jp": "決別",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:23.3",
+   "jp": "神域倒壊～勇者生還～",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:23.4",
+   "jp": "帰るべき場所たち",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:23.5",
+   "jp": "さようなら星の勇者",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:24.0",
+   "jp": "最終話",
+   "en": "",
+   "max": 255,
+   "op": "chapter"
+  },
+  {
+   "id": "StoryPiece/ChapterName:24.1",
+   "jp": "星は巡りて…",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:24.2",
+   "jp": "その人の名は…",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:24.3",
+   "jp": "変わるもの変わらないもの",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  },
+  {
+   "id": "StoryPiece/ChapterName:24.4",
+   "jp": "おかえり…わたしの勇者様",
+   "en": "",
+   "max": 255,
+   "op": "story"
+  }
+ ]
+}

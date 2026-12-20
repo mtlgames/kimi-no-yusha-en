@@ -1,0 +1,132 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:00044",
+   "jp": "んもう{esc:09}{esc:20}！{esc:09}{esc:02}　これだから森は嫌だわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:00084",
+   "jp": "虫は出るし、魔物は出るし…{nl}あー{esc:09}{esc:20}…{esc:09}{esc:02}最悪だわー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:000e9",
+   "jp": "ティオちゃん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:00115",
+   "jp": "あ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やくそうが{esc:09}{esc:20}…{esc:09}{esc:02}ぐちゃぐちゃに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:00162",
+   "jp": "うん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここで戦ったからね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:001c5",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:001f3",
+   "jp": "あ…あの…その…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:00210",
+   "jp": "これで大儲けしようとしたノニ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ワタシ、悲しいデス！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:00267",
+   "jp": "大儲けですって{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まったく、欲が深い人ねえ！{nl}命が助かっただけでも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:002be",
+   "jp": "……{esc:09}{esc:20}…{esc:09}{esc:02}そこで儲けたお金を{nl}恵まれない人たちに{esc:09}{esc:20}…{esc:09}{esc:02}と{nl}考えていたのデス…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:0031d",
+   "jp": "ワタシ…残念です…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}せっかく皆さんに協力シテ{nl}いただいたノニ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:0037d",
+   "jp": "（そ、そうだったの…。{nl}　わ、悪いこと言っちゃったわ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:003ca",
+   "jp": "（あ…！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:003ec",
+   "jp": "ね、ねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこのすみっこにあるやつじゃ{nl}ダメかなー？　なんてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:0044e",
+   "jp": "そんなモノハ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}………ああ！！　これハ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}伝説の木の実ピッコリ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:004ab",
+   "jp": "こ、これがこんな場所にあるトハ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これは高く売れマス！！{nl}子供タチを救ってやれマス！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:0051d",
+   "jp": "お二人とも、本当に感謝しマス！{nl}依頼はこれで終わりデス！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/02:00590",
+   "jp": "よかったね！　おじさん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,1308 @@
+{
+ "source": "data/_Data/Event/Town/Town12/Top/Top.dat/05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00039",
+   "jp": "銀のふもと{nl}ヴィンジー村",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:000b3",
+   "jp": "なんだかみんな、{nl}ピリピリしてるわねー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00105",
+   "jp": "ふぅん…。{nl}何だかビクビクしちゃって{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんなに怖い泥棒なのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00185",
+   "jp": "{esc:09}{esc:09}…………{esc:09}{esc:20}…{esc:09}{esc:02}嫌な感じ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:001ec",
+   "jp": "お、おい…あれ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00209",
+   "jp": "あ、ああ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0025c",
+   "jp": "人のことジロジロ見ちゃって、{nl}何のつもり？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00290",
+   "jp": "わたしたちって、{nl}そんなに珍しいのかしら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:002c4",
+   "jp": "ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おじさんたちが、{nl}こっちに歩いてくるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00356",
+   "jp": "やっと見つけたぞ！{nl}この泥棒め！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0038f",
+   "jp": "え？{nl}し、知らないわよ！{nl}なにするのよっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:003c2",
+   "jp": "しらばっくれるんじゃない！{nl}さっさとこっちへ来るんだ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00439",
+   "jp": "あ、あん！！{nl}痛いってばっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00493",
+   "jp": "姉さま！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:004c9",
+   "jp": "ほら、おまえもだ！{nl}大人しくしろっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:004ff",
+   "jp": "さわらないで！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00546",
+   "jp": "あんたたち！{nl}ちょっと待ちなさいよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00599",
+   "jp": "なんだ？　おまえは{esc:09}{esc:20}？{esc:09}{esc:02}{nl}こいつらの仲間か？{nl}なら、逮捕するぞ！　この泥棒！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:005ff",
+   "jp": "泥棒{esc:09}{esc:20}？{esc:09}{esc:02}　違うわっ。{nl}濡れ衣だわ！{nl}アロマさんとセラさんは無実よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0067e",
+   "jp": "彼女たちは俺たちと{nl}ずっと旅をしている。そもそも{nl}そんなことをする余裕などない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00705",
+   "jp": "そうだよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それに彼女たちは{nl}そんな卑怯なマネはしないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0075d",
+   "jp": "仲間の言うことなんて信用できるか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:007bb",
+   "jp": "だから、誤解だって{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:007f1",
+   "jp": "ほら、行くぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00846",
+   "jp": "ね、姉さま…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0086c",
+   "jp": "大人しくしてましょう。{nl}調べれば無実だってわかるんだし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:008bb",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかった…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0092d",
+   "jp": "じゃあ、またあとで{esc:09}{esc:20}…{esc:09}{esc:02}ね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00958",
+   "jp": "アロマさん{esc:09}{esc:20}…{esc:09}{esc:02}セラさん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:009d1",
+   "jp": "ティオちゃん…。{nl}ボクたちが、何とかしてあげようよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00a3d",
+   "jp": "勇者様の言う通りです。{nl}俺たちで本物の犯人を捜しましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00a8e",
+   "jp": "おそらく、本物の犯人が捕まらない限り{nl}釈放はされないと思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00b09",
+   "jp": "よーしっ！{nl}わたしたちで、アロマさんとセラさんの{nl}無実を証明しましょう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00b69",
+   "jp": "ああ。{nl}まずは聞き込みをして{nl}情報を集めよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00bde",
+   "jp": "姉さま…。{nl}こいつ、油断してる…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00c0a",
+   "jp": "ふふっ…そうね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}簡単に逃げられそうだけど、{nl}今はちょっと様子を見ましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00c74",
+   "jp": "アタシたちの偽者{esc:09}{esc:20}…{esc:09}{esc:02}ってのも{nl}気になるしね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00cbd",
+   "jp": "…うん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00cfc",
+   "jp": "おい{esc:09}{esc:20}！{esc:09}{esc:02}　キビキビ歩け！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00d4a",
+   "jp": "…うるさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00d6e",
+   "jp": "おまえこそチンタラ歩きやがって{esc:09}{esc:20}！{esc:09}{esc:02}{nl}運動不足なんじゃねえか？{nl}このオレの強靭な足腰を見習え！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00dd9",
+   "jp": "何いっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}って、そもそもおまえには見習う{nl}足腰自体ないだろうがっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00e5d",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}この人、ティオみたいね。{nl}ふふっ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00ec9",
+   "jp": "…くすくす…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00ee2",
+   "jp": "ぐぅ…！{esc:09}{esc:20}！{esc:09}{esc:02}　ほら！　行くぞ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}グズグズするなっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00f93",
+   "jp": "すいませーん。{nl}今、ちょっといいかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00fc5",
+   "jp": "ああ、いいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:00feb",
+   "jp": "今、この村で{nl}泥棒が出てるって聞いたんだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01032",
+   "jp": "ああ、それならさっき{nl}捕まったって聞いたぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01075",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:010b7",
+   "jp": "その泥棒の特徴を教えてくれるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:010ef",
+   "jp": "ネコ耳にメイド服っぽい服装、{nl}それにメガネをかけてて、{nl}ああ、あと、人形持ってたな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0114c",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにか不審なところはあったか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01193",
+   "jp": "そうだなぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}服装の割にはゴツかったな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:011dc",
+   "jp": "ゴツい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうか。{nl}情報、感謝する。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01249",
+   "jp": "妙ですね、勇者様。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01289",
+   "jp": "うん。{nl}ゴツかったって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっぱり、あの二人とは違うね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:012e1",
+   "jp": "何か裏がありそうです。{nl}もう少し調べましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0136d",
+   "jp": "白状しろ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おまえたちがやったんだろっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:013a9",
+   "jp": "白状もなにも{esc:09}{esc:20}…{esc:09}{esc:02}ねぇ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01401",
+   "jp": "…知らない…人違い。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0142d",
+   "jp": "オレのこの顔を見ても信用できねえか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}この純真な瞳を見やがれ！{nl}てめぇの目は腐ってんじゃねぇのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:014ad",
+   "jp": "オレたちがやったって言うんなら{nl}証拠出せや{esc:09}{esc:20}！{esc:09}{esc:02}　証拠！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01502",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ですって。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01521",
+   "jp": "おまえの死んだ魚のような目のどこを{nl}信用すれば{esc:09}{esc:20}…{esc:09}{esc:02}って{nl}そもそもおまえは人形だろうが！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:015b9",
+   "jp": "ふふっ…かわいいでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:015e9",
+   "jp": "くっ！　やりにくい連中だ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ああ、くそ！！　話を戻すぞ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01642",
+   "jp": "えーと{esc:09}{esc:20}…{esc:09}{esc:02}何の話だったっけ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}人形の話？{nl}それとも、お宝の話？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:016a4",
+   "jp": "ん？　あー{esc:09}{esc:20}…{esc:09}{esc:02}それは…。{nl}って、どっちも違う！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だーかーらー{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01755",
+   "jp": "うーん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01777",
+   "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　なんでみんな{nl}泥棒は捕まったってしか{nl}言わないのよ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:017c8",
+   "jp": "人違いだってのに！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:017f4",
+   "jp": "ティオちゃん、落ち着いて{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まだほかにも聞いてない人はいるよ。{nl}もう少し頑張ってみよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0188e",
+   "jp": "そうだな。いつまでもこの村で{nl}足止めを食うわけにはいかない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}聞き込みを続けましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01949",
+   "jp": "いい加減吐け！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0196f",
+   "jp": "オエエエエェェェ～！{nl}このオッサンの顔が見苦しい！{nl}吐きそうだあ～～っ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:019c0",
+   "jp": "だから、その吐くじゃねぇ！！{nl}おまえら！　いい加減にしろっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01a42",
+   "jp": "……姉さま。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01a66",
+   "jp": "どうしたの？　セラ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01a92",
+   "jp": "……飽きた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01ab6",
+   "jp": "そうねぇ。でも、もう少し待てば{nl}みんなが犯人を見つけてくれるわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}コイツも、そのほうが困るわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01b34",
+   "jp": "わかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01b9d",
+   "jp": "詳しく聞き込みしてわかったけど、{nl}アロマさんとセラさんの容姿とは{nl}大きく違うわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01bf8",
+   "jp": "ああ。{nl}手配書の先入観に騙されていたようだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}時間をかけたかいがあったな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01c60",
+   "jp": "これだけ証言があれば大丈夫よ！{nl}早く犯人を見つけましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01cf8",
+   "jp": "うーん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこに置かれると困るわねえ。{nl}クイーンも使えないし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01d58",
+   "jp": "{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}こっちの番{esc:09}{esc:20}。{esc:09}{esc:02}{nl}次は……ここ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01da5",
+   "jp": "がーっはっはっはっはっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}チェーーーックメイトだっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}チョロイもんだぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01e13",
+   "jp": "ああーっ！{nl}負けちゃったわー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}連敗ね。くやしいわぁ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01e96",
+   "jp": "おい！{nl}お、おまえら、何やってるんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01ed3",
+   "jp": "何って…チェスよ？{nl}ふふっ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01ef9",
+   "jp": "内容はどうでもいい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}い、いや！　そんなもんどこから{nl}持ってきたんだあ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01f5f",
+   "jp": "だ、だんだん頭が痛くなってきた…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえら、頼むから{nl}静かにしてくれえ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:01fea",
+   "jp": "くすくす…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0205b",
+   "jp": "…あっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}きっと、あいつらよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:020ff",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}目撃情報とも一致する。{nl}どうやら、間違いないようだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0215d",
+   "jp": "じゃあ、さっそく捕まえましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02195",
+   "jp": "いや、待て。{nl}真正面からいっても、{nl}シラを切られるだけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:021e5",
+   "jp": "じゃあ、どうするのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02213",
+   "jp": "ここは相手にボロを出させる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02247",
+   "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　どうやって…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0227b",
+   "jp": "俺に考えがある。{nl}黙って見ていろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:022da",
+   "jp": "あ、ちょっと！！{nl}タンゴさん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02325",
+   "jp": "ティオちゃん。{nl}ここはタンゴに任せよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02364",
+   "jp": "…わ、わかったわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:023ce",
+   "jp": "おい、ちょっといいか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:023fc",
+   "jp": "なんだ{esc:09}{esc:20}？{esc:09}{esc:02}　なにか用か？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02425",
+   "jp": "ああ。実はこの村で最近出没している{nl}泥棒について聞きたいんだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02471",
+   "jp": "さ、さぁ？　知らねぇよな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}初耳だなあ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:024dc",
+   "jp": "あ、ああ{esc:09}{esc:20}…{esc:09}{esc:02}し、知らねぇぜ。{nl}俺もそんな話、初めて聞いたぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02535",
+   "jp": "その泥棒は二人組のネコミミ獣人{esc:09}{esc:20}。{esc:09}{esc:02}{nl}メイド服のような服装で、{nl}人形を持っていたそうなのだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:025d3",
+   "jp": "ああ、そいつならさっき捕まった{nl}って聞いたぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}へへへへへへっ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02631",
+   "jp": "知らないんじゃなかったのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02665",
+   "jp": "え{esc:09}{esc:20}…{esc:09}{esc:02}あ、ああ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}い、今、思い出したんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:026ab",
+   "jp": "…そうか{esc:09}{esc:20}。{esc:09}{esc:02}話は変わるが、{nl}キミたちはこの村でどんなものが{nl}盗まれたか知っているか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0271b",
+   "jp": "さ、さぁ{esc:09}{esc:20}？{esc:09}{esc:02}　金目の物だろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0277b",
+   "jp": "そうそう。泥棒なら金目の物を{nl}狙うのは当然だろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:027c2",
+   "jp": "ふむ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:027e2",
+   "jp": "では、大通りの名門バルニエ家にある、{nl}世界一の宝石が盗まれた{nl}と言う話は聞いたことあるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02873",
+   "jp": "とても、高価なものですし、{nl}盗みの手口から考えても{nl}その泥棒の仕業だという話です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:028f9",
+   "jp": "はぁ！？{nl}なんの話だよ。オレたちは{nl}そんなもん盗った覚えは…",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02941",
+   "jp": "ア、アニキ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0296e",
+   "jp": "あ、さてはてめぇ、急ぎ働きか！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}またオレに黙って、宝石なんぞ{nl}盗みやがって{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:029fd",
+   "jp": "ふん！{nl}語るに落ちたな。{nl}悪党ども！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02a37",
+   "jp": "し、しまった！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02a61",
+   "jp": "ともかく、これでハッキリした{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえたちのお陰で、俺たちの{nl}仲間が捕まったということがな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02ace",
+   "jp": "おまえら自身が犯した罪もある。{nl}捕らえさせてもらうが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}悪いなどとは思わんぞ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02b2f",
+   "jp": "やっべぇ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}に、逃げるぞ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02bb4",
+   "jp": "逃がすもんですか{esc:09}{esc:20}！{esc:09}{esc:02}{nl}マジックドライバーの追い足を{nl}甘くみないことね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02c16",
+   "jp": "く…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02c2f",
+   "jp": "ア、アニキ！{nl}もう逃げ場がねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02c81",
+   "jp": "もうあきらめて！{nl}ボクたちと一緒に来てもらうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02d0c",
+   "jp": "ん～っ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}限界ギリギリね。{nl}そろそろ頃合かしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02d4f",
+   "jp": "なにがだ？{nl}ようやく罪を認める気になったのか！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02d94",
+   "jp": "冗談！？{nl}やってもいない罪を認めるほど{nl}お人好しなんかじゃないわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02dee",
+   "jp": "やってないだと！！{nl}いつまでもとぼけやがって{esc:09}{esc:20}…{esc:09}{esc:02}{nl}少し痛い目を見ないと分からな{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02e86",
+   "jp": "ふぅ{esc:09}{esc:20}…{esc:09}{esc:02}なんとか間に合ったか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02eb5",
+   "jp": "お、おまえら、さっきの！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02f08",
+   "jp": "真犯人を捕まえて来たのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっさと、そこの二人を{nl}釈放してもらおうかしら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02f9e",
+   "jp": "く…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:02fe8",
+   "jp": "しょ、証拠は？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0300e",
+   "jp": "取り調べればわかるはずだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}被害者の調書も見直したほうがいい。{nl}だが、それはキミの仕事だろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:030b9",
+   "jp": "アロマ、セラ、行くぞ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}依頼は完了だ。{nl}いつまでもこの村にいる理由はない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03125",
+   "jp": "心配もしてくれないなんて、{nl}相変わらず、ドライな性格なのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0316b",
+   "jp": "無実の罪で捕らえられた少女たちが、{nl}どんなひどい目にあわされたのか、{nl}少しも心配してくれないなんて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:031e7",
+   "jp": "拷問の形跡も、着衣の乱れもない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}少なくとも表情を見る限り、深刻な{nl}悩みは抱えていないと判断出来る。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03269",
+   "jp": "あらら。{nl}バレちゃってるみたいね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まぁいいわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:032bb",
+   "jp": "さてと{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:032d6",
+   "jp": "ふん…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:032f9",
+   "jp": "どうした？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03355",
+   "jp": "それで、こいつらが{nl}アタシたちをハメた張本人ってわけね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どこかで見たような気もするけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:033c6",
+   "jp": "忘れたとは言わせねぇぞ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おまえらに味あわされた、あの屈辱は！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03423",
+   "jp": "えーと…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}セラは、覚えてる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03484",
+   "jp": "…この顔…{esc:09}{esc:20}…{esc:09}{esc:02}覚えてる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:034ba",
+   "jp": "ああ、美男子よりも個性的な顔ほど{nl}忘れねぇって言うしな。こいつの顔は{nl}一目見たら忘れられねーな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03523",
+   "jp": "独特の歪みとか、目のくぼみ具合とか{nl}まるで邪神みたいな顔しやがって、{nl}著作権侵害で訴えんぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03595",
+   "jp": "こ、個性的って言うな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そもそも、覚えてて欲しかったのは{nl}顔の話なんかじゃねーよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:035fa",
+   "jp": "こちとら、てめぇらのこと{nl}一日だって忘れたことは{nl}なかったってのに！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0367a",
+   "jp": "あらあら、光栄ね。{nl}それにしても随分熱烈だこと？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:036b4",
+   "jp": "当たり前だ！{nl}あれは忘れもしねぇ２年前…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:036f5",
+   "jp": "オレたちのお宝を横取りしたあげく、{nl}後ろから襲おうとした連中を{nl}手加減なしにフルボッコ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03756",
+   "jp": "あげくにトラップにまで{nl}ハメやがって！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:037b9",
+   "jp": "……それ、私じゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0380b",
+   "jp": "ああ{esc:09}{esc:20}…{esc:09}{esc:02}思い出したわ。{nl}あの、ダンジョンのトラップに勝手に{nl}かかって自滅した連中ね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0387b",
+   "jp": "くっそ～っ！！{nl}おまえらに仕返しするために、{nl}女装までしたっていうのに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:038db",
+   "jp": "あらあら、ご苦労様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ今度は、心を入れ替えるために{nl}囚人の格好でもしてくるといいわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03979",
+   "jp": "どちらにせよ、これで事件は解決だ。{nl}行くぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:039bc",
+   "jp": "そうね。それじゃ{esc:0F}{esc:10}{nl}バイバイ、女装趣味の悪党さん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03a4e",
+   "jp": "大変だったね。{nl}でも、誤解がとけてよかったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03a86",
+   "jp": "まったく、人違いにも程がある。{nl}衛士の質も落ちたものだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03afb",
+   "jp": "まぁね。{nl}でも結局、無実は証明されたんだし、{nl}それでいいじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03b77",
+   "jp": "ずっと気になってたんだけど、{nl}アロマさんたちなら、鍵を外すのも{nl}扉を壊すのも簡単でしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03bda",
+   "jp": "どうして、大人しく捕まっていたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03c38",
+   "jp": "理由なんて……ない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03c88",
+   "jp": "そうね。どうしてそんなことしたのか、{nl}アタシにもわからないわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うふふふっ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03d15",
+   "jp": "そっか、理由はよくわからないんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…でも、ありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちを信じてくれて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03db1",
+   "jp": "そうだな。その件については、{nl}礼を言わせてもらおう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03dfc",
+   "jp": "俺も理由は{nl}よくわからないんだがな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03e37",
+   "jp": "ちょ、ちょっと待ってよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}アタシは、そんなつもりじゃないって{nl}さっきから言ってるでしょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03eaf",
+   "jp": "もうっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03ef5",
+   "jp": "？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03f02",
+   "jp": "さっぱりわからないわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}みんな、{nl}さっきからなんの話をしているの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03f86",
+   "jp": "わからぬ物を気にすることもなかろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}全員無事に、{nl}丸くおさまったのじゃからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:03fe7",
+   "jp": "それはそうだけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まぁいいわ。依頼も解決したんだし{nl}さ、ギルドに戻りましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:0407b",
+   "jp": "うん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Top/Top.dat/05:040ca",
+   "jp": "うふふっ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

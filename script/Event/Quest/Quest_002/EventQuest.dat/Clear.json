@@ -1,0 +1,272 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_002/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00053",
+   "jp": "よう、どうだった？{nl}ちゃんと集められたか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00087",
+   "jp": "バッチリよ！{nl}これでいいんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:000bf",
+   "jp": "{esc:03}スライム玉{esc:01}を{nl}２個手渡した！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00103",
+   "jp": "ちょっと待て。{nl}確認する。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00137",
+   "jp": "おーい{esc:09}{esc:20}！{esc:09}{esc:02}　ロヴィッサ婆さん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00197",
+   "jp": "なんじゃ。{nl}そんな大声出さなくても、{nl}ちゃんと聞こえてるわい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:001ee",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　おぉ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:0020f",
+   "jp": "これじゃこれじゃ！{nl}では、早速、作るとしよう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:0024d",
+   "jp": "いひひひ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これで若返ることが…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00290",
+   "jp": "（なんだか怪しいわねぇ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:002c0",
+   "jp": "む…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その目は疑っておるな。{nl}待っておれ。今、クスリを作る。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00345",
+   "jp": "{esc:09}{esc:09}………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:0042b",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:0046d",
+   "jp": "いひひひ…{esc:09}{esc:20}。{esc:09}{esc:02}できたのじゃ。{nl}さぁ、そこで見ておるがいい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:004c4",
+   "jp": "（{esc:09}{esc:20}…{esc:09}{esc:02}いかにもあぶなそうな{nl}　色をしたクスリね）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00528",
+   "jp": "{esc:09}{esc:09}………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00552",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00579",
+   "jp": "う！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00597",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:005d8",
+   "jp": "ちょ、ちょっと！{nl}シャレにならないわよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00619",
+   "jp": "おばあさん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:0065f",
+   "jp": "なんじゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00681",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}おばあさん…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:006b6",
+   "jp": "おぉ！！{nl}これは…！{esc:09}{esc:20}！{esc:09}{esc:02}　素晴らしいのぅ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:006f2",
+   "jp": "うっそー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:0070d",
+   "jp": "これなら、{nl}恋の一つや二つや三つできるのぅ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00750",
+   "jp": "お嬢ちゃん、感謝するよ。{nl}それじゃあ、ババはもう行くよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:007c8",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}世の中、不思議なこともあるのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:0081d",
+   "jp": "マー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:0085e",
+   "jp": "ま、まぁ{esc:09}{esc:20}…{esc:09}{esc:02}あんまり深く考えるな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00891",
+   "jp": "ところで報酬は？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:008b9",
+   "jp": "お、そうだった。{nl}ほらよ、報酬だ。次も頼むぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:008fd",
+   "jp": "{esc:03}派手なドレス{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00979",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　あれは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:009d6",
+   "jp": "いひひひひ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:009ef",
+   "jp": "あはははは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00a44",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}見なかったことにしましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_002/EventQuest.dat/Clear:00a75",
+   "jp": "マー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

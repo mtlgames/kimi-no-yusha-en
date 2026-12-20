@@ -1,0 +1,684 @@
+{
+ "source": "data/_Data/System/SkillData/SkillInfoData.dat",
+ "format": "fixed",
+ "entries": [
+  {
+   "id": "System/SkillData/SkillInfoData:000",
+   "jp": "【敵単体(小)/ちから】{nl}連続で２回攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:001",
+   "jp": "【敵単体(中)/ちから】{nl}連続で３回攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:002",
+   "jp": "【敵単体(中)/ちから】{nl}連続で４回攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:003",
+   "jp": "【敵単体(小)/ちから】{nl}フルスイングの一発",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:004",
+   "jp": "【敵単体(小)/ちから】{nl}力を溜め渾身の一撃を繰り出す",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:005",
+   "jp": "【敵単体(中)/ちから】{nl}敵を突き抜ける俊敏な一撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:006",
+   "jp": "【敵全体(小)/ちから】{nl}気合で周囲の敵に衝撃を与える",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:007",
+   "jp": "【自分自身】{nl}ガードを固め、まもりを増加",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:008",
+   "jp": "【自分自身】{nl}感覚を研ぎ澄まし、ちからを増加",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:009",
+   "jp": "【自分自身】{nl}ＳＰを１０回復",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:010",
+   "jp": "【敵単体(小)/ちえ】{nl}３つの魔方陣が敵を囲んで攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:011",
+   "jp": "【敵単体(小)/ちえ】{nl}４つの魔方陣が敵を囲んで攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:012",
+   "jp": "【敵単体(中)/ちえ】{nl}６つの魔方陣が敵を囲んで攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:013",
+   "jp": "【敵単体(小)/ちえ】{nl}魔力の塊を叩きつける",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:014",
+   "jp": "【敵単体(中)/ちえ】{nl}魔力の球体をぶつける",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:015",
+   "jp": "【敵単体(中)/ちえ】{nl}魔力の塊を噴きあがらせる",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:016",
+   "jp": "【敵全体(中)/ちえ】{nl}魔力の波を撃ちつける",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:017",
+   "jp": "【自分自身】{nl}精神を集中し、ちえを増加",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:018",
+   "jp": "【敵単体(小)/火属性/ちから】{nl}炎を纏った３連続斬り",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:019",
+   "jp": "【敵単体(中)/火属性/ちから】{nl}炎を纏った５連続斬り",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:020",
+   "jp": "【敵単体(大)/火属性/ちから】{nl}炎を纏った７連続斬り",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:021",
+   "jp": "【敵単体(小)/氷属性/ちから】{nl}氷の刃が敵を貫く",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:022",
+   "jp": "【敵単体(中)/氷属性/ちから】{nl}氷の牙が敵を噛み砕く",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:023",
+   "jp": "【敵単体(大)/雷属性/ちから】{nl}瞬く間に貫く稲光のような一撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:024",
+   "jp": "【敵全体(大)/ちから】{nl}輝く十字の光が敵全体を包む",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:025",
+   "jp": "【敵全体(大)/ちから】{nl}星獣アステルを召喚する",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:026",
+   "jp": "【敵全体】{nl}聖なる光が状態変化をかき消す",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:027",
+   "jp": "【敵全体】{nl}星鍵の光により敵が消滅する",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:028",
+   "jp": "【敵単体(小)/火属性/ちえ】{nl}炎の塊を発射させる",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:029",
+   "jp": "【敵単体(中)/火属性/ちえ】{nl}体に炎を纏わせ体あたり",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:030",
+   "jp": "【敵単体(中)/ちから】{nl}敵の頭上に岩を出現させて攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:031",
+   "jp": "【敵単体(大)/火属性/ちえ】{nl}魔力をミサイル型に具現化して攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:032",
+   "jp": "【敵全体(小)/ちえ】{nl}ホウキに乗り自由自在に飛び回る",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:033",
+   "jp": "【敵全体(中)/ちえ】{nl}ホウキに魔力を溜め突撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:034",
+   "jp": "【敵全体(大)/火属性/ちえ】{nl}炎の壁をホウキに乗り打ち抜く",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:035",
+   "jp": "【敵全体(小)/ちえ】{nl}球状の魔力の塊を敵にぶつける",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:036",
+   "jp": "【敵全体(中)/ちから】{nl}同時に複数の岩を出現させて攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:037",
+   "jp": "【敵全体(大)/火属性/ちえ】{nl}噴き上げる炎が全てを焼き尽くす",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:038",
+   "jp": "【自分自身】{nl}ＨＰ中回復をする",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:039",
+   "jp": "【敵単体(小)/雷属性/ちから】{nl}弾丸に電撃を纏わせて攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:040",
+   "jp": "【敵単体(小)/雷属性/ちから】{nl}麻痺弾を放ち、敵を麻痺状態にする",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:041",
+   "jp": "【敵単体(中)/ちから】{nl}敵を貫く狙いを定めた一発を放つ",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:042",
+   "jp": "【敵単体(中)/ちから】{nl}銃を乱射し敵を蜂の巣にする",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:043",
+   "jp": "【敵単体(大)/雷属性/ちから】{nl}電撃を銃に溜め、撃ちつける",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:044",
+   "jp": "【敵単体(大)/雷属性/ちから】{nl}銃撃と格闘、雷電による攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:045",
+   "jp": "【敵全体(小)/ちから】{nl}煙幕を放ち暗闇状態にする",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:046",
+   "jp": "【敵全体(中)/ちから】{nl}煙幕攻撃で暗闇状態＋ダメージ",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:047",
+   "jp": "【敵全体(大)/火属性/ちから】{nl}錬銀された大砲で砲撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:048",
+   "jp": "【味方全体】{nl}錬銀された壁でダメージを軽減する",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:049",
+   "jp": "【自分自身/ちえ】{nl}状態異常を解除し、ＨＰを中回復",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:050",
+   "jp": "【敵単体(小)/火属性/ちから】{nl}刃に炎を纏わせ高速で滑空",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:051",
+   "jp": "【敵単体(中)/風属性/ちから】{nl}一振りが嵐を巻き起こす",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:052",
+   "jp": "【敵単体(大)/氷属性/ちから】{nl}敵を氷塊に閉じ込め破壊",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:053",
+   "jp": "【敵単体(大)/雷属性/ちから】{nl}その太刀筋は雷の如し",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:054",
+   "jp": "【敵全体(大)/火属性/ちから】{nl}星獣シュテルンを召喚する",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:055",
+   "jp": "【敵単体(小)/風属性/ちから】{nl}竜巻を起こす２連続攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:056",
+   "jp": "【敵単体(中)/風属性/ちから】{nl}竜巻を起こす３連続攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:057",
+   "jp": "【敵単体(大)/風属性/ちから】{nl}竜巻を起こす５連続攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:058",
+   "jp": "【敵単体(小)/火属性/ちから】{nl}炎と斬撃を同時に発生させる",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:059",
+   "jp": "【敵単体(中)/火属性/ちから】{nl}極熱の炎を纏った攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:060",
+   "jp": "【敵単体(中)/火属性/ちから】{nl}踊るような連続攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:061",
+   "jp": "【敵単体(小)/ちから】{nl}敵の防御を破壊する一撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:062",
+   "jp": "【敵単体(大)/ちから】{nl}想いのこもった一撃必殺",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:063",
+   "jp": "【敵全体(大)/火属性/ちから】{nl}灼熱の球を投げつけて攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:064",
+   "jp": "【自分自身】{nl}体を硬質化させて、まもりを増加",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:065",
+   "jp": "【自分自身】{nl}サバ缶によりＨＰ小回復",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:066",
+   "jp": "【敵単体】{nl}アイテムを盗む",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:067",
+   "jp": "【敵単体(小)/ちから】{nl}セラがアイテムを盗むと同時に攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:068",
+   "jp": "【敵単体(中)/風属性/ちから】{nl}下から突き上げる高速拳",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:069",
+   "jp": "【敵単体(大)/風属性/ちから】{nl}猫アッパーをさらに強化した技",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:070",
+   "jp": "【敵単体(中)/火属性/ちから】{nl}セラが爆弾を投げつける",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:071",
+   "jp": "【敵単体(大)/火属性/ちから】{nl}セラがリモコン爆弾により攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:072",
+   "jp": "【敵単体(大)/ちから】{nl}セラの相棒トムで攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:073",
+   "jp": "【敵全体(小)/風属性/ちから】{nl}吹き上げる突風を巻き起こす",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:074",
+   "jp": "【敵全体(大)/火属性/ちから】{nl}セラが無数の爆弾を投げつける",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:075",
+   "jp": "【敵単体(小)/ちから】{nl}ブーメランを往復させて攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:076",
+   "jp": "【敵単体(小)/氷属性/ちから】{nl}冷気を帯びたブーメランで攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:077",
+   "jp": "【敵単体(中)/ちから】{nl}ブーメランが高速回転してダメージ",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:078",
+   "jp": "【敵単体(中)/氷属性/ちから】{nl}氷と打撃の連続攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:079",
+   "jp": "【敵単体(大)/氷属性/ちから】{nl}氷結晶をブーメランのように投げる",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:080",
+   "jp": "【敵全体(小)/ちから】{nl}毒のブーメランが敵全体を襲う",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:081",
+   "jp": "【敵全体(中)/氷属性/ちから】{nl}大きな波が敵を襲う",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:082",
+   "jp": "【敵全体(大)/氷属性/ちから】{nl}星海の力を借りて荒波を作る",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:083",
+   "jp": "【味方単体/ちえ】{nl}ＨＰ中回復＋状態異常回復",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:084",
+   "jp": "【味方全体/ちえ】{nl}全員のＨＰ小回復＋状態異常回復",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:085",
+   "jp": "【敵単体(小)/氷属性/ちえ】{nl}氷山が生え、敵を打ち上げる",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:086",
+   "jp": "【敵単体(中)/氷属性/ちえ】{nl}氷の魔方陣が敵を囲み攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:087",
+   "jp": "【敵単体(大)/氷属性/ちえ】{nl}冷たい光が敵を凍らせる",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:088",
+   "jp": "【敵全体(中)/氷属性/ちから】{nl}上空から氷の塊を落としダメージ",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:089",
+   "jp": "【敵全体(中)/氷属性/ちえ】{nl}猛吹雪が体力と意識を奪う",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:090",
+   "jp": "【敵全体(大)/氷属性/ちえ】{nl}雪だるまを召喚して攻撃させる",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:091",
+   "jp": "【味方全体】{nl}氷のシールドを作り、こころ増加",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:092",
+   "jp": "【味方全体/ちえ】{nl}光の雨を降らせ、ＨＰ中回復",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:093",
+   "jp": "【敵単体(小)/ちえ】{nl}睡眠効果のある矢を放つ",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:094",
+   "jp": "【敵単体(中)/風属性/ちえ】{nl}風の力を一点に集め、一気に放つ",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:095",
+   "jp": "【敵単体(大)/風属性/ちえ】{nl}渦巻く真空波で敵を切り裂く",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:096",
+   "jp": "【敵全体(中)/ちえ】{nl}敵の精神に訴えかけ、こころを低下",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:097",
+   "jp": "【敵全体(中)/氷属性/ちから】{nl}矢の雨を降らせ、ダメージを与える",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:098",
+   "jp": "【敵単体(中)/雷属性/ちから】{nl}魔界の麻痺毒が体の自由を奪う",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:099",
+   "jp": "【敵単体(中)/ちから】{nl}相手の体力を吸い取る",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:100",
+   "jp": "【敵単体(大)/雷属性/ちから】{nl}暗黒の雷による連続攻撃が敵を貫く",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:101",
+   "jp": "【敵全体(中)/ちから】{nl}セバスチャンとハイムの協力攻撃",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:102",
+   "jp": "【敵全体(大)/ちから】{nl}ベージュコウモリの大群を呼ぶ",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:103",
+   "jp": "なし",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:104",
+   "jp": "なし",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:105",
+   "jp": "なし",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:106",
+   "jp": "なし",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:107",
+   "jp": "なし",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:108",
+   "jp": "なし",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:109",
+   "jp": "なし",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:110",
+   "jp": "なし",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:111",
+   "jp": "なし",
+   "en": "",
+   "max": 66
+  },
+  {
+   "id": "System/SkillData/SkillInfoData:112",
+   "jp": "なし",
+   "en": "",
+   "max": 66
+  }
+ ]
+}

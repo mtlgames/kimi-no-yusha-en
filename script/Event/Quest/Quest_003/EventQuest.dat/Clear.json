@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_003/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Clear:00060",
+   "jp": "おっ？　おまえら早いな。{nl}本当に倒してきたのか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Clear:000a9",
+   "jp": "もう、失礼ね！{nl}これを見てちょうだい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Clear:000e6",
+   "jp": "お！　…ふむふむ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よし！　ちゃんと数もあってる。{nl}ほら、報酬だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Clear:0014a",
+   "jp": "{esc:03}３５０ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Clear:00178",
+   "jp": "{esc:03}イセキノコ{esc:01}を{nl}５個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Clear:001c1",
+   "jp": "やった！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Clear:001d4",
+   "jp": "ガキだと思ってたが、大したもんだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}またなにかあったら頼むから{nl}そんときゃ、よろしくな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_003/EventQuest.dat/Clear:0024c",
+   "jp": "ふふっ、任せて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

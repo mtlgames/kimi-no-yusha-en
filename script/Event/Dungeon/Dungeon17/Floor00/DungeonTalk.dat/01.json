@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon17/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor00/DungeonTalk.dat/01:00042",
+   "jp": "ねぇ、どうしてさっきから、{nl}クネクネとまわり道ばかりしてるの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}普通にまっすぐ進めばいいじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor00/DungeonTalk.dat/01:000d5",
+   "jp": "そのことか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この辺りは、結界が張られている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor00/DungeonTalk.dat/01:00127",
+   "jp": "結界？{nl}そんなもの、どこにも見えないけど…",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor00/DungeonTalk.dat/01:00189",
+   "jp": "でも、通ろうとすると{nl}カベみたいに弾かれちゃうんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにもないように見えるのにね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor00/DungeonTalk.dat/01:001fe",
+   "jp": "はいはい。それを避けながら{nl}進まなくちゃならないんでしょ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いいわよ、やってやろうじゃないの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

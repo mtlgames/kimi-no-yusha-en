@@ -1,0 +1,419 @@
+{
+ "source": "data/_Data/Event/Epilogue/Epilogue.dat/Chara04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00042",
+   "jp": "あの長く苦しい戦いから数年…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00078",
+   "jp": "オレ様の大活躍で世界は平和になった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、まだ辺境じゃ、魔物が出現し、{nl}今も苦しんでいる人がいるという。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:000f3",
+   "jp": "オレは、そういったものを聞きつけると{nl}すぐに救援に向かう日々を{nl}過ごしていたが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:0015b",
+   "jp": "こんなオレにも妻と子供ができた{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:001b3",
+   "jp": "あなた、また魔物退治に行くの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:0020e",
+   "jp": "パパー、たまには遊んでよー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:0026a",
+   "jp": "悪いが{esc:09}{esc:20}…{esc:09}{esc:02}オレを{nl}待っている人たちがいるんだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:002cf",
+   "jp": "私たちだって、{nl}あなたのことを待っているのよ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00309",
+   "jp": "ほら{esc:09}{esc:20}…{esc:09}{esc:02}この子だって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00362",
+   "jp": "パーパー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:003ac",
+   "jp": "く{esc:09}{esc:20}…{esc:09}{esc:02}すまねぇっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:003de",
+   "jp": "オレの力を{esc:09}{esc:20}…{esc:09}{esc:02}待っている人たちが{nl}いるんだっ{esc:09}{esc:20}！{esc:09}{esc:02}　だから{esc:09}{esc:20}…{esc:09}{esc:02}すまねぇっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00482",
+   "jp": "あ、あなたーーー！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:004bd",
+   "jp": "パパ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:004f4",
+   "jp": "家族との悲しい別れを終え{esc:09}{esc:20}、{esc:09}{esc:02}{nl}トムは再び旅立っていったのでした{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00546",
+   "jp": "そして時は流れ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:0059e",
+   "jp": "く{esc:09}{esc:20}…{esc:09}{esc:02}オレもここまでか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:005d0",
+   "jp": "あなたっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00623",
+   "jp": "あ、あんたは…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:0066d",
+   "jp": "あなた{esc:09}{esc:20}…{esc:09}{esc:02}大丈夫…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:006b7",
+   "jp": "あ、ああ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:006f3",
+   "jp": "パパ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:0072b",
+   "jp": "おまえも…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:0074f",
+   "jp": "ど、どうしたんだ？{nl}家で待っているはずじゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:007ac",
+   "jp": "待ってるだけじゃ、{nl}ダメだって気づいたの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:007e0",
+   "jp": "あなたに釣り合うようになるために、{nl}私たち、鍛えて{esc:09}{esc:20}…{esc:09}{esc:02}追いかけてきたの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00865",
+   "jp": "パパ{esc:09}{esc:20}！{esc:09}{esc:02}　ボク、強くなったんだよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:008c8",
+   "jp": "おぉ{esc:09}{esc:20}…{esc:09}{esc:02}大きくなったな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00918",
+   "jp": "あなた{esc:09}{esc:20}…{esc:09}{esc:02}これからは{nl}ずっと一緒にいましょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:0097b",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}そうだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:009b4",
+   "jp": "こうして、トムは{nl}各地の魔物を倒す旅に出たのでした。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:009f2",
+   "jp": "今度は、家族とともに{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00a3a",
+   "jp": "以上で、魔物退治屋トム{esc:09}{esc:20}！{esc:09}{esc:02}　の終わり。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00aab",
+   "jp": "おねえちゃん、面白かったよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00ad2",
+   "jp": "また今度やってね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00b1b",
+   "jp": "おうおうおう！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おひねりはねぇのか？{nl}おひねりはよぉ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00b68",
+   "jp": "おひねり…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00b8c",
+   "jp": "ちっ{esc:09}{esc:20}…{esc:09}{esc:02}わからねぇか…。{nl}まぁいいさ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00be7",
+   "jp": "あなた！{nl}なにしてるの！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00c0b",
+   "jp": "子供におひねりをせびるなんて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}情けないわっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00c78",
+   "jp": "パパ最低！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00cbd",
+   "jp": "こ、これは冗談さ{esc:09}{esc:20}！{esc:09}{esc:02}　冗談！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00d0f",
+   "jp": "ねーねー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お人形さんはまた明日{nl}遊んでくれるのー？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00d63",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　なんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}オレに遊んで欲しいってかっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00db8",
+   "jp": "うん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00dc9",
+   "jp": "仕方ねぇなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00df1",
+   "jp": "そこまでいわれちゃ、{nl}来ないわけにはいかねぇ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00e29",
+   "jp": "おうおう{esc:09}{esc:20}！{esc:09}{esc:02}　いいか？{nl}よく聞けよっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00e6e",
+   "jp": "明日もまた、ここに来てやるから{nl}おまえら、遅刻するんじゃねぇぞっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00eba",
+   "jp": "わかったか！{esc:09}{esc:20}？{esc:09}{esc:02}　わかったのか！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どうなんだ{esc:09}{esc:20}？{esc:09}{esc:02}　どうなんだっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00f52",
+   "jp": "わかった！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00f8d",
+   "jp": "あと、一応言っておくけどな{esc:09}{esc:20}…{esc:09}{esc:02}{nl}オレは高いぜっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:00ff4",
+   "jp": "あなた{esc:09}{esc:20}！{esc:09}{esc:02}{nl}子供からお金取っちゃダメよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:01059",
+   "jp": "そうだよ！{nl}魔物退治で稼いでるんだから{nl}ダメだよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:010c4",
+   "jp": "だけどなぁ、金がねぇと{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:0111b",
+   "jp": "あなたっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:0113d",
+   "jp": "ガルルル！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:01175",
+   "jp": "うぉ{esc:09}{esc:20}！{esc:09}{esc:02}　頼む！{nl}食うのだけは勘弁してくれっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara04:011e7",
+   "jp": "あはははははははは！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

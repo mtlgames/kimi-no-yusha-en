@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Town/Town11/Talk/Talk.dat/Chara12No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:0004b",
+   "jp": "ちょっと、あんたたち、{nl}あたしの話を聞いていかないかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:0009a",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　なにかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:000ce",
+   "jp": "今日見た夢なんだけどね、{nl}あたし、神様の塔にいる{nl}夢を見たんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:00126",
+   "jp": "そ、そう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:0014a",
+   "jp": "でね、そこには奇妙な仕掛けがあって、{nl}床が動いて、止まっている{nl}と流されちまうんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:001a9",
+   "jp": "さすが神様の塔だよね。{nl}あんな風になっているとは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}って、まぁ、これは夢なんだけどね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:00210",
+   "jp": "もしかしたら、これは、{nl}お告げなんじゃないかって{nl}思ったら人に話したくなってね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara12No00:00276",
+   "jp": "お嬢ちゃん、聞いてくれて{nl}ありがとうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

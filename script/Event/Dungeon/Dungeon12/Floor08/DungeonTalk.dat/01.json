@@ -1,0 +1,335 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00044",
+   "jp": "みんな、止まれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:0007f",
+   "jp": "あらあら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}思ったよりも…たくさんいるのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:000ec",
+   "jp": "ゲヘヘ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00124",
+   "jp": "ヒヒ…{esc:09}{esc:20}。{esc:09}{esc:02}バカな住人どもだよな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちょっと脅せば{nl}すぐに物を差し出しますね、お頭。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:0018d",
+   "jp": "ああ。やめられねぇよな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:001ec",
+   "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　セラさんの人形！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00222",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00257",
+   "jp": "セラさん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:002ad",
+   "jp": "…トム{esc:09}{esc:20}…{esc:09}{esc:02}返して。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:002d0",
+   "jp": "なんだぁ？　お嬢ちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:002f3",
+   "jp": "…トム返せ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00317",
+   "jp": "うるせぇなぁ。{nl}なんだってんだよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00393",
+   "jp": "アタシの妹、いじめるの{nl}やめてくれないかしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}アタシが容赦しないわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00417",
+   "jp": "あなたたち{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あの子の持ってた人形を{nl}返しなさいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:0048a",
+   "jp": "それに、{nl}街の人たち脅すなんてダメだよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:004bc",
+   "jp": "なんだよ{esc:09}{esc:20}…{esc:09}{esc:02}ガキが次から次へと…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00520",
+   "jp": "勇者様、ああいう輩は{nl}なにを言っても無駄です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00565",
+   "jp": "く…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こうなったら、やれ{esc:09}{esc:20}！{esc:09}{esc:02}　おまえたち！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:005e8",
+   "jp": "ヒヒヒ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00639",
+   "jp": "あら、囲まれちゃったわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:0066b",
+   "jp": "囲まれちゃったわね{esc:09}{esc:20}、{esc:09}{esc:02}じゃないわよ！{nl}なに、余裕かましてんのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:006e9",
+   "jp": "勇者様…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00729",
+   "jp": "うん…かなりの数{esc:09}{esc:20}…{esc:09}{esc:02}だね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:0077d",
+   "jp": "{esc:09}{esc:09}………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:007bd",
+   "jp": "ゲヘヘ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえら…ここに入ってきたことを{nl}後悔させてやる{esc:09}{esc:20}！{esc:09}{esc:02}　やれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:0081c",
+   "jp": "！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00835",
+   "jp": "うぁぁぁ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:0085f",
+   "jp": "な、なんだぁ？{nl}おい、なにがあった！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:008ca",
+   "jp": "た、大変です！！{nl}住人どもが{esc:09}{esc:20}…{esc:09}{esc:02}せ、攻めてきたぁ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00956",
+   "jp": "おい！　おまえら{esc:09}{esc:20}！{esc:09}{esc:02}　大丈夫かっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:0098b",
+   "jp": "…なんで？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:009ad",
+   "jp": "あ、ああ…{esc:09}{esc:20}。{esc:09}{esc:02}オレ以外にも…{nl}脅されてるやつらを説得して…{nl}盗賊討伐隊を結成したんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00a1f",
+   "jp": "べ、別におまえらが心配だったとか{nl}そんなんじゃねぇからな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00a63",
+   "jp": "ただ、オレは、怯えて過ごす生活が{nl}嫌になった、それだけだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00aad",
+   "jp": "おい{esc:09}{esc:20}！{esc:09}{esc:02}　あったぞ、人形！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00aed",
+   "jp": "おお、コイツだコイツ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00b1b",
+   "jp": "ほら{esc:09}{esc:20}…{esc:09}{esc:02}これ{esc:09}{esc:20}…{esc:09}{esc:02}悪かったな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00b5d",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}トム。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00b85",
+   "jp": "ギルドマスターにおまえたちのことは{nl}聞いた。あの頭をやってくれ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}まわりの雑魚は俺たちに任せろ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00c27",
+   "jp": "…わかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}無茶はしないでね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00c66",
+   "jp": "ありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺たちだって意地がある。{nl}{esc:05}妖精の森{esc:01}はこの手で守って見せるぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00cf3",
+   "jp": "ふふ。{nl}セラ、お帰りなさいトム{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これで一件落着かしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00d6a",
+   "jp": "…あとは{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}盗賊退治…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00da6",
+   "jp": "そうね。{nl}たっぷり、仕返ししちゃおっか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00de5",
+   "jp": "…トム{esc:09}{esc:20}…{esc:09}{esc:02}お帰り…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00e51",
+   "jp": "やっとセラに会えたぜ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おまえら！　よくもやってくれたな！{nl}覚悟はできてんだろうなぁ、おい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00ecf",
+   "jp": "くっ！　ナマイキな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そう易々とやられてたまるかよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "source": "data/_Data/Event/Help/Help.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Help/Help.dat/01:0002e",
+   "jp": "敵の特殊な攻撃を受けてしまうことで、{nl}状態異常に陥ることがあります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/01:0007c",
+   "jp": "状態異常になってしまうと、{nl}画面のようなアイコンが{nl}キャラクターに表示されます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/01:000d5",
+   "jp": "毒状態になると、{nl}戦闘中や探索移動中に{nl}ＨＰが徐々に減少していきます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/01:00124",
+   "jp": "解毒薬やアンチドートなどで{nl}治療して下さい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/01:0015a",
+   "jp": "麻痺状態になると、{nl}戦闘、及びメニューでの行動が{nl}不能になってしまいます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/01:001ad",
+   "jp": "精霊の粉やバインドクリアなどで{nl}治療して下さい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/01:001e7",
+   "jp": "暗闇状態になると、{nl}攻撃が当たり難くなり、さらに、{nl}ダメージの幅が安定しなくなります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/01:00246",
+   "jp": "目薬やアイクリアなどで{nl}治療して下さい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/01:00278",
+   "jp": "封印状態になると、{nl}戦闘、及びメニューでの星技が{nl}使用できなくなってしまいます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/01:002d1",
+   "jp": "清めのおふだやシールブレイクなどで{nl}解除して下さい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/01:0030f",
+   "jp": "眠り状態になると、{nl}戦闘中に行動が{nl}できなくなってしまいます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/01:00356",
+   "jp": "星のミントやスリープレスで{nl}目覚めさせてください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/01:00392",
+   "jp": "また、攻撃を受けることでも{nl}目を覚まします。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/01:003c8",
+   "jp": "各状態異常は早めの治療を{nl}お勧めします。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

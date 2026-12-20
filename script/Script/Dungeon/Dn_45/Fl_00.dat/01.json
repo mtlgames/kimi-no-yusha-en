@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_45/Fl_00.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_45/Fl_00.dat/01:0000f",
+   "jp": "ここから先はいつ戻れるか、{nl}生きて帰れるかもわからない、{nl}混沌へと続く深き迷宮。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_45/Fl_00.dat/01:00068",
+   "jp": "それでも前へ進みますか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_45/Fl_00.dat/01:00088",
+   "jp": "進む",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/Dn_45/Fl_00.dat/01:0008e",
+   "jp": "やめる",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/Dn_45/Fl_00.dat/01:000c2",
+   "jp": "探索を開始する階層を{nl}選択してください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

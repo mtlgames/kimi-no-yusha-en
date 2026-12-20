@@ -1,0 +1,335 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00044",
+   "jp": "ふぅ…。{nl}何とか、やっつけたね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00091",
+   "jp": "ワンダさん…。{nl}だ、大丈夫なの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:000c8",
+   "jp": "ボクは大丈夫、大したことないよ。{nl}先にあの子を治してあげて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:0011b",
+   "jp": "でも…。{nl}あなただって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:0013f",
+   "jp": "……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00169",
+   "jp": "もう！　ガンコなんだから{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…わかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:0021d",
+   "jp": "ふう。{nl}これでもう大丈夫よ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00243",
+   "jp": "{esc:09}{esc:09}…………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00284",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:002c1",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:002e0",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　エルグ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00336",
+   "jp": "キミがこの子のダンナさん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}この子なら、もう大丈夫だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00380",
+   "jp": "{esc:09}{esc:09}…………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:003d6",
+   "jp": "{esc:09}{esc:09}………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00406",
+   "jp": "よかった…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:0044e",
+   "jp": "ふふっ…そうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00497",
+   "jp": "{esc:09}{esc:09}…………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:004e7",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00545",
+   "jp": "ワンダさん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:0056b",
+   "jp": "ティオちゃん、ギルドに戻ろっか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:005cc",
+   "jp": "{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00608",
+   "jp": "ん…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:0063c",
+   "jp": "ワンダさん{esc:09}{esc:20}？{esc:09}{esc:02}　どうかしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:0066b",
+   "jp": "うん。{nl}今、なにか聞こえて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:006a0",
+   "jp": "またぁ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:006c0",
+   "jp": "あっ！{nl}やっぱり、キミだったんだね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00732",
+   "jp": "…アリガ{esc:09}{esc:20}…{esc:09}{esc:02}ト…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…あ…りが{esc:09}{esc:20}…{esc:09}{esc:02}と……う…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:0077e",
+   "jp": "どういたしまして{esc:09}{esc:20}。{esc:09}{esc:02}{nl}また、なにか困ったことがあったら{nl}今度は逃げないでボクに教えてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:007e5",
+   "jp": "本当に{esc:09}{esc:20}…{esc:09}{esc:02}あ…りが{esc:09}{esc:20}…{esc:09}{esc:02}とう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…あなた…も{esc:09}{esc:20}…{esc:09}{esc:02}気をつけて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00854",
+   "jp": "ありがとう！{nl}ボクもキミの無事を祈ってるよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:008d0",
+   "jp": "ワンダさん、誰と話をしてたの…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00908",
+   "jp": "うん…？{nl}さっき助けた、ボクの新しい友達だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:0094d",
+   "jp": "それって…エルグ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あなた、動物の言葉がわかるの！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:009a0",
+   "jp": "うん。{nl}わかるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:009bc",
+   "jp": "なんで！{esc:09}{esc:20}？{esc:09}{esc:02}　どうやって！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00a1a",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}その頭巾だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00a6c",
+   "jp": "こ、これ…？{nl}この頭巾が？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00a9d",
+   "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}これはね、聞き耳頭巾って{nl}言って、動物たちの言葉がわかるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00b00",
+   "jp": "へぇ～…{esc:09}{esc:20}。{esc:09}{esc:02}勇者さまの装備って{nl}変わったものがあるのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00b79",
+   "jp": "……………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ところでグレイ。{nl}キミは博識だな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00beb",
+   "jp": "{esc:09}{esc:09}……………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00c13",
+   "jp": "俺が、かつて読んだ文献にも{nl}そのような魔法道具は{nl}載っていなかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00c6d",
+   "jp": "それを知っているキミは{esc:09}{esc:20}…{esc:09}{esc:02}一体…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00cad",
+   "jp": "ふん…{esc:09}{esc:20}。{esc:09}{esc:02}長く旅をしていれば、{nl}そういう情報も自然と耳に入る{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それだけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00d1d",
+   "jp": "そうか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00d63",
+   "jp": "ねぇ、タンゴ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これで依頼は終わったんだよね？{nl}おじさんに報告に行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/02:00dc9",
+   "jp": "そ、そうですね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかりました。{nl}では、街に戻りましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:0004e",
+   "jp": "ほぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}外からの印象とは、まるで違うのだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:000ae",
+   "jp": "ええ。{nl}なんだか、神秘的な感じがするわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:0010e",
+   "jp": "当然であろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここは、我ら一族の神、{nl}そして勇者を祀る神殿じゃからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:00177",
+   "jp": "なるほどねー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者に関係がある場所ということは、{nl}星の記憶が、ここにもあるのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:0020c",
+   "jp": "行きゃわかるって、わかってて行かねぇ{nl}から、わかる物もわからなくなって{nl}わけがわからねぇんじゃねーかよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:0028d",
+   "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　な…なに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:002de",
+   "jp": "行けば、わかるってことでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}お宝があるかどうかもね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:00356",
+   "jp": "む{esc:09}{esc:20}！{esc:09}{esc:02}{nl}神殿の宝は、人魚族の物。{nl}勝手なふるまいは許さぬぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:003b1",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　でも、お姫様のシルクが{nl}一緒にいるんだから、人魚族として{nl}使わせてもらうだけよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:0042a",
+   "jp": "それは、そうじゃが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:00479",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}それに、{nl}{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}今は魔物の物。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:004cd",
+   "jp": "ぐ……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}な、ならば、今回だけは許す{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物から、全て取り戻すのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:0055a",
+   "jp": "交渉成立～。{nl}それじゃ、はりきって進みましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:005c2",
+   "jp": "うん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:00613",
+   "jp": "望む物は用意させてもらった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それでは約束通り、おまえの力{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:0066a",
+   "jp": "気の早いやつだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}約束とやらを果たすのは、それがオレの{nl}探している物だったときの話だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:006d1",
+   "jp": "ふん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どこまでも用心深い{esc:0F}{esc:10}！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:00705",
+   "jp": "招かれざる客…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうやら、{nl}ネズミが入り込んだようだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:00750",
+   "jp": "ネズミ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:00765",
+   "jp": "先に行け{esc:09}{esc:20}。{esc:09}{esc:02}{nl}探し物とやらが本物か、奥の間で{nl}確かめておくがいい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:007b6",
+   "jp": "先に…だと？{nl}キサマはどうするつもりだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:007e8",
+   "jp": "知れたことだ。城主として、{nl}客人は盛大にもてなしてやらんとな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon10/Floor00/DungeonTalk.dat/01:00830",
+   "jp": "{esc:09}{esc:09}……………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

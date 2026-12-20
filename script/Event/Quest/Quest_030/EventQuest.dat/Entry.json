@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_030/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:0004f",
+   "jp": "{esc:05}静穏の平原{esc:01}に出没する魔物を{nl}退治してきて欲しいんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}シンプルだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:000b5",
+   "jp": "魔物退治ねぇー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:000d2",
+   "jp": "最近、やたらと{nl}出没するようになったからな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こういう依頼は絶えないぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:00138",
+   "jp": "わたしたちに任せておいて{esc:09}{esc:20}！{esc:09}{esc:02}{nl}仲間がこれだけいるんだし、{nl}わたしの魔力だって上がってるのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:001d4",
+   "jp": "自信過剰…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:001f8",
+   "jp": "そういうやつに限って{nl}コテンパンにやられるんだよ！{nl}浮き足立ってるんじゃねえ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:0025c",
+   "jp": "浮き足って人形のアンタに{nl}言われたくないわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:002d0",
+   "jp": "で、依頼内容だが{esc:09}{esc:20}、{esc:09}{esc:02}{esc:05}ゴブリンウルフ{esc:01}、{nl}{esc:05}プテラノドン{esc:01}、{esc:05}ダークコンドル{esc:01}を{nl}３匹ずつ倒してきてくれるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:0034d",
+   "jp": "全てを倒したら、{nl}{esc:05}エルフの集落{esc:01}のギルドに{nl}戻ってくるんだぞ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:003c7",
+   "jp": "わかったわ。{nl}みんな、行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_030/EventQuest.dat/Entry:0042a",
+   "jp": "くれぐれも、無茶はするなよー。{nl}って、聞いてねぇか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}しょうがねえやつらだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

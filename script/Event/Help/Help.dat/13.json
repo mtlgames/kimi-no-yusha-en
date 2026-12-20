@@ -1,0 +1,48 @@
+{
+ "source": "data/_Data/Event/Help/Help.dat/13.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Help/Help.dat/13:0002e",
+   "jp": "物語の中で、{nl}星の記憶と呼ばれるものを{nl}手に入れることがあります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/13:00079",
+   "jp": "これは勇者の記憶を宿したもので{nl}力の源とも言えます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/13:000b7",
+   "jp": "その記憶を装備したキャラクターは{nl}二つの効果を受けることになります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/13:0011b",
+   "jp": "一つはパラメーターの補正。{nl}もう一つはレベルアップ時の{nl}パラメーター上昇値の変動です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/13:0017a",
+   "jp": "星の記憶を装備しない場合は、{nl}そのキャラクターが本来持っている{nl}基本補正値になります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/13:001d9",
+   "jp": "中にはとてつもない力を発揮する{nl}星の記憶も存在します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

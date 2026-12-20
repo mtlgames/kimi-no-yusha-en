@@ -1,0 +1,90 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:00054",
+   "jp": "ねぇ、さっきっから、{nl}同じようなところばかり歩いてない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:000b9",
+   "jp": "それはキミの気のせいだ。{nl}俺たちはちゃんと進んでいるぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:00108",
+   "jp": "えー…{esc:09}{esc:20}。{esc:09}{esc:02}でも、どっからどう見ても{nl}同じような…{esc:09}{esc:20}。{esc:09}{esc:02}あ、ほら{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あの壁なんて、さっき見たし！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:0018e",
+   "jp": "先ほどの壁は若干だが右上から{nl}真中にかけて傷がついていたが？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:001e1",
+   "jp": "なんでそんな細かいところまで{nl}覚えてるのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:00224",
+   "jp": "キミと違って、迷わないように{nl}記憶だけはしているからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:00273",
+   "jp": "なんですってー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:0029a",
+   "jp": "うわぁぁぁ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:002d0",
+   "jp": "あっちから…{esc:09}{esc:20}！{esc:09}{esc:02}　行きましょう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:00340",
+   "jp": "く{esc:09}{esc:20}…{esc:09}{esc:02}来るな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:00373",
+   "jp": "えぇぇい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor06/DungeonTalk.dat/01:003fd",
+   "jp": "あなたたちの相手はこっちよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

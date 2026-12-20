@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara00No05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No05:00048",
+   "jp": "すごいですね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さすがティオお嬢様ですっ！！{nl}本当、尊敬してますぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No05:0009d",
+   "jp": "これからもがんばってくだせぇ。{nl}応援しています！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No05:000d7",
+   "jp": "なにか手が必要になったときは{nl}言ってくだせぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}力になれるようにがんばりますぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

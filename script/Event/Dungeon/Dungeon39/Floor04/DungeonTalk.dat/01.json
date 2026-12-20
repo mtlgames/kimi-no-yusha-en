@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon39/Floor04/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor04/DungeonTalk.dat/01:0003c",
+   "jp": "もう{esc:09}{esc:20}…{esc:09}{esc:02}後がないでし…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こうなったら…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ネメシスロード様でしっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

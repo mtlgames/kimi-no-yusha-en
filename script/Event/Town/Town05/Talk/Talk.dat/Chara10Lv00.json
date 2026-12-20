@@ -1,0 +1,146 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara10Lv00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:00060",
+   "jp": "すいませーん。{nl}お弁当届けに来たんですけどー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:000a7",
+   "jp": "おぉ…かわいいお嬢さんに{nl}弁当を届けてもらうとは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワシは幸せものじゃのぅー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:00115",
+   "jp": "ここに、置いておくわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あったかいうちにどうぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:00159",
+   "jp": "おお。{nl}さっそくいただくとしよう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}美味そうじゃなあ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:001a0",
+   "jp": "ん…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:001f8",
+   "jp": "まぁ、なんでしょう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}わたくしの顔に何かついて{nl}おりますでしょうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:0024d",
+   "jp": "…昔、ワシが飼っていたペットの{nl}モモにそっくりじゃ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}かわいい子じゃった…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:002b9",
+   "jp": "まあ～、それは光栄ですわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:002de",
+   "jp": "おじいさんに大切にされて{nl}きっと、その子も幸せでしたわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:00320",
+   "jp": "ま、まるでモモが帰ってきたようじゃ。{nl}おー、よしよし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:0036f",
+   "jp": "にゃーん。{nl}ごろごろ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:003cb",
+   "jp": "本当にありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ペットのふりまでしてくれて…。{nl}久しぶりに思い出に浸れたわい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:0043b",
+   "jp": "いいえ、どういたしまして{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おじいさんもいつまでもお元気で{nl}いてくださるとうれしいですわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:004e2",
+   "jp": "…ペット扱いされたのに…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}奥さんって、人間{esc:09}{esc:20}…{esc:09}{esc:02}ドワーフが{nl}できているのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:00552",
+   "jp": "うーん、ドワーフじゃなくてネコ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}何が本当だか、{nl}よくわからなくなってきたわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:005be",
+   "jp": "ティオちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:005d7",
+   "jp": "ネコかドワーフかなんて{nl}関係ないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:00612",
+   "jp": "奥さんが素敵な人なのは事実なんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクは、そう思う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:0065a",
+   "jp": "そして、何も言わず奥さんを{nl}大事にしてるドランコも{esc:09}{esc:20}…{esc:09}{esc:02}{nl}素晴らしい人なんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:006c2",
+   "jp": "ワンダさん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうね！　大切なのは中身ね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}外見なんてどうでもいいわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

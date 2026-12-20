@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Top/Top.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Top/Top.dat/01:00056",
+   "jp": "一通り、目につく人には{nl}声をかけたし…ギルドに行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Top/Top.dat/01:000a9",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

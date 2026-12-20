@@ -1,0 +1,202 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_037/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:00056",
+   "jp": "この依頼、受けると思ったぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえらにとっては、馴染み{nl}深い人からの頼みだからなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:000bf",
+   "jp": "知っての通り、依頼主はあの人。{nl}武器屋のオヤジだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:000fb",
+   "jp": "なんでも、{esc:05}煌きの森{esc:01}にある{nl}鉱石を採ってきて欲しいんだとよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:00150",
+   "jp": "鉱石？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:00161",
+   "jp": "まぁ、詳しい話は武器屋で聞いてくれ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほらほら、依頼人をあんまり{nl}待たせるんじゃねーよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:001d7",
+   "jp": "確かに、それもそうね。{nl}それじゃ、武器屋に行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:00276",
+   "jp": "よう、いらっしゃい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…いや、武器を買いにきたって顔を{nl}してないな。ウチになんの用だ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:002dd",
+   "jp": "ギルドマスターの紹介で来た者だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:00308",
+   "jp": "おお！　おまえたちか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっそくだがな、{nl}力を貸してもらいたいんだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:0035f",
+   "jp": "近頃、魔物の影響で鉱石が思うように{nl}集まらなくなってきていてな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}困り果てていたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:003d3",
+   "jp": "確かに{esc:09}{esc:20}。{esc:09}{esc:02}{nl}材料となるものもなしに、{nl}武器を作れる道理はない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:00420",
+   "jp": "ああ。{nl}ということは、魔物どもに対抗する術を{nl}一つ失うことになっちまうだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:00475",
+   "jp": "そうすると、また魔物どもが増える{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さらに武器が作れなくなる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…悪循環ってやつだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:004e2",
+   "jp": "そこでだ{esc:09}{esc:20}。{esc:09}{esc:02}あんたらには、{esc:05}煌きの森{esc:01}まで{nl}行って、{esc:03}キラキラ石{esc:01}って呼ばれる{nl}鉱石を採ってきてもらいたい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:0058e",
+   "jp": "{esc:05}煌きの森{esc:01}の{esc:03}キラキラ石{esc:01}ね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…あれ{esc:09}{esc:20}？{esc:09}{esc:02}　でも鉱石って普通は{nl}洞窟とか坑道で採れる物じゃないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:00609",
+   "jp": "ああ。そうなんだが、{nl}{esc:03}キラキラ石{esc:01}は、そこでしか採れねぇ{nl}珍しい鉱物なんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:0066d",
+   "jp": "へぇー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:00680",
+   "jp": "興味なさそうだな…おい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:006a5",
+   "jp": "まぁでも、タダ…とは言わねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここは武器屋だ。{nl}採ってきてくれたら…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:006fe",
+   "jp": "とっておきの武器をくれてやる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}依頼料ももらえるし{nl}悪い話じゃねぇだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:00764",
+   "jp": "ええ。{nl}た、確かに悪い話じゃないわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:007d0",
+   "jp": "武器{esc:09}{esc:20}…{esc:09}{esc:02}どのようなものなのか興味深い{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人も申しておりますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:0086c",
+   "jp": "うむ。武人としては{nl}非常に気になるところじゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:008a6",
+   "jp": "あ、あたしは武人じゃないですけど、{nl}森での戦いくらい、{nl}お役に立ちたいです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:0092c",
+   "jp": "それで、いくつ必要なの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:00980",
+   "jp": "１個だけで充分だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:009aa",
+   "jp": "たった１個？{nl}それなら、大したことないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_037/EventQuest.dat/Entry:009de",
+   "jp": "さっさと済ませて、{nl}すぐ帰って来るわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

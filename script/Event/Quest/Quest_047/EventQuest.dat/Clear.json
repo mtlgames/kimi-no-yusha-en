@@ -1,0 +1,132 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_047/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0004f",
+   "jp": "よう、どうだった？{nl}像は手に入れられたか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:00090",
+   "jp": "ええ…{esc:09}{esc:20}。{esc:09}{esc:02}でも{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:000e8",
+   "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}か。そりゃあ、仕方ねぇな。{nl}力におぼれちまったやつが悪い{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえたちは、いいことをしたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:00172",
+   "jp": "ほら、報酬。{nl}これで元気出せって、な？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:001b2",
+   "jp": "{esc:03}魔法・ブロック{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:001e2",
+   "jp": "{esc:03}ユニコーンの角{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0021e",
+   "jp": "………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0024a",
+   "jp": "なぁに、シケたツラしてんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お嬢ちゃんは、もっと、こう{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ワガママで元気で、ちょっとドジでー",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:002ce",
+   "jp": "失礼ね！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:002e3",
+   "jp": "そうそう、そんな感じ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:00315",
+   "jp": "もう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:00335",
+   "jp": "{esc:09}{esc:09}………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0035f",
+   "jp": "でも、ありが{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0038d",
+   "jp": "おっと{esc:09}{esc:20}！{esc:09}{esc:02}　お嬢ちゃん、そこまでだぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お嬢ちゃんの口から礼の言葉が出るとは{nl}驚きだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0040b",
+   "jp": "わざわざ言わなくても{nl}わかってるぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:00446",
+   "jp": "マスター…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:0045d",
+   "jp": "また、頼んだぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_047/EventQuest.dat/Clear:00485",
+   "jp": "ええ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}マスター、ありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

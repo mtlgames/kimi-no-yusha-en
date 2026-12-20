@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara02No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No02:00048",
+   "jp": "シルク様、わたしたちは、{nl}いつでもシルク様の味方です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No02:00088",
+   "jp": "わたしたちの力が必要になったら{nl}お声をおかけくださいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No02:000d7",
+   "jp": "わたしたちは喜んで{nl}シルク様の力となりますから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

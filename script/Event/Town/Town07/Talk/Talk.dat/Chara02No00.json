@@ -1,0 +1,216 @@
+{
+ "source": "data/_Data/Event/Town/Town07/Talk/Talk.dat/Chara02No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00048",
+   "jp": "ねぇ、キミたち、{nl}なにか知りたいことはないかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00082",
+   "jp": "僕、人に色々教えるのが趣味でさ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}答えられるものなら、{nl}なんでも答えてあげるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:000f0",
+   "jp": "なにが知りたいのかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00114",
+   "jp": "この街のこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00122",
+   "jp": "この辺りのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00132",
+   "jp": "あなたのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:0014c",
+   "jp": "んー、そうだなぁ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この街はさ、見てわかるように{nl}商業が発達してる街なんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:001a9",
+   "jp": "その辺じゃ手に入らないものも{nl}ここじゃ、大抵そろってる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:001f8",
+   "jp": "ただ、問題なのが、{nl}この街自体が、自給自足できるほど、{nl}農産や畜産に特化してないんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00257",
+   "jp": "もし、なにかあってほかの街と、{nl}交易できなくなった場合、{nl}深刻な食料不足になる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:002bd",
+   "jp": "でも、噂によると、{nl}どっかに大量の食料を{nl}保管してあるらしいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00306",
+   "jp": "まぁ、{nl}ただの噂にすぎないんだけどね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:0033f",
+   "jp": "そうだなぁ。{nl}この近くとなると、前線ってやつかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00388",
+   "jp": "なんか今、あぶないらしいんだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物の軍が攻めて来るとか、{nl}来ないとかでさ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:003f4",
+   "jp": "それで、別の街に引っ越してる人も{nl}いるみたいだけど、{nl}大抵は、この街に残ってるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:0045c",
+   "jp": "やっぱり、みんな、{nl}この街が好きみたいなんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:004a1",
+   "jp": "それにここには、{nl}引退した騎士や兵士たちが{nl}たくさん住んでいるから、",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:004ee",
+   "jp": "いざってときは、{nl}みんな戦うかもね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00523",
+   "jp": "僕のこと？{nl}そうだなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00547",
+   "jp": "僕はこの街で、{nl}学者になるために{nl}勉強している学生さ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00593",
+   "jp": "なんで、人に教えるのが{nl}好きかって言うと、ほら、{nl}人に教えると、復習になるでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:005fb",
+   "jp": "もし、質問されて{nl}言えないところがあれば、{nl}それは勉強不足ってことだし、",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00659",
+   "jp": "全ては自分のために{nl}やっているんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00696",
+   "jp": "と、まぁ、こんな感じだよ。{nl}どうだい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:006d6",
+   "jp": "そうね。{nl}なんとなくわかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:0070d",
+   "jp": "それはよかった。{nl}ほかに聞きたいことはあるかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00748",
+   "jp": "ある",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:0074e",
+   "jp": "特にない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00774",
+   "jp": "それじゃ僕はこれで失礼するけど、{nl}なにかほかにも聞きたいことがあれば、{nl}いつでも聞いてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:007d9",
+   "jp": "それじゃ、失礼。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

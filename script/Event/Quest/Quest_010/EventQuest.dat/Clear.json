@@ -1,0 +1,209 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_010/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00057",
+   "jp": "おう、おかえり{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今ちょうど、おまえたちの{nl}依頼人が来てるぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:000b3",
+   "jp": "え？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:000f3",
+   "jp": "結論だけでいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっそく聞かせてもらえないか？{nl}それで{esc:09}{esc:20}…{esc:09}{esc:02}塔はあったのかね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00165",
+   "jp": "え、ええ。{nl}塔はあったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00189",
+   "jp": "塔の中も外も真っ白で{esc:09}{esc:20}…{esc:09}{esc:02}{nl}よくわからない場所だったけど、{nl}本当にあったのよ{esc:09}{esc:20}！{esc:09}{esc:02}　…{esc:09}{esc:20}…{esc:09}{esc:02}多分。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:0020d",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}マ、マスター。{nl}こいつらは信用できるのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:0026f",
+   "jp": "失礼ね{esc:09}{esc:20}！{esc:09}{esc:02}　信用できないなら、{nl}ギルドに依頼なんか{nl}しなけりゃいいでしょ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:002fb",
+   "jp": "ティオちゃん。{nl}アレを見せてあげようよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:0033a",
+   "jp": "ああ、そうだったわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ホラ！　これを見なさい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これが塔の証拠品よ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:003cc",
+   "jp": "ふん、なんだこれは。{nl}ただのアクセサリーじゃないか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんなもんは何の証拠にも{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:0043e",
+   "jp": "な、なんだ！{nl}これにくっついてる砂は！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ちょ、ちょっと見せてくれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:004a0",
+   "jp": "？？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:004d2",
+   "jp": "こ、こんな砂は見たことがない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}光を吸収し、無限の色を持ち、{nl}一つ一つが環境によって変化する！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00541",
+   "jp": "これに魔法の力が加われば…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なるほど！　{esc:05}幻の塔{esc:01}の秘密に{nl}ほんの少し近づくことができたぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:005bd",
+   "jp": "ど、どうなっちゃってるの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}アクセサリーじゃなくて{nl}あんな砂に喜ぶなんて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00649",
+   "jp": "ま、どうやら依頼人も納得して{nl}くれたし、いいじゃねえか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そのアクセサリーはいらないのかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:006e7",
+   "jp": "私にとってそんなものは{nl}この砂と比べたら何の価値もないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それはキミたちの物だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:0074a",
+   "jp": "色々と失礼したね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}では、これで依頼は終了だ。{nl}私は帰ってさっそく研究するよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:007f7",
+   "jp": "な{esc:09}{esc:20}…{esc:09}{esc:02}なんなの、あの依頼人…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00826",
+   "jp": "あの人は魔道具の研究者なんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}古い魔道具を調べて学会に発表してる。{nl}今回は相当すごい発見みたいだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:008aa",
+   "jp": "ふーん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}結果的に喜んでくれたみたいで{nl}良かったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00922",
+   "jp": "ねぇ、ティオちゃん、{nl}これ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオちゃんの勇気の証だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:0097c",
+   "jp": "アクセサリー。{nl}も、もう！　ワンダさんったら！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:009c1",
+   "jp": "これのせいで{nl}死にかけたんじゃないの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:009fe",
+   "jp": "でも…{nl}ありがとう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00a28",
+   "jp": "{esc:03}紅鏡の指輪{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00a7a",
+   "jp": "ほら、報酬だ。{nl}今回はよくやってくれたな。{nl}また次も頼むぜ、お嬢ちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00ad9",
+   "jp": "{esc:03}６００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_010/EventQuest.dat/Clear:00b07",
+   "jp": "{esc:03}格闘書・気{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

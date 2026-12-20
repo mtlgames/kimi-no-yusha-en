@@ -1,0 +1,167 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:00055",
+   "jp": "遥か昔{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:00079",
+   "jp": "神が創り治めた大地、{nl}浮遊大陸ミディアリアス。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:000be",
+   "jp": "人々が平和に暮らすこの世界に{nl}いずこからか、魔王と呼ばれる{nl}邪悪な存在が現れた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:00124",
+   "jp": "神と魔王。{nl}相容れぬ二つの意思。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:0015b",
+   "jp": "神はこの邪悪から世界を守るため。{nl}魔王は世界の全てを奪うため。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:001b0",
+   "jp": "かくして、{nl}世界の覇権をかけた戦いが始まった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:001f5",
+   "jp": "戦いは長きに渡り…{nl}大陸は麻のように乱れた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:00238",
+   "jp": "これを憂いた神は、{nl}大陸の救済にも力を使い、{nl}徐々に劣勢に立たされていった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:0029a",
+   "jp": "魔王率いる魔物たちによって{nl}日に日に奪われ、{nl}闇に包まれてゆく世界。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:002f4",
+   "jp": "人々が絶望の淵に立たされた{nl}まさにその時、このミディアリアスに、{nl}一人の戦士が舞い降りた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:0037f",
+   "jp": "その手には星の力を宿すセイケンを。{nl}その身、その脚には聖なる武具を。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:003da",
+   "jp": "その神々しい出で立ちの戦士を{nl}人々は誰からともなく、神の使い{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:00431",
+   "jp": "勇者と呼んだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:00457",
+   "jp": "セイケンが振るわれるたび、{nl}大陸を包む闇はかき消され、{nl}ついには魔王も大地に封印された。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:004c5",
+   "jp": "永き戦いに終止符が打たれたのだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:004fd",
+   "jp": "やがて、世界に、{nl}復興の兆しが見えたころ、{nl}勇者は大陸からその姿を消した。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:0055d",
+   "jp": "人々は、天に帰った勇者を称え{nl}星の勇者と呼び習わすことになる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:005b2",
+   "jp": "また、大陸を守るため、{nl}勇者とともに戦った住人たちも、{nl}星の従者と呼ばれ称えられた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:0061c",
+   "jp": "封じられた魔王が力を取り戻さんとき、{nl}星の勇者が再び降り立ち、{nl}魔を払い世界を救うだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:0068c",
+   "jp": "語られた詩歌は{nl}いつしか伝説となり{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:006cb",
+   "jp": "星の勇者は{nl}今も人々の心に生き続けている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:0070c",
+   "jp": "こうして、ミディアリアスは{nl}多くの犠牲を払いながらも、{nl}平和を取り戻したのだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter00:00774",
+   "jp": "そして{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

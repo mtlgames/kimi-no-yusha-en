@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara01No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara01No01:00048",
+   "jp": "魔王が倒されたらしいよ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いやぁ、これで、安心して{nl}生きることができるってもんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara01No01:000af",
+   "jp": "こんな年だし、いつ、{nl}明日が来なくなるか{nl}わからないけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara01No01:000f4",
+   "jp": "今日だけは、明日が{nl}早く来ないか待ち遠しいねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

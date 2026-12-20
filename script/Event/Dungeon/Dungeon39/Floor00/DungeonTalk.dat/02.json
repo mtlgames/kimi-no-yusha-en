@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/02:00069",
+   "jp": "この奥…なんだろう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}妙な気配がする…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/02:000c8",
+   "jp": "なんじゃ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わらわだけかと思っておったが…{nl}そうではないのじゃな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/02:0011f",
+   "jp": "とても、強大な力を持った何かが{nl}待っているような気がする。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/02:00170",
+   "jp": "…強大な力…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/02:001d8",
+   "jp": "…ワンダ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}………この先は辛いぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/02:00219",
+   "jp": "……グレイ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}キミも、行ってくれるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/02:0025e",
+   "jp": "手を…貸してやる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/02:00288",
+   "jp": "あ、ありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/02:002c4",
+   "jp": "グレイが{nl}仲間になった！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

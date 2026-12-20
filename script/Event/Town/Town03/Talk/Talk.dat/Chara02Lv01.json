@@ -1,0 +1,104 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara02Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:00054",
+   "jp": "あなたがた…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:0007a",
+   "jp": "奇遇デスね！{nl}こんなところで会うなんて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:000b9",
+   "jp": "ええ。今日はなに？{nl}ここで物を売ってるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:000fa",
+   "jp": "ハイ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}でも、もう終わりまシタ。{nl}今日でこの街とオサラバデス。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:0017a",
+   "jp": "次の街に行くの、早いんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:001a1",
+   "jp": "ハイ。早くしないと、{nl}値が下がるものもありますカラ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:001ec",
+   "jp": "商売は時間との勝負デス。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:00240",
+   "jp": "なるほどな。一理あるな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:00270",
+   "jp": "あ、これ、あまり物なので{nl}よかったら、ドウゾ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:002b5",
+   "jp": "いいのか？{nl}この前も色々、いただいたそうだが？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:002ed",
+   "jp": "ハイ{esc:09}{esc:20}！{esc:09}{esc:02}　荷物になるだけですし、{nl}あなたがたに使っていただけるなら{nl}うれしいデス！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:0035b",
+   "jp": "ふむ。ありがたく使わせてもらおう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:00394",
+   "jp": "{esc:03}聖者の十字架{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara02Lv01:003cb",
+   "jp": "では、失礼しマス。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

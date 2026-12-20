@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara01No03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No03:0005a",
+   "jp": "あらあら、かわいい子だねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ん{esc:09}{esc:20}？{esc:09}{esc:02}　あんた、見ない顔だね。{nl}どこの子だい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No03:000ca",
+   "jp": "俺は星の従者で、{nl}{esc:05}アルシス{esc:01}から来た錬銀術師だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No03:00113",
+   "jp": "ああ、じゃあ、ティオちゃんと{nl}勇者さんと一緒に旅してるんだねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No03:0015d",
+   "jp": "ああ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No03:0016e",
+   "jp": "あんた、頭かたそうだねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No03:001a0",
+   "jp": "な…！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No03:001c0",
+   "jp": "ティオちゃんと勇者さんと{nl}仲良く旅しなさいね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ケンカしちゃダメだからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No03:00228",
+   "jp": "わかっている。{nl}では、先を急ぐのでこれで失礼する。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No03:00294",
+   "jp": "いやー、本当、かわいい子だねぇ。{nl}うちの息子にしたいくらいだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No03:002eb",
+   "jp": "謹んで遠慮させてもらおう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No03:00310",
+   "jp": "わかってるよ。{nl}さ、旅、がんばるんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

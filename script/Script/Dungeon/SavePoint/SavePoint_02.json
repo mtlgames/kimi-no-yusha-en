@@ -1,0 +1,125 @@
+{
+ "source": "data/_Data/Script/Dungeon/SavePoint/SavePoint_02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:00042",
+   "jp": "ＨＰ・ＳＰ全回復！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:0007f",
+   "jp": "今までのデータの記録と、{nl}ワールドマップへの転送が可能です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:000c0",
+   "jp": "セーブ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:000c8",
+   "jp": "転送",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:000ce",
+   "jp": "なにもしない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:000e9",
+   "jp": "今までのデータの記録と、{nl}入り口への転送が可能です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:00122",
+   "jp": "セーブ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:0012a",
+   "jp": "転送",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:00130",
+   "jp": "なにもしない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:00183",
+   "jp": "現在探索中のマップを抜けて、{nl}ワールドマップへ戻ります。{nl}よろしいですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:001d3",
+   "jp": "はい",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:001d9",
+   "jp": "いいえ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:001ea",
+   "jp": "現在探索中のマップを抜けて、{nl}入り口へ戻ります。{nl}よろしいですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:00232",
+   "jp": "はい",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:00238",
+   "jp": "いいえ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:00260",
+   "jp": "（ダメよ…。{nl}　ワンダさんを置いてはいけない。{nl}　…早く戻らなきゃ！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/SavePoint/SavePoint_02:002b1",
+   "jp": "今、この機能は停止されているため、{nl}使用することができません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

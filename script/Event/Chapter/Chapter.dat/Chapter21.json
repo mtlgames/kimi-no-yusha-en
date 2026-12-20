@@ -1,0 +1,461 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter21.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00040",
+   "jp": "ティアンディリーを出発し、{nl}それぞれの故郷を目指している道中、{nl}空をひとすじの光が横切った。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:000e2",
+   "jp": "それが何なのか気になった一行は{nl}クリスタルシティーへと向かった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00142",
+   "jp": "そして、その光が放たれた場所を知り、{nl}一行は神の塔へと向かうのだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:001e4",
+   "jp": "{esc:05}神の塔{esc:01}か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさか、ここに来ることになるとはな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0024f",
+   "jp": "え{esc:09}{esc:20}…{esc:09}{esc:02}もしかして、{nl}タンゴさんはここに来るの{nl}は{esc:09}{esc:20}、{esc:09}{esc:02}初めてなんですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:002b7",
+   "jp": "タ、タンゴさんほどの{nl}勇者マニアの方なら、{nl}何度も来ていると思っていました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00319",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}キミと一緒にされては、困る。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00357",
+   "jp": "それに俺はマニアではなく、従者だ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:003b5",
+   "jp": "そんなの、どっちでもいいわよ。{nl}似たようなものでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00402",
+   "jp": "それより、リュネートが言うように{nl}どうしてタンゴは、今までここに{nl}来なかったの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00468",
+   "jp": "街でも聞いたように{nl}この塔は、神が住む場所とも、{nl}神域へ続く道とも言われている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:004ce",
+   "jp": "勇者様が、星の世界に帰るための{nl}道しるべという言い伝えもあったか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0054d",
+   "jp": "わかりました{esc:09}{esc:20}。{esc:09}{esc:02}従者である{nl}タンゴさんにとっては、それだけ{nl}神聖な場所ということですね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:005c1",
+   "jp": "ああ。勇者伝説上、この世界で{nl}もっとも神聖とされる場所だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00612",
+   "jp": "従者とはいえ、{nl}おいそれと近づくわけにはいかない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0067c",
+   "jp": "ふぅん{esc:09}{esc:20}…{esc:09}{esc:02}なるほど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:006ae",
+   "jp": "それに、こんなヘンピなところじゃ、{nl}魔物から守る必要もないでしょうしね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0072e",
+   "jp": "{esc:09}{esc:09}………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0077c",
+   "jp": "ワンダさん、どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:007ac",
+   "jp": "ううん{esc:09}{esc:20}…{esc:09}{esc:02}なんでもないよ。{nl}行こう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:007f3",
+   "jp": "でも、塔の扉は開かないのよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}さっきは、ああ言ったけど…{nl}どうやって開ければいいのやら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00869",
+   "jp": "鍵は星の力{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大丈夫、ボクたちなら通れるよ。{nl}星鍵が教えてくれたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:008cd",
+   "jp": "みんな、もっと近くに来て{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…よし、行くよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00958",
+   "jp": "ほらね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0098b",
+   "jp": "ここが、{esc:05}神の塔{esc:01}の中…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:009de",
+   "jp": "こういうのを、神聖っていうのかしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}不思議な場所ね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00a56",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00aa8",
+   "jp": "カベや床も、見たことのない物質で{nl}作られている{esc:09}{esc:20}！{esc:09}{esc:02}{nl}と、この人も申しておりますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00b18",
+   "jp": "…塔の中なのは、間違いなさそうね。{nl}さぁ、とにかく中には入ったわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00b64",
+   "jp": "あとは、グレイさんを捜し出す{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それから、あの変な光の原因を{nl}突き止めればいいのね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00bd6",
+   "jp": "グレイさんが、まだ{nl}ここにいればの話だけど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00c3a",
+   "jp": "グレイは{esc:09}{esc:20}…{esc:09}{esc:02}いるよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ずっと上の方。うまく言えないけど、{nl}そう感じるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00cc9",
+   "jp": "わかりました。{nl}では、このまま上を目指しましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00d33",
+   "jp": "誰も立ち入ったことのない{nl}場所なのであろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00d76",
+   "jp": "なにが起こるか、予想もつかぬ。{nl}くれぐれも慎重に進むのじゃぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00e13",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}勇者たちは、この中ね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00e61",
+   "jp": "そうだキー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ボクの部下が塔に入っていくところを{nl}見たんだキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00ebf",
+   "jp": "塔の中なら、逃げ場なんかない！{nl}今度こそ、勇者を倒してみせるわ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00f3c",
+   "jp": "あの～ハイムさまぁ？{nl}お言葉ではごぜぇますが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00f76",
+   "jp": "この前のお話では、ハイム様は{nl}勇者たちに勝ったはずでげすが…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:00fcb",
+   "jp": "うるさぁい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今思えば、あれは船を墜としただけで{nl}勇者に勝ったわけじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:01035",
+   "jp": "そのせいで{nl}魔王様も倒されちゃったんだし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:01078",
+   "jp": "今度は、もっとハッキリした形で{nl}勇者を倒してみせるのよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:010ea",
+   "jp": "ハイム様スゴイ！{nl}ハイム様エライ！{nl}ハイム様ガンバレ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0115a",
+   "jp": "むぅ{esc:09}{esc:20}…{esc:09}{esc:02}ガンバレ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ベージュコウモリたちは、{nl}ハイム様を手伝わないんでげすか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:011cc",
+   "jp": "当然だキー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あの勇者たちは強すぎるから、{nl}戦う代わりに応援をするんだキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:01275",
+   "jp": "ハイム様、エライ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:012d8",
+   "jp": "ハイム様、ツヨイ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0133b",
+   "jp": "ハイム様、スゴイ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0139e",
+   "jp": "素敵だキー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:013fb",
+   "jp": "最高だキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0144a",
+   "jp": "せいぜいガンバルがいいキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:01471",
+   "jp": "{esc:09}{esc:09}…………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:01497",
+   "jp": "別にいいわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…セバス、アンタもここで帰りなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:014db",
+   "jp": "魔王様も倒されちゃった今、{nl}アンタたちが勇者と戦う理由はないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:01556",
+   "jp": "それは、ハイム様も同じはずでげす！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:01590",
+   "jp": "ワタシは、あいつらの強さ…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ううん、勇者に勝ちたいから戦うだけ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}魔王様も、魔界のことも関係ないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0161c",
+   "jp": "それに、せっかく手に入れたあの力、{nl}アンタたちが近くにいたら{nl}巻きぞえにするかもしれないからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:01685",
+   "jp": "そりゃあ、そうでげすが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:016b7",
+   "jp": "だから、{nl}アンタたちとはここでお別れ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:016e7",
+   "jp": "どこか安全なところで、{nl}大人しく待ってなさい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0171f",
+   "jp": "はぁ。では、その辺の洞窟ででも、{nl}ノンビリ待たせていただきますでげす。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0176f",
+   "jp": "ハイム様…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}くれぐれもお気をつけくださいでげす。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:017e1",
+   "jp": "おら{esc:09}{esc:20}！{esc:09}{esc:02}　セバスもさっさと、{nl}ここから離れるキー！{nl}ハイム様の命令だキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter21:0185d",
+   "jp": "勇者め！{nl}首を洗って待っているがいいわ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

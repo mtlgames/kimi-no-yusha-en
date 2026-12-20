@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town07/Talk/Talk.dat/Chara00No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara00No01:00038",
+   "jp": "魔王が倒されたらしいじゃねぇかよ！{nl}こりゃあ、もう飲むしかねぇな！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Talk/Talk.dat/Chara00No01:00086",
+   "jp": "しばらくは、{nl}この平和を思う存分{nl}楽しまねぇとなっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

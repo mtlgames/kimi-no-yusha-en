@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_004/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:0006f",
+   "jp": "よう、おかえり。{nl}やくそうは手に入ったのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:000a5",
+   "jp": "ハイ。{nl}やくそうは見つかりませんデシタが{nl}ワタシ、感謝してマス！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:000fb",
+   "jp": "ん？{nl}なんのこっちゃ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ま…まぁ、いいんならいいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:00189",
+   "jp": "ほら、これ報酬だ。{nl}また次も頼むぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:001c8",
+   "jp": "{esc:03}３００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:001f6",
+   "jp": "{esc:03}上やくそう{esc:01}を{nl}２個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:0024f",
+   "jp": "では、ワタシはこれで失礼しマス。{nl}機会があれば、またお会いしましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:002ac",
+   "jp": "ええ。気をつけてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_004/EventQuest.dat/Clear:002f9",
+   "jp": "バイバーイ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

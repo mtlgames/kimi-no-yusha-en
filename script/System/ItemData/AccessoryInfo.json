@@ -1,0 +1,480 @@
+{
+ "source": "data/_Data/System/ItemData/AccessoryInfo.dat",
+ "format": "u16seq",
+ "entries": [
+  {
+   "id": "System/ItemData/AccessoryInfo:000",
+   "jp": "毒の耐性が２０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:001",
+   "jp": "毒の耐性が４０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:002",
+   "jp": "毒を完全に防ぐ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:003",
+   "jp": "暗闇の耐性が２０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:004",
+   "jp": "暗闇の耐性が４０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:005",
+   "jp": "暗闇を完全に防ぐ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:006",
+   "jp": "眠りの耐性が２０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:007",
+   "jp": "眠りの耐性が４０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:008",
+   "jp": "眠りを完全に防ぐ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:009",
+   "jp": "封印の耐性が２０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:010",
+   "jp": "封印の耐性が４０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:011",
+   "jp": "封印を完全に防ぐ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:012",
+   "jp": "麻痺の耐性が２０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:013",
+   "jp": "麻痺の耐性が４０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:014",
+   "jp": "麻痺を完全に防ぐ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:015",
+   "jp": "布でできたバンダナ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:016",
+   "jp": "ごくごく普通の一般家庭にある{nl}おなべのフタ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:017",
+   "jp": "天使の羽のような{nl}真っ白い羽の装飾品",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:018",
+   "jp": "どこにでもあるような{nl}ありふれたリストバンド",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:019",
+   "jp": "僅かながら身を守ってくれる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:020",
+   "jp": "魔除け効果のあるお守り。{nl}封印の耐性が７０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:021",
+   "jp": "血のように赤い瞳。{nl}魔族の力が流れ込んでくる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:022",
+   "jp": "着けるのが少し恥ずかしい{nl}ネコ耳型のバンド",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:023",
+   "jp": "力を増幅するチョーカー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:024",
+   "jp": "古代文字が刻印された首輪。{nl}装備者の魔力を高める",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:025",
+   "jp": "ゴムの木でできたお守り。{nl}麻痺耐性が５０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:026",
+   "jp": "幻の塔で手に入れた指輪。{nl}暗闇耐性が５０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:027",
+   "jp": "動きが軽やかになり、{nl}先制攻撃の確率が上がる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:028",
+   "jp": "敵からアイテムを盗む確率が{nl}上昇する眼帯",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:029",
+   "jp": "着けるのがすごく恥ずかしい{nl}ウサ耳型のバンド",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:030",
+   "jp": "勝負運が強くなり、{nl}クリティカル率も上がる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:031",
+   "jp": "聖なる力が宿った髪飾り",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:032",
+   "jp": "盗賊御用達のバンダナ。{nl}敵からの報酬物を得る確率が上がる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:033",
+   "jp": "身につけると{nl}力が沸いてくるベルト",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:034",
+   "jp": "精神を安定させ、{nl}魔力が増加するネックレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:035",
+   "jp": "ＨＰが徐々に回復する{nl}不思議なペンダント",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:036",
+   "jp": "風を具現化した模様の指輪。{nl}先制攻撃の確率が上がる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:037",
+   "jp": "ドワーフ族が作った工芸品で、{nl}お守りとしての効果もある",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:038",
+   "jp": "燃えさかる心と激しい力を授ける{nl}情熱のアンクレット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:039",
+   "jp": "ＨＰを増加してくれる腕輪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:040",
+   "jp": "ＳＰを増加してくれる腕輪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:041",
+   "jp": "魔力攻撃に対する抵抗力を{nl}上げる指輪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:042",
+   "jp": "エルフ族が作った{nl}能力を高めるブローチ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:043",
+   "jp": "魔力が満ちているマント",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:044",
+   "jp": "ラベンダーの装飾がされている{nl}しおり。眠り耐性が２０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:045",
+   "jp": "魔を退ける力のあるお守り。{nl}全状態異常耐性が僅かに上がる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:046",
+   "jp": "とても禍々しい悪魔の触角",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:047",
+   "jp": "とても禍々しい悪魔の尻尾",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:048",
+   "jp": "戦う女にふさわしいティアラ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:049",
+   "jp": "全ての状態異常耐性が{nl}７０％増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:050",
+   "jp": "五指を自由に動かせる篭手",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:051",
+   "jp": "魔力のこもった糸で編まれた帽子。{nl}装備者の魔力を増幅する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:052",
+   "jp": "装備者はコカトリスに負けない{nl}速さを得る",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:053",
+   "jp": "魔法抵抗力を生かした装身具。{nl}全ての状態異常を完全に防ぐ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:054",
+   "jp": "コカトリスの魂の集積体。{nl}装備者の戦闘ＥＸＰが１．５倍",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:055",
+   "jp": "身につける者に等しく力を与える{nl}不思議なサークレット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:056",
+   "jp": "天使の羽で作られた帽子",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:057",
+   "jp": "偉大な賢者が身につけていた指輪。{nl}ＳＰが徐々に回復する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:058",
+   "jp": "破壊に満ちたバングル。{nl}身につけると…",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:059",
+   "jp": "招福のお守り。{nl}あらゆる危険から身を守る",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:060",
+   "jp": "全ての状態異常耐性が３０％{nl}増加する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:061",
+   "jp": "戦士に必要な志が身につく",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:062",
+   "jp": "白魔術師に必要な志が身につく",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:063",
+   "jp": "黒魔術師に必要な志が身につく",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:064",
+   "jp": "盗賊に必要な志が身につく",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:065",
+   "jp": "僧侶に必要な志が身につく",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:066",
+   "jp": "騎士に必要な志が身につく",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:067",
+   "jp": "拳戦士に必要な志が身につく",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:068",
+   "jp": "魔法剣士に必要な志が身につく",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:069",
+   "jp": "勇者に必要な志が身につく",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:070",
+   "jp": "大魔術師に必要な志が身につく",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:071",
+   "jp": "固い絆で結ばれている証。{nl}コンボ発生確率が上がる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:072",
+   "jp": "長い戦いの末に生まれた友情の証。{nl}コンボ発生確率が大幅に上がる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:073",
+   "jp": "海の王に捧げられる{nl}過剰装飾された王冠",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:074",
+   "jp": "美しい緑色の結晶。{nl}眠りを無効にする",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:075",
+   "jp": "この杯に注がれた液体は{nl}飲まれることなく蒸発すると言う",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:076",
+   "jp": "数々の頭蓋骨を数珠状に{nl}つなぎ合わせた不気味な首飾り",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:077",
+   "jp": "従者の試験に合格した証",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/AccessoryInfo:078",
+   "jp": "ワンダが大切にしている光球。{nl}光の加減で美しくも醜くも見える",
+   "en": "",
+   "max": 65535
+  }
+ ]
+}

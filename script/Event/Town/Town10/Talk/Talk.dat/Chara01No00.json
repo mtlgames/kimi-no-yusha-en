@@ -1,0 +1,146 @@
+{
+ "source": "data/_Data/Event/Town/Town10/Talk/Talk.dat/Chara01No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:0005e",
+   "jp": "あんたたち、{nl}勇者様と従者様だろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:00099",
+   "jp": "え、ええ{esc:09}{esc:20}…{esc:09}{esc:02}そうだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:000d1",
+   "jp": "あんたたち、{nl}本当にあの魔王を倒すのかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:00112",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:00123",
+   "jp": "だって、あの魔王だよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:00151",
+   "jp": "本で読んだんだけどさ、{nl}魔王が通ったあとは、{nl}花も咲かない地になるとか、",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:001a2",
+   "jp": "全ての人を消そうとしたとか、{nl}あとは、かつての大災害も{nl}魔王が一枚かんでるそうじゃないか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:00205",
+   "jp": "そんなやつに、あんたたちみたいな{nl}子供が勝てると思ってるのかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:0025c",
+   "jp": "わたしたちはそのために{nl}旅をしているの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:002bf",
+   "jp": "うん。正確には倒すじゃなくて、{nl}封印するなんだけどね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:0030c",
+   "jp": "ボクたちは負けるつもりはないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}命を粗末になんてしたくないし、{nl}みんなを死なせたくない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:00384",
+   "jp": "だから{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:003a8",
+   "jp": "わかったよ。{nl}これ、持っていきな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:003e0",
+   "jp": "{esc:03}インペリアルガード{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:0042d",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:0044b",
+   "jp": "そんなあんたたち{nl}見てたら応援したくなってきたよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:00487",
+   "jp": "がんばるんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:004af",
+   "jp": "うん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:00509",
+   "jp": "魔王は強い。{nl}負けちゃダメだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}しっかりがんばるんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No00:00561",
+   "jp": "あたしが応援してるんだ、{nl}それを忘れるんじゃないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

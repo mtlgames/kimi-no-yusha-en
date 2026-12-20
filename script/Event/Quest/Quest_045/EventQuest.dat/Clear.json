@@ -1,0 +1,125 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_045/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:0004f",
+   "jp": "よう、おかえり{esc:09}{esc:20}！{esc:09}{esc:02}{nl}闘技大会では、{nl}大活躍だったみたいじゃねーか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:000ad",
+   "jp": "言わないでよ{esc:09}{esc:20}。{esc:09}{esc:02}魔物には襲われるし、{nl}そのせいで優勝は逃がしちゃうし、{nl}さんざんだったんだから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:00129",
+   "jp": "なんだよ、おまえら。{nl}事件の話は、まだ聞いてねーのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:0019a",
+   "jp": "事件だと？{nl}一体なんの話だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:001cd",
+   "jp": "ああ。魔物が闘技大会を利用して、{nl}参加者を襲っていたらしくてな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:00217",
+   "jp": "おまえたちが、その魔物を倒したことで{nl}事件が解決したって聞いたんだが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだよ、本当に知らなかったのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:00294",
+   "jp": "ああ、初耳だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:002de",
+   "jp": "だからって、{nl}賞金が出るわけじゃないんでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}関係無いわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:0032d",
+   "jp": "まぁな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そういえば、参加賞が届いてたな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:00376",
+   "jp": "まぁ今回は、それで我慢してくれや。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:003b3",
+   "jp": "{esc:03}パワーストーン{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:003e3",
+   "jp": "{esc:03}インテリストーン{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:0042e",
+   "jp": "ありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一応、いただいておくわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:00473",
+   "jp": "へぇ、参加賞の割に{nl}結構豪華じゃない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:004b0",
+   "jp": "ああ。大会の受付のねーちゃんが{nl}持って来たんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}助けてもらったお礼だとよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:0053e",
+   "jp": "そっか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}良かったね、ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うん。本当に良かったよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_045/EventQuest.dat/Clear:005a4",
+   "jp": "はいはい、わかってるわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしたちには、優勝よりも大切な物が{nl}あるって言いたいんでしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

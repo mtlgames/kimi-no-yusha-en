@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara00No07.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No07:00038",
+   "jp": "あの人魚たちの一件以来、{nl}少しは平和になったな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

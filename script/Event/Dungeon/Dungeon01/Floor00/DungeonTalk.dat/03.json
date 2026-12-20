@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:0004f",
+   "jp": "はぁー{esc:09}{esc:20}…{esc:09}{esc:02}ビックリしたわぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:0007e",
+   "jp": "油断しちゃダメだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}気を引き締めろって、{nl}さっき、隊長さんが言ってたよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:000e8",
+   "jp": "わ、わかってるわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:00133",
+   "jp": "皆{esc:09}{esc:20}！{esc:09}{esc:02}　ある程度、魔物も片付いた！{nl}これより、チームでの行動に移す！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:00187",
+   "jp": "各自、{esc:05}ゴブリン{esc:01}、{esc:05}コウモリ{esc:01}、{nl}{esc:05}キメラ{esc:01}を３体ずつ倒せ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}見つけ次第、殲滅せよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:001f0",
+   "jp": "私は奥で待機しているので、{nl}全て倒したら、私のところに{nl}報告しにきてくれ{esc:09}{esc:20}！{esc:09}{esc:02}　以上だ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:0028b",
+   "jp": "あ、ティオちゃん、{nl}好きに行動していいって。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:002ce",
+   "jp": "あら、そう。{nl}それじゃ、行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

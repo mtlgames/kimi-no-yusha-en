@@ -1,0 +1,111 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:00044",
+   "jp": "さーて、{nl}さっさと倒してこんな暗くて{nl}怖いところから出ましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:000b0",
+   "jp": "そうだね。{nl}怖いはともかく、早く倒したほうが{nl}みんなのためになるね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:0010a",
+   "jp": "じゃあ、行くわよー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:00135",
+   "jp": "うわぁぁぁぁぁ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:0016f",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:0018e",
+   "jp": "ティオちゃん、あそこ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:001f7",
+   "jp": "く…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:0020e",
+   "jp": "ふせて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:00221",
+   "jp": "てやぁぁぁぁ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:002d6",
+   "jp": "大丈夫？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:002e9",
+   "jp": "あ、ああ…。{nl}た、助かったよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:00342",
+   "jp": "ちょっと！{nl}あなた、こんなところで{nl}なにしてるのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:0038c",
+   "jp": "ちょっと薬の材料を採っててな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさか、あんなに魔物が凶暴だとは。{nl}あやうく死ぬところだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:0042e",
+   "jp": "無事でよかったよ。{nl}おじさん、外まで送るよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:00471",
+   "jp": "いや…いいよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もうそこに出口見えるしな。{nl}本当にありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

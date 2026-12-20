@@ -1,0 +1,97 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:00044",
+   "jp": "デュークが言ってたのは{nl}きっとここだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:00096",
+   "jp": "間違いないでしょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それにしても{esc:09}{esc:20}…{esc:09}{esc:02}{esc:05}ウォルフの裂け穴{esc:01}とは{nl}よく名付けたものだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:00131",
+   "jp": "なにそれ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}確か神名さんも、{nl}そんなこと言ってたみたいだけど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:001b1",
+   "jp": "樹海の奥にあるって言われている、{nl}伝説の大洞窟のことね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:00200",
+   "jp": "なんでも、地の底まで通じていて{nl}もっとも古い魔獣たちが棲んでいる{nl}なんて言われているらしいわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:00274",
+   "jp": "もう！{nl}入る前から、変なこと言わないでよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:002b7",
+   "jp": "うふふふ、心配いらないわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}しょせんは伝説よ、伝説。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:0030a",
+   "jp": "でも、すごそうな封印がされてるし…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだか本当っぽい迫力があるのよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:00394",
+   "jp": "そうですね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}僕たちまで、はじかれてしまいそうな{nl}力を感じます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:00413",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}星鍵があれば{esc:09}{esc:20}…{esc:09}{esc:02}平気。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:0047a",
+   "jp": "ああ、デュークもそう言っていたな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺たちにできるのは、{nl}信じて進むことだけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:00509",
+   "jp": "それじゃ、行くよ。{nl}みんな、準備はいい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/01:00569",
+   "jp": "ちょっと待ってよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そんなに急がなくても…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

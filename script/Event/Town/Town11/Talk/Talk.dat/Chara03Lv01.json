@@ -1,0 +1,111 @@
+{
+ "source": "data/_Data/Event/Town/Town11/Talk/Talk.dat/Chara03Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:0004f",
+   "jp": "おや{esc:09}{esc:20}？{esc:09}{esc:02}　偶然ですネ、皆さん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:0008b",
+   "jp": "あら？　お久しぶりね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:000b9",
+   "jp": "ハイ{esc:09}{esc:20}！{esc:09}{esc:02}　オヒサシブリデス！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:00114",
+   "jp": "ねぇ、今までなにをしてたの？{nl}やっぱり色々な街をまわってたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:0015f",
+   "jp": "ハイ{esc:09}{esc:20}！{esc:09}{esc:02}　そうデス！{nl}とてもとても、儲かりました！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:001ae",
+   "jp": "これからはどうするの？{nl}また、各地に行くの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:001f1",
+   "jp": "そうですネ…{esc:09}{esc:20}。{esc:09}{esc:02}しばらくはどこかに{nl}腰を落ち着けたいと思ってマス。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:00243",
+   "jp": "だからこれからは、{nl}その場所探しをしたいと思いマス。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:0028e",
+   "jp": "そっか。{nl}いい場所、見つかるといいね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:002cb",
+   "jp": "ハイ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:002e9",
+   "jp": "では、ワタシはそろそろ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:0031b",
+   "jp": "気をつけてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:00341",
+   "jp": "ハイ！{nl}またお会いできることを{nl}願ってマス！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:00383",
+   "jp": "うん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara03Lv01:00394",
+   "jp": "では。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

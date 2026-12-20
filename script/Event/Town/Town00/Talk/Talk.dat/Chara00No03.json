@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara00No03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No03:00048",
+   "jp": "ティオお嬢様に勇者様{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今、大陸じゃ、{nl}黒い雲がどうとかって聞きましたよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No03:000b0",
+   "jp": "大丈夫なんですかね…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No03:000d1",
+   "jp": "って、こんなの{nl}ティオお嬢様と勇者様がいれば{nl}なんとかなりますよね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

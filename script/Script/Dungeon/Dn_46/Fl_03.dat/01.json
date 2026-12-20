@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_46/Fl_03.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_46/Fl_03.dat/01:0000f",
+   "jp": "転送魔方陣がある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_46/Fl_03.dat/01:00029",
+   "jp": "次のフロアへ進む",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/Dn_46/Fl_03.dat/01:0003b",
+   "jp": "エントランスに戻る",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/Dn_46/Fl_03.dat/01:0004f",
+   "jp": "なにもしない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  }
+ ]
+}

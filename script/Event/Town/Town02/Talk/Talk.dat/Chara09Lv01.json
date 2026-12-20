@@ -1,0 +1,531 @@
+{
+ "source": "data/_Data/Event/Town/Town02/Talk/Talk.dat/Chara09Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00072",
+   "jp": "あなたが{esc:09}{esc:20}…{esc:09}{esc:02}タンゴさん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:000a8",
+   "jp": "確かにそうだが、{nl}俺に一体なんの用だ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:000e5",
+   "jp": "（な、なによコイツ{esc:09}{esc:20}…{esc:09}{esc:02}愛想がないわね）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00129",
+   "jp": "おかしな事件や被害、魔物の情報を{nl}知っているなら教えて欲しいの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00180",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}それを知ってどうする気だ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:001bc",
+   "jp": "ええと、そのぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0020a",
+   "jp": "あのね。{nl}ボクたち、旅をしてるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00245",
+   "jp": "旅を…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}魔物が増えた今、どれほど危険か{nl}知らないわけではないだろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:002a9",
+   "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}あちこちで、おかしなことが{nl}起きてるみたいだからね。{nl}だから、それを調べてるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00343",
+   "jp": "その通り{esc:09}{esc:20}！{esc:09}{esc:02}　自慢じゃないけど、{nl}勇者さまに仕えるソルシィエとして{nl}当然の行いだわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:003b3",
+   "jp": "勇者！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:003d3",
+   "jp": "ええ{esc:09}{esc:20}！{esc:09}{esc:02}　聞いて驚きなさい。{nl}なにを隠そうこのワンダさんはね{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00430",
+   "jp": "{esc:05}星の勇者さま{esc:01}なのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:004a4",
+   "jp": "…あれ？　いない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダさんーー！？{nl}どこに行ったのよーー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00500",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0052c",
+   "jp": "くだらん自慢話は大概にするんだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それと、人を騙すつもりなら、もう少し{nl}マシな内容にしてもらいたい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:005b2",
+   "jp": "勇者の名をウソで汚すな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:005f9",
+   "jp": "なっ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ワンダさんは本物の勇者よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0063c",
+   "jp": "やめろ{esc:09}{esc:20}！{esc:09}{esc:02}　それ以上続けるなら、{nl}従者の名にかけて{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00693",
+   "jp": "キミを討つ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:006b9",
+   "jp": "なっ！{esc:09}{esc:20}？{esc:09}{esc:02}　じゅ、従者ー！？{nl}あなたが！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00700",
+   "jp": "ああ…{esc:09}{esc:20}。{esc:09}{esc:02}いかにも。{nl}俺は錬銀術師であり、星の従者だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00753",
+   "jp": "幼い頃から、従者になる…{nl}ただそのためだけに{nl}厳しい修行に耐えてきた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:007af",
+   "jp": "軽々しく勇者の名をかたる{nl}キミたちのような人間に{nl}勇者の名を汚して欲しくはない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00815",
+   "jp": "キー！{esc:09}{esc:20}！{esc:09}{esc:02}　失礼ね！！{nl}ワンダさんは本当に勇者なのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0085b",
+   "jp": "それにわたしだって、厳しい試験に{nl}耐えたソルシィエなんだから！{nl}少しは信用しなさいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:008c7",
+   "jp": "ふっ、ならば聞かせてもらおうか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}キミが一体、{nl}どのような試験を受けたのかを。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00933",
+   "jp": "それは{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00989",
+   "jp": "…と{esc:09}{esc:20}、{esc:09}{esc:02}そんな感じで{nl}厳しい試験を突破したわけね。{nl}どう{esc:09}{esc:20}？{esc:09}{esc:02}　これでわかった？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:009ec",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}頭が痛くなってきた。{nl}そこまで簡単な試験だとは。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00a3d",
+   "jp": "なるほど、レベルの低さもうなずける{nl}というものだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00a86",
+   "jp": "な、なんですってー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00aa7",
+   "jp": "人のことをバカにして{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなたみたいな人が{nl}ソルシィエだなんて、最悪よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00b0d",
+   "jp": "それはこちらのセリフだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダと言ったか…。仮に、{nl}彼が本物の勇者だったとしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00b72",
+   "jp": "その勇者に対するキミの態度はなんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}とても従者と呼べるものではない。{nl}最低最悪なものじゃないか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00bf2",
+   "jp": "従者がそんなザマでは、{nl}自慢の{esc:05}ユウシャサマ{esc:01}とやらも、{nl}さぞお困りだろうな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00c56",
+   "jp": "もし、本当に勇者だというなら{nl}証拠を見せてもらいたいものだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00cab",
+   "jp": "くっ…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00cd1",
+   "jp": "これ以上、話す必要もないな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そろそろ失礼させてもらうとしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00d62",
+   "jp": "キー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なによ、あいつ！！{nl}本っ当に頭にくるわっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00dca",
+   "jp": "ねぇ、ティオちゃん。{nl}長話は終わったの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00e09",
+   "jp": "ワンダさん！？{nl}一体、今までどこにいたのよ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00e4e",
+   "jp": "ちょっとね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それより、ティオちゃんのほうは{nl}怒ってるみたいだけど、どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00ebc",
+   "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}まったく！{nl}誰のせいだと思ってるのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00f07",
+   "jp": "二人がかりだったら、{nl}あのエセ錬銀術師ソルシィエをギャフン{nl}と言わせられたのにぃ～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00f71",
+   "jp": "錬銀術師ソルシィエ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00f9d",
+   "jp": "ティオちゃん。{nl}錬銀術ってなに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:00fd4",
+   "jp": "そんなことも知らないの！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01006",
+   "jp": "仕方ないわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}説明してあげるわよ。{nl}わたしも詳しくは知らないけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0106a",
+   "jp": "その割には偉そうだね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01098",
+   "jp": "うっるさいわねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いい{esc:09}{esc:20}？{esc:09}{esc:02}　錬銀術っていうのは、銀から{nl}いろんな物を生み出す魔術のことよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0111a",
+   "jp": "へぇ～{esc:09}{esc:20}。{esc:09}{esc:02}なんだかすごそうだね！{nl}せっかくだから、{nl}見せてもらいに行こうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01182",
+   "jp": "お断り{esc:09}{esc:20}！{esc:09}{esc:02}　冗談じゃないわ。{nl}わたしたちをバカにした相手になんて{nl}二度と会う気はないわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:011f8",
+   "jp": "同じソルシィエじゃない{esc:09}{esc:20}。{esc:09}{esc:02}わたしだって{nl}みんなのためにがんばってるのに、{nl}どうして信じてくれないのよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0127c",
+   "jp": "うーん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あのね、ティオちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:012bd",
+   "jp": "なにかを信じること、信じないこと{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクはね、そういう気持ちは{nl}一人一人の自由な物だって思うんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0133d",
+   "jp": "思い出してみて。{nl}ティオちゃんが、旅に出た理由を{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それは、誰かに認めてもらうため？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:013af",
+   "jp": "わたし{esc:09}{esc:20}…{esc:09}{esc:02}わたしは{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01415",
+   "jp": "そう、最初は{esc:09}{esc:20}…{esc:09}{esc:02}{nl}おとうさまが読んでくださった{nl}一冊の絵本がキッカケ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0146a",
+   "jp": "絵本の中の勇者さまみたいに、{nl}わたしも世界を救って、{nl}みんなが平和に暮らせるように！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:014c7",
+   "jp": "そう思って、勇者さまをお助けする{nl}ソルシィエになるって{nl}決めたんだっけ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0151a",
+   "jp": "最初、おとうさまには反対されたけど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それでも、わたしは{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:015c0",
+   "jp": "{esc:09}{esc:09}……………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:015eb",
+   "jp": "{esc:0F}{esc:0E}{esc:10}もし、そうじゃないなら、{nl}人の目ばかり気にしちゃダメだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}人の心を縛ったりしちゃいけないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0166d",
+   "jp": "…わかったわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしは、あの時の想いを信じてる。{nl}もう、人の目ばかり気にしないわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:016e1",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}多分。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01709",
+   "jp": "えへへへ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0172b",
+   "jp": "ところでティオちゃん。{nl}{esc:05}おかしなこと{esc:01}の話とか、{nl}情報集めは終わったの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0178b",
+   "jp": "あああああああああっ！{nl}そうだったわ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:017ca",
+   "jp": "どうしよう。あんなやつとは{nl}二度と顔を合わせたくないし…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もう！　思い出すだけで腹が立つわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01839",
+   "jp": "うん、そうよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}街は平和そのもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0187a",
+   "jp": "パッと見た限り、魔王や魔物なんて{nl}影も形も見えないし、{nl}きっと、大した情報なんてないわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:018e8",
+   "jp": "平和な街に用はないもの。{nl}さ、早く出発しましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01931",
+   "jp": "でも{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:01955",
+   "jp": "ほらほら、さっさと砂漠を抜けて{nl}次の街へ向かうわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

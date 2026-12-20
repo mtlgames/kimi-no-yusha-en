@@ -1,0 +1,188 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Top/Top.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:00056",
+   "jp": "これで半分、配り終えたわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:0008a",
+   "jp": "そうだね、それにしても…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}このお弁当は、{nl}みんなに愛されてるんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:000ee",
+   "jp": "そうね。あんな風にお弁当１個で{nl}笑顔になれるなんていいわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:00141",
+   "jp": "うん。ステキなことだよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:00173",
+   "jp": "はぁー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしも、なんだか{nl}おなかすいてきたわねー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:001cb",
+   "jp": "そうだね。もうお昼だし、このお弁当を{nl}待っている人たちのためにも早く{nl}配り終えちゃおうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:0023b",
+   "jp": "ええ。それじゃ行きま{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:002d9",
+   "jp": "きゃあっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:00328",
+   "jp": "ティオちゃん。{nl}大丈夫！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:0037a",
+   "jp": "え、ええ{esc:09}{esc:20}…{esc:09}{esc:02}だけど{esc:09}{esc:20}…{esc:09}{esc:02}お弁当が…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:003c0",
+   "jp": "あ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:003d1",
+   "jp": "ど、どうしましょう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:003ff",
+   "jp": "ギルドマスターに{nl}正直に話して、あやまろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:00436",
+   "jp": "正直に話しに行く",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:00448",
+   "jp": "適当にごまかす",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:00478",
+   "jp": "正直に話しに行きましょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}事情を話せば{nl}わかってくれると思うもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:004da",
+   "jp": "うん。そうだね。{nl}ボクもそれがいいと思う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:0053c",
+   "jp": "さすがに…怒られるのは嫌よ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、ここは適当に{nl}ごまかしましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:005a2",
+   "jp": "え…？{nl}それでいいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:005cf",
+   "jp": "し、仕方ないじゃない。{nl}その辺でお弁当を調達して{nl}届けに行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:0062b",
+   "jp": "でも！{nl}ボ…ボクは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:00675",
+   "jp": "なんとか配り終えたし、{nl}ギルドに戻りましょうか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:006e5",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:00708",
+   "jp": "勇者様…。{nl}これで良かったのでしょうか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:0076a",
+   "jp": "そ、そんなさみしそうな顔しないでよ。{nl}わたしだって気にしてるんだから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Top/Top.dat/03:007c7",
+   "jp": "…も、戻りましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

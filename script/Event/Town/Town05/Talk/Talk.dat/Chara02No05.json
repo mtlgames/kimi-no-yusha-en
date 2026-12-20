@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara02No05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No05:0005a",
+   "jp": "シルク様、ご報告があります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No05:00081",
+   "jp": "なんじゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No05:00096",
+   "jp": "今、わたしたちは、{nl}人々と協力して{nl}魔物を撃退しております。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No05:000e8",
+   "jp": "最初は小さな{nl}イザコザもありましたが、{nl}今はもうありません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No05:0012d",
+   "jp": "今、人との関係は{nl}とてもよい方向に向かっています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No05:00176",
+   "jp": "なるほど。{nl}それはよいことじゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No05:001af",
+   "jp": "引き続き頼むぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No05:001d7",
+   "jp": "はい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No05:0023c",
+   "jp": "このまま人との関係が{nl}よい方向に向かうことを{nl}願っておりますわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No05:00292",
+   "jp": "シルク様、こちらは{nl}わたしたちに任せてくださいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

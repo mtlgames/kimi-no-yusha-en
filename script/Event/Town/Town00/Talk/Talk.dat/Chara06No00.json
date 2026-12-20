@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara06No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara06No00:00064",
+   "jp": "{esc:05}街外れの洞窟{esc:01}に盗賊団が{nl}潜伏していたそうだけど、{nl}どうやらいなくなったそうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara06No00:000db",
+   "jp": "盗賊団が潜伏していたところに、{nl}お宝があるかもしれませんわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara06No00:00123",
+   "jp": "興味があったら、探してみるのも{nl}良いかと思いますわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara06No00:0016e",
+   "jp": "とにかく、治安を悪くさせる盗賊団が{nl}いなくなって、わたくしも安心ですわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara06No00:001c4",
+   "jp": "治安を悪くさせる盗賊団が{nl}いなくなって、わたくしも安心ですわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

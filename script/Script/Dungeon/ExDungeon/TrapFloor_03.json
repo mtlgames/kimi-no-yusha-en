@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/ExDungeon/TrapFloor_03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/ExDungeon/TrapFloor_03:0000f",
+   "jp": "{esc:02}フロアトラップ！{esc:01}{nl}パーティひとり",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

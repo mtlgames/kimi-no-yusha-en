@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_38/Fl_07.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_38/Fl_07.dat/02:0000d",
+   "jp": "この先、路面凍結注意！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

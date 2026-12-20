@@ -1,0 +1,146 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara11Lv00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:00058",
+   "jp": "お、その弁当はオフクーロ屋だな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}待ってたよ。腹減ってたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:000b5",
+   "jp": "はい、お弁当だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:000df",
+   "jp": "ここの卵焼きが絶品なんだよな。{nl}どうだい{esc:09}{esc:20}？{esc:09}{esc:02}　一つ食べていくかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:0013e",
+   "jp": "うん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:0015c",
+   "jp": "ほら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:0017a",
+   "jp": "（もぐもぐ…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:001a3",
+   "jp": "どうだ{esc:09}{esc:20}？{esc:09}{esc:02}　うまいだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:001d9",
+   "jp": "うん{esc:09}{esc:20}！{esc:09}{esc:02}　おいしい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}すごいね、こんなおいしいの{nl}作れるなんてさすがお弁当屋だね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:00273",
+   "jp": "そんなにおいしいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:0029f",
+   "jp": "ほら、お嬢ちゃんも。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:002cb",
+   "jp": "（もぐもぐ…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:002f4",
+   "jp": "あら、おいしいじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:00324",
+   "jp": "でも、わたしの家にいるシェフが{nl}作るものの方が、少しだけおいしいわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:0037f",
+   "jp": "ははは。{nl}でも、うまいことには変わりねぇだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:003b7",
+   "jp": "ええ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:003d5",
+   "jp": "オレは仕事に戻るから、じゃあな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:00436",
+   "jp": "意外と人気のお店じゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:0047e",
+   "jp": "そうだね。あれだけの味だもん。{nl}人気なのは当然だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:004c9",
+   "jp": "そう言われればそうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara11Lv00:004ea",
+   "jp": "じゃあ、次、行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:00042",
+   "jp": "デュークが言った通りだね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}封印が解けちゃったよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:000a6",
+   "jp": "は、はいっ！{nl}すごいです。さすがは勇者さんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:000ed",
+   "jp": "そして、ここからまた勇者さんたちの{nl}あ、新しい冒険が始まるんですねっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:00170",
+   "jp": "リュネートさん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もう少し自覚しなさいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:001b9",
+   "jp": "その勇者さんたちの中には、{nl}あなたも入ってるんですからね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:0020a",
+   "jp": "はぅ…。あ…あたしも勇者一行{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そうだったんですか！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}いつの間に…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:00276",
+   "jp": "充分協力してくれてるでしょ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんなことより、わたしはこんな洞窟{nl}さっさと抜けたいの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:002ea",
+   "jp": "そ、それでは、あたしも{nl}もっと協力して{nl}がんばらせてもらいます！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

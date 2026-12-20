@@ -1,0 +1,216 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00044",
+   "jp": "いないわねぇー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一体、どこにいるのかしらー…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:000a8",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}おい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:000ee",
+   "jp": "グレイ…。{nl}うん、そうだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00142",
+   "jp": "ワンダさん{esc:09}{esc:20}？{esc:09}{esc:02}　どうかしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00175",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}なにかが近づいてくる！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:001ad",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:001f9",
+   "jp": "{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00265",
+   "jp": "な{esc:09}{esc:20}…{esc:09}{esc:02}なんだエルグかぁー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もう{esc:09}{esc:20}…{esc:09}{esc:02}驚かさないでよー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:002dd",
+   "jp": "でも、珍しいわね。{nl}エルグがこんな人前に現れるなんて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00340",
+   "jp": "そうなの？{nl}いかにもいそうな場所なんだけどな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00385",
+   "jp": "魔物が街のまわりを{nl}徘徊するようになってから、{nl}森で見る機会が少なくなってたのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:003ed",
+   "jp": "そっか…{esc:09}{esc:20}。{esc:09}{esc:02}棲みか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}奪われちゃってるんだね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00435",
+   "jp": "…そうね。{nl}かわいそうね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:0048c",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}逃げられる場所があるだけマシだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:004c1",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:004ea",
+   "jp": "{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:0051d",
+   "jp": "{esc:09}{esc:09}…………………？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:0056a",
+   "jp": "ワンダさん…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00590",
+   "jp": "し、静かに。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:005ad",
+   "jp": "{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:005e1",
+   "jp": "ねぇ、一体どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00602",
+   "jp": "声が聞こえる…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:0062a",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　聞こえないわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00662",
+   "jp": "…でも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:0067d",
+   "jp": "{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:006ad",
+   "jp": "あ、ほら！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:006cf",
+   "jp": "いいえ。聞こえないわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}も、もしかして、魔物…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00720",
+   "jp": "わからない。{nl}でも{esc:09}{esc:20}…{esc:09}{esc:02}警戒だけはしておいて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00769",
+   "jp": "え、ええ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00780",
+   "jp": "この奥から、聞こえるみたいだ。{nl}行ってみよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

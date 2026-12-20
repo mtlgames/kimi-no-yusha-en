@@ -1,0 +1,146 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:0003c",
+   "jp": "うぅ…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:00074",
+   "jp": "ちょっと、アンタ{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:00097",
+   "jp": "{esc:0F}{esc:10}こうなったら{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ぼくのとっておきを、見せてやるでし！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:000e1",
+   "jp": "でししっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:00172",
+   "jp": "ま{esc:09}{esc:20}、{esc:09}{esc:02}魔王様ーーー！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:0019b",
+   "jp": "どうでし！{esc:09}{esc:20}？{esc:09}{esc:02}　驚いたでしか！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:001dd",
+   "jp": "って、驚くと思った{esc:09}{esc:20}？{esc:09}{esc:02}{nl}バッカじゃないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:00217",
+   "jp": "アンタの魔王様なんて{nl}ぜーんぜん怖くないわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}とーんだマヌケ面。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:0026a",
+   "jp": "本物と比べたら{nl}天と地ほども差があるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:002cd",
+   "jp": "まったく…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}くだらないことに変身を{nl}使いやがって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:00314",
+   "jp": "…うう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:00358",
+   "jp": "ねぇ、キミ。{nl}お願いがあるんだけど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:00386",
+   "jp": "なんでし{esc:09}{esc:20}？{esc:09}{esc:02}{nl}怖いから、元に戻ってくれでしか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それはできないでしよ？　ふふん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:003ed",
+   "jp": "また、あの歌を聴きたいな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}歌ってくれないかな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…ダメ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:00440",
+   "jp": "全然人の話を聞いてないでし{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…こいつは本当にノンキな{nl}やつでしねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:004c8",
+   "jp": "歌わなくていい。{nl}音痴な歌は耳障り…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:00529",
+   "jp": "あら、ひどいのね、セラ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今は聴けたものじゃないけど{nl}誰だって練習すれば{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:0058a",
+   "jp": "うぅ…{esc:09}{esc:20}。{esc:09}{esc:02}おまえらーーーっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ぼくの{esc:09}{esc:20}…{esc:09}{esc:02}ぼくの{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ぼくの話を聞くでしーーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:00698",
+   "jp": "ふんっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}大きくなったからって{nl}マヌケ面は変わらないわよっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/01:006f2",
+   "jp": "ニセ魔王様は！{nl}このハイムがっ！{nl}叩きのめしてあげるっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

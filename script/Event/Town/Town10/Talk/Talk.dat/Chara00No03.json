@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town10/Talk/Talk.dat/Chara00No03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No03:0004c",
+   "jp": "勇者様に従者様。{nl}よくやりましたな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No03:0007c",
+   "jp": "まさか、生きている間に{nl}魔王が倒されるとは{nl}思ってもいませんでした。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

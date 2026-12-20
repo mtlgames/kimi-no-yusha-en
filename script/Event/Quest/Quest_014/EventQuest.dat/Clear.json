@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_014/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Clear:0004f",
+   "jp": "よう。{nl}無事、子守りはできたみてぇだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Clear:0008e",
+   "jp": "もちろんよ！{nl}なんだかんだで、楽しかったわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Clear:000d1",
+   "jp": "ほらよ、報酬だ。{nl}また、この次も頼むぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Clear:0010f",
+   "jp": "{esc:03}戦斧術・炎風斬{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

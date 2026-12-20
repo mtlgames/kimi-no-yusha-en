@@ -1,0 +1,237 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:0004f",
+   "jp": "け{esc:09}{esc:20}…{esc:09}{esc:02}結構疲れるわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:00085",
+   "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}大丈夫ですか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:000ae",
+   "jp": "ええ。大丈夫と言いたいところだけど{nl}少し休憩してもらってもいい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:00105",
+   "jp": "は、はい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:0015c",
+   "jp": "ねぇ、未来が見れるだなんて{nl}ちょっとロマンチックよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:001a9",
+   "jp": "そうかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:001cb",
+   "jp": "ええ。だって未来がわかるのよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}自分の将来がどうなっているか{nl}気になるでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:00237",
+   "jp": "うーん。ボクはそうでもないかな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だって、先の人生を知ったら{nl}つまんないでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:002a5",
+   "jp": "それに、未来を知っちゃったら{nl}頑張ることをあきらめちゃう人も{nl}いるかもしれないよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:0030d",
+   "jp": "う…。それもそうね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}えっと、タンゴさんは？{nl}見てみたいと思わない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:00395",
+   "jp": "ああ。{nl}見てみたいと思っている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:003cc",
+   "jp": "でしょー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:003e3",
+   "jp": "ただ、俺が見たいのは{nl}未来ではなく鏡そのものだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:0042a",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:00448",
+   "jp": "どういう仕組みで{nl}未来が見えるのか{esc:09}{esc:20}…{esc:09}{esc:02}とても興味深い。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:0049b",
+   "jp": "…さ、さすが錬銀術師。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:004c9",
+   "jp": "じゃあ、じゃあ、{nl}奥さんとドランコさんは！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:00530",
+   "jp": "そうですわね～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたくしたちは、{nl}どちらでも構いませんわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:0058c",
+   "jp": "未来は変えられるものだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人は申しております。{nl}その通りだと思いますわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:005fa",
+   "jp": "そう…{esc:09}{esc:20}。{esc:09}{esc:02}じゃあ次はフィジェさん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}フィジェさんはどう！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:0067d",
+   "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}ですね。{nl}僕なら見ないですね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:006c0",
+   "jp": "未来を映し出すっていうのは{nl}タンゴさんと同様に{nl}とても興味深いんですが、",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:0071e",
+   "jp": "先に知ってしまったら{nl}努力もなにもしなくなって{nl}しまいますし、それに{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:0077c",
+   "jp": "今、努力することで、いくらでも{nl}未来は変えることができますからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:007d5",
+   "jp": "う…{esc:09}{esc:20}。{esc:09}{esc:02}じゃ、じゃあ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:0080b",
+   "jp": "アンリさん！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}アンリさんはなんで未来が見たいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:00880",
+   "jp": "それは{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:008a6",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:008da",
+   "jp": "アンリさん…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:00904",
+   "jp": "さ{esc:09}{esc:20}！{esc:09}{esc:02}　そろそろ行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:0095c",
+   "jp": "ど、どうしたのかしら…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:009a5",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon05/Floor06/DungeonTalk.dat/01:009ec",
+   "jp": "ボクたちも行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

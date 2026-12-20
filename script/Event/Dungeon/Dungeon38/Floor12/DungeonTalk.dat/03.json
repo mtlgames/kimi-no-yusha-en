@@ -1,0 +1,272 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:0004f",
+   "jp": "ぐぬぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わ、我を討ち破るとは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}貴公ら、只者ではないな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:000b3",
+   "jp": "キミが嫌がることをして、{nl}ごめんね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:000e3",
+   "jp": "もうよい。{nl}貴公に聞きたいことがある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00113",
+   "jp": "何故、息の根を止めぬ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00143",
+   "jp": "ボクたちは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんな気持ちは持ってないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:0018e",
+   "jp": "救える命があるなら救いたいし、{nl}そもそも、必要のない戦いは{nl}好きじゃないんだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:001e7",
+   "jp": "ふっ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}貴公、変わっておるの。{nl}このような者は初めて見たぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00243",
+   "jp": "えへへ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00289",
+   "jp": "話の途中すまぬが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}そなたは、なにゆえここにおるのじゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:002d3",
+   "jp": "我はこの地で生まれ育ち、{nl}この地を守るために存在している。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00317",
+   "jp": "我の一族は、この世界{esc:0F}{esc:0E}{esc:10}{nl}{esc:05}ミディアリアス{esc:01}が{nl}生まれた時からそうしてきた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:0036e",
+   "jp": "ほかに、深い理由などない。{nl}あるとしたら{esc:09}{esc:20}…{esc:09}{esc:02}我の気まぐれ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…これが答えだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00404",
+   "jp": "ねぇ、キミはなんであの{nl}嫌な気配を出していたの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なにか{esc:09}{esc:20}…{esc:09}{esc:02}あったの…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00463",
+   "jp": "ある者は、この地にあると言われている{nl}秘宝を狙い{esc:09}{esc:20}…{esc:09}{esc:02}またある者は、自らの力を{nl}試すためだけに、我を狙う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:004da",
+   "jp": "その度に、我は人を遠ざけるような{nl}波動を出し続けていたのだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:0052d",
+   "jp": "そうだったんだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:0054e",
+   "jp": "左様{esc:09}{esc:20}。{esc:09}{esc:02}貴公らは、まことに勇気がある。{nl}我の気配にも負けずに、ここまで{nl}来たのだからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:005b9",
+   "jp": "その心に敬意を表して、この地の{nl}出入りを自由にしても構わぬ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:005ff",
+   "jp": "だが{esc:09}{esc:20}…{esc:09}{esc:02}退屈しのぎに{nl}たまには我の相手をしてもらいたい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00647",
+   "jp": "先ほどの戦い、{nl}久しぶりに血がたぎったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00688",
+   "jp": "うん、いいよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたち、お邪魔する側だしね。{nl}それくらいならいいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:006df",
+   "jp": "ふ…{esc:09}{esc:20}。{esc:09}{esc:02}この申し出を断らぬとはな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}再び相見えるとき、後悔せぬように{nl}腕をあげておけ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00750",
+   "jp": "さぁ、行くがいい。{nl}迷わぬよう、気をつけるのだぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00799",
+   "jp": "うん。じゃあね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:007f6",
+   "jp": "は、はぅ～…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんな大きなドラゴンに会えるなんて{nl}あたし、本当に感激ですっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00855",
+   "jp": "そうですね。{esc:05}ミディアリアス{esc:01}でも、{nl}あそこまで大きいドラゴンは{nl}あまり見かけませんでしたからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:008f1",
+   "jp": "しかし、なかなかの腕をしておったな。{nl}長く生きているだけのことはある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:0094e",
+   "jp": "でも…デュークさんみたいに{nl}勇者様との特別な関係がなくて{nl}残念です…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:009ce",
+   "jp": "リュネートさん、残念って、{nl}{esc:05}普通すぎて、本にできない{esc:09}{esc:20}～{esc:09}{esc:02}{esc:01}{nl}なんて理由じゃないでしょうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00a46",
+   "jp": "えへへ…。{nl}そ、そうです…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00a98",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00ada",
+   "jp": "グレイ…。{nl}もう{esc:05}行く{esc:01}んだよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00b13",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ああ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00b3d",
+   "jp": "グレイ…ありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00ba4",
+   "jp": "オレは…{nl}{esc:09}{esc:09}…いつまでもおまえと{nl}ともにいる…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00c06",
+   "jp": "グレイ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00c28",
+   "jp": "…ボクは信じてる。{nl}キミにまた会える事を。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/03:00c7c",
+   "jp": "グレイと別れた",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

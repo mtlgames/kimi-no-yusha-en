@@ -1,0 +1,139 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_035/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0004b",
+   "jp": "今回はな、{esc:05}アルシス{esc:01}での{nl}悪徳錬銀術師の取り締まりだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0009a",
+   "jp": "錬銀術師の取り締まり…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どういうことだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:000e3",
+   "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}実はな、一部の錬銀術師が{nl}力を使う対価ということで{nl}住人から大金をまきあげているんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0015d",
+   "jp": "それで、錬銀術協会が困って{nl}直々に依頼してきたってワケだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:001a1",
+   "jp": "で、そいつらをとっ捕まえて{nl}協会に出頭させるのが目的だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:001f0",
+   "jp": "叩きのめして連れてくるか、{nl}説得して連れてくるかは任せるぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:00247",
+   "jp": "大衆のため、そして{nl}深遠の探求のためにある{nl}錬銀術を悪用するなど…",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:002a3",
+   "jp": "…言語道断だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:002c9",
+   "jp": "錬銀術師と言うのもおこがましい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:00301",
+   "jp": "ま、まぁ、その調子でがんばってくれ。{nl}悪徳錬銀術師退治は任せたぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0035a",
+   "jp": "言われるまでもない。{nl}それで、そいつらはどこにいる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:003a5",
+   "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}そいつらだがな、{nl}詳しい居場所はわからん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すまんが、自力で捜してくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0041b",
+   "jp": "…ふむ{esc:09}{esc:20}。{esc:09}{esc:02}わかった。{nl}では、聞き込みをしながら捜す。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0045f",
+   "jp": "ああ。そうしてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:004b5",
+   "jp": "タンゴさん、普段は冷静なのに、{nl}今、すごい熱いわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:00515",
+   "jp": "同じ錬銀術師として{nl}許せない行為なんだろうな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人も申しておりますわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:0059f",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:005df",
+   "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}意外な一面ってやつかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_035/EventQuest.dat/Entry:00655",
+   "jp": "では、勇者様。{nl}街に行って、聞き込みをしましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

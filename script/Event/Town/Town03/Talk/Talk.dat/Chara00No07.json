@@ -1,0 +1,97 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara00No07.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:0005a",
+   "jp": "ねぇ{esc:09}{esc:20}！{esc:09}{esc:02}　おにいちゃんと{nl}おねえちゃんが勇者様と{nl}従者様だったんだねっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:000b3",
+   "jp": "ぼく、ビックリしちゃったよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:000e9",
+   "jp": "それでね、勇者様に従者様…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:0011d",
+   "jp": "これ、あげる！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:00145",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　いいの…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:00177",
+   "jp": "うん！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だって、憧れの勇者様と{nl}従者様にあげるんだもん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:001cf",
+   "jp": "ぼく、とってもうれしいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:001f4",
+   "jp": "わかったわ。{nl}それじゃいただくわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:0022c",
+   "jp": "{esc:03}天使の羽帽子{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:00263",
+   "jp": "えへへ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:00285",
+   "jp": "じゃあね！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:002d9",
+   "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　勇者様に従者様！{nl}魔王を倒したなんてすごいや！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No07:00321",
+   "jp": "ぼくも勇者様や従者様みたいに{nl}なりたいなぁー…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

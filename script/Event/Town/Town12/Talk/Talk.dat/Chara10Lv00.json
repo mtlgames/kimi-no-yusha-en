@@ -1,0 +1,825 @@
+{
+ "source": "data/_Data/Event/Town/Town12/Talk/Talk.dat/Chara10Lv00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0004b",
+   "jp": "あれを見ろ。{nl}あの老人、村人から妙に避けられてる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00087",
+   "jp": "おそらくあれが、{nl}なぞなぞ博士だろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:000f5",
+   "jp": "おおっ{esc:09}{esc:20}！{esc:09}{esc:02}　お主ら{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ワシとなぞなぞ勝負をせんかのぅ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00150",
+   "jp": "なぞなぞか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}面白そうだな。{nl}構わない、言ってみてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:001d7",
+   "jp": "ちょ、ちょっと、タンゴさん。{nl}一体、どうするのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00220",
+   "jp": "ティオ、俺に考えがある。{nl}黙ってみていろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00290",
+   "jp": "お主、準備はできたかのぅ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:002c2",
+   "jp": "ご老人。{nl}なぞなぞを出す前に一つだけ{nl}頼みごとを聞いてくれないか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0030d",
+   "jp": "なんじゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0032f",
+   "jp": "俺が全てのなぞなぞを答えられたら{nl}住人になぞなぞを出すのを{nl}やめて欲しい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00382",
+   "jp": "なんじゃ{esc:09}{esc:20}…{esc:09}{esc:02}やつらのまわし者か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}考えてやらないこともないな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とりあえず、勝負に勝ってからじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00407",
+   "jp": "では{esc:09}{esc:20}…{esc:09}{esc:02}第一問じゃっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00442",
+   "jp": "昼は短いのに、{nl}夕方になると長くなるもの{nl}はなんでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00492",
+   "jp": "ふむ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:004a5",
+   "jp": "{esc:0B}昼は短いのに、{nl}夕方になると長くなるもの{nl}はなんでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:004ea",
+   "jp": "時間",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:004f0",
+   "jp": "影",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:004f4",
+   "jp": "ハゲ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00535",
+   "jp": "正解じゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0054a",
+   "jp": "夕方にできる影は、昼に比べると{nl}長くなるので、影が正解じゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00590",
+   "jp": "では、次じゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:005a9",
+   "jp": "頭を叩かれないと{nl}役に立たないものはなんでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:005eb",
+   "jp": "{esc:0B}頭を叩かれないと{nl}役に立たないものはなんでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00623",
+   "jp": "釘",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00627",
+   "jp": "ティオのホウキ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00637",
+   "jp": "コカゾー",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0067c",
+   "jp": "うむ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}釘は打たないと役目を{nl}果たさんからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:006bb",
+   "jp": "では、次…{esc:09}{esc:20}。{esc:09}{esc:02}次は難しいぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:006e8",
+   "jp": "切っても切っても切れないもの{nl}はなんでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00726",
+   "jp": "{esc:0B}切っても切っても切れないもの{nl}はなんでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0075a",
+   "jp": "鉄",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0075e",
+   "jp": "縁",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00762",
+   "jp": "水",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:007a1",
+   "jp": "鉄も縁も、切れることはあるが{nl}水は切れんから、水が正解じゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:007e7",
+   "jp": "なかなかやりおるわいな。{nl}では、次…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00817",
+   "jp": "やぶればやぶるほど{nl}誉められるものはなんでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00853",
+   "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00882",
+   "jp": "{esc:0B}やぶればやぶるほど{nl}誉められるものはなんでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:008ba",
+   "jp": "記録",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:008c0",
+   "jp": "約束",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:008c6",
+   "jp": "手紙",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00907",
+   "jp": "速く走ることも、高く飛ぶことも、{nl}記録をやぶれば誉められるものじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00955",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}やりおるのぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0098f",
+   "jp": "見くびってもらっては困る。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:009f0",
+   "jp": "さすがタンゴだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00a1a",
+   "jp": "ええ。こういう面だけ見たら、{nl}嫌味なやつじゃないって思えるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00a6f",
+   "jp": "ティオちゃん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00ac7",
+   "jp": "では、最終問題じゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00ae6",
+   "jp": "「食べてはいけないよ」と言われる{nl}鍋料理はなんでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00b2b",
+   "jp": "{esc:0B}「食べてはいけないよ」と言われる{nl}鍋料理はなんでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00b69",
+   "jp": "盗賊ナベ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00b73",
+   "jp": "ヤミ鍋",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00b7b",
+   "jp": "よせ鍋",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00bb1",
+   "jp": "よせ鍋{esc:09}{esc:20}…{esc:09}{esc:02}よせ、鍋…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よせ{esc:09}{esc:20}！{esc:09}{esc:02}　鍋…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00bfb",
+   "jp": "うむ。全問正解じゃ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}お主、よくワシのなぞなぞを{nl}全クリアすることができたのう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00c69",
+   "jp": "では、約束通り村の住人に{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00c96",
+   "jp": "は{esc:09}{esc:20}？{esc:09}{esc:02}　何を言っておるのじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワシは認めぬぞ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00ceb",
+   "jp": "な、なにっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00d34",
+   "jp": "ちょっとー{esc:09}{esc:20}！{esc:09}{esc:02}　約束しておいて{nl}それはないんじゃない！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}卑怯なじーさんねえ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00dc7",
+   "jp": "なぞなぞじーさん。{nl}タンゴは頑張ったんだ。{nl}約束は守らないとダメだよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00e16",
+   "jp": "ふん{esc:09}{esc:20}…{esc:09}{esc:02}言いがかりじゃ。{nl}ワシは考えるとは言ったが{nl}やめるとは一言も言っておらん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00ea5",
+   "jp": "あ{esc:09}{esc:20}…{esc:09}{esc:02}確かに。{nl}でも、ずるっこいじじーねえ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00f1a",
+   "jp": "…ティオ、どいてろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00f46",
+   "jp": "タ、タンゴさん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:00f9d",
+   "jp": "老人、今度はこちらからだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺の出すなぞなぞに答えてみせろ！{nl}なぞなぞじーさん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01000",
+   "jp": "なんじゃ、突然。{nl}まぁいい…{esc:09}{esc:20}。{esc:09}{esc:02}ワシに勝てると{nl}思っておるのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01053",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}では{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0107f",
+   "jp": "{esc:05}雪がとけると来るもの{esc:01}{nl}はなんだ{esc:09}{esc:20}？{esc:09}{esc:02}　答えろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:010bf",
+   "jp": "ぐむ…{esc:09}{esc:20}。{esc:09}{esc:02}雪がとけたら…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}雪{esc:09}{esc:20}…{esc:09}{esc:02}雪{esc:09}{esc:20}…{esc:09}{esc:02}ゆき…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01120",
+   "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01149",
+   "jp": "ああ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01167",
+   "jp": "なんだ{esc:09}{esc:20}？{esc:09}{esc:02}　とけたのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01190",
+   "jp": "いや、違う{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これはやつの引っ掛けじゃ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}卑怯なトラップには引っかからんぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:011f5",
+   "jp": "…とすると…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ぐむううぅぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01263",
+   "jp": "な、なんだか、{nl}すごい悩んでるみたいね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01297",
+   "jp": "{esc:09}{esc:09}……………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:012fe",
+   "jp": "ぐむむむむむむ…！！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こうなったら{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01340",
+   "jp": "だめじゃああああぁぁ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ひい、はあ{esc:09}{esc:20}…{esc:09}{esc:02}ふう…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こ、答えを教えてくれっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:013b8",
+   "jp": "なんだ{esc:09}{esc:20}？{esc:09}{esc:02}　とけないのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なるほど、無理だったか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01404",
+   "jp": "ああ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もう限界じゃあ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}は、早く答えを教えてくれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0145e",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}拒否する。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01494",
+   "jp": "そんな{esc:09}{esc:20}！{esc:09}{esc:02}　殺生なっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これでは気になって夜も眠れん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}頼む！　答えを教えてくれぃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01507",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0156a",
+   "jp": "タ、タンゴさん、どうしたのかしら…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:015a8",
+   "jp": "もしかして{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:015fd",
+   "jp": "ぐむむむむむ{esc:09}{esc:20}！{esc:09}{esc:02}　限界だ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}頼む！　教えてくれぃ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01658",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}少しは住人の気持ちを理解できたか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0168f",
+   "jp": "あ、ああ！{nl}できた！　できたぞ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いや、理解できましたっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:016e7",
+   "jp": "では、老人。{nl}これからなにをすべきか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}わかっているな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01730",
+   "jp": "あ、ああ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わかる、わかってるぞぃ！{nl}だから、答えを…{esc:09}{esc:20}！{esc:09}{esc:02}　答えを！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:0179c",
+   "jp": "答えは{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:017ec",
+   "jp": "ほぅ…{esc:09}{esc:20}。{esc:09}{esc:02}こりずにまた来おったかい。{nl}今時、珍しく根性のある若者じゃのぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01846",
+   "jp": "じゃが{esc:09}{esc:20}…{esc:09}{esc:02}遠慮はせん！{nl}行くぞ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:018aa",
+   "jp": "では、ギルドに向かおう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:018fc",
+   "jp": "はずれじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}出直して来い。{nl}ワシはいつでも待っておる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01945",
+   "jp": "く…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}迷ってしまった{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あ、あれを選択すればよかった！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:019b0",
+   "jp": "はずれじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}出直して来い。{nl}ワシはいつでも待っておる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:019f9",
+   "jp": "く…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もっと修行して出直さないと！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01a49",
+   "jp": "はずれじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}出直して来い。{nl}ワシはいつでも待っておる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01a92",
+   "jp": "く…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんで、あれを選択してしまったんだ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}落ち着け！　タンゴ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01b07",
+   "jp": "はずれじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}出直して来い。{nl}ワシはいつでも待っておる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01b50",
+   "jp": "く{esc:09}{esc:20}…{esc:09}{esc:02}くやしい！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こんなじいさんに、負けてしまうとは！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01bba",
+   "jp": "はずれじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}出直して来い。{nl}ワシはいつでも待っておる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01c03",
+   "jp": "く…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これが正解だと思ったのに！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01c51",
+   "jp": "はずれじゃ。お主{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なかなかよいことを言うのぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01c95",
+   "jp": "正解にしてやりたいが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}出直して来い。{nl}ワシはいつでも待っておる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01ce8",
+   "jp": "く…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}冷静になるんだ、タンゴ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01d34",
+   "jp": "はずれじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}出直して来い。{nl}ワシはいつでも待っておる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01d7d",
+   "jp": "く…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}考えすぎずに、素直に{nl}答えればよかった…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01dda",
+   "jp": "はずれじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}出直して来い。{nl}ワシはいつでも待っておる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01e23",
+   "jp": "く…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01e4e",
+   "jp": "はずれじゃ。{nl}ちと、難しすぎたかのぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01e7e",
+   "jp": "出直して来い。{nl}ワシはいつでも待っておる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01eb2",
+   "jp": "く…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}俺としたことが！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01ef6",
+   "jp": "はずれじゃ。{nl}ちと、難しすぎたかのぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01f26",
+   "jp": "出直して来い。{nl}ワシはいつでも待っておる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara10Lv00:01f5a",
+   "jp": "く…！{nl}あせってしまったか！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

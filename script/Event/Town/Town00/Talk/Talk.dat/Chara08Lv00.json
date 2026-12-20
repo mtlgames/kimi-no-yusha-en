@@ -1,0 +1,202 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara08Lv00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00054",
+   "jp": "すいませーん。{nl}アカツキ屋ですけど{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00084",
+   "jp": "おぉ、待ってたよ。{nl}早速なんだけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あ、あれ？　思い出せないなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:000ea",
+   "jp": "（だ、大丈夫かしら、この人…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00120",
+   "jp": "おぉ{esc:09}{esc:20}！{esc:09}{esc:02}　そうだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00150",
+   "jp": "思い出したの！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00178",
+   "jp": "いやー…{esc:09}{esc:20}。{esc:09}{esc:02}ここまで{nl}出かかっているんだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:001c5",
+   "jp": "目薬{esc:09}{esc:20}？{esc:09}{esc:02}　解毒薬{esc:09}{esc:20}？{esc:09}{esc:02}　やくそう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:001fc",
+   "jp": "うーん{esc:09}{esc:20}…{esc:09}{esc:02}それっぽいんだけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだったかなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00257",
+   "jp": "えーと{esc:09}{esc:20}…{esc:09}{esc:02}じゃあ、上やくそう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00286",
+   "jp": "それも違うなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:002b0",
+   "jp": "どうしたら、{nl}思い出してくれるのかな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:002ef",
+   "jp": "肩を揉んでくれたら{nl}思い出せそうな気がするなぁー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:0033a",
+   "jp": "か、肩揉みっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00362",
+   "jp": "頼むよー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}思い出せそうで思い出せないんだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:003be",
+   "jp": "…仕方ないわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大サービスで揉んであげるわ。{nl}まったく、感謝して欲しいわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00457",
+   "jp": "どう{esc:09}{esc:20}？{esc:09}{esc:02}　思い出せた？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:0048b",
+   "jp": "うーん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここまで出かかってるんだが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうだなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:004de",
+   "jp": "今度は腰を揉んでくれないか？{nl}そしたら思い出せそうなんだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00535",
+   "jp": "{esc:09}{esc:20}……{esc:09}{esc:02}わかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00594",
+   "jp": "マー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:005e1",
+   "jp": "どう{esc:09}{esc:20}？{esc:09}{esc:02}　今度こそ、思い出した？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:0061f",
+   "jp": "う、うーん…{esc:09}{esc:20}。{esc:09}{esc:02}ちょっとなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00661",
+   "jp": "そうだ！{nl}今度は足の裏を{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:0069c",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}いい加減に{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:0078d",
+   "jp": "しなさいよっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:007b5",
+   "jp": "もう！　人をこき使って！！{nl}わたしはマッサージ屋さんじゃなくて{nl}薬屋さんなのっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:00849",
+   "jp": "ご、ごめん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちょっと調子に乗りすぎたよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}目薬を四つ頼むよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara08Lv00:008b7",
+   "jp": "はい！　毎度ありがとう！{nl}はじめっからそう言ってくれれば{nl}いいのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

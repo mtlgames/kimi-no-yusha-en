@@ -1,0 +1,462 @@
+{
+ "source": "data/_Data/Battle/Help/BattleHelpData.dat",
+ "format": "fixed",
+ "entries": [
+  {
+   "id": "Battle/Help/BattleHelpData:000",
+   "jp": "単体小ダメージ",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:001",
+   "jp": "単体中ダメージ",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:002",
+   "jp": "単体大ダメージ",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:003",
+   "jp": "全体小ダメージ",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:004",
+   "jp": "全体中ダメージ",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:005",
+   "jp": "全体大ダメージ",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:006",
+   "jp": "単体毒付加",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:007",
+   "jp": "全体毒付加",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:008",
+   "jp": "単体麻痺付加",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:009",
+   "jp": "全体麻痺付加",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:010",
+   "jp": "単体眠り付加",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:011",
+   "jp": "全体眠り付加",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:012",
+   "jp": "単体封印付加",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:013",
+   "jp": "全体封印付加",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:014",
+   "jp": "単体暗闇付加",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:015",
+   "jp": "全体暗闇付加",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:016",
+   "jp": "単体ＨＰ微回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:017",
+   "jp": "単体ＨＰ小回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:018",
+   "jp": "単体ＨＰ中回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:019",
+   "jp": "単体ＨＰ大回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:020",
+   "jp": "単体ＨＰ全回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:021",
+   "jp": "全体ＨＰ微回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:022",
+   "jp": "全体ＨＰ小回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:023",
+   "jp": "全体ＨＰ中回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:024",
+   "jp": "全体ＨＰ大回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:025",
+   "jp": "全体ＨＰ全回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:026",
+   "jp": "単体ＳＰ微回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:027",
+   "jp": "単体ＳＰ小回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:028",
+   "jp": "単体ＳＰ中回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:029",
+   "jp": "単体ＳＰ大回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:030",
+   "jp": "全体ＳＰ小回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:031",
+   "jp": "全体ＳＰ中回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:032",
+   "jp": "全体ＳＰ大回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:033",
+   "jp": "単体毒回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:034",
+   "jp": "単体麻痺回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:035",
+   "jp": "単体眠り回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:036",
+   "jp": "単体封印回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:037",
+   "jp": "単体暗闇回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:038",
+   "jp": "単体状態回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:039",
+   "jp": "全体状態回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:040",
+   "jp": "単体復活",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:041",
+   "jp": "単体完全復活",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:042",
+   "jp": "全体復活",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:043",
+   "jp": "単体盗む",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:044",
+   "jp": "取得経験値２倍",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:045",
+   "jp": "取得Ｔｉｍ２倍",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:046",
+   "jp": "単体すばやさ↑",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:047",
+   "jp": "全体すばやさ↑",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:048",
+   "jp": "単体すばやさ↓",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:049",
+   "jp": "全体すばやさ↓",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:050",
+   "jp": "単体ちから↑",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:051",
+   "jp": "全体ちから↑",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:052",
+   "jp": "単体ちから↓",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:053",
+   "jp": "全体ちから↓",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:054",
+   "jp": "単体ちえ↑",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:055",
+   "jp": "全体ちえ↑",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:056",
+   "jp": "単体ちえ↓",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:057",
+   "jp": "全体ちえ↓",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:058",
+   "jp": "単体まもり↑",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:059",
+   "jp": "全体まもり↑",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:060",
+   "jp": "単体まもり↓",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:061",
+   "jp": "全体まもり↓",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:062",
+   "jp": "単体こころ↑",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:063",
+   "jp": "全体こころ↑",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:064",
+   "jp": "単体こころ↓",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:065",
+   "jp": "全体こころ↓",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:066",
+   "jp": "術者ちから↑",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:067",
+   "jp": "術者ＨＰ回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:068",
+   "jp": "術者ＳＰ回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:069",
+   "jp": "術者まもり↑",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:070",
+   "jp": "状態変化をかき消す",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:071",
+   "jp": "強固な防御",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:072",
+   "jp": "術者ちえ↑",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:073",
+   "jp": "全体消滅",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:074",
+   "jp": "単体ＨＰ・状態回復",
+   "en": "",
+   "max": 17
+  },
+  {
+   "id": "Battle/Help/BattleHelpData:075",
+   "jp": "全体ＨＰ・状態回復",
+   "en": "",
+   "max": 17
+  }
+ ]
+}

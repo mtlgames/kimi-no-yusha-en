@@ -1,0 +1,570 @@
+{
+ "source": "data/_Data/System/ItemData/ArmorParam.dat",
+ "format": "param",
+ "entries": [
+  {
+   "id": "System/ItemData/ArmorParam:000",
+   "jp": "翠鉛石の鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:001",
+   "jp": "紅鉛石の鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:002",
+   "jp": "プレートアーマー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:003",
+   "jp": "アクアプロテクター",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:004",
+   "jp": "風守の鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:005",
+   "jp": "フルプレート",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:006",
+   "jp": "ヘビーアーマー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:007",
+   "jp": "ポイニクスアーマー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:008",
+   "jp": "インペリアルガード",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:009",
+   "jp": "英俊の鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:010",
+   "jp": "クリスタルアーマー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:011",
+   "jp": "月影の鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:012",
+   "jp": "レディラック",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:013",
+   "jp": "エビルアーマー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:014",
+   "jp": "キュクロプスの鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:015",
+   "jp": "リントヴルムの鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:016",
+   "jp": "レザーブレスト",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:017",
+   "jp": "チェインメイル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:018",
+   "jp": "スケイルメイル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:019",
+   "jp": "ボーンブレスト",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:020",
+   "jp": "リングメイル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:021",
+   "jp": "蒼鉛石の胸当て",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:022",
+   "jp": "紅鉛石の胸当て",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:023",
+   "jp": "バンデットメイル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:024",
+   "jp": "サーペントスケイル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:025",
+   "jp": "サンダーチェイン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:026",
+   "jp": "キュイラス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:027",
+   "jp": "フレイムメイル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:028",
+   "jp": "ホワイトチェイン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:029",
+   "jp": "ブリガンダイン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:030",
+   "jp": "レジストキュイラス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:031",
+   "jp": "ブラッドチェイン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:032",
+   "jp": "トワイライトメイル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:033",
+   "jp": "軽鎧・スレイプニル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:034",
+   "jp": "ニーズレッグメイル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:035",
+   "jp": "ロードキュイラス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:036",
+   "jp": "レザードレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:037",
+   "jp": "ブランドドレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:038",
+   "jp": "マジカルドレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:039",
+   "jp": "パーティードレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:040",
+   "jp": "ゴシックドレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:041",
+   "jp": "エルフの正装",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:042",
+   "jp": "派手なドレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:043",
+   "jp": "浴衣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:044",
+   "jp": "ミラージュドレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:045",
+   "jp": "闇のドレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:046",
+   "jp": "光のドレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:047",
+   "jp": "レザーローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:048",
+   "jp": "絹のガウン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:049",
+   "jp": "マジカルローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:050",
+   "jp": "カシミアローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:051",
+   "jp": "アクアガウン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:052",
+   "jp": "精霊のローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:053",
+   "jp": "司祭のガウン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:054",
+   "jp": "クリムゾンローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:055",
+   "jp": "賢者のローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:056",
+   "jp": "エルフの衣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:057",
+   "jp": "聖者の法衣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:058",
+   "jp": "大魔術師のローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:059",
+   "jp": "天使の羽衣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:060",
+   "jp": "漆黒の衣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:061",
+   "jp": "星明りのローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:062",
+   "jp": "スカーレットローブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:063",
+   "jp": "皮の服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:064",
+   "jp": "船乗りの服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:065",
+   "jp": "流水の服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:066",
+   "jp": "コットンチュニック",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:067",
+   "jp": "もこもこコート",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:068",
+   "jp": "ルーンクローク",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:069",
+   "jp": "マーマンベスト",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:070",
+   "jp": "シルフィードコート",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:071",
+   "jp": "コカトリジャケット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:072",
+   "jp": "タリスマンクローク",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:073",
+   "jp": "火吹竜の服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:074",
+   "jp": "探求者の服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:075",
+   "jp": "ホーリーサーコート",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:076",
+   "jp": "プリズムチュニック",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:077",
+   "jp": "忍装束",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:078",
+   "jp": "ラタトスクコート",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:079",
+   "jp": "トレジャーウェア",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:080",
+   "jp": "かえるのきぐるみ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:081",
+   "jp": "上品なドレス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:082",
+   "jp": "錬衣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:083",
+   "jp": "ドワーフの鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:084",
+   "jp": "盗賊の服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:085",
+   "jp": "自作コスチューム",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:086",
+   "jp": "防寒服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:087",
+   "jp": "皮の水着",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:088",
+   "jp": "魔界の服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:089",
+   "jp": "星の鎧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:090",
+   "jp": "銃士の服",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:091",
+   "jp": "モウスィムの衣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:092",
+   "jp": "勇者のコスチューム",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/ArmorParam:093",
+   "jp": "人魚族の水着",
+   "en": "",
+   "max": 65535
+  }
+ ]
+}

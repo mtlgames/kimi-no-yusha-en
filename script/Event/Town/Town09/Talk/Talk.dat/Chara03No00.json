@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town09/Talk/Talk.dat/Chara03No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara03No00:00048",
+   "jp": "はぁー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだか、魔王なんて聞くと{nl}嫌な感じがするねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara03No00:000a2",
+   "jp": "あんなのに復活されたら{nl}たまったもんじゃないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}頼んだよ、勇者様に従者様。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

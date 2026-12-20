@@ -1,0 +1,111 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter14.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:00047",
+   "jp": "ボスティック火山で、グレイと協力し、{nl}四天王の一人、ゼロスを倒した{nl}ワンダたち。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:000a0",
+   "jp": "だが、火山が噴火活動を始めた。{nl}一行は噴火する寸前に星獣に乗り、{nl}脱出し{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:00106",
+   "jp": "再びレイングレイへと戻るのだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:00186",
+   "jp": "ん～っ、空って最高{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やっぱり、風が気持ちいいわねー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:001ee",
+   "jp": "そうね。{nl}さっきまでの戦いが{nl}ウソみたいだわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:00253",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:0028f",
+   "jp": "それにしてもこの速さ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}レイングレイ{esc:01}への到着も{nl}時間の問題だな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:00314",
+   "jp": "それじゃ、{nl}このまま砦まで行っちゃおうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:00376",
+   "jp": "ちょっと待て。{nl}このまま行くと、兵士たちが混乱する。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:003b4",
+   "jp": "{esc:05}レイングレイ{esc:01}へは{nl}どこか別の場所に降りてから、{nl}歩いて行ったほうがいい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:00416",
+   "jp": "と、この人が申しておりますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:00472",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:00494",
+   "jp": "そっか、そうだね。{nl}でも{esc:09}{esc:20}…{esc:09}{esc:02}どこで降りればいいのかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:0050b",
+   "jp": "砦からは少し離れますが、{nl}近くに平原があったはずです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter14:00558",
+   "jp": "じゃあ、決まりだね。{nl}みんな、地上に降りるから{nl}しっかりつかまってて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

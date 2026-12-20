@@ -1,0 +1,223 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_048/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00059",
+   "jp": "今回は、{esc:05}時の遺跡{esc:01}にある{nl}{esc:03}時の石版{esc:01}とやらを{nl}取って来て欲しいって話さ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:000bb",
+   "jp": "{esc:05}時の遺跡{esc:01}…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:000d6",
+   "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}ムンド・ノーボ{esc:01}地方にある遺跡さ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00121",
+   "jp": "そこの石版ってのを{nl}取ってくればいいのよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00164",
+   "jp": "ああ、一見簡単そうだがな{nl}想像以上にキツイぜ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}甘く見ちゃいけねえよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:001c8",
+   "jp": "大丈夫よ。{nl}勇者さまがいるんだし、楽勝よ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00209",
+   "jp": "いいや、力だけじゃ、{nl}この依頼はこなせないぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00272",
+   "jp": "どういう意味だ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:0028d",
+   "jp": "実はな、今から行ってもらう{nl}{esc:05}時の遺跡{esc:01}なんだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:002cb",
+   "jp": "いたるところに、{nl}謎が仕掛けられてるらしくてな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00314",
+   "jp": "なるほど。それを解かねば、{nl}先に進めない、というワケか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00387",
+   "jp": "だけど、そんなもん、魔法で{nl}ぶっ壊しちゃえばいいんじゃない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:003da",
+   "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}そんなことして{nl}遺跡を台無しにしてみろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00420",
+   "jp": "世界中の冒険者や賞金稼ぎに{nl}うらまれるし、{nl}考古学協会から突き上げだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:004a2",
+   "jp": "き、貴重な過去の財産を{nl}壊すのは{esc:09}{esc:20}…{esc:09}{esc:02}よくないですっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00526",
+   "jp": "もし、壊しちゃったところに、{nl}お宝があった、なんて{nl}ことがあったらどうなるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:005bb",
+   "jp": "私なら…そいつ{esc:09}{esc:20}…{esc:09}{esc:02}うらむ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:005f3",
+   "jp": "おうおう{esc:09}{esc:20}！{esc:09}{esc:02}　そうだぜ！！{nl}なに考えてんだよ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00642",
+   "jp": "ダンジョンにあるお宝なんて、{nl}いつ、どこに、なにがあるか{nl}わかんねぇ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:0069e",
+   "jp": "それを無視して、{nl}ぶち壊そう、だなんてぇ、{nl}なんて、ひでぇお嬢ちゃんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:006fc",
+   "jp": "鬼だ{esc:09}{esc:20}！{esc:09}{esc:02}　アクマだ{esc:09}{esc:20}！{esc:09}{esc:02}　ワガママだっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00748",
+   "jp": "ちょっと、トム！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}最後のは関係ないでしょ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:007b9",
+   "jp": "あー、まぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こういう風に言われるってワケさ。{nl}わかっただろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00817",
+   "jp": "{esc:05}時の遺跡{esc:01}を攻略する際の注意点だが{nl}もし、謎が解けず、{nl}間違った道に進むと…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:0087d",
+   "jp": "進むと…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:0089f",
+   "jp": "どうなるかわからない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}戻るしかないってことだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:008ee",
+   "jp": "えぇ！{esc:09}{esc:20}？{esc:09}{esc:02}　なにそれ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00924",
+   "jp": "おっと、文句言われても困るぜ。{nl}オレだって、行ったことねぇんだから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:009a3",
+   "jp": "…つまり、謎を解きながら進め{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わからなければ、その場で戻って来い{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ということだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00a12",
+   "jp": "そうそう、一応、言っておくが、{nl}強い魔物も出るそうだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_048/EventQuest.dat/Entry:00a5f",
+   "jp": "精一杯頑張ってくれよ！{nl}じゃあ、気をつけて行って来い！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

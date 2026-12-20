@@ -1,0 +1,118 @@
+{
+ "source": "data/_Data/Event/Town/Town02/Talk/Talk.dat/Chara00No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:00057",
+   "jp": "タンゴおにいちゃん。{nl}なんだか、顔色が悪いけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}疲れてるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:000a4",
+   "jp": "ああ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:000aa",
+   "jp": "気のせいだ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:000d2",
+   "jp": "じゃあ、お昼寝しよう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:00100",
+   "jp": "わたしのとっておきの場所{nl}おしえてあげるから、来て！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:0014b",
+   "jp": "ふむ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:001cc",
+   "jp": "どう{esc:09}{esc:20}？{esc:09}{esc:02}　よく眠れたっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:00204",
+   "jp": "ああ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:00222",
+   "jp": "よかったぁ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}じゃあ、おにいちゃん、{nl}気をつけてね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:0026e",
+   "jp": "そっかぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:00292",
+   "jp": "じゃあ、これあげる{esc:09}{esc:20}！{esc:09}{esc:02}{nl}きっと、役に立つと思うんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:002df",
+   "jp": "{esc:03}上やくそう{esc:01}を{nl}２個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:00328",
+   "jp": "感謝する。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:0033d",
+   "jp": "じゃあね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:0037f",
+   "jp": "タンゴおにいちゃん。{nl}ケガしないようにね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara00No02:003b3",
+   "jp": "わたし、ずぅっと、{nl}タンゴおにいちゃんが{nl}ケガしないように祈ってるからね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

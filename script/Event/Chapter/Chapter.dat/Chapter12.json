@@ -1,0 +1,573 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter12.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00040",
+   "jp": "フィジェの協力により、{nl}黒雲を払うことができたワンダたち。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00084",
+   "jp": "そして一行はフィジェを仲間に加え、{nl}本来の目的地であった{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:0010b",
+   "jp": "ファルコンへと向かうのだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00172",
+   "jp": "商業都市{nl}ファルコン",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:001af",
+   "jp": "ようやく{esc:05}ファルコン{esc:01}に着いたわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これでやっと、魔王探しができるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00216",
+   "jp": "…でも、変ね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだか、街中がギスギスしてない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:0027d",
+   "jp": "ほかの街と比べ、{nl}前線に近いせいだろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}当然と言えば、当然だな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:002dd",
+   "jp": "そっか。{nl}この街の人たちも大変なのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:0031a",
+   "jp": "人ごとのように言っている場合か{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺たちの目的地は、その前線より{nl}さらに先にあるのだぞ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00390",
+   "jp": "わかってるわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…一応。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:003ed",
+   "jp": "ねぇ、タンゴ。{nl}この街では、なにをすればいいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00434",
+   "jp": "この先にあるのは、城と砦だけ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}施設の利用はできるでしょうが、{nl}必要な物は揃えておくべきでしょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:004d8",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}それと情報。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:0050e",
+   "jp": "う、うむ{esc:09}{esc:20}…{esc:09}{esc:02}確かに。{nl}先に進むならば、情報も必要だろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00584",
+   "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちは、この辺のこと{nl}なにも知らないからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:005f8",
+   "jp": "それじゃ、{nl}さっそく街の人に聞きこみね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00658",
+   "jp": "だが、時間が惜しい。{nl}手分けしてあたるとしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:0069f",
+   "jp": "はいはい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}要するに自由時間でしょ？{nl}ちゃんと、わかってるわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00738",
+   "jp": "…ん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんじゃ、もうそろっておったのか。{nl}待たせてすまなかったの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:0079a",
+   "jp": "そんなに待ってないから、{nl}気にしなくていいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00800",
+   "jp": "では、全員揃ったところで、{nl}情報をまとめるとしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00869",
+   "jp": "は、はい。{nl}ええと{esc:09}{esc:20}…{esc:09}{esc:02}僕が聞いた話では、やはり{nl}南の砦が最前線ということでした。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:008c8",
+   "jp": "攻撃が急に激しくなったので、{nl}街を守る兵士たちもみんな、{nl}そちらにまわされているみたいです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00958",
+   "jp": "それで、急に傭兵なんて{nl}雇い始めたってわけね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:009bb",
+   "jp": "裏づけはとれたが、もう少し価値のある{nl}情報が欲しいところだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00a31",
+   "jp": "はいは～い。{nl}価値のある情報なら、任せて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00a72",
+   "jp": "南にある砦って最前線でしょ？{nl}噂じゃ、魔物からの戦利品が{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00ac9",
+   "jp": "価値の意味が違う…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}次！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00b23",
+   "jp": "悪い情報ですまぬのじゃが、{nl}砦近くの魔物は、{nl}かなり組織的に動くらしいのぅ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00b78",
+   "jp": "なんでも、軍隊レベルという話じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}港町の一件がなければ、{nl}到底信じられぬことじゃが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00c0c",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00c4c",
+   "jp": "情報通りなら、かなり強い魔物が{nl}率いているということですわね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00cc1",
+   "jp": "じゃ、じゃあ{nl}また、あの四天王みたいなやつが{nl}いたりするわけ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00d35",
+   "jp": "あるいは魔王か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}封じられたままでも、何らかの影響を{nl}与えている可能性はあるだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00dc7",
+   "jp": "南か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とにかく行ってみようよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00e26",
+   "jp": "あー、ダメダメ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00e4e",
+   "jp": "街の南の門は閉じてるし、{nl}行っても頭のかたい兵士が、{nl}通してくれないわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00ecf",
+   "jp": "通してくれない…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}事情は話したのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00f14",
+   "jp": "は、話したわよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00f5f",
+   "jp": "ま、詳しい事情は知らねーんだがな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオとその兵士のヤローが、{nl}スゲー言い争ってやがったんでな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:00fd2",
+   "jp": "こりゃあ、見ちゃいられねーと思って{nl}セラとオレが、場を和ませてやろうと{nl}ヒトハダ脱いでやったわけよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:0104f",
+   "jp": "ったく、万年小役人とか、{nl}税金ドロボーとか、{nl}テンプレ衛兵くらいで怒りやがって！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:010a8",
+   "jp": "かわいい子供の{nl}ジョーダンじゃねーか！{nl}大人げないったら、ありゃしねーぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01126",
+   "jp": "ぐっ…{esc:09}{esc:20}…{esc:09}{esc:02}事情は、大体わかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01185",
+   "jp": "マー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:011a5",
+   "jp": "だが、行くしかあるまい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その門、何としてでも通してもらう{nl}必要がある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:0122f",
+   "jp": "うん。とにかく行ってみよう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ダメだったら、そのときはそのとき。{nl}また、なにか考えようよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:012d1",
+   "jp": "ん{esc:09}{esc:20}…{esc:09}{esc:02}なんだ、またおまえらか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何度来ても同じだ。{nl}通すわけにはいかないんだよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:0135b",
+   "jp": "先ほどは連れが失礼をした{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺たちは、ギルドの依頼を受けて{nl}傭兵として派遣された者だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:013c2",
+   "jp": "依頼書もある{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わけあってこの先に進みたいのだが、{nl}通してはもらえないだろうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01423",
+   "jp": "依頼書だぁ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}一応本物みたいだが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ダメだな、通すわけにはいかない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:014b3",
+   "jp": "どうしてよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:014ca",
+   "jp": "この依頼書の内容は、街の守備。{nl}あんたらの受け持ちは街より北側だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01516",
+   "jp": "前線に行きたいって言うなら、{nl}街を守るなり、魔物を倒すなりして、{nl}おエライさんに認めてもらうんだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01590",
+   "jp": "活躍なら、もう充分よ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それにわたしたちは、そんなに{nl}ノンビリしてるヒマはないの！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01602",
+   "jp": "あんたじゃ、話にならないわ。{nl}もっとエライ人を呼びなさいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01648",
+   "jp": "そんな必要はない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それに、誰に話しても同じだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:016b6",
+   "jp": "うるせぇなぁ…{esc:09}{esc:20}…{esc:09}{esc:02}一体なんの騒ぎだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:016eb",
+   "jp": "…ったく{esc:09}{esc:20}、{esc:09}{esc:02}徹夜で戻って来たってのに{nl}ここじゃ、まともに眠らせても{nl}くれねぇのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01782",
+   "jp": "フェイスさん！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:017aa",
+   "jp": "し、失礼しました…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何度も説明したのですが、この者たちが{nl}通せと言って聞かないのです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:0183f",
+   "jp": "ふぅん、なるほどね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01881",
+   "jp": "い、今すぐ、帰らせますので…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:018b7",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}いや、待て。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:018d8",
+   "jp": "通してやってくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01902",
+   "jp": "は……{esc:09}{esc:20}？{esc:09}{esc:02}{nl}し、しかし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01939",
+   "jp": "上への報告書が必要か？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01967",
+   "jp": "い、いえ{esc:09}{esc:20}…{esc:09}{esc:02}わかりました。{nl}すぐに鍵を開けてきます！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:019de",
+   "jp": "そうそう、素直が一番{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どのみち、おまえさんの責任には{nl}ならねーからよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01a37",
+   "jp": "おーい。通っていいってよ。{nl}よかったなー、おまえら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01a98",
+   "jp": "なんで…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}さっきは通してくれなかったのに。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01ae3",
+   "jp": "フェイスさん、あなた一体何者{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あの人と、どういう関係なの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01b3e",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　…ま{esc:09}{esc:20}、{esc:09}{esc:02}オレも傭兵としては、{nl}ちょっとばかり、名が知れてるからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01b9e",
+   "jp": "それよりおまえら、南に行くんだろ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}さっさと通っちまえよ。うるさい兵士の{nl}気が変わらねぇうちにさ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01c1e",
+   "jp": "え、ええ{esc:09}{esc:20}…{esc:09}{esc:02}そうね。{nl}みんな、行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01c7b",
+   "jp": "あー。{nl}ちょっと、待ちな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01cc8",
+   "jp": "なぁに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01ce8",
+   "jp": "この辺の魔物は、気が荒いからな。{nl}くれぐれも気をつけろよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01d39",
+   "jp": "わかってるわよ。{nl}任せておきなさいって！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01dac",
+   "jp": "じゃあね、フェイス。{nl}ありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter12:01e01",
+   "jp": "やれやれ、相も変わらず{nl}…元気だねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

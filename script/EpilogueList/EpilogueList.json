@@ -1,0 +1,126 @@
+{
+ "source": "data/_Data/EpilogueList/EpilogueList.dat",
+ "format": "epilogue",
+ "entries": [
+  {
+   "id": "EpilogueList/EpilogueList:00.name",
+   "jp": "タンゴ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:00.desc",
+   "jp": "従者であり、{nl}錬銀術師でもある。{nl}真面目な性格で、従{nl}者であることを誇り{nl}に思っている。{nl}それゆえに、怠け者{nl}のティオとはケンカ{nl}になることが多々あ{nl}る。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:01.name",
+   "jp": "ドランコ＆奥さん",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:01.desc",
+   "jp": "ドワーフ族の族長と{nl}その妻。{nl}常に無口なドランコ{nl}に変わり、奥さんが{nl}会話を担当する。{nl}また、奥さんと名乗{nl}ってはいるものの、{nl}その姿は誰が見ても{nl}ネコその物である。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:02.name",
+   "jp": "アロマ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:02.desc",
+   "jp": "獣人族のトレジャー{nl}ハンター。{nl}基本的に穏やかだが{nl}芯が強く、お金に厳{nl}しい性格。{nl}自身の美貌に相応し{nl}く振る舞おうとして{nl}いるが、今一つ大人{nl}になり切れない。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:03.name",
+   "jp": "セラ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:03.desc",
+   "jp": "アロマの妹。{nl}見た目からは、大人{nl}しそうな印象を受け{nl}るが、実は毒舌家。{nl}自分が余り話さない{nl}反動か、人形のトム{nl}を使った腹話術での{nl}会話は驚くほど多弁{nl}になる。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:04.name",
+   "jp": "トム",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:04.desc",
+   "jp": "セラが持ち歩いてい{nl}る人形。{nl}あまりに饒舌で感情{nl}豊かなため、つい個{nl}人として扱ってしま{nl}うことがある。{nl}特にティオは、人形{nl}であることを忘れて{nl}いる時がある。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:05.name",
+   "jp": "シルク",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:05.desc",
+   "jp": "人魚族のお姫様。{nl}同時に一族の戦士長{nl}を務めるほどの達人{nl}でもある。{nl}お供もつけずに一人{nl}で出歩くほど、勝気{nl}な性格だが、極端な{nl}テレ屋と言う可愛い{nl}らしい一面も持つ。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:06.name",
+   "jp": "フィジェ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:06.desc",
+   "jp": "風使いの村の少女。{nl}一族の中でも珍しい{nl}風と水を操る雪使い{nl}の力を持つが、温厚{nl}でやさし過ぎる性格{nl}が災いし、実力を発{nl}揮出来ずにいる。{nl}タンゴからは男の子{nl}だと思われていた。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:07.name",
+   "jp": "リュネート",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:07.desc",
+   "jp": "エルフ族で長老の孫{nl}娘。{nl}少しオドオドしたと{nl}ころがあるが、自分{nl}の興味のあることに{nl}対しては饒舌になる{nl}オタク気質。{nl}自作の空想冒険小説{nl}なども書いている。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:08.name",
+   "jp": "ハイム",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:08.desc",
+   "jp": "ヴァンパイアの魔族{nl}であり、ブラックバ{nl}ード隊の隊長。{nl}悪ぶっているが、部{nl}下思いで優しい一面{nl}もある。{nl}密かに魔王軍の再結{nl}成を目論み、資金を{nl}集めているらしい。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:09.name",
+   "jp": "ブラックバード隊",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "EpilogueList/EpilogueList:09.desc",
+   "jp": "ブラックバード隊の{nl}隊員。{nl}健気にハイムに従う{nl}セバスチャンと、面{nl}倒なことは全てセバ{nl}スチャンに任せるベ{nl}ージュコウモリ。{nl}ベージュコウモリは{nl}沢山いる。",
+   "en": "",
+   "max": 65535
+  }
+ ]
+}

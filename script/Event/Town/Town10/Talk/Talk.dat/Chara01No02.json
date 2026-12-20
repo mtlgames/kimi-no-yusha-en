@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Event/Town/Town10/Talk/Talk.dat/Chara01No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No02:0004c",
+   "jp": "あの魔王が倒れるなんてねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}本当、勇者様ってのは、{nl}すごいんだねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No02:000a5",
+   "jp": "こういう日が来ると、{nl}なんだかいいねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No02:000e4",
+   "jp": "生きてるって、{nl}それだけで幸せだと感じてしまうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara01No02:00120",
+   "jp": "あんたたちも、まだ魔物がいて{nl}大変だろうと思うけど、{nl}がんばるんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

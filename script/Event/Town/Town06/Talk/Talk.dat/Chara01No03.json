@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Town/Town06/Talk/Talk.dat/Chara01No03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No03:00057",
+   "jp": "フィジェちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ、持っておいき。{nl}なんだか嫌な感じがするからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No03:000b7",
+   "jp": "{esc:03}上やくそう{esc:01}を{nl}３個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No03:000fd",
+   "jp": "気をつけなさいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No03:0016b",
+   "jp": "フィジェちゃん。{nl}大変だろうけど、がんばりなさいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No03:001a9",
+   "jp": "まだ、魔物もいるんだし、{nl}油断しちゃダメだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

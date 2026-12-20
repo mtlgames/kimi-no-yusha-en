@@ -1,0 +1,582 @@
+{
+ "source": "data/_Data/System/BaseName/DungeonName.dat",
+ "format": "basename",
+ "entries": [
+  {
+   "id": "System/BaseName/DungeonName:000.name",
+   "jp": "試しの遺跡",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:000.desc",
+   "jp": "大昔からある遺跡。{nl}近隣の町ではここが{nl}試験会場とされたり、{nl}子供たちの遊び場にも{nl}なっていたりする。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:001.name",
+   "jp": "街外れの洞窟",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:001.desc",
+   "jp": "街外れの洞窟。{nl}外れにあるということ{nl}もあって、この近辺の{nl}住人たちは普段{nl}近寄らず、魔物の{nl}棲みかになっている。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:002.name",
+   "jp": "紅鏡の砂漠",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:002.desc",
+   "jp": "世の中でこの砂漠が一{nl}番太陽に近いのではな{nl}いかといわれているく{nl}らい暑い。{nl}暑い上に魔物も棲んで{nl}おり、この砂漠を越え{nl}るのならば覚悟が必要{nl}である。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:003.name",
+   "jp": "荒廃の遺跡",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:003.desc",
+   "jp": "何千年も昔からある{nl}遺跡。{nl}今はもう荒廃しており{nl}誰も近寄らず、魔物た{nl}ちの棲みかになってい{nl}る。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:004.name",
+   "jp": "星の坑道",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:004.desc",
+   "jp": "星の坑道。{nl}勇者の祠へと通じる坑{nl}道だが、ドワーフたち{nl}が鉱石を採取するため{nl}に使用している。{nl}そのため、魔物が出現{nl}するのはごく稀である{nl}が、用心するにこした{nl}ことはない。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:005.name",
+   "jp": "慟哭の塔",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:005.desc",
+   "jp": "慟哭の塔。{nl}その昔、ここに魔物討{nl}伐にきた者たちが次々{nl}と魔物に倒された。{nl}沢山の者が、声をあげ{nl}て激しく悲しんだため{nl}慟哭の塔と名づけられ{nl}た。{nl}今も強力な魔物が内部{nl}を徘徊している。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:006.name",
+   "jp": "暗紫の森",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:006.desc",
+   "jp": "暗紫の森。{nl}ティアンディリーから{nl}西にある森。{nl}森の割には深くはなく{nl}資源も豊富なため、近{nl}隣住人からは大切にさ{nl}れているが、魔物被害{nl}が絶えないため、訪れ{nl}る人は年々減少してい{nl}る。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:007.name",
+   "jp": "漆黒の森",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:007.desc",
+   "jp": "漆黒の森。{nl}一年中、うっそうと茂{nl}っており、内部は暗い{nl}場所も多い。{nl}そのためか、いつしか{nl}人々は漆黒の森と呼ぶ{nl}ようになった。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:008.name",
+   "jp": "星海の海岸",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:008.desc",
+   "jp": "星海の海岸。{nl}星海に面している砂浜{nl}で、晴れた日は住人た{nl}ちの散歩コースになっ{nl}ている。{nl}また、夜になると満天{nl}の星空が見える。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:009.name",
+   "jp": "潮騒の洞窟",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:009.desc",
+   "jp": "洞窟内部にいても、潮{nl}騒が聞こえてくるため{nl}潮騒の洞窟と名づけら{nl}れた。{nl}海岸の奥にあるが、あ{nl}まり人は近づかない。{nl}魔物も出るため、警戒{nl}はしよう。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:010.name",
+   "jp": "人魚族の神殿",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:010.desc",
+   "jp": "人魚族の神殿。{nl}人魚族たちによる、星{nl}の勇者を奉るための神{nl}殿。{nl}神聖な場所のため、不{nl}用意な行動は慎もう。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:011.name",
+   "jp": "風の遺跡",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:011.desc",
+   "jp": "この場所は{nl}風使いたちに、とても{nl}重要視されており、{nl}風使いたちでも滅多に{nl}踏み入ることが{nl}出来ない神聖な場所。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:012.name",
+   "jp": "妖精の森",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:012.desc",
+   "jp": "妖精たちの住む不思議{nl}な森。{nl}風の遺跡のカギは{nl}この奥の泉にあり、{nl}ガーディアンに守られ{nl}ている。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:013.name",
+   "jp": "ボスティック火山",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:013.desc",
+   "jp": "ボスティック火山。{nl}この大陸で唯一の火山{nl}である。{nl}火山のため、歩くとき{nl}は細心の注意を{nl}払おう。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:014.name",
+   "jp": "街道",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:014.desc",
+   "jp": "アルシスからヴィンジ{nl}ー村、紅鏡の砂漠、{nl}コーンパルや星の坑道{nl}を繋ぐ街道。{nl}人とドワーフたちが協{nl}力し、最近出来た。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:015.name",
+   "jp": "魔境",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:015.desc",
+   "jp": "魔境。{nl}エルフの、しかもごく{nl}少数の者しか、道がわ{nl}からない、とてもとて{nl}も深い森。{nl}魔物の原種も徘徊して{nl}おり、踏み入るのなら{nl}ば、それ相応の準備が{nl}必要だ。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:016.name",
+   "jp": "ウォルフの裂け穴",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:016.desc",
+   "jp": "一般人が立ち入らない{nl}ように入り口には先代{nl}勇者が施した封印がさ{nl}れている。{nl}死の大地へと行くこと{nl}の出来る唯一の道。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:017.name",
+   "jp": "死の大地",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:017.desc",
+   "jp": "死の大地。{nl}ウォルフの裂け穴と魔{nl}界の門の途中にある。{nl}魔界の門が近いため、{nl}この場所の魔物は、{nl}他と比べて遥かに強大{nl}だ。{nl}そのため、大地も荒れ{nl}果て、人の住めるよう{nl}な場所ではない。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:018.name",
+   "jp": "魔界の門",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:018.desc",
+   "jp": "かつてはこの門から魔{nl}王が現れ、世界を奪お{nl}うとしていたが、先代{nl}勇者の力により、封印{nl}された門。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:019.name",
+   "jp": "神の塔",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:019.desc",
+   "jp": "神が住まうとされてい{nl}る、神聖な塔。{nl}この神聖な場所を、{nl}人々はあがめている。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:020.name",
+   "jp": "煌きの森",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:020.desc",
+   "jp": "煌きの森。{nl}神の塔へと続く森。{nl}とても静かで、清浄な{nl}空気が流れているが、{nl}最近は魔物も出没する{nl}ようになった。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:021.name",
+   "jp": "街外れの遺跡",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:021.desc",
+   "jp": "遙か昔、星の勇者が降{nl}り立った地という噂が{nl}ある遺跡。{nl}勇者ファンが訪れたり{nl}もする、有名な場所。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:022.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:022.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:023.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:023.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:024.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:024.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:025.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:025.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:026.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:026.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:027.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:027.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:028.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:028.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:029.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:029.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:030.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:030.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:031.name",
+   "jp": "幻の塔",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:031.desc",
+   "jp": "紅鏡の砂漠にごくまれに出現する塔。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:032.name",
+   "jp": "恵みの森",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:032.desc",
+   "jp": "この森ではどの季節に{nl}なっても常になにかの{nl}実がなり、住人たちか{nl}らは重宝されている。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:033.name",
+   "jp": "凍てついた洞窟",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:033.desc",
+   "jp": "魔界の門の近くにある{nl}氷で出来た洞窟。{nl}ウォルフの裂け穴の奥{nl}にあるため、中には強{nl}大な魔物で支配されて{nl}おり、うかつに踏み込{nl}むのは危険。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:034.name",
+   "jp": "安らぎの草原",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:034.desc",
+   "jp": "安らぎの草原。{nl}とても広く、どこを見{nl}渡しても草しか見えな{nl}い草原。{nl}また、近隣住人たちも{nl}たまにではあるが、こ{nl}こでピクニックなどを{nl}している。{nl}ただし、稀に魔物が出{nl}ることがある。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:035.name",
+   "jp": "静穏の平原",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:035.desc",
+   "jp": "静穏の平原。{nl}普段はとても穏やかな{nl}平原で、魔物などいな{nl}いかのように思われる{nl}が、強力な魔物が出没{nl}するため、油断ならな{nl}い。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:036.name",
+   "jp": "時の遺跡",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:036.desc",
+   "jp": "時の遺跡。{nl}中は複雑な作りになっ{nl}ており、また、様々な{nl}仕掛けや謎があるため{nl}うかつに入り込むと出{nl}られなくなる。{nl}立ち入るのならば準備{nl}してからにしよう。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:037.name",
+   "jp": "謎の迷宮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:037.desc",
+   "jp": "謎の迷宮。{nl}つい最近見つかった迷{nl}宮で、中がどうなって{nl}いるのか未だ解明され{nl}ておらず、中で迷子に{nl}なると非常に厄介だ。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:038.name",
+   "jp": "凍てついた洞窟",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:038.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:039.name",
+   "jp": "凍てついた洞窟",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:039.desc",
+   "jp": "魔界の門の近くにある{nl}氷で出来た洞窟。{nl}ウォルフの裂け穴の奥{nl}にあるため、中は強大{nl}な魔物で支配されてお{nl}り、うかつに踏み込む{nl}のは危険。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:040.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:040.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:041.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:041.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:042.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:042.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:043.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:043.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:044.name",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:044.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:045.name",
+   "jp": "エントランス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:045.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:046.name",
+   "jp": "混沌への回廊",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:046.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:047.name",
+   "jp": "混沌への回廊",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/DungeonName:047.desc",
+   "jp": "仮",
+   "en": "",
+   "max": 65535
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "source": "data/_Data/Event/Town/Town08/Top/Top.dat/04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00060",
+   "jp": "地震…どうして！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}火山からこんなに離れてるのに。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:000c4",
+   "jp": "この感じ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}地震じゃない、魔物だよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00125",
+   "jp": "振動ということは、{nl}まさか、地下から攻めるつもりか！？{nl}くっ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:001e6",
+   "jp": "目的地は、ここみたいだ。{nl}みんな、気をつけて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:0023e",
+   "jp": "でも、どうして魔物が攻めてくるのよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}火山から逃げ出したはずでしょう？{nl}一体どういうことなのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:0031a",
+   "jp": "ククククク…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}奇襲にも動じぬとは、さすがだな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:0037f",
+   "jp": "ウソ{esc:09}{esc:20}…{esc:09}{esc:02}こいつは、わたしたちが{nl}倒したはずなのに！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:003c1",
+   "jp": "地の炎は力の源…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この地にある限り、あの程度の傷で{nl}我が滅びることはない！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00420",
+   "jp": "確かに先の戦いでは、{nl}思わぬ不覚をとった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00454",
+   "jp": "だが{esc:09}{esc:20}、{esc:09}{esc:02}イレギュラーな存在である{nl}おまえたちが、この地で消えることに{nl}変わりはない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:004e5",
+   "jp": "おめでたい魔族だな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00513",
+   "jp": "一度敗れた俺たちを相手に、{nl}勝てる道理がどこにある！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00581",
+   "jp": "待って、タンゴ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この魔族、本当に強くなってる。{nl}前よりも、強い力を感じるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:005e2",
+   "jp": "真偽を知りたくば{nl}試してみるがよかろう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…すぐにわかる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:0062d",
+   "jp": "{esc:09}{esc:09}…………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00686",
+   "jp": "てやぁっ！！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:006de",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00732",
+   "jp": "…{esc:09}{esc:20}…{esc:09}{esc:02}フン。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:0075c",
+   "jp": "多少、力が上がっても、{nl}頭のニブさは変わらないようだな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:0079e",
+   "jp": "グレイ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:007cf",
+   "jp": "火山での後始末だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}行くぞ…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:0082a",
+   "jp": "おのれ、イレギュラーども。{nl}我が計画修正のため{esc:09}{esc:20}…{esc:09}{esc:02}{nl}消し去ってくれる！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:008e1",
+   "jp": "バ、バカな{esc:09}{esc:20}…{esc:09}{esc:02}まだ、これでもまだ…{nl}力が足りぬというのか{esc:0F}{esc:10}！{nl}おのれ{esc:09}{esc:20}…{esc:09}{esc:02}おのれぇ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:0095c",
+   "jp": "まだ、立ち上がるの！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}くっ………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:009be",
+   "jp": "迷うな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ためらえば、何度でも蘇るぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00a29",
+   "jp": "グレイ！{esc:09}{esc:20}？{esc:09}{esc:02}　わかったよ。{nl}ボクが終わらせる{esc:0F}{esc:0E}{esc:0E}{esc:10}！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00aa9",
+   "jp": "{esc:0F}{esc:0E}{esc:10}はぁぁぁっ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00b69",
+   "jp": "ぐぁぁぁぁあああああ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00c6c",
+   "jp": "……！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00cb5",
+   "jp": "や、やった{esc:09}{esc:20}…{esc:09}{esc:02}やったわ！{nl}今度こそ倒したのね。{nl}ワンダさんの勝ちよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00d0a",
+   "jp": "ああ。ほかの魔物も、{nl}ほとんど片づいたようだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00d4f",
+   "jp": "これでしばらくは、{nl}砦が襲われることもないだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00d98",
+   "jp": "はぁ…{esc:09}{esc:20}。{esc:09}{esc:02}長かったけど、{nl}これで、本当に一件落着ね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00e08",
+   "jp": "{esc:09}{esc:09}……………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00e4b",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ワンダさん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00efc",
+   "jp": "そんな、まさか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ウソよ…{esc:09}{esc:20}…{esc:09}{esc:02}星鍵が壊れるなんて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00f4a",
+   "jp": "バカな！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}勇者の武器は、不滅なはず…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00f84",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}力を使いすぎたようだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00fb1",
+   "jp": "グレイ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00fc6",
+   "jp": "力を…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どういう意味よ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:00ff2",
+   "jp": "言うまでもない…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:0100f",
+   "jp": "キサマらの旅は、ここで終わり{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…そういうことだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:01053",
+   "jp": "{esc:09}{esc:09}………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Top/Top.dat/04:010af",
+   "jp": "グレイと別れた",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

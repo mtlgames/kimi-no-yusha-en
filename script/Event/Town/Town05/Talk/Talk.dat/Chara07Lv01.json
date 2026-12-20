@@ -1,0 +1,279 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara07Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00079",
+   "jp": "どうしたの？{nl}ワタシになにか用かな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:000b4",
+   "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっき神殿に行った人がいたんでしょ？{nl}そのときの話、なにか知らないかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00122",
+   "jp": "あ～っ！　それなら覚えてるわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}剣士っぽい格好の子がね、{nl}一人で神殿に行っちゃったのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00198",
+   "jp": "あそこは、魔物が棲みついた{nl}ところでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:001d9",
+   "jp": "みんなで止めたんだけど、{nl}全然話を聞いてくれなかったの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:0024c",
+   "jp": "剣士…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}すまないがその話、もう少し詳しく{nl}聞かせてもらえないだろうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:002b2",
+   "jp": "ええっと、黒っぽい服装の人{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あと、白い髪と、長いマフラー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうそう！　大きな剣を持ってたわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00359",
+   "jp": "グレイだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:0039b",
+   "jp": "わたしもそう思う{esc:09}{esc:20}。{esc:09}{esc:02}{nl}きっと、間違いないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00402",
+   "jp": "しかし、なぜグレイが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00450",
+   "jp": "あの～{esc:09}{esc:20}、{esc:09}{esc:02}グレイ様というお名前は{nl}初めてお聞きしますが、{nl}どのようなお方なのでしょうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:004e2",
+   "jp": "そういえば、奥さんたちは{nl}グレイさんには会ってなかったのよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そうね……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:0054c",
+   "jp": "キザで、ネクラで、むっつりで、{nl}インケンで、口が悪くてその上、{nl}なに考えてるのかわからない{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:005e0",
+   "jp": "ティオちゃん、{nl}それじゃ説明になってないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00644",
+   "jp": "マー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00664",
+   "jp": "一言で言えばイヤミなやつよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:006b9",
+   "jp": "だが、ウデは確かだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}彼の本気は見ていないが、{nl}実力は相当なものだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:0073d",
+   "jp": "そんな人が、神殿にいるなら{nl}今回は、少しラクできそうだわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、そろそろ出発しましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:007e8",
+   "jp": "待つのじゃ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そなたたちに、折り入って頼みがある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:0084f",
+   "jp": "どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00873",
+   "jp": "そなたたちの魔物退治の旅{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わらわにも、{nl}協力させて欲しいのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:008d3",
+   "jp": "一族のためとはいえ、{nl}父の命をハカリにかけたわらわは{nl}族長の娘失格じゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00933",
+   "jp": "もはやわらわには、戦士として{nl}力を示すほか、道はないのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00986",
+   "jp": "本当にそうなのかな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}でも、それでシルクの気がすむなら、{nl}ボクは構わないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:009f0",
+   "jp": "色々なことを知らないと、{nl}見えない物もあると思うんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00a3d",
+   "jp": "どういう意味じゃ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}父上も同じようなことを{nl}言っておったが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00aba",
+   "jp": "ふふふ、親心ですわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}相変わらず、あの族長様らしい{nl}お考えですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00b3c",
+   "jp": "（族長の娘ってことは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}　シルクさんって、お姫様！？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00b91",
+   "jp": "え{esc:09}{esc:20}、{esc:09}{esc:02}ええぇぇぇぇえ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00bcd",
+   "jp": "どうしたのじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わらわの同行に、{nl}なにか不都合でもあるのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00c29",
+   "jp": "そ、そんなことないわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…ちょっとビックリしただけよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00c80",
+   "jp": "うむ。ならばよい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今後ともよろしく頼む！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00cc8",
+   "jp": "シルクが{nl}仲間になった！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00d1f",
+   "jp": "（シルクさんがお姫様だったり、{nl}　族長さんとドランコさんたちが{nl}　知り合いだったり…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00d8b",
+   "jp": "（どうしてウチの連中は、{nl}　いつもいつも{nl}　肝心なことを黙ってるのよ！？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00dde",
+   "jp": "…ィオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオちゃん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00e1d",
+   "jp": "…え{esc:09}{esc:20}？{esc:09}{esc:02}　なに、どうしたの！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00e6f",
+   "jp": "いい{esc:09}{esc:20}？{esc:09}{esc:02}　準備ができたら、{nl}すぐ神殿に渡るんだよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara07Lv01:00ebe",
+   "jp": "それくらい、ちゃーんとわかってるわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さぁ、それじゃ出発しましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

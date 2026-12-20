@@ -1,0 +1,118 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara12Lv00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00043",
+   "jp": "大通りに来てみたはいいけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}どの人がロヴィッサさんかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:000b4",
+   "jp": "おやまぁ{esc:09}{esc:20}…{esc:09}{esc:02}もしかして、{nl}おまえさんがババの依頼を{nl}受けてくれたのかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00118",
+   "jp": "ええ。あなたがロヴィッサさん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}マスターから詳しく説明を聞け、って{nl}言われて来たんだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00192",
+   "jp": "実はのぅ、{nl}見ての通り、このババは{nl}もう年老いておるじゃろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:001e6",
+   "jp": "え、ええ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:001fd",
+   "jp": "この年で恋なんぞ{nl}してみたいと思ってのぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00240",
+   "jp": "そこで、若返りのクスリを{nl}作っておったのじゃがな。{nl}材料が足りないのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:002a0",
+   "jp": "しかし、この老体では{nl}採りに行くこともできず…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:002e7",
+   "jp": "じゃから、おまえさんに{nl}頼みたいのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00326",
+   "jp": "なにを採って来ればいいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:0034b",
+   "jp": "{esc:03}スライム玉{esc:01}を二つじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:0037d",
+   "jp": "{esc:03}スライム玉{esc:01}…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確か{esc:05}スライム{esc:01}が落とすんだったわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:003d8",
+   "jp": "うむ。あやつらは{esc:05}恵みの森{esc:01}の{nl}{esc:05}跳ね橋のある付近{esc:01}に生息しとる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00431",
+   "jp": "こんなところかの。{nl}では、ババはギルドで待っておる。{nl}気をつけて行くのじゃぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:00495",
+   "jp": "スライムくらい楽勝よ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}マー、行くわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara12Lv00:004fd",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

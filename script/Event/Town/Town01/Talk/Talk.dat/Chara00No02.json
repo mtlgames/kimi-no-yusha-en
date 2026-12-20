@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town01/Talk/Talk.dat/Chara00No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No02:00048",
+   "jp": "あの雲の影響で、大陸に渡る人が{nl}少なくなってるみたいだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No02:00099",
+   "jp": "お客も減っちゃったし、{nl}なんかみんな、大変そうだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No02:000d7",
+   "jp": "運行再開したのに、{nl}乗る人がいないんじゃ、{nl}なんだかなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

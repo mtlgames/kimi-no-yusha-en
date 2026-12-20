@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/02:0003c",
+   "jp": "ぬぅうう…負けぬ。まだ負けられぬ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}憎しみを…怨嗟の叫びを{esc:09}{esc:20}…{esc:09}{esc:02}{nl}そして世界の全てを我が手にっ！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/02:0012b",
+   "jp": "再生能力！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そ、そんな…せっかく倒したと{nl}思ったのに！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/02:00176",
+   "jp": "違う{esc:09}{esc:20}！{esc:09}{esc:02}　力の質が変わっている。{nl}これは明らかな変異だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}くっ……やつの魔力は底無しか！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/02:00215",
+   "jp": "大丈夫。ボクたちはまだ戦える{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そして、これで最後にするんだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/02:00274",
+   "jp": "星光の輝きの下に！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いっけぇーーーーー！！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

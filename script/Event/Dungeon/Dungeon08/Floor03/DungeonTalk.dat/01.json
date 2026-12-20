@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon08/Floor03/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor03/DungeonTalk.dat/01:00044",
+   "jp": "見張りがいる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確かにシルクの言うとおりだな。{nl}嘘ではなかったということか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor03/DungeonTalk.dat/01:000ae",
+   "jp": "勇者様{esc:09}{esc:20}。{esc:09}{esc:02}残念ですが{nl}これ以上、気づかれないように{nl}進むのは無理のようです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor03/DungeonTalk.dat/01:00129",
+   "jp": "それじゃ、ここからが本番だね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor03/DungeonTalk.dat/01:0017d",
+   "jp": "ええと{esc:09}{esc:20}…{esc:09}{esc:02}派手に暴れればいいのよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}よぉし、気合い入れて行くわよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor03/DungeonTalk.dat/01:00209",
+   "jp": "マ{esc:09}{esc:20}！{esc:09}{esc:02}　マ{esc:09}{esc:20}！{esc:09}{esc:02}　マママーー！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor03/DungeonTalk.dat/01:0024d",
+   "jp": "そう、その調子よ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor03/DungeonTalk.dat/01:0029b",
+   "jp": "気合いを入れるのは結構だが、{nl}くれぐれもキミの魔法を、{nl}人質には当てるなよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor03/DungeonTalk.dat/01:002fd",
+   "jp": "わかってるわよ！{nl}そんなこと、するわけないでしょ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor03/DungeonTalk.dat/01:0036a",
+   "jp": "みんな、準備はいいよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}入り口の魔物を倒して、{nl}一気に進むんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

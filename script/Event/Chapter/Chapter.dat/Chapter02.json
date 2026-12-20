@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter02:00040",
+   "jp": "魔物を退治し、無事、ディンクから{nl}旅立つことができた、ワンダとティオ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter02:00090",
+   "jp": "飛空船で大陸へと渡ることができた{nl}一行は{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter02:00107",
+   "jp": "大陸の入り口、{nl}憩いの街アルシスへ到着したのだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter02:001a2",
+   "jp": "憩いの街{nl}アルシス",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter02:001dd",
+   "jp": "ここが{esc:05}アルシス{esc:01}ね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なかなかいいところじゃない。{nl}ゆっくり見てまわろうかなー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter02:00263",
+   "jp": "観光気分だなんて余裕だね。{nl}さすがティオちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter02:002aa",
+   "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}そ、そう{esc:09}{esc:20}。{esc:09}{esc:02}まずは街をまわって{nl}色々な情報を集めるのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…すいませーん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter02:00360",
+   "jp": "ちょっと聞かせて欲しいんだけど{nl}最近、魔物の被害とか{nl}おかしなことは起きてないかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter02:003bf",
+   "jp": "おかしなことねぇ……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ。そういう話なら、{nl}表通りに居るタンゴに聞くといい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter02:0042d",
+   "jp": "何かと目立つやつだから、{nl}多分すぐわかるはずだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、オレはもう行くぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter02:004c2",
+   "jp": "手がかりはつかんだわ！{nl}さーて、{nl}タンゴさんって人を捜すわよー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

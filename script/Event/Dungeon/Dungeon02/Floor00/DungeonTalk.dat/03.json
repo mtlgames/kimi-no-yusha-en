@@ -1,0 +1,265 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:0004b",
+   "jp": "ティオちゃん、大丈夫？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:00079",
+   "jp": "ええ…{esc:09}{esc:20}。{esc:09}{esc:02}まさか魔物…{nl}ゴーストが犯人だったなんて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:000cc",
+   "jp": "幽霊だけにね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:000f4",
+   "jp": "…{esc:09}{esc:20}…{esc:09}{esc:02}まぁ、いいわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これであの宿屋は救われたわ！{nl}さ、戻りましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:001b2",
+   "jp": "おじさん！{nl}幽霊、退治してきたわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:001ed",
+   "jp": "お！{esc:09}{esc:20}？{esc:09}{esc:02}　そうかいそうかい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:00227",
+   "jp": "正体は魔物{esc:09}{esc:20}…{esc:09}{esc:02}ゴーストだったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:00265",
+   "jp": "ま、魔物！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:00289",
+   "jp": "ええ。ちゃんと退治したから{nl}安心してちょうだい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:002d0",
+   "jp": "一体なんでオレの宿に{nl}魔物なんかが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:0030d",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:0034f",
+   "jp": "おじさん、ここって、{nl}冒険者とか旅人とかが{nl}よく来たりする？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:003a1",
+   "jp": "そ、そうだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:003c9",
+   "jp": "砂漠を渡る冒険者を{nl}弱らせる役目だったんじゃないかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:00416",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}そうやって、街を出たところで{nl}仕留めるつもりだったということか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:00477",
+   "jp": "うん。{nl}宿からはすぐに逃げだしたし{esc:09}{esc:20}…{esc:09}{esc:02}多分。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:004e4",
+   "jp": "そ、そうね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:0050a",
+   "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうだ{esc:09}{esc:20}…{esc:09}{esc:02}ものは頼みなんだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:0055b",
+   "jp": "なぁに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:0056e",
+   "jp": "ちゃんと退治できたかどうか{nl}確かめるために、今日だけ{nl}あの部屋に泊まってくれないか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:005d8",
+   "jp": "もちろん、お代はとらねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:0060a",
+   "jp": "いいわよ、倒したんだし{nl}出るワケがないもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:0067e",
+   "jp": "うん。{nl}ティオちゃん、よかったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:006b7",
+   "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　なにが？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:006e5",
+   "jp": "だって、タダで泊まれるから{nl}旅費が浮く{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:0072a",
+   "jp": "それは言わないの。{nl}さ、部屋に行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:0078e",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:007c3",
+   "jp": "その日の夜{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:00817",
+   "jp": "いやぁぁぁぁあ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:008a5",
+   "jp": "翌朝{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:008dd",
+   "jp": "お、おい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}夜中のあの声は一体なんだ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさかまた…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:00950",
+   "jp": "違うわよ！{nl}ネズミよネズミ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:009a1",
+   "jp": "そうそう。大きいのが、{nl}天井からボトリと落ちてきたんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:00a13",
+   "jp": "ああ、もう！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたし、ああいうの苦手なのよね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:00a62",
+   "jp": "キミたち、{nl}とりあえずは大丈夫そうだから{nl}今回の依頼は終了だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:00ab6",
+   "jp": "本当にありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これでお客も来るようになるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/03:00b07",
+   "jp": "それじゃ、ギルドに戻りましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "source": "data/_Data/Event/Town/Town01/Talk/Talk.dat/Chara01No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:00057",
+   "jp": "そういえば、はるか昔に、{nl}魔法で空を飛んで大陸に{nl}渡ろうという者がおったのぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:000b0",
+   "jp": "お主らも、そういった考えなら、{nl}やめておくがいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確実に力尽きて、下へと落ちる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:00113",
+   "jp": "生きたいのならば、なおさらじゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:00140",
+   "jp": "しかし{esc:09}{esc:20}…{esc:09}{esc:02}魔王が現れるだなんて…{nl}本当なのじゃろうか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うーむ{esc:09}{esc:20}…{esc:09}{esc:02}どうなんじゃろう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:001f2",
+   "jp": "しかし{esc:09}{esc:20}…{esc:09}{esc:02}魔王が現れるだなんて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}本当なのじゃろうか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うーむ{esc:09}{esc:20}…{esc:09}{esc:02}どうなんじゃろう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara01No00:0026f",
+   "jp": "どちらにせよ{esc:09}{esc:20}…{esc:09}{esc:02}魔王が現れるのは{nl}もっと先だといいのじゃが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

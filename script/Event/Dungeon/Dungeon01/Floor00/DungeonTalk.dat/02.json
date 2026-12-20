@@ -1,0 +1,97 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:0008c",
+   "jp": "あら、意外と人いるじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00126",
+   "jp": "そうだね{esc:09}{esc:20}。{esc:09}{esc:02}でも、この人数じゃ{nl}ちょっと厳しいかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00179",
+   "jp": "そうねぇ{esc:09}{esc:20}。{esc:09}{esc:02}って、あら…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あの後ろ姿…どこかで見たような…{esc:09}{esc:20}。{nl}{esc:09}{esc:02}…気のせいよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:001f7",
+   "jp": "ティオちゃん？　どうしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:0022b",
+   "jp": "ううん、なんでもないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00254",
+   "jp": "これより出発する！{nl}全員、気を引き締めろ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:0029a",
+   "jp": "あら、出発みたいね。{nl}ついて行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:002f9",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00364",
+   "jp": "うえー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}洞窟って本当、嫌だわぁー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:003ab",
+   "jp": "でも、この依頼を受けることにしたのは{nl}ティオちゃんだよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:003fc",
+   "jp": "うるっさいわねー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかってるわ。ちゃんとやるわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00475",
+   "jp": "マー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00495",
+   "jp": "あら、マー、どうし{esc:0F}{esc:0E}{esc:10}！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

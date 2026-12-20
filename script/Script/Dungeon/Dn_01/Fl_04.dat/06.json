@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_01/Fl_04.dat/06.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_01/Fl_04.dat/06:0000d",
+   "jp": "この奥、キメラ多し！{nl}注意されたし！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

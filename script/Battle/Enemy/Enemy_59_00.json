@@ -1,0 +1,48 @@
+{
+ "source": "data/_Data/Battle/Enemy/Enemy_59_00.dat",
+ "format": "enemy_ai",
+ "entries": [
+  {
+   "id": "Battle/Enemy/Enemy_59_00:0680",
+   "jp": "ハハハ…その程度か",
+   "en": "",
+   "max": 19,
+   "op": "battle_msg"
+  },
+  {
+   "id": "Battle/Enemy/Enemy_59_00:0698",
+   "jp": "我の本当の力…",
+   "en": "",
+   "max": 19,
+   "op": "battle_msg"
+  },
+  {
+   "id": "Battle/Enemy/Enemy_59_00:06b0",
+   "jp": "…見せてやろう！",
+   "en": "",
+   "max": 19,
+   "op": "battle_msg"
+  },
+  {
+   "id": "Battle/Enemy/Enemy_59_00:0834",
+   "jp": "――こうなったら…",
+   "en": "",
+   "max": 19,
+   "op": "battle_msg"
+  },
+  {
+   "id": "Battle/Enemy/Enemy_59_00:084c",
+   "jp": "ぼくのとっておきを",
+   "en": "",
+   "max": 19,
+   "op": "battle_msg"
+  },
+  {
+   "id": "Battle/Enemy/Enemy_59_00:0864",
+   "jp": "見せてやるでし！",
+   "en": "",
+   "max": 19,
+   "op": "battle_msg"
+  }
+ ]
+}

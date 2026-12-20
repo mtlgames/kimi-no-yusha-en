@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara02No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:0005a",
+   "jp": "あ、シルク様。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:00073",
+   "jp": "なんじゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:00095",
+   "jp": "このようなものを{nl}手に入れたのですが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よければお使いください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:000f4",
+   "jp": "{esc:03}まじかる草{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:0012c",
+   "jp": "すまないのぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:00145",
+   "jp": "いえ、シルク様のためなら{nl}このようなこと、{nl}苦ではありませんわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:0019b",
+   "jp": "感謝する。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:001bd",
+   "jp": "さて、では、{nl}わらわたちは行くとしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:001ef",
+   "jp": "ご武運を。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:00258",
+   "jp": "シルク様、わたしたちは、{nl}いつでもシルク様の味方です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No01:00298",
+   "jp": "わたしたちの力が必要になったら{nl}お声をおかけくださいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

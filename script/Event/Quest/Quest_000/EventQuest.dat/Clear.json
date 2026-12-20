@@ -1,0 +1,48 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_000/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_000/EventQuest.dat/Clear:0004f",
+   "jp": "今帰ったわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}約束通り、魔物は倒してきたわ。{nl}証拠は…ええと……ええと{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_000/EventQuest.dat/Clear:000ae",
+   "jp": "ふむ{esc:09}{esc:20}…{esc:09}{esc:02}あれから目撃情報はないし、{nl}そのボロボロの格好を見れば{nl}何をしてきたか、わかるってモンだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_000/EventQuest.dat/Clear:0012c",
+   "jp": "ほら、報酬だ。{nl}その代わり、なにかあったら、{nl}また頼むぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_000/EventQuest.dat/Clear:0017c",
+   "jp": "{esc:03}３００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_000/EventQuest.dat/Clear:001c3",
+   "jp": "もちろんよ。{nl}これからもわたしに任せなさい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_000/EventQuest.dat/Clear:001f9",
+   "jp": "ちょちょいのちょいで{nl}片付けてあげる！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

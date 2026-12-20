@@ -1,0 +1,216 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:0004f",
+   "jp": "こ、これが、お宝…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00072",
+   "jp": "う～ん。{nl}ちょっと想像してたのとは{nl}違うわねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:000de",
+   "jp": "……変な銅像。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00104",
+   "jp": "まったくだぜ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}この変なモンがお宝とはな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:0014d",
+   "jp": "大体なんだよ、この無表情なツラは！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}価値のカケラも感じられねぇ！{nl}人形に縁のない、オレでもわかるぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:001d1",
+   "jp": "うるさいわね、{nl}人形はアンタじゃないのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00212",
+   "jp": "ま、まぁ…少し落ちついて{esc:09}{esc:20}。{esc:09}{esc:02}{nl}腐ってもお宝なんだし、{nl}仕事なんだから、持って帰りましょ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:002ce",
+   "jp": "きゃあっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00328",
+   "jp": "やばぁ…。{nl}ちょっと、戻すわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00396",
+   "jp": "えっ！？{nl}揺れが止まった…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:003e7",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}どうやら、{nl}この宝を取ると洞窟が崩れる仕組みに{nl}なっているようだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00476",
+   "jp": "あらあら、それじゃ、{nl}お仕事は失敗かしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}これが目的のものならば…だけど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:004d3",
+   "jp": "ど、どうするのよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00520",
+   "jp": "{esc:09}{esc:09}……………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00579",
+   "jp": "まぁまぁ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:0059d",
+   "jp": "皆さま、この上には{nl}確か町がありましたわよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:005e2",
+   "jp": "それを取ると、上の町もろとも{nl}崩れてしまう危険がある{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人もおっしゃってますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:0067b",
+   "jp": "像を取れば生き埋め…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}取らなきゃ、お仕事失敗…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふふっ…危険な板ばさみねぇ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00712",
+   "jp": "困ったわねー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一体、どうしろっていうのよー…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00787",
+   "jp": "{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}カンタンな話{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…{esc:09}{esc:20}…{esc:09}{esc:02}お宝の代わりが…あればいい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:007ee",
+   "jp": "宝の代わりって、どこにそんなものが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}あら、それはなに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00838",
+   "jp": "{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}そこに落ちてた古い銀貨{esc:09}{esc:20}。{esc:09}{esc:02}{nl}たくさんあるから…{nl}代わりに渡せばいい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:008a8",
+   "jp": "代わりって…。{nl}こんな古ぼけた銀貨を{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なにか、騙してるみたいで嫌な感じ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00934",
+   "jp": "そんなことないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あの銅像が、探してたお宝かどうかは{nl}まだ、わからないんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:009a4",
+   "jp": "そ、それはそうだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:009d4",
+   "jp": "なにがお宝なのかは、依頼主さんが{nl}判断することでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00a14",
+   "jp": "それに、なにも持って帰らないよりは{nl}全然いいと思うよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00a61",
+   "jp": "ワンダさん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00a87",
+   "jp": "そうね！{nl}それじゃ、それを持って{nl}{esc:05}バシャーン{esc:01}に帰りましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00adc",
+   "jp": "{esc:03}古い銀貨{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

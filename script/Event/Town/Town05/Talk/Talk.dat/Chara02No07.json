@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara02No07.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No07:00048",
+   "jp": "シルク様、{nl}今日はどちらまで、お出かけですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No07:0007e",
+   "jp": "ちょっとそこまで",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No07:00090",
+   "jp": "少し遠くまで",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No07:000b7",
+   "jp": "そうですか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}近くでも、魔物はおりますので{nl}お気をつけて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No07:00116",
+   "jp": "そうですか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}道中、魔物もおりますので{nl}お気をつけて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

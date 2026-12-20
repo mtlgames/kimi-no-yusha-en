@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:00063",
+   "jp": "よーし、あと一息だ。{nl}このまま行くよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:000a0",
+   "jp": "ちょ、ちょっと待って。{nl}少しくらい休ませてよ～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:00108",
+   "jp": "文句があるなら、魔物に言え！{nl}ティオ、今は集中あるのみだ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:0015e",
+   "jp": "あーもー！　わかったわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}好きなだけかかってきなさい。{nl}いくらでも、相手になってやるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:00215",
+   "jp": "ふぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これで終わりかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:00243",
+   "jp": "やっと終わったわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まぁ、思ったよりは楽に片付いたけど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:0028d",
+   "jp": "指揮官がいなければ、こんな物だろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もっとも、本隊と呼べるのは、{nl}神殿の魔物なのだろうがな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:002fc",
+   "jp": "勝ちは勝ちでしょ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さ、族長さんを連れて、人魚族の村に{nl}向かいましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

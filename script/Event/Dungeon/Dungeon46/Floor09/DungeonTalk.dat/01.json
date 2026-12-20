@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon46/Floor09/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon46/Floor09/DungeonTalk.dat/01:0002d",
+   "jp": "{esc:03}キミの記憶{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon46/Floor09/DungeonTalk.dat/01:0005d",
+   "jp": "{esc:05}混沌への回廊{esc:01}を{nl}クリアした！！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara00No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:00048",
+   "jp": "{esc:05}コーンパル{esc:01}の様子がおかしいって{nl}聞いたけど{esc:09}{esc:20}…{esc:09}{esc:02}ドワーフ…大丈夫かな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}心配だなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:000b7",
+   "jp": "無事を祈ってみたら？",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:000cd",
+   "jp": "手紙を書いてみたら？",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:000fc",
+   "jp": "うん{esc:09}{esc:20}…{esc:09}{esc:02}そうだね。{nl}そうする！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:00139",
+   "jp": "ドワーフたち{esc:09}{esc:20}…{esc:09}{esc:02}無事でいてね…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:0017e",
+   "jp": "うん…そうだね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}手紙{esc:09}{esc:20}…{esc:09}{esc:02}書いてみるよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No01:001cb",
+   "jp": "あ{esc:09}{esc:20}…{esc:09}{esc:02}でも…住所わかんないや…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

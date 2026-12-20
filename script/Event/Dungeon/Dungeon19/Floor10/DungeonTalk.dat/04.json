@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00047",
+   "jp": "神はともかく、{nl}あのプロキオンだけは{nl}確実に破壊しなくてはな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:0009b",
+   "jp": "だが果たして、{nl}グレイの攻撃でも壊れなかった{nl}装甲が、俺たちに破れるか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00111",
+   "jp": "大丈夫。{nl}心配しないで。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00140",
+   "jp": "グレイが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ボクたちに道を作ってくれた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00187",
+   "jp": "無駄なことなんて何もない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ううん、全てを無駄にしないためにも{nl}ボクたちは、勝たなくちゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00220",
+   "jp": "（グレイ…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00244",
+   "jp": "神名は、さがっていて{esc:09}{esc:20}。{esc:09}{esc:02}{nl}たぶん、この戦いが最後になるはず…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:0029f",
+   "jp": "きっと{esc:09}{esc:20}…{esc:09}{esc:02}{nl}これで、終わりにしてみせるから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:0030c",
+   "jp": "そうよ。{nl}また、約束するわね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00365",
+   "jp": "デューク。{nl}どこか安全なところに！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:0039e",
+   "jp": "神名を{esc:09}{esc:20}…{esc:09}{esc:02}守ってあげて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

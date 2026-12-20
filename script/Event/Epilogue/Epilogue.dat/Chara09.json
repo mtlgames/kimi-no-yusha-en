@@ -1,0 +1,615 @@
+{
+ "source": "data/_Data/Event/Epilogue/Epilogue.dat/Chara09.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00042",
+   "jp": "セバスチャン{esc:09}{esc:20}、{esc:09}{esc:02}{nl}ブラックコーヒーに{nl}ハニートーストをお願い！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:000b5",
+   "jp": "はいでげす～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00171",
+   "jp": "ふんふんでげす～～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:001de",
+   "jp": "できたでげす～。{nl}運んでくれでげすよ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0023d",
+   "jp": "ハイムちゃん、これ運んでくれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00269",
+   "jp": "はーい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0028f",
+   "jp": "いやぁ、セバスくん、{nl}仕事が早くて助かるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:002c5",
+   "jp": "そうでげすか～？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:002ed",
+   "jp": "そうそう{esc:09}{esc:20}。{esc:09}{esc:02}料理だけじゃなく、{nl}キミが淹れるコーヒーは{nl}うまいって評判なんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0034c",
+   "jp": "そ、そういわれると{nl}うれしいでげすよ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:003aa",
+   "jp": "片付け終わったキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:003ec",
+   "jp": "ああ、ベージュコウモリくん、{nl}ご苦労様。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0042b",
+   "jp": "キミの掃除はとても丁寧でいいよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}店がキレイだって、言われているのも{nl}キミのおかげだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:004a1",
+   "jp": "当然キー。{nl}ボクにかかれば掃除くらい簡単キー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:004e6",
+   "jp": "さて、ちょうど、人もはけたし、{nl}キミたちは休憩してきていいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0053b",
+   "jp": "了解キー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0057e",
+   "jp": "はいでげす～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:005ee",
+   "jp": "今日も大盛況でげすね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00611",
+   "jp": "ボクが掃除してるんだから{nl}当然キー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0063f",
+   "jp": "それにしても、ここで働き始めて{nl}結構経ったでげすね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0067f",
+   "jp": "あと少しで、軍団再結成のための{nl}軍資金がたまるキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:006bd",
+   "jp": "そうでげすな～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっぱりそのときは、{nl}こことお別れなのでげすかね～？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00714",
+   "jp": "当然キー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00729",
+   "jp": "それは少し寂しいでげす～…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00750",
+   "jp": "セバス、どうしたキー{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ボクの目的は軍団の再結成だキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0079a",
+   "jp": "ボクの目的…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:007b3",
+   "jp": "そうキー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:09}{esc:0C}{esc:05}ボクらの{esc:01}{esc:09}{esc:02}目的は魔王軍団再結成だキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00801",
+   "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0082a",
+   "jp": "ハイム様もそれを目標に{nl}がんばってるキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0085e",
+   "jp": "そうでげすが{esc:09}{esc:20}、{esc:09}{esc:02}ここのマスターは{nl}魔族であるあっしらをなにも言わず、{nl}雇ってくれたわけでげすから…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:008d1",
+   "jp": "恩を返してからのほうが{nl}いいと思っているんでげすよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00911",
+   "jp": "確かにそうだキー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、それは{nl}ハイム様が決めることキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0095e",
+   "jp": "そうでげすが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00979",
+   "jp": "セバス、うるさいキー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ボクらにできることは、{nl}働くことキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:009c8",
+   "jp": "だから、がんばって働くキー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それが恩返しだと思えばいいキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00a18",
+   "jp": "ベージュコウモリ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}珍しくいいこと言うでげすね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00a5e",
+   "jp": "珍しくは余計キー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00a7b",
+   "jp": "それじゃ、そろそろ戻るでげすよ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00b0b",
+   "jp": "ただいま、戻ったでげすよ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00b3f",
+   "jp": "ああ、ちょうどよかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}セバスくん、急いでここに{nl}書いてあるものを作ってくれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00ba0",
+   "jp": "は、はいでげす～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00bbd",
+   "jp": "ベージュコウモリくんは{nl}１番、１０番、１３番テーブルを{nl}片付けてきてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00c3e",
+   "jp": "了解キー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00c60",
+   "jp": "ベージュコウモリ隊、{nl}来るキー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00cc5",
+   "jp": "キー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00cd6",
+   "jp": "キー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00d23",
+   "jp": "キー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00d34",
+   "jp": "キー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00d4b",
+   "jp": "キー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00d94",
+   "jp": "ベージュコウモリくん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こんなに入ってきたら{esc:09}{esc:20}…{esc:09}{esc:02}{nl}お客さんの邪魔になっちゃうよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00e08",
+   "jp": "ん…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんか前より数が増えてないか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00e40",
+   "jp": "それは気のせいだキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00e6e",
+   "jp": "そ、そう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00e92",
+   "jp": "ああ、そうそう、片付けだけど、{nl}キミ一人で大丈夫だよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミのウデは知ってるからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00ef7",
+   "jp": "わかったキー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00f1f",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ベージュコウモリ隊{nl}外でチラシ配ってくるキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00f97",
+   "jp": "キー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:00fe0",
+   "jp": "マスター、できたでげす～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01012",
+   "jp": "はいよ！{nl}ハイムちゃん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0103a",
+   "jp": "はーい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01071",
+   "jp": "さて{esc:09}{esc:20}…{esc:09}{esc:02}それじゃ、{nl}今日はもう店じまいといくか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:010b1",
+   "jp": "ハイムちゃん、{nl}看板しまってきてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01104",
+   "jp": "はーい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01117",
+   "jp": "セバスくんはご飯の用意を。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0116d",
+   "jp": "了解でげす～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01186",
+   "jp": "それと、ベージュコウモリくんは{nl}片付けをしてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:011f0",
+   "jp": "了解だキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01299",
+   "jp": "できたでげすよ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:012d6",
+   "jp": "それじゃ、いただこうか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01316",
+   "jp": "いただきまーす。{nl}いただきますでげすよ～。{nl}いただきますキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01391",
+   "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}おいしいわ、セバス。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:013be",
+   "jp": "うまいキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01411",
+   "jp": "そうだね{esc:09}{esc:20}。{esc:09}{esc:02}まかない料理なのに、{nl}ここまでの味が出せるなんて{nl}ある種これは才能だね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01474",
+   "jp": "は、恥ずかしいでげすよ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:014a6",
+   "jp": "そうだ{esc:09}{esc:20}、{esc:09}{esc:02}キミたち最近がんばってるから{nl}明日から少しだけど、{nl}給金アップしてあげるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0150b",
+   "jp": "それは本当でげすか～？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0152c",
+   "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}セバスくんは料理がうまいし、{nl}ハイムちゃんは接客が上手だし、{nl}ベージュコウモリくんは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0159b",
+   "jp": "掃除が上手だしね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミたちを雇ってから、{nl}この店は繁盛しっぱなしだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:015f4",
+   "jp": "本当に感謝してるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01613",
+   "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}ありがとうございますでげすよ、{nl}マスター…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01683",
+   "jp": "ありがとうキー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（これで、軍団再結成できる日が{nl}　近くなったキー）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01711",
+   "jp": "セバス、{nl}ボクのためにたくさん働くキー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}期待してるキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0175c",
+   "jp": "{esc:09}{esc:09}………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0177d",
+   "jp": "{esc:09}{esc:0C}{esc:05}ハイム様のために{esc:01}{esc:09}{esc:02}がんばれキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:017b2",
+   "jp": "そ、そうでげすな～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:01803",
+   "jp": "さぁ、あっしらも明日から{nl}またがんばるでげすよ～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara09:0183f",
+   "jp": "キー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

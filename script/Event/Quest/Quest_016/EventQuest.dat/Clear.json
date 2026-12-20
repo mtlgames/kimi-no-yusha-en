@@ -1,0 +1,181 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_016/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00064",
+   "jp": "お、おかえり。{nl}どうだ{esc:09}{esc:20}？{esc:09}{esc:02}　見つかったか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0009e",
+   "jp": "皆さんが協力してくださった{nl}おかげで、無事見つかりました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:000ef",
+   "jp": "おぉ！　そうか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0013b",
+   "jp": "ほらよ、報酬だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00162",
+   "jp": "{esc:03}戦斧術・強壁{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0019c",
+   "jp": "また次も頼むぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:001c4",
+   "jp": "ええ。それじゃ、失礼するわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0022b",
+   "jp": "族長…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたの言葉で気づかされました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ありがとうございます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00286",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:002cc",
+   "jp": "はい。師匠様にも認められるよう、{nl}わたくしたち、祈っておりますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0031a",
+   "jp": "では、族長、奥方、失礼します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0037d",
+   "jp": "認められるといいですわね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:003c7",
+   "jp": "そうね。あれだけ必死なんだから{nl}受かって欲しいわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00436",
+   "jp": "きっと大丈夫だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00460",
+   "jp": "え？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0047c",
+   "jp": "ね{esc:09}{esc:20}？{esc:09}{esc:02}　ドランコ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:004d0",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00516",
+   "jp": "なんか怪しいわねー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00535",
+   "jp": "ワンダさん、なにか隠してるでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:0056f",
+   "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　なにも隠してないよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:005c5",
+   "jp": "いーえ、わたしの女のカンが{nl}怪しいって言ってるわ！{nl}さぁ、白状しなさい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00658",
+   "jp": "わぁ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00697",
+   "jp": "勇者様！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:006ca",
+   "jp": "ふふ～。楽しそうでいいですわね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Clear:00725",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara10Lv00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:00054",
+   "jp": "なんだい？{nl}今、忙しいんだけど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:0008b",
+   "jp": "{esc:09}{esc:09}………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（なぁに、このおばあさん。{nl}　嫌な感じねー…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:000eb",
+   "jp": "アカツキ屋ですけど、{nl}なにかご注文があったそうね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:00134",
+   "jp": "ああ、アカツキ屋かい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そういえば連絡をしたような。{nl}そうだねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:00189",
+   "jp": "やくそうを三つ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:001a6",
+   "jp": "やくそう三つね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:001c1",
+   "jp": "と思ったけど、やっぱり、{nl}解毒薬を五つにしようかねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:0020e",
+   "jp": "解毒薬ね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:00230",
+   "jp": "ちょっと待ってくれるかい？{nl}やっぱり、目薬にするよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:0027b",
+   "jp": "目薬ね。いくつ必要なの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:002ab",
+   "jp": "いやいや{esc:09}{esc:20}…{esc:09}{esc:02}やっぱり{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:002e1",
+   "jp": "んもう！{esc:09}{esc:20}！{esc:09}{esc:02}　なんなのよ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっきっから！{nl}コロコロ注文変えないでよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:0034d",
+   "jp": "おやまぁ、怖い子だねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあ、上やくそう２個頼むよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:003a6",
+   "jp": "上やくそうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:003cc",
+   "jp": "ちょっと待っておくれ。{nl}やっぱり{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:00409",
+   "jp": "もう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:00451",
+   "jp": "はー{esc:09}{esc:20}…{esc:09}{esc:02}あのおばあさん、{nl}ぜんっぜん、決めないんだもの。{nl}イライラしちゃうわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:004d1",
+   "jp": "マー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara10Lv00:004f1",
+   "jp": "大丈夫よ。{nl}さ、注文も取れたし、{nl}次行きましょう、次。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

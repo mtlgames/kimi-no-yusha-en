@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Town/Town06/Talk/Talk.dat/Chara00No04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:0005a",
+   "jp": "フィジェ、よかったら{nl}これを持って行きなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:0009d",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　でも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:000cd",
+   "jp": "いいからいいから{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ、きっとキミの旅に{nl}役立つと思うんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:0011c",
+   "jp": "だから、受け取ってくれるかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:00152",
+   "jp": "あ、ありがとうございます。{nl}大切に{esc:09}{esc:20}…{esc:09}{esc:02}使わせてもらいます…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:001aa",
+   "jp": "{esc:03}妖精のペンダント{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:001e8",
+   "jp": "キミが喜んでくれてなによりだよ。{nl}それじゃ、失礼するね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:0022a",
+   "jp": "は、はい！{nl}その{esc:09}{esc:20}…{esc:09}{esc:02}ありがとうございますっ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:002bf",
+   "jp": "フィジェ、ケガしないようにな。{nl}気をつけるんだぞ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No04:002fb",
+   "jp": "はい。気をつけます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

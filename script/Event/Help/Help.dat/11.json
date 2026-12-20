@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Help/Help.dat/11.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Help/Help.dat/11:0002e",
+   "jp": "勇者日記内のストーリーピースで{nl}今までの物語を{nl}振り返ることができます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/11:0007f",
+   "jp": "イベント中に表示されたグラフィックは{nl}ここで確認することができます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/11:000e3",
+   "jp": "ストーリーピースは{nl}選択肢などの分岐により{nl}内容が変わるところが存在します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/11:00138",
+   "jp": "今まで歩んできた道すじ、{nl}過去にあった出来事、{nl}あの時に取った選択…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/11:00187",
+   "jp": "旅の合間に、{nl}それらを振り返ってみるのも{nl}いいでしょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

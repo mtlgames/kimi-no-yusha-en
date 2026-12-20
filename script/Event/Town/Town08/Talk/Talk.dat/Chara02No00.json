@@ -1,0 +1,209 @@
+{
+ "source": "data/_Data/Event/Town/Town08/Talk/Talk.dat/Chara02No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:00048",
+   "jp": "やぁ、勇者様たち{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにかあれば助けてやってくれって{nl}言われてるんでね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:000ae",
+   "jp": "この城塞とか、この辺のこととかで、{nl}なにか知りたいことはあるかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:000fa",
+   "jp": "この城塞のこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:0010a",
+   "jp": "この辺りのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:0011a",
+   "jp": "あなたについて",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:00136",
+   "jp": "そうだねぇ。{nl}この城塞はかなり昔に作られたんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:00172",
+   "jp": "ここは昔から、{nl}魔物と戦っていたんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:001b1",
+   "jp": "昔はよく、魔物が出たって言えば、{nl}遠征に行ってたんだけど、最近じゃ、{nl}それも厳しくなってきてねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:0021c",
+   "jp": "本当{esc:09}{esc:20}…{esc:09}{esc:02}さっさと平和が{nl}来てほしいねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:00263",
+   "jp": "ああ、あんたたちに{nl}嫌味を言ってるんじゃないからね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}気を悪くしないでおくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:002c2",
+   "jp": "そうそう、この城塞、古いけど、{nl}割と丈夫だから、安心しなさいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:0030c",
+   "jp": "それと、ここのやつらはみんな、{nl}血の気が多いけど、悪いやつらじゃ{nl}ないからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:00370",
+   "jp": "誤解だけはしないでおくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:0039c",
+   "jp": "この辺か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}正直、なにもないんだけどねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:003da",
+   "jp": "そうだねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ、近くと言えば、{nl}{esc:05}ファミル{esc:01}があるねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:00434",
+   "jp": "あそこの騎士と、うちの兵士たち{esc:09}{esc:20}…{esc:09}{esc:02}{nl}あんまり仲がよくなかったりも{nl}するんだけど、",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:004a0",
+   "jp": "なんだかんだ言って、{nl}いざというときは、協力してくれるから{nl}頼りにはしてるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:004f7",
+   "jp": "でも、あたしは{nl}あんな堅苦しい騎士なんて{nl}好きじゃないんだけどねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:0054b",
+   "jp": "あたしかい{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あたしは、ここで兵士たちの{nl}身のまわりを世話してるんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:005a4",
+   "jp": "礼儀とか礼節とかは{nl}{esc:05}ファミル{esc:01}の騎士様よりも、{nl}よくはないけど、",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:005fc",
+   "jp": "悪いやつらじゃないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:0061d",
+   "jp": "荷物運びのときとかは、{nl}手伝ってくれるし、{nl}意外と頼りになる連中だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:0067b",
+   "jp": "とまぁ、こんなものさ。{nl}どうだい{esc:09}{esc:20}？{esc:09}{esc:02}　わかったかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:006cf",
+   "jp": "ええ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:006e0",
+   "jp": "ほかに聞きたいことはあるかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:0070a",
+   "jp": "ある",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:00710",
+   "jp": "特にない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:00733",
+   "jp": "そうかい。{nl}それじゃ、あたしは仕事があるから{nl}失礼させてもらうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara02No00:0077e",
+   "jp": "また、なにか聞きたいことがあれば、{nl}聞きにくるといい。{nl}それじゃあね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

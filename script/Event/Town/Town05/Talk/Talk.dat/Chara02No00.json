@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara02No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:00057",
+   "jp": "シルク様もがんばってらっしゃるから{nl}わたしたちも人ともう一度、{nl}仲良くなれるようにがんばります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:000cd",
+   "jp": "シルク様、{nl}よければこれをお持ちください{esc:09}{esc:20}。{esc:09}{esc:02}{nl}旅には必需品かと思いますわ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:0012f",
+   "jp": "{esc:03}精霊の粉{esc:01}を{nl}３個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:00176",
+   "jp": "うむ。感謝するぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:00193",
+   "jp": "勿体無いお言葉ですわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:001c1",
+   "jp": "さて、皆、行くぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:001de",
+   "jp": "お気をつけて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:00237",
+   "jp": "シルク様、お疲れになったら{nl}おやすみくださいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara02No00:00271",
+   "jp": "なにかと旅は大変だと思いますが、{nl}応援しておりますわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

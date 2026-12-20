@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_19/Fl_10.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_19/Fl_10.dat/03:00022",
+   "jp": "（大丈夫、{nl}　わたしたちならやれるわ…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_19/Fl_10.dat/03:00054",
+   "jp": "これが最後の戦いよ！{nl}みんな、準備はいい！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_19/Fl_10.dat/03:00087",
+   "jp": "はい",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/Dn_19/Fl_10.dat/03:0008d",
+   "jp": "いいえ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  }
+ ]
+}

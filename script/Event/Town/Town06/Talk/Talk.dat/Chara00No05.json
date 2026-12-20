@@ -1,0 +1,153 @@
+{
+ "source": "data/_Data/Event/Town/Town06/Talk/Talk.dat/Chara00No05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:0005a",
+   "jp": "勇者様、従者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}フィジェのこと、{nl}ありがとうございます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:000a5",
+   "jp": "こうして無事、戻って来れたのも{nl}勇者様たちのおかげ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}感謝してもしたりません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00113",
+   "jp": "ボクたちは、なにもしてないよ。{nl}フィジェが、がんばったからだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00199",
+   "jp": "ねぇ、フィジェ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:001c1",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　あ{esc:09}{esc:20}…{esc:09}{esc:02}はい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:001fb",
+   "jp": "でも、ワンダさんたちが{nl}力強く僕たちを導いてくれたから{nl}今があるんですよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:0027c",
+   "jp": "そうだぜ、勇者様。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:002d1",
+   "jp": "だから、ワンダさん、{nl}謙遜しないでください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00332",
+   "jp": "そうよ。ワンダさんがいたから{nl}魔王を倒すことができたのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00376",
+   "jp": "ワンダさんがいなかったら{nl}きっと、勝てなかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:003de",
+   "jp": "そうですよ。ワンダさん、{nl}感謝しています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:0041f",
+   "jp": "二人とも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00467",
+   "jp": "おいおい、フィジェ。{nl}オレの言葉を取るなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:0049d",
+   "jp": "それにオレ、勇者様だけじゃなく、{nl}フィジェにも言いたかった{nl}言葉なんだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:004fd",
+   "jp": "勇者様、従者様、それにフィジェ。{nl}感謝している。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00537",
+   "jp": "これからも、がんばってくれよな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:0056f",
+   "jp": "はい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:005b1",
+   "jp": "そろそろ行こう。{nl}ほかにも用があるしな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:005f0",
+   "jp": "はい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00655",
+   "jp": "これで平和になるはずなんだが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}妙に変な空気を感じるな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}気のせいか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:006b8",
+   "jp": "フィジェ、魔王を倒したってのは{nl}わかるが{esc:09}{esc:20}…{esc:09}{esc:02}変な感じがするから{nl}気をつけろよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town06/Talk/Talk.dat/Chara01No05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No05:00048",
+   "jp": "フィジェ、やるねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔王を倒しちまうなんて。{nl}さすが雪使いだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No05:0009b",
+   "jp": "同じ風使いの一族として{nl}誇りに思うよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

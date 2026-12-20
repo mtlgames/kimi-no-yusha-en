@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_20/Fl_13.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_20/Fl_13.dat/02:00040",
+   "jp": "依頼受注により{nl}新しいマップがオープンしました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

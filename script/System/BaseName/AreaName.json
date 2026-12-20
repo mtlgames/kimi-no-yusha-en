@@ -1,0 +1,126 @@
+{
+ "source": "data/_Data/System/BaseName/AreaName.dat",
+ "format": "basename",
+ "entries": [
+  {
+   "id": "System/BaseName/AreaName:000.name",
+   "jp": "ティピカ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:000.desc",
+   "jp": "気候は温暖で、{nl}魔法都市リバーヒル、{nl}風港ディンクがある。{nl}大陸から離れているた{nl}め、田舎扱いされる。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:001.name",
+   "jp": "リベリカ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:001.desc",
+   "jp": "憩いの街アルシスと、{nl}ドワーフたちの住む街{nl}コーンパルがあり、{nl}また、この地方には砂{nl}漠がある。観光でこの{nl}地方を訪れるものも多{nl}いが、環境の厳しさに{nl}体調を壊すものもしば{nl}しば。体調管理には気{nl}をつけよう。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:002.name",
+   "jp": "カティモール",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:002.desc",
+   "jp": "交易の都市、{nl}ティアンディリーがあ{nl}り、どこへでも行きや{nl}すいためか、この地方{nl}を活動拠点として動い{nl}ている冒険者などが多{nl}い。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:003.name",
+   "jp": "バリエダ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:003.desc",
+   "jp": "この地方は７～８割が{nl}海で占められている。{nl}水場が近いためか、こ{nl}の地方には、バシャー{nl}ン、ファルコン、ファ{nl}ミル、レイングレイな{nl}どの大都市が、集中し{nl}ている。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:004.name",
+   "jp": "ムンド・ノーボ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:004.desc",
+   "jp": "特にこれといって目立{nl}つものや、街、村はな{nl}い。山々に囲まれてい{nl}るということもあり、{nl}手付かずの自然が{nl}多い。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:005.name",
+   "jp": "コナ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:005.desc",
+   "jp": "山に囲まれ、永久氷壁{nl}も近く、ここを訪れる{nl}人は少ない。{nl}また、強力な魔物も多{nl}く出現するため、充分{nl}注意したい。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:006.name",
+   "jp": "マラゴジッペ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:006.desc",
+   "jp": "地方の５割が森で占め{nl}られている。{nl}森の奥の方には、風使{nl}いの一族の村やエルフ{nl}の集落があったり、外{nl}界とあまり交流がない{nl}村が多い。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:007.name",
+   "jp": "アマレロ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:007.desc",
+   "jp": "冒険者ですら、容易に{nl}近づくことの出来ない{nl}未開の地が多く、また{nl}強大な魔物も出るため{nl}一般人は近づかない。{nl}興味本位で近づくのな{nl}らば、やめておいた方{nl}が懸命だ。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:008.name",
+   "jp": "ルマウン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:008.desc",
+   "jp": "全てが謎に包まれた地{nl}方。{nl}永久氷壁があり、調査{nl}隊も途中で断念するほ{nl}ど、険しい地である。",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:009.name",
+   "jp": "パーピュラセンス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/BaseName/AreaName:009.desc",
+   "jp": "神の塔と、{nl}クリスタルシティーが{nl}ある。{nl}この地方には、神の塔{nl}を見るために、多くの{nl}観光客が訪れる。",
+   "en": "",
+   "max": 65535
+  }
+ ]
+}

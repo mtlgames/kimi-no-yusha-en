@@ -1,0 +1,993 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara04Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00071",
+   "jp": "ねぇ、ちょっといいかしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}わたしたち、あの黒い雲のこと{nl}調べているんだけど。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:000d0",
+   "jp": "雲だって{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…なんだ、あんたらは？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00111",
+   "jp": "見かけない顔だな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…まさか、あの人魚どもの{nl}仲間じゃねえだろうな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00173",
+   "jp": "に、人魚の仲間？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0018e",
+   "jp": "やっぱりそうか{esc:09}{esc:20}！{esc:09}{esc:02}　そんなやつらに、{nl}話すことなんて、なにもねぇよ。{nl}さっさと町から出て行けっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00243",
+   "jp": "マ{esc:09}{esc:09}！{esc:09}{esc:02}　マ{esc:09}{esc:20}！{esc:09}{esc:02}　マー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0027f",
+   "jp": "そうそう、マーの言う通りよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なによ、あの態度ーー！！{nl}ほんとガラの悪い町ね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0030c",
+   "jp": "変ね{esc:09}{esc:20}。{esc:09}{esc:02}アタシたちが前に来た時は、{nl}こんな雰囲気じゃなかったはずよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0038b",
+   "jp": "どうも、敵意を感じるな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}人魚がどうとか言っていたようだが。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:003d9",
+   "jp": "雲以外のことでも、何か問題を{nl}抱えているのかもしれないな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00448",
+   "jp": "考えていてもわからないよ。{nl}もっと話を聞いて{nl}ちゃんと教えてもらわないとね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:004e1",
+   "jp": "ねぇ、キミ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ボクたち町に着いたばかりなんだ。{nl}ちょっと、教えてくれないかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00551",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　…見ない顔だと思ったら、{nl}旅行者かなにかかい{esc:09}{esc:20}？{esc:09}{esc:02}{nl}しかし、あんたらもツイてないな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:005d1",
+   "jp": "黒い雲の噂は聞いてるだろ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}魔物が凶暴になる…とかさ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その発生源が、町の近くにあるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00651",
+   "jp": "場所、教えてくれないかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00683",
+   "jp": "ああ、あそこだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}海から突き出ている建物、見えるよな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}{esc:05}人魚族の神殿{esc:01}って呼ばれてる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00725",
+   "jp": "ちょっと待ってくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00751",
+   "jp": "そこまで知っていて、{nl}町の人々はどうして{nl}それを止めようとしない！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:007ab",
+   "jp": "無駄、無駄{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あの魚ども{esc:0F}{esc:10}いや、人魚どもが{nl}邪魔してるからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:007fc",
+   "jp": "海の中じゃ、勝ち目はないだろ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}しかも、最近じゃ魔物まで{nl}棲みついてるしな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0088a",
+   "jp": "魔物ってどういうこと！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさか、人魚族と魔物が{nl}手を組んでるっていうの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:008e5",
+   "jp": "さぁな。人外同士で手を組んで{nl}町を乗っとるつもりなのかもな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00938",
+   "jp": "でも、まさか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00953",
+   "jp": "とにかく、そういうわけで{nl}漁にも出れないし、物騒だからな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おれも、町を離れることに決めたよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:009cf",
+   "jp": "おっと{esc:09}{esc:20}、{esc:09}{esc:02}これはグチだったな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とにかく、あんたらも早いうちに{nl}帰ったほうが身のためだぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00a92",
+   "jp": "ねぇ、タンゴ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}船はムリでも、飛んで行ったら{nl}なんとかならないかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00b0a",
+   "jp": "{esc:05}人魚族の神殿{esc:01}ですか？{nl}難しいでしょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00b4b",
+   "jp": "海中から飛び道具を使われた場合、{nl}防ぐ方法がありません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00b9a",
+   "jp": "そっか。飛べる人も少ないし、{nl}やっぱり難しいよね{esc:09}{esc:20}。{esc:09}{esc:02}う～ん……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00c18",
+   "jp": "でも、おかしいですわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}人魚族と言えば、友好的な種族。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00c6f",
+   "jp": "確か、この町の人たちとも{nl}仲良く暮らしていたはずですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00cde",
+   "jp": "そうなの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}じゃあ、人魚族の行動には、{nl}なにか理由があるってこと？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00d5c",
+   "jp": "だが、魔物と手を組んだことは{nl}事実のようだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}放ってはおけない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00dd8",
+   "jp": "でも、それは町の人の話でしょ？{nl}人魚の人の話も、ちゃんと聞きたいな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00e29",
+   "jp": "ほぅ{esc:09}{esc:20}？{esc:09}{esc:02}　そなた、なかなか{nl}面白いことを言うものじゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00e8e",
+   "jp": "誰？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00efc",
+   "jp": "なにをしておる{esc:09}{esc:20}？{esc:09}{esc:02}{nl}こっちじゃ。こちらに来るのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00f50",
+   "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}こっちじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00faa",
+   "jp": "うむ、ここならよいじゃろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すまぬ。人目に触れると、{nl}何かとやっかいでな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01027",
+   "jp": "…………………！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01072",
+   "jp": "に、人魚！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01096",
+   "jp": "いかにも。{nl}わらわの名は、シルク{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そなたたちの言う人魚族じゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:010e7",
+   "jp": "ゆえあって、そなたらに{nl}伝えたいことがあるのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01130",
+   "jp": "ちょうどよかった。{nl}わたしたちも、あなたに{nl}聞きたいことがあるの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01188",
+   "jp": "魔物どもと手を組んだ理由じゃろう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}わらわが伝えたいのは、{nl}まさにそのことなのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01217",
+   "jp": "ふぅん{esc:09}{esc:20}…{esc:09}{esc:02}人魚族の村が人質にねぇ。{nl}それで仕方なく、従ってるってわけね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0129d",
+   "jp": "なるほど。理由はわかった。{nl}助けに行くべきだろうとも思う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:012ee",
+   "jp": "しかし、今の話だけでは証拠が弱い。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01328",
+   "jp": "ほぅ{esc:09}{esc:20}？{esc:09}{esc:02}　面と向かって、{nl}わらわをウソツキ呼ばわりするとは{nl}面白い男じゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01390",
+   "jp": "ウソだとは言った覚えなどないのだが{esc:09}{esc:20}？{esc:09}{esc:02}{nl}情報も含めて、事実関係は正確に{nl}お願いしたいものだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01437",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}言うわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0146b",
+   "jp": "ウソでもホントでもいいんだけど、{nl}これから一体どうするつもり？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:014ef",
+   "jp": "どうしたものかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01519",
+   "jp": "彼女としては、{nl}俺たちに村を救ってもらいたい{nl}ということなのだろうが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01577",
+   "jp": "そうは言っておらぬ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ただ、わらわは、誰かに本当のことを{nl}知って欲しかっただけなのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0160e",
+   "jp": "まぁ、この町の人たちじゃ、{nl}冷静に話を聞いてくれそうに{nl}ないものね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0168c",
+   "jp": "ねぇ、二人とも{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクは{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:016cb",
+   "jp": "（あ{esc:09}{esc:20}、{esc:09}{esc:02}また始まった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　ワンダさんの言うことなんて{nl}　全部聞かなくてもわかるわ！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01737",
+   "jp": "賛成する",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01741",
+   "jp": "反対する",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01767",
+   "jp": "言いたいことはわかってるわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}人魚たちを、助けに行きたいって{nl}言うんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:017d3",
+   "jp": "…うん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうしてわかったの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01810",
+   "jp": "ここまで、ずっと一緒に{nl}冒険してきたのよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それくらいわかるわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01870",
+   "jp": "行くって決めたら、止めたって{nl}無駄なんだから{esc:09}{esc:20}…{esc:09}{esc:02}いいわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっさと片付けちゃいましょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:018ea",
+   "jp": "ティオちゃん、ありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0193d",
+   "jp": "勇者様が、そうおっしゃるなら{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それから{esc:09}{esc:20}…{esc:09}{esc:02}さっきは俺も、{nl}少し言葉がすぎたようです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:019d5",
+   "jp": "本当か？{nl}本当に助けてくれるのじゃな！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01a14",
+   "jp": "それでは、そやつの先ほどの無礼も{nl}水に流してやるとしよう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01a85",
+   "jp": "海だけに、水に流すわけですわね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}言うことが、なかなかお上手ですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01b13",
+   "jp": "…ええと{esc:09}{esc:20}、{esc:09}{esc:02}ドランコさんと奥さんは{nl}ついてきてくれるとしても{esc:09}{esc:20}…{esc:09}{esc:02}{nl}アロマさんたちは、どうするの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01bc3",
+   "jp": "（人魚のお宝って、よく聞く話よね…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01bff",
+   "jp": "（それに、村を助けてあげれば、{nl}　お礼だって期待できちゃうかも！？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01c5a",
+   "jp": "そのもうけ話、乗っ{esc:0F}{esc:10}{nl}ううん{esc:09}{esc:20}。{esc:09}{esc:02}アタシたちも協力させて{nl}もらうわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01cba",
+   "jp": "そうそう、そうだぜ！　その通り！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今さら、ワザワザんなこと聞くなんて{nl}水くせぇってんだよ{esc:09}{esc:20}、{esc:09}{esc:02}海だけにな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01d7e",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01da1",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01dd5",
+   "jp": "ま、まぁいいわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とにかく、ワンダさんの決定に{nl}誰も文句はないってことね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01e5e",
+   "jp": "よかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}みんな、{esc:02}ありがとう{esc:01}！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01ef1",
+   "jp": "ちょっと待って{esc:09}{esc:20}！{esc:09}{esc:02}{nl}村を助けたいって言うんでしょ？{nl}そんなのダメよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01f51",
+   "jp": "ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうしてダメなの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01f92",
+   "jp": "そりゃあ、わたしだって{nl}助けてあげたいと思うわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01fdb",
+   "jp": "でも、今、人魚を助けたら{nl}わたしたちが、魔物の仲間だって{nl}疑われるかもしれないのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02038",
+   "jp": "そうかもしれないけど、{nl}人魚の人たちは、仕方なく{nl}協力しているんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02096",
+   "jp": "だったらなおさらよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}先に神殿に乗りこんで、{nl}あの黒雲を止めるの！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:020f8",
+   "jp": "そうすれば、村を人質にする意味だって{nl}なくなって、人魚たちが魔物に協力する{nl}必要もなくなるんじゃないかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0217a",
+   "jp": "う、うん…{esc:09}{esc:20}。{esc:09}{esc:02}でも、神殿に行くのを{nl}妨害して来る人魚の人たちは、{nl}どうすればいいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:021ea",
+   "jp": "そんなのパパーッと、{nl}空を飛んで{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0224a",
+   "jp": "ムリじゃな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それでは、格好の的であろう？{nl}神殿に着く前にハチの巣じゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:022b0",
+   "jp": "それに、空を飛ぶ魔物もおるのでな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まぁ、そなたが死を恐れぬツワモノなら{nl}試すのもよかろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02355",
+   "jp": "それって、さっきタンゴが{nl}説明してくれたよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:023b8",
+   "jp": "ふぅ……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}相変わらずキミは、{nl}人の話を聞かないようだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0243e",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}バカ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0246e",
+   "jp": "でも、なにか方法が！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:024be",
+   "jp": "ティオ様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それが思いつかないので、村を助ける{nl}という話になったのですわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02526",
+   "jp": "あーーーーーーーっ、もう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0254d",
+   "jp": "わかったわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}行くわよ、助けに行けばいいんでしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:025ce",
+   "jp": "ふむ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そなたたちの好意に感謝する。{nl}改めて、礼を言わせてもらおう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02634",
+   "jp": "じゃがその前に{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02664",
+   "jp": "そなたたちの実力、{nl}試させてもらう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:026d6",
+   "jp": "わぁ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0273c",
+   "jp": "ワンダさん！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02755",
+   "jp": "ティオ、勇者様を追うぞ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:027af",
+   "jp": "見たところ、{nl}ウデに自信があるようじゃが、{nl}水の中では、そうはいくまい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0288b",
+   "jp": "（予想以上じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　まさか、これほどとは！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:028d6",
+   "jp": "……………………？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:028f9",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:02}ムガッ{esc:09}{esc:09}…{esc:09}{esc:02}ゴボゴボゴボ………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02944",
+   "jp": "む…{esc:09}{esc:20}？{esc:09}{esc:02}　忘れておったわ。{nl}そなたたちは水の中では{nl}息ができぬのであったな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:029ac",
+   "jp": "一度、陸へあがるのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02a06",
+   "jp": "ちょっとあなた！{nl}どういうつもりよ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02a36",
+   "jp": "あやうく、死ぬところだったじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02a93",
+   "jp": "ティオちゃん、落ち着いて。{nl}シルクは悪い人じゃないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02ae0",
+   "jp": "今の戦い、シルクは{nl}本気じゃなかったでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02b16",
+   "jp": "やはり、見抜かれておったか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすがじゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02b84",
+   "jp": "どういうこと！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02bcd",
+   "jp": "戦いの前にも、試させてもらうと{nl}言っていたようだが？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02c18",
+   "jp": "うむ、一族の命がかかっておるのでな、{nl}お主たちの強さと、心を確かめ{nl}させてもらおうと思ったのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02cb4",
+   "jp": "（だからって、強引すぎるわよ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02cea",
+   "jp": "結果は言うまでもない。{nl}みごと合格じゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02d4d",
+   "jp": "よかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ところで、シルク。{nl}人魚族の村ってどこにあるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02da7",
+   "jp": "む、相変わらず呼び捨てのままか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…まぁよい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02df4",
+   "jp": "村は浜辺のほうにあるのじゃが、{nl}そなたたちに行ってもらいたいのは{nl}{esc:05}星海の海岸{esc:01}沿いの洞窟のほうじゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02e96",
+   "jp": "あれ、どういうこと？{nl}助けるのは、村の人じゃないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02ee1",
+   "jp": "そうあせるでない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}村と洞窟、{nl}人質は両方におるというワケじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02f32",
+   "jp": "同時に助けねば、危険にさらされる{nl}可能性が高いのでな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02fa3",
+   "jp": "事情はわかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、うかつに洞窟を攻めては{nl}人質が危険なのではないか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0300b",
+   "jp": "わらわが向かえば、そうじゃろうな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこに、お主たちを選んだ理由が{nl}ある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:03073",
+   "jp": "人魚族と険悪な関係にある{nl}人間相手に、人魚の人質を{nl}使うバカはおるまい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:030d1",
+   "jp": "なるほど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:030e8",
+   "jp": "そうやって、お主たちが洞窟に魔物を{nl}引きつけてくれれば、{nl}村のほうは手薄になるはずじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:03156",
+   "jp": "実力ある、そなたたちならば{nl}安心して任せられる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:03190",
+   "jp": "わらわは、その隙を{nl}突かせてもらうつもりじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:031d5",
+   "jp": "そういうことなら、せいぜい派手に{nl}暴れさせてもらうとしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0324c",
+   "jp": "でも、シルクは一人で大丈夫？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:03280",
+   "jp": "心配は無用じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ以上、迷惑をかけるわけには{nl}いかぬしな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:032dc",
+   "jp": "よろしく頼まれてくれ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}全ては、お主たちの活躍に{nl}かかっておるのじゃからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0336a",
+   "jp": "う、いやなプレッシャー、{nl}かけないで欲しいわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:033af",
+   "jp": "ねぇ、シルクさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もしも、人質を盾にされた場合、{nl}どうすればいいの？　作戦は失敗…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:03423",
+   "jp": "いや、構うことはない。{nl}洞窟に囚われておるのは、一人じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一族の命運と引きかえにはできぬ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:034c1",
+   "jp": "たった一人{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それだけ重要人物だということだな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:03512",
+   "jp": "そんなところじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わらわは、先に村に行く。{nl}お主たちの活躍、期待しておるぞ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:035ba",
+   "jp": "行っちゃった。{nl}それじゃ、ボクたちも出発しよう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

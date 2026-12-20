@@ -1,0 +1,181 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_043/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:0004f",
+   "jp": "ふぁぁぁぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00075",
+   "jp": "んん…{esc:09}{esc:20}？{esc:09}{esc:02}　その顔を見ると、{nl}上手くいったみてぇだな。{nl}ふあ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:000d1",
+   "jp": "ああ、上手くいった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:000fd",
+   "jp": "おおっ{esc:09}{esc:20}！{esc:09}{esc:02}　感謝するぜ。{nl}これで安心して眠れるぜ。{nl}ほらよ、報酬だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:0015c",
+   "jp": "{esc:03}錬銀・電乱撃{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00196",
+   "jp": "ところでよ、どうやって{nl}あのじーさんを黙らせたんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:001e1",
+   "jp": "それは{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00274",
+   "jp": "{esc:09}{esc:09}………………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:002d3",
+   "jp": "ギルドのおじさんも喜んでたし、{nl}無事解決してよかったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00322",
+   "jp": "ええ。ですが、あれだけのことで{nl}報酬をもらうのは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なんだか、申し訳ないです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:0038e",
+   "jp": "うーん、でも、{nl}タンゴも頑張ったじゃないか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:003f5",
+   "jp": "そうよ{esc:09}{esc:20}！{esc:09}{esc:02}　これは正当な報酬よ！{nl}依頼されてやったんだから{nl}いいのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00457",
+   "jp": "そうだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これであの老人も{nl}大人しくなるといいな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:004a9",
+   "jp": "いや{esc:09}{esc:20}…{esc:09}{esc:02}大人しくなるといいではなく、{nl}正しくは、{esc:05}大人しくな{esc:09}{esc:20}る{esc:01}{esc:09}{esc:02}だな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00538",
+   "jp": "でも、タンゴがまさか{nl}あそこまでやるとは思わなかったよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じーさんも、タジタジだったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:005d2",
+   "jp": "ねぇ、結局あのなぞなぞの答えって{nl}なんだったの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}わたし、全然わからなかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00640",
+   "jp": "なんだ？　キミはまさか{nl}あの程度の問題もわからなかったのか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…しょうがないな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:006ae",
+   "jp": "わ、悪かったわね！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こ、答えは何よ？{nl}みんなも知りたがってるわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00710",
+   "jp": "{esc:09}{esc:09}………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}答えは{esc:09}{esc:20}…{esc:09}{esc:02}春だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00759",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}は…春{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あーっ、そうかっ！　春っ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:007ab",
+   "jp": "タンゴさんって、{nl}結構ロマンチストなのね！{nl}ふふっ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:007f5",
+   "jp": "……な{esc:09}{esc:20}…{esc:09}{esc:02}何を言ってるんだキミは{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もう行くぞ！{nl}グズグズしているヒマはない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00890",
+   "jp": "……………春{esc:09}{esc:20}…{esc:09}{esc:02}春…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}雪がとけたら春…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…ステキ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:0090e",
+   "jp": "春か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオちゃん。{nl}ボクたちの旅も、そうなるといいね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:00968",
+   "jp": "ええ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

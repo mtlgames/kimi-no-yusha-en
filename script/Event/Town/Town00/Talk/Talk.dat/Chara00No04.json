@@ -1,0 +1,167 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara00No04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:0005a",
+   "jp": "ティオお嬢様と勇者様がいれば{nl}怖いものなしですよね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:000a5",
+   "jp": "そうでもないよ。{nl}ボクでも怖いものあるし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:000e6",
+   "jp": "そうなんですかい？{nl}ちなみに、なにが怖いんですかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:00131",
+   "jp": "バ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:0014f",
+   "jp": "バ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:0016b",
+   "jp": "バッタ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:0018d",
+   "jp": "バッタ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:001af",
+   "jp": "うん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:001cf",
+   "jp": "そりゃあ{esc:09}{esc:20}…{esc:09}{esc:02}意外ですなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:0022d",
+   "jp": "勇者らしくないわよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:0025b",
+   "jp": "そうですなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:002a4",
+   "jp": "外見で判断するな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに勇者様と言えど、{nl}苦手なものくらいはある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:00306",
+   "jp": "ティオ、キミも、勇者様に失礼だぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:00361",
+   "jp": "はいはい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:00385",
+   "jp": "本当、勇者さまのこととなると{nl}うるさくなるわねー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:003d0",
+   "jp": "何か言ったか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:003f6",
+   "jp": "いいえー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:00437",
+   "jp": "そなたたち、このようなところで{nl}油を売っていてよいのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:004af",
+   "jp": "う…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあ、そろそろ行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:004e7",
+   "jp": "ティオお嬢様、行ってらっしゃい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:00542",
+   "jp": "勇者様がバッタが苦手だったなんて{nl}ビックリしましたよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:00582",
+   "jp": "本当、{nl}人は見かけによらないですねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara00No04:005b2",
+   "jp": "でも、そういう一面があると{nl}なんか、かわいらしいですよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

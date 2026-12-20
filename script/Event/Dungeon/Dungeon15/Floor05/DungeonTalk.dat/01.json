@@ -1,0 +1,237 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00044",
+   "jp": "はわ{esc:09}{esc:20}…{esc:09}{esc:02}あ、あたしの顔に{nl}なにかついてますか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:000a5",
+   "jp": "違うわよ。{nl}そうじゃなくて！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:000cb",
+   "jp": "ただ、リュネートさんって、{nl}思ってたより全然スゴいんだなって、{nl}そう思っただけよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00133",
+   "jp": "ええっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00155",
+   "jp": "そ、そんな、あたしなんて生まれてから{nl}１５０年くらいしか経っていない{nl}まだまだ若僧のヒヨっ子ですよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:001f3",
+   "jp": "ふぅん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ねぇ、それじゃティオちゃんは何歳？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00240",
+   "jp": "じゅ、１４歳だけど{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なによ、いきなり…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00289",
+   "jp": "ふぅん、１４歳かぁ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:09}{esc:09}………{esc:09}{esc:20}…{esc:09}{esc:02}はぁ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:002d8",
+   "jp": "なんなのよ、そのため息は！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}失礼ね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00341",
+   "jp": "そうか、そういうことか！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00371",
+   "jp": "タンゴさん？{nl}いきなりどうしたのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:003ac",
+   "jp": "ずっと考えていたのだが、{nl}この{esc:05}魔境{esc:01}にいるという{nl}先代の従者の正体…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:0040a",
+   "jp": "エルフではないのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それなら、千年以上生きていたとしても{nl}不思議はない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00496",
+   "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}お話中にすいません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:004c3",
+   "jp": "あたしたちエルフ族は、{nl}そ、その従者にはなれないんですが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00516",
+   "jp": "どういう意味だ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:0053e",
+   "jp": "あぅ{esc:09}{esc:20}…{esc:09}{esc:02}すいません、ごめんなさいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00573",
+   "jp": "た、体質的に、その{esc:09}{esc:20}…{esc:09}{esc:02}ま、魔物の気に{nl}弱くなる時期があって、だから{esc:09}{esc:20}…{esc:09}{esc:02}はぅ。{nl}本当にごめんなさいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00628",
+   "jp": "ねぇ、リュネート。{nl}どうして、あやまってるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:0066d",
+   "jp": "そうよ。{nl}たしかにタンゴさんは、目つきが悪くて{nl}怖いと思うけど、基本的には無害よ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:006f6",
+   "jp": "ティオ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミは、俺をなんだと思っている！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00741",
+   "jp": "しかし、{nl}先代従者がエルフでもないとしたら{nl}一体……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:007da",
+   "jp": "な、な、なに{esc:09}{esc:20}…{esc:09}{esc:02}今の{esc:09}{esc:09}……{esc:09}{esc:20}？{esc:09}{esc:02}{nl}チラッと見えた気がするけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:0085e",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}ええ。{nl}{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}かなり大きい{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:008a4",
+   "jp": "それ以上、言わないで{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ちょっと待ってよ{esc:09}{esc:20}…{esc:09}{esc:02}この樹海って、{nl}あんなのまで棲んでるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:0093d",
+   "jp": "は、はい！{nl}前にもなんどか、見たことがあります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:009a2",
+   "jp": "ふむ{esc:09}{esc:20}…{esc:09}{esc:02}かなりの大物じゃな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}刃王クジラでも、あれほどの{nl}大きさのものは、滅多におらぬ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00a4e",
+   "jp": "うふふっ{nl}賞金をかけるとしたら{nl}いくらくらいになるのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00a93",
+   "jp": "{esc:09}{esc:09}………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00ade",
+   "jp": "どちらにせよ。{nl}勇者様のために、{nl}先に進むことに変わりはない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00b4e",
+   "jp": "どうして、うちのメンバーは{nl}こんなに図太いのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00bab",
+   "jp": "ね、ティオちゃん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}このまま進んだら、{nl}今の大きいのに会えるかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00c0b",
+   "jp": "会えなくていいわよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほら、変なこと言ってないで{nl}先に進むわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

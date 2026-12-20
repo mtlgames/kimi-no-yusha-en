@@ -1,0 +1,174 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00038",
+   "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　揺れるわ、{nl}魔物は出るわで散々だわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:000ac",
+   "jp": "大丈夫{esc:09}{esc:20}？{esc:09}{esc:02}　どこもケガしてない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:000dd",
+   "jp": "は、はい…{esc:09}{esc:20}。{esc:09}{esc:02}ですが…{esc:09}{esc:20}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:0013b",
+   "jp": "やくそうが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00161",
+   "jp": "あ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:001a3",
+   "jp": "先ほどの揺れのせいで、{nl}運悪くやくそうの上に{nl}岩が落ちてしまい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:001fb",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00222",
+   "jp": "これでは、使い物には…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:0027e",
+   "jp": "お父さん{esc:09}{esc:20}…{esc:09}{esc:02}それじゃ、お姉ちゃんが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:002ee",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00320",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:02}おい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:0034a",
+   "jp": "ん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00359",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}さっきの石を貸せ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:0038d",
+   "jp": "これ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:003a6",
+   "jp": "{esc:03}癒しの石{esc:01}を{nl}手渡した！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00411",
+   "jp": "…使え。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00431",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00473",
+   "jp": "そうか！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00486",
+   "jp": "その石は癒しの効果があると{nl}言われている石だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この石ならば助けられるはずだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:004f2",
+   "jp": "で、でも…そのようなもの{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いただくワケには…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00565",
+   "jp": "これ、使ってよ。{nl}困ってるんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:005a0",
+   "jp": "今、この石が必要なのは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}キミたち…だよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:005eb",
+   "jp": "あ、ありがとうございます…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor07/DungeonTalk.dat/02:00612",
+   "jp": "じゃあ、{esc:05}ファルコン{esc:01}に戻ろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

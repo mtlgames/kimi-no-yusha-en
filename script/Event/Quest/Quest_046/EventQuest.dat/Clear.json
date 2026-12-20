@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_046/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Clear:0004f",
+   "jp": "よう、おかえり。{nl}どうだった{esc:09}{esc:20}？{esc:09}{esc:02}　砂漠の王はいたか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Clear:000a0",
+   "jp": "ええ。はい、これキロク。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Clear:000d0",
+   "jp": "ふむふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}んん{esc:09}{esc:20}？{esc:09}{esc:02}　こ、これは…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Clear:0011b",
+   "jp": "ええ。砂漠の王はちっこいけど{nl}すごく強い魔物だったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Clear:00168",
+   "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}てっきりでかいものを{nl}想像していたが…そうだったんだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Clear:001ed",
+   "jp": "王＝大きい魔物{esc:09}{esc:20}…{esc:09}{esc:02}という想像のせいで、{nl}今までやつを見つけられなかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こういうこともあるんだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Clear:00275",
+   "jp": "大きかろうが小さかろうが{nl}やつを倒したのには変わりねえ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほらよ、報酬だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Clear:002e0",
+   "jp": "{esc:03}ミラージュドレス{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Clear:00312",
+   "jp": "{esc:03}太陽のピアス{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Clear:00349",
+   "jp": "この次も頼むぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

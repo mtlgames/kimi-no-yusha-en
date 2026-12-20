@@ -1,0 +1,876 @@
+{
+ "source": "data/_Data/System/ItemData/SkillBookParam.dat",
+ "format": "param",
+ "entries": [
+  {
+   "id": "System/ItemData/SkillBookParam:000",
+   "jp": "格闘書・２連撃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:001",
+   "jp": "格闘書・３連撃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:002",
+   "jp": "格闘書・４連撃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:003",
+   "jp": "格闘書・強打",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:004",
+   "jp": "格闘書・重斬",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:005",
+   "jp": "格闘書・気",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:006",
+   "jp": "格闘書・隼",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:007",
+   "jp": "格闘書・戦技",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:008",
+   "jp": "格闘書・剛力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:009",
+   "jp": "格闘書・戦神",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:010",
+   "jp": "魔導書・魔方陣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:011",
+   "jp": "魔導書・連陣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:012",
+   "jp": "魔導書・滅陣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:013",
+   "jp": "魔導書・天の槌",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:014",
+   "jp": "魔導書・地の矛",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:015",
+   "jp": "魔導書・天地の裁き",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:016",
+   "jp": "魔導書・理力の球",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:017",
+   "jp": "魔導書・理力の波",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:018",
+   "jp": "魔導書・練気術",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:019",
+   "jp": "魔導書・奥義",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:020",
+   "jp": "鍵技・炎竜",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:021",
+   "jp": "鍵技・炎竜破",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:022",
+   "jp": "鍵技・炎竜裂斬",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:023",
+   "jp": "鍵技・凍刃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:024",
+   "jp": "鍵技・凍刃斬",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:025",
+   "jp": "鍵技・焔凍刃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:026",
+   "jp": "鍵技・閃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:027",
+   "jp": "鍵技・竜裂十字",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:028",
+   "jp": "鍵技・星獣召喚",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:029",
+   "jp": "鍵技・星の光",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:030",
+   "jp": "鍵技・星の導き",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:031",
+   "jp": "魔法・ドライブ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:032",
+   "jp": "魔法・Ｆストライク",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:033",
+   "jp": "魔法・Ｆクラッシュ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:034",
+   "jp": "魔法・ショット",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:035",
+   "jp": "魔法・ロック",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:036",
+   "jp": "魔法・ミサイル",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:037",
+   "jp": "魔法・Ｄチャージ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:038",
+   "jp": "魔法・ブロック",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:039",
+   "jp": "魔法・オールオーバ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:040",
+   "jp": "魔法・マジックボム",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:041",
+   "jp": "錬銀・煙幕弾",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:042",
+   "jp": "錬銀・爆裂煙幕弾",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:043",
+   "jp": "錬銀・貫通弾",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:044",
+   "jp": "錬銀・麻痺弾",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:045",
+   "jp": "錬銀・雷撃弾",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:046",
+   "jp": "錬銀・轟撃砲",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:047",
+   "jp": "錬銀・防御壁",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:048",
+   "jp": "錬銀・電乱撃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:049",
+   "jp": "錬銀・物質の理",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:050",
+   "jp": "絶技・翔",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:051",
+   "jp": "絶技・葵",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:052",
+   "jp": "絶技・華",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:053",
+   "jp": "絶技・旋",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:054",
+   "jp": "絶技・朧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:055",
+   "jp": "戦斧術・疾風斬",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:056",
+   "jp": "戦斧術・疾風破",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:057",
+   "jp": "戦斧術・疾風裂斬",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:058",
+   "jp": "戦斧術・炎風斬",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:059",
+   "jp": "戦斧術・龍炎",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:060",
+   "jp": "戦斧術・強壁",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:061",
+   "jp": "戦斧術・静寂の戦士",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:062",
+   "jp": "戦斧術・炎乱舞",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:063",
+   "jp": "戦斧術・炎乱舞斬",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:064",
+   "jp": "獣撃・猫の力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:065",
+   "jp": "獣撃・猫の心",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:066",
+   "jp": "獣撃・風牙",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:067",
+   "jp": "獣撃・戯",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:068",
+   "jp": "獣撃・妹の助力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:069",
+   "jp": "獣撃・誘蛾灯",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:070",
+   "jp": "獣撃・獅子の力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:071",
+   "jp": "獣撃・狂爆烈破",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:072",
+   "jp": "獣撃・三位一体",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:073",
+   "jp": "放撃・翼",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:074",
+   "jp": "放撃・氷の翼",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:075",
+   "jp": "放撃・回転翼",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:076",
+   "jp": "放撃・藍輪舞",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:077",
+   "jp": "放撃・大波",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:078",
+   "jp": "放撃・海の怒り",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:079",
+   "jp": "放撃・星海輪舞",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:080",
+   "jp": "放撃・生命の根源",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:081",
+   "jp": "雪魔法・氷槍",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:082",
+   "jp": "雪魔法・吹雪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:083",
+   "jp": "雪魔法・癒しの冷気",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:084",
+   "jp": "雪魔法・氷陣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:085",
+   "jp": "雪魔法・昏き氷",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:086",
+   "jp": "雪魔法・氷の闘士",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:087",
+   "jp": "雪魔法・癒しの白",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:088",
+   "jp": "雪魔法・六花",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:089",
+   "jp": "弓術・眠り矢",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:090",
+   "jp": "弓術・疾風矢",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:091",
+   "jp": "弓術・冷雨",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:092",
+   "jp": "弓術・癒しの雨",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:093",
+   "jp": "弓術・旋風矢",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:094",
+   "jp": "闇技・暗黒牙",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:095",
+   "jp": "闇技・宵闇の使者",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:096",
+   "jp": "星術・炎矢",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:097",
+   "jp": "星術・氷矢",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:098",
+   "jp": "星術・風矢",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:099",
+   "jp": "星術・雷矢",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:100",
+   "jp": "星術・炎魔",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:101",
+   "jp": "星術・氷魔",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:102",
+   "jp": "星術・風魔",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:103",
+   "jp": "星術・雷魔",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:104",
+   "jp": "星術・炎神",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:105",
+   "jp": "星術・氷神",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:106",
+   "jp": "星術・風神",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:107",
+   "jp": "星術・雷神",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:108",
+   "jp": "星術・黒炎",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:109",
+   "jp": "星術・黒氷",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:110",
+   "jp": "星術・黒風",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:111",
+   "jp": "星術・黒雷",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:112",
+   "jp": "星術・黒炎魔",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:113",
+   "jp": "星術・黒氷魔",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:114",
+   "jp": "星術・黒風魔",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:115",
+   "jp": "星術・黒雷魔",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:116",
+   "jp": "星術・黒炎神",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:117",
+   "jp": "星術・黒氷神",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:118",
+   "jp": "星術・黒風神",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:119",
+   "jp": "星術・黒雷神",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:120",
+   "jp": "星術・初級",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:121",
+   "jp": "星術・中級",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:122",
+   "jp": "星術・上級",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:123",
+   "jp": "星術・異常付加",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:124",
+   "jp": "星術・行動制御",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:125",
+   "jp": "星術・精神低下",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:126",
+   "jp": "星術・能力低下",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:127",
+   "jp": "星術・癒合",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:128",
+   "jp": "星術・大癒合",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:129",
+   "jp": "星術・極癒合",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:130",
+   "jp": "星術・女神",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:131",
+   "jp": "星術・聖母",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:132",
+   "jp": "星術・復活",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:133",
+   "jp": "星術・大復活",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:134",
+   "jp": "星術・奇跡",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:135",
+   "jp": "星術・解毒",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:136",
+   "jp": "星術・目覚め",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:137",
+   "jp": "星術・封印解除",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:138",
+   "jp": "星術・痺れ治し",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:139",
+   "jp": "星術・治療",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:140",
+   "jp": "星術・大治療",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:141",
+   "jp": "星術・物質",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:142",
+   "jp": "星術・精神",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:143",
+   "jp": "星術・物質と精神",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/SkillBookParam:144",
+   "jp": "星術・守護",
+   "en": "",
+   "max": 65535
+  }
+ ]
+}

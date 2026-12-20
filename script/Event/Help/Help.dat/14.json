@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Help/Help.dat/14.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Help/Help.dat/14:0002e",
+   "jp": "上級星技とは違い、{nl}特定のルートで発動する{nl}特殊な星技が存在します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/14:0007b",
+   "jp": "それを覚醒星技と呼びます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/14:000a0",
+   "jp": "覚醒星技を発動させるには、{nl}特定の技を特定の順番で{nl}コンボに組み込むことが必要です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/14:00113",
+   "jp": "発動ルートは、{nl}特殊なアイテムを使用することで{nl}一部がコンボリストに追加されます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/14:0016e",
+   "jp": "もちろん、自分で様々な技を試して、{nl}覚醒星技を発動させた場合にも、{nl}コンボリストに追加されます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/14:001d7",
+   "jp": "発動方法、発動条件共に{nl}難易度が高いですが、{nl}その分、効果は絶大です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/14:00226",
+   "jp": "自在に覚醒星技を{nl}発動させることができるようになれば、{nl}大きな戦力となるでしょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

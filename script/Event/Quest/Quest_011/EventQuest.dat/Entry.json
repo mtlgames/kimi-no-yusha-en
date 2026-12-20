@@ -1,0 +1,111 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_011/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00053",
+   "jp": "おう、今回はな、{esc:05}紅鏡の砂漠{esc:01}で{nl}迷子になった少女の捜索だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:000aa",
+   "jp": "砂漠…って、大変じゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00100",
+   "jp": "あの、どうか娘を{esc:09}{esc:20}…{esc:09}{esc:02}{nl}{esc:05}メルヴィ{esc:01}をお願いします…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00151",
+   "jp": "（この人…母親ね）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:0017b",
+   "jp": "必ず、見つけ出しますから{nl}落ち着いて、待っていてください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:001bf",
+   "jp": "お願いします…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00221",
+   "jp": "おい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:0023f",
+   "jp": "グレイさん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00256",
+   "jp": "…面倒ごとに巻き込むな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00279",
+   "jp": "オレはこんなことをするために{nl}キサマらと行動を{nl}ともにしているわけではない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:002db",
+   "jp": "…行かないなら、{nl}オレ一人で先に行く。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00339",
+   "jp": "待て、グレイ。{nl}先を急ぐのならば{nl}キミも手伝えばいいだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:003a9",
+   "jp": "そうだよ、みんなで手分けして{nl}捜せば、早く見つかるよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:00417",
+   "jp": "そうそう。ほら、行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_011/EventQuest.dat/Entry:0044d",
+   "jp": "…ちっ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

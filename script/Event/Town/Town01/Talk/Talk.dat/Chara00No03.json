@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town01/Talk/Talk.dat/Chara00No03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No03:0004b",
+   "jp": "キミたちが魔王を倒した子たち？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No03:00081",
+   "jp": "ええ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara00No03:0009f",
+   "jp": "意外だなぁ{esc:09}{esc:20}。{esc:09}{esc:02}こんな子供たちに{nl}魔王を倒す力があるなんて{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすが、勇者様だね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

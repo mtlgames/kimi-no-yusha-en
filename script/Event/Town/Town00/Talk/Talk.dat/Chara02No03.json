@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara02No03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No03:0005a",
+   "jp": "お嬢様。{nl}よければこれをお持ちください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No03:0008c",
+   "jp": "旅には必要かと思いまして、{nl}用意させていただきました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No03:000d9",
+   "jp": "あら、じい、気が利くわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No03:000fe",
+   "jp": "お嬢様の執事ですから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No03:0011f",
+   "jp": "大切に使わせてもらうわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No03:0014e",
+   "jp": "{esc:03}上やくそう{esc:01}を{nl}３個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No03:001ad",
+   "jp": "お嬢様{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ダンナ様とともに応援しておりますぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara02No03:001ed",
+   "jp": "ダンナ様もお嬢様のことを{nl}心配しておられましたので、{nl}くれぐれもお気をつけください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

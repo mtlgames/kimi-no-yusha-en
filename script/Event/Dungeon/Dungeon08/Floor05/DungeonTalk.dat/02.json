@@ -1,0 +1,118 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:00044",
+   "jp": "あ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:00062",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:000ab",
+   "jp": "墓標ですね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:000ef",
+   "jp": "うん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:0012d",
+   "jp": "誰のかしら…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:00171",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ボロボロで読めない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:001c5",
+   "jp": "ですが、キレイにされてますわね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:0021d",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:0025d",
+   "jp": "もしかして、おじさん、{nl}ここに花を届けろって言ってたのかも。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:002d1",
+   "jp": "そうね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}行けばわかるって言ってたしね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:0031c",
+   "jp": "お花{esc:09}{esc:20}…{esc:09}{esc:02}おこう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:0034a",
+   "jp": "ええ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:00369",
+   "jp": "{esc:03}花束{esc:01}を{nl}お供えした",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:003a6",
+   "jp": "{esc:09}{esc:09}……………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:003de",
+   "jp": "ティオちゃん…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/02:00406",
+   "jp": "なんでもないわ。{nl}さ、戻りましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

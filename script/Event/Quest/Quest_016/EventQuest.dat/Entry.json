@@ -1,0 +1,160 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_016/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0004f",
+   "jp": "これはな、{nl}ドワーフの鍛冶師見習いからの依頼だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00089",
+   "jp": "なんでも、一人前になるための{nl}試験で{esc:03}星の鉱石{esc:01}が必要らしいぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:000d3",
+   "jp": "今回はそのドワーフと協力して{nl}{esc:03}星の鉱石{esc:01}を採ってきてもらいたいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00161",
+   "jp": "わかりましたわ～。{nl}それでそのドワーフはどちらに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0019d",
+   "jp": "おう、依頼人ならさっきっから{nl}あんたらの後ろにいるぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0022b",
+   "jp": "あの、ボク、ダリルといいます{esc:09}{esc:20}。{esc:09}{esc:02}{nl}族長と奥方にお会いできるなんて{nl}光栄です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:002b7",
+   "jp": "もっと楽にしてくださいませ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00311",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00357",
+   "jp": "鍛冶師見習いのお主に{nl}与えられた課題はなんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}と、この人が申しておりますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:003c5",
+   "jp": "は、はい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今までの経験を生かして{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:003ff",
+   "jp": "{esc:05}最高の武器{esc:01}を作ってこい。{nl}と言われています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00439",
+   "jp": "まぁ、それは大変でしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0046b",
+   "jp": "ええ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:004ba",
+   "jp": "そういえば、ドワーフって{nl}しゃべるんだったわね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}忘れてたわ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0051a",
+   "jp": "ドランコは普段、無口だからね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それになれちゃってるから、{nl}仕方ないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:005af",
+   "jp": "それで、それを師匠に見せて{nl}認められれば一人前になれるんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00604",
+   "jp": "なるほど。{nl}それで{esc:03}星の鉱石{esc:01}が必要なんだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人が申しておりますわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00670",
+   "jp": "ええ。ボク{esc:09}{esc:20}…{esc:09}{esc:02}どうしても{nl}一人前になりたくて{esc:09}{esc:20}…{esc:09}{esc:02}だから{nl}そのためにはそれが必要なんです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:006ea",
+   "jp": "まさか族長たちのお力を借りるとは{nl}夢にも思いませんでしたが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}よろしくお願いします。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:0075c",
+   "jp": "鉱石は{esc:05}星の坑道{esc:01}の奥で{nl}採れると聞いています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:007a3",
+   "jp": "わかりましたわ。{nl}では、皆さま、参りましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_016/EventQuest.dat/Entry:00807",
+   "jp": "{esc:09}{esc:09}………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

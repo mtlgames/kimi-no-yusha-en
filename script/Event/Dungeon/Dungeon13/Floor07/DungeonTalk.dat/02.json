@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/02:0004f",
+   "jp": "はぁー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物には会うし{esc:09}{esc:20}…{esc:09}{esc:02}歩くたびにコケるし{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なんなのよ、もうーーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/02:000bc",
+   "jp": "た、助けてもらってありがとう{nl}ございます。{nl}僕一人だったら死んでました！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor07/DungeonTalk.dat/02:0013e",
+   "jp": "良かったね。{nl}それじゃ、行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

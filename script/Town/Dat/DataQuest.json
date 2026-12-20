@@ -1,0 +1,888 @@
+{
+ "source": "data/_Data/Town/Dat/DataQuest.dat",
+ "format": "dataquest",
+ "entries": [
+  {
+   "id": "Town/Dat/DataQuest:00.title",
+   "jp": "恵みの森の魔物退治",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:00.summary",
+   "jp": "森で暴れている魔物の退治。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:00.detail",
+   "jp": "恵みの森で暴れている魔{nl}物に住民が困っている。{nl}一刻も早く、勇者たちの{nl}手で森の奥にいる強力な{nl}魔物を退治してくれ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:01.title",
+   "jp": "ご注文は？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:01.summary",
+   "jp": "店が繁盛して人手が足りないお店の手伝いの一環として、お客様から注文を取って来よう。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:01.detail",
+   "jp": "人手が足りないお店のお{nl}手伝い。店員さんの代わ{nl}りに、リバーヒルの街人{nl}たちから注文を取ってき{nl}て欲しい。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:02.title",
+   "jp": "老魔女の野望",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:02.summary",
+   "jp": "依頼人のためにスライムが落とす{nl}スライム玉を２個取ってこよう。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:02.detail",
+   "jp": "ある老魔女の依頼。恵み{nl}の森で魔法の薬の材料を{nl}集めて欲しいとのこと。{nl}何か秘密がありそうだ…{nl}★スライム玉を２個入手",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:03.title",
+   "jp": "魔を呼ぶ遺跡",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:03.summary",
+   "jp": "試しの遺跡に大量発生したコウモリとゴブリンを３匹ずつ狩る。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:03.detail",
+   "jp": "試しの遺跡に魔物が大量{nl}発生。このままにしては{nl}おけない、退治せよ！{nl}★コウモリとゴブリンを{nl}各３匹倒す。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:04.title",
+   "jp": "ハーブに魅入られた男",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:04.summary",
+   "jp": "特殊なやくそうを求めている依頼人。{nl}その彼のために、やくそうを探し出そう。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:04.detail",
+   "jp": "恵みの森で特殊な何かを{nl}探している男。{nl}彼には何か企みがあるよ{nl}うだが…。{nl}気を付けて協力せよ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:05.title",
+   "jp": "森のエルグの願い",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:05.summary",
+   "jp": "森を徘徊している強力な魔物。{nl}被害が出る前に倒してしまおう。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:05.detail",
+   "jp": "恵みの森を徘徊している{nl}強力な魔物。人間や動物{nl}たちに被害が出る前に、{nl}何とかして欲しい。{nl}魔物を追い払うのだ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:06.title",
+   "jp": "宿屋の幽霊騒動",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:06.summary",
+   "jp": "宿屋に幽霊が出たっ！？{nl}怖がる店主からの依頼。{nl}早く幽霊をなんとかしてほしいとのこと。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:06.detail",
+   "jp": "アルシスの宿屋に幽霊が{nl}あらわれたとの噂。{nl}怖がる店主を助けるため{nl}に、出現する幽霊の正体{nl}を暴いて欲しい。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:07.title",
+   "jp": "我ら魔物討伐隊！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:07.summary",
+   "jp": "街外れの洞窟で魔物が暴れている！{nl}別な地方にまで依頼が来るほどのことだ。{nl}早急に行って片付けて来よう！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:07.detail",
+   "jp": "ティピカ地方の街外れ{nl}の洞窟で魔物が暴れてい{nl}るとの話だ。{nl}街を守るために、協力し{nl}て魔物を倒してくれ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:08.title",
+   "jp": "メルを捜して…",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:08.summary",
+   "jp": "恵みの森で行方不明になったメルの捜索。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:08.detail",
+   "jp": "依頼人の家族のメルが恵{nl}みの森で行方不明に！？{nl}森には魔物がうろついて{nl}いる！メルを無事に連れ{nl}て帰ってきてくれ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:09.title",
+   "jp": "年に一度、願いの丘で",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:09.summary",
+   "jp": "願いの丘まで依頼人を{nl}護衛しながら連れて行く。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:09.detail",
+   "jp": "恋人たちが年に一度{nl}出会う場所“願いの丘”{nl}愛する二人を魔物から{nl}護衛し、無事に会わせて{nl}あげて欲しい。{nl}",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:10.title",
+   "jp": "幻の塔",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:10.summary",
+   "jp": "砂漠に幻の塔があるというウサワがある。{nl}その真偽を確かめて欲しいとのことだ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:10.detail",
+   "jp": "砂漠に蜃気楼のように{nl}現れる神出鬼没の塔。{nl}その名は“幻の塔”{nl}幻の塔は本当に存在する{nl}のか、調べて欲しい。{nl}",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:11.title",
+   "jp": "アルシスの少女",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:11.summary",
+   "jp": "砂漠で迷子になった少女の捜索",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:11.detail",
+   "jp": "紅鏡の砂漠で一人の少女{nl}が迷子になった！{nl}このままでは、命が危な{nl}い！急いで少女を捜しだ{nl}してくれ！勇者たち！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:12.title",
+   "jp": "盗賊団大潜入",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:12.summary",
+   "jp": "人々を困らせている厄介な盗賊団を倒す。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:12.detail",
+   "jp": "ティピカ地方の街外れの{nl}洞窟に巣食う盗賊団を退{nl}治してほしい。{nl}誰一人として成功してい{nl}ない難しい依頼だ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:13.title",
+   "jp": "ドワーフ達の苦悩",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:13.summary",
+   "jp": "ドワーフたちを困らせている厄介な盗賊を、{nl}なんとかしよう。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:13.detail",
+   "jp": "荒廃の遺跡の盗賊退治。{nl}平和を愛するドワーフた{nl}ちのために、盗賊を遺跡{nl}から追い払ってくれ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:14.title",
+   "jp": "子供のおもり大作戦",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:14.summary",
+   "jp": "子ドワーフのおもり。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:14.detail",
+   "jp": "母ドワーフの用事が済む{nl}まで子ドワーフの面倒を{nl}見てほしいとの依頼。{nl}簡単そうで難しいかも{nl}しれないぞ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:15.title",
+   "jp": "忘れえぬ記憶",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:15.summary",
+   "jp": "荒廃の遺跡の奥まで依頼人を連れて行く",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:15.detail",
+   "jp": "老人が目指す、思い出の{nl}場所…“荒廃の遺跡”{nl}元冒険者の彼にはどんな{nl}秘密が？彼を連れて遺跡{nl}の奥まで行って欲しい。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:16.title",
+   "jp": "星の鉱石と鍛冶師見習い",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:16.summary",
+   "jp": "星の鉱石を入手すること",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:16.detail",
+   "jp": "鍛冶師見習いのドワーフ{nl}からの依頼。{nl}最高の武器を作るために{nl}星の坑道にある星の鉱石{nl}を手に入れてくれ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:17.title",
+   "jp": "星海の秘宝",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:17.summary",
+   "jp": "海のお宝を入手すること",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:17.detail",
+   "jp": "潮騒の洞窟に眠っている{nl}といわれる、海の財宝を{nl}探してくる依頼だ。{nl}どんな宝物が眠っている{nl}のだろうか…。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:18.title",
+   "jp": "小さな小さな王子さま",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:18.summary",
+   "jp": "星の坑道にいる少年を発見すること",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:18.detail",
+   "jp": "星の坑道の立ち入り禁止{nl}区域で、少年が行方不明{nl}になってしまった。この{nl}ままでは危険だ。早急に{nl}連れて帰ってくれ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:19.title",
+   "jp": "デリバリー・オブ・勇者",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:19.summary",
+   "jp": "お弁当を配る。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:19.detail",
+   "jp": "港町バシャーンの住人達{nl}にお弁当を配って欲しい{nl}との依頼。弁当屋オフク{nl}ーロの愛情弁当をお客様{nl}に届けてあげよう。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:20.title",
+   "jp": "勇者たちは名探偵？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:20.summary",
+   "jp": "誘拐された人たちの救出",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:20.detail",
+   "jp": "人が突然いなくなる事件{nl}が発生。どうやら魔物が{nl}絡んでいるらしい。潮騒{nl}の洞窟を調べ一刻も早く{nl}事件を解決してくれ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:21.title",
+   "jp": "失われた魔力",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:21.summary",
+   "jp": "バウバブを４匹倒してくる",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:21.detail",
+   "jp": "妖精の森に大量に魔物が{nl}出現した。{nl}聖なる森を汚すものを、{nl}即刻退治し森の治安を{nl}守って欲しい。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:22.title",
+   "jp": "お宝は星の記憶？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:22.summary",
+   "jp": "漆黒の森でお宝を発見する",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:22.detail",
+   "jp": "漆黒の森には財宝が眠っ{nl}ている…。{nl}その噂は真実なのか…。{nl}真偽を確かめるため、{nl}森の探索を行ってくれ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:23.title",
+   "jp": "雪降る村の奇跡",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:23.summary",
+   "jp": "ヴィンジー村を襲う魔物の退治",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:23.detail",
+   "jp": "荒れ果てた村。{nl}かねてから魔物が出没、{nl}多くの被害が報告されて{nl}いる。勇者たちよ、村に{nl}光を取り戻すのだ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:24.title",
+   "jp": "人形トムの誘拐事件簿",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:24.summary",
+   "jp": "妖精の森に住み着いた盗賊の退治",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:24.detail",
+   "jp": "妖精の森に盗賊が住み着{nl}き、住人たちが迷惑して{nl}いる。森から盗賊たちを{nl}追い払え！連中は手癖が{nl}悪いので注意するべし。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:25.title",
+   "jp": "レアアイテムを探せ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:25.summary",
+   "jp": "新・勇者伝説旅立ち編の外伝集の入手",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:25.detail",
+   "jp": "あるレアアイテムを買い{nl}逃してしまった依頼人。{nl}どんな手段を使っても{nl}手に入れてもらいたい。{nl}…その秘密とは？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:26.title",
+   "jp": "世のため人のため～初級～",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:26.summary",
+   "jp": "お店のお手伝いをする",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:26.detail",
+   "jp": "ファルコンに新規オープ{nl}ンした店を手伝う依頼。{nl}その店では何か、斬新な{nl}商品を売り出そうとして{nl}いるらしい…。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:27.title",
+   "jp": "ギルドマスターのお願い",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:27.summary",
+   "jp": "星海の海岸のある場所にお花を届けに行く",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:27.detail",
+   "jp": "ギルドマスター直々の{nl}依頼。星海の海岸の、{nl}あるところに花を置いて{nl}来て欲しいとのこと。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:28.title",
+   "jp": "ＷＡＮＴＥＤ？従者様",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:28.summary",
+   "jp": "泥棒の真犯人を見つけ、捕まえること",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:28.detail",
+   "jp": "ヴィンジー村に泥棒が{nl}現れた！？{nl}村の平和を脅かす悪党{nl}どもを懲らしめてくれ{nl}との依頼だ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:29.title",
+   "jp": "星の坑道の戦い",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:29.summary",
+   "jp": "星の坑道にいる強力な魔物の退治",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:29.detail",
+   "jp": "星の坑道の奥に強力な魔{nl}物が出現したとの噂が{nl}流れたらしい。{nl}噂を確かめ、真実ならば{nl}退治してくれ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:30.title",
+   "jp": "小さなプレゼント",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:30.summary",
+   "jp": "静穏の平原で暴れている魔物の退治",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:30.detail",
+   "jp": "静穏の平原に現れた、{nl}魔物を退治してくれ！{nl}★ゴブリンウルフ、{nl}プテラノドン、ダーク{nl}コンドルを各３匹倒す。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:31.title",
+   "jp": "大混乱！じゃんけん大会",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:31.summary",
+   "jp": "ヴィンジー村で行われるじゃんけん大会で{nl}優勝者に与えられるアテナ像の入手",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:31.detail",
+   "jp": "ヴィンジー村で行われる{nl}じゃんけん大会に勝ち、{nl}優勝商品を手に入れろ！{nl}知力、体力、そして運が{nl}求められる依頼だ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:32.title",
+   "jp": "狩る者と狩られる者",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:32.summary",
+   "jp": "魔境で狩りをしたい依頼人を{nl}そこまで護衛する依頼。{nl}かなり強い魔物も出るので注意が必要。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:32.detail",
+   "jp": "普段は人が立ち入ること{nl}すらできない“魔境”{nl}その秘境の地で狩りを{nl}したいという依頼だ。{nl}彼を護衛して欲しい。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:33.title",
+   "jp": "美食家貴族の限りない欲望",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:33.summary",
+   "jp": "貴族からの依頼で魔物から取れる{nl}珍味がほしいとのことだ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:33.detail",
+   "jp": "美食家貴族の依頼だ。{nl}世界各地で食材を探せ！{nl}★コウモリの心臓、{nl}スライムの雫、ゴブリン{nl}の肉を、各３個入手。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:34.title",
+   "jp": "開運！女神像入手作戦！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:34.summary",
+   "jp": "誰にでも幸運を与える女神像の入手",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:34.detail",
+   "jp": "誰にでも幸運を与える女{nl}神像がどうしても欲しい{nl}依頼人。{nl}その像は、ボスティック{nl}火山にあるらしいが…。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:35.title",
+   "jp": "錬銀術師の誇り",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:35.summary",
+   "jp": "悪行を行っている錬銀術師を捕まえる",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:35.detail",
+   "jp": "アルシスで、力の代償に{nl}法外な対価をふっかける{nl}悪徳錬銀術師がいる。{nl}錬銀術協会から捕まえて{nl}欲しいとの依頼だ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:36.title",
+   "jp": "大空に舞え！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:36.summary",
+   "jp": "空を飛べない子供に空の飛び方を教える",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:36.detail",
+   "jp": "静穏の平原で、空を飛ぶ{nl}練習をしているが、{nl}上手く飛べない魔術師の{nl}タマゴ。彼に飛び方を{nl}教えてあげて欲しい。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:37.title",
+   "jp": "アルティメット・ウェポン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:37.summary",
+   "jp": "煌きの森に行って、キラキラ石を採ってくる",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:37.detail",
+   "jp": "“最強の武器”…それは{nl}究極の材料と鍛冶屋の腕{nl}が組み合わさった奇跡。{nl}煌きの森を探索せよ！{nl}★キラキラ石を１個入手",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:38.title",
+   "jp": "未来を映し出す鏡",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:38.summary",
+   "jp": "未来の鏡のある場所まで{nl}依頼人を連れて行く。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:38.detail",
+   "jp": "慟哭の塔にあると言われ{nl}る“未来を映し出す鏡”{nl}本当に未来が見えるのか{nl}依頼人と共に、真偽を{nl}確かめてくれ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:39.title",
+   "jp": "癒しの石と謎の迷宮",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:39.summary",
+   "jp": "謎の迷宮にある癒しの石を採ってくる。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:39.detail",
+   "jp": "謎の迷宮にある癒しの石{nl}を入手しろとの依頼。{nl}内部は複雑な構造になっ{nl}ている。迷子にならない{nl}ように注意しよう。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:40.title",
+   "jp": "ミスコンを警備せよ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:40.summary",
+   "jp": "ファルコンの街で行われるミスコンで{nl}優勝者に与えられるティアラを魔物の手から守る。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:40.detail",
+   "jp": "年に一度、ファルコンで{nl}開催されるミスコン。{nl}その優勝者に与えられる{nl}ティアラを守ってくれ。{nl}ミスコンを警備せよ！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:41.title",
+   "jp": "ハイム一味の華麗なる作戦",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:41.summary",
+   "jp": "暗紫の森の奥にある村を魔物の手から救う",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:41.detail",
+   "jp": "暗紫の森の奥の小さな村{nl}が魔物に襲われている。{nl}依頼を受けた勇者が向か{nl}った先は…？{nl}魔族の陰謀を暴け！",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:42.title",
+   "jp": "ギルドマスターのお願い？",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:42.summary",
+   "jp": "スライム玉８個を入手する",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:42.detail",
+   "jp": "ギルドマスター直々の{nl}依頼。美容の為のクスリ{nl}の材料が欲しいらしい。{nl}…美容のクスリ？{nl}★スライム玉を８個入手",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:43.title",
+   "jp": "なぞなぞ博士からの挑戦",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:43.summary",
+   "jp": "なぞなぞ博士になぞなぞを出させなくする",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:43.detail",
+   "jp": "ヴィンジー村になぞなぞ{nl}を出しては、住人を困ら{nl}せているおじいさんがい{nl}る。迷惑者のおじいさん{nl}の暴走を止めて欲しい。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:44.title",
+   "jp": "お願いフォーリーアン",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:44.summary",
+   "jp": "村を襲う魔物の退治",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:44.detail",
+   "jp": "村を襲う魔物がいて困っ{nl}ているヴィンジー村の住{nl}人たち。{nl}魔物の魔の手から村を守{nl}って欲しいとの依頼だ。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:45.title",
+   "jp": "強者を求めて",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:45.summary",
+   "jp": "闘技大会に参加して優勝を目指そう",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:45.detail",
+   "jp": "アルシスで開催される闘{nl}技大会。優勝者には莫大{nl}な賞金が与えられる。{nl}自分たちの腕を、存分に{nl}見せつけてやろう。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:46.title",
+   "jp": "砂漠の王",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:46.summary",
+   "jp": "砂漠の王を倒す",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:46.detail",
+   "jp": "オアシスの砂漠化が急速{nl}に進むアルシスの街。{nl}いつしか、人は口々に{nl}その原因をこう噂した。{nl}“砂漠の王”の怒り…と",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:47.title",
+   "jp": "大魔道師の陰謀",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:47.summary",
+   "jp": "謎の迷宮にある聖者の像を入手すること",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:47.detail",
+   "jp": "世界的に有名な魔法使い{nl}バルア様からの依頼。{nl}謎の迷宮のどこかに存在{nl}する聖者の像の入手が、{nl}今回の目的である…。",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:48.title",
+   "jp": "時の遺跡",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:48.summary",
+   "jp": "時の遺跡にある時の石版を入手すること",
+   "en": "",
+   "max": 255
+  },
+  {
+   "id": "Town/Dat/DataQuest:48.detail",
+   "jp": "時の遺跡の深くにある、{nl}時の石版の入手依頼。{nl}時を知る者だけが、その{nl}石版を手にすることがで{nl}きるらしい。",
+   "en": "",
+   "max": 255
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Event/Town/Town12/Talk/Talk.dat/Chara01Lv03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv03:0004b",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}今日もタンゴちゃん、いないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv03:00090",
+   "jp": "え、ええ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんか用があるとかで…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv03:000c8",
+   "jp": "あら、残念…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一体、いつになったら{nl}アタシに会いに来てくれるのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara01Lv03:0012e",
+   "jp": "（うーん…。{nl}　きっとムリだと思うわねぇ…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

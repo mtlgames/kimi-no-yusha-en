@@ -1,0 +1,108 @@
+{
+ "source": "data/_Data/HelpList/HelpList.dat",
+ "format": "helplist",
+ "entries": [
+  {
+   "id": "HelpList/HelpList:00.title",
+   "jp": "ステータス",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:01.title",
+   "jp": "状態異常",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:02.title",
+   "jp": "リジェネーター",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:03.title",
+   "jp": "星書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:04.title",
+   "jp": "星術属性",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:05.title",
+   "jp": "ギルド",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:06.title",
+   "jp": "依頼一覧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:07.title",
+   "jp": "パーティー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:08.title",
+   "jp": "コンボシステム",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:09.title",
+   "jp": "行動順番",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:10.title",
+   "jp": "上級星技",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:11.title",
+   "jp": "ストーリーピース",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:12.title",
+   "jp": "転送魔方陣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:13.title",
+   "jp": "星の記憶",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:13.body",
+   "jp": "メニューのセッティングより{nl}「星の記憶」の装備が可能になりました",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:14.title",
+   "jp": "覚醒星技",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "HelpList/HelpList:14.body",
+   "jp": "ヴァーユの結晶の力により、{nl}コンボシステム・「覚醒星技」が{nl}使用可能になりました",
+   "en": "",
+   "max": 65535
+  }
+ ]
+}

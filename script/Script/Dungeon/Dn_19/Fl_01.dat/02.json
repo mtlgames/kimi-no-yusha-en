@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_19/Fl_01.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_19/Fl_01.dat/02:0001d",
+   "jp": "赤い宝珠を手に入れた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

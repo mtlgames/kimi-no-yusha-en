@@ -1,0 +1,692 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0005d",
+   "jp": "それで{esc:09}{esc:20}…{esc:09}{esc:02}ここが{esc:05}風の遺跡{esc:01}？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00099",
+   "jp": "遺跡って言うよりは塔よね、コレ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:000e4",
+   "jp": "なにも、低い建物だけが遺跡という{nl}ワケではあるまい。この形状にも{nl}なにか意味があるのだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00177",
+   "jp": "へー{esc:09}{esc:20}！{esc:09}{esc:02}　大きいね{esc:09}{esc:20}！{esc:09}{esc:02}　フシギだね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:001bf",
+   "jp": "なに、はしゃいでるのよ。{nl}はずかしい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:001fe",
+   "jp": "バカなことしてないで、{nl}さっさと中に入るわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00243",
+   "jp": "でも、入り口は閉まってるよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どんなに押しても開かないなんて{nl}まったくもって、フシギだね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:002bb",
+   "jp": "もうっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そういうことは、早く言いなさいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0032e",
+   "jp": "本当にビクともしないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00374",
+   "jp": "もしかしたらなのですが～、{nl}押してもダメなら、引いてみては{nl}いかがでしょうか～？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:003da",
+   "jp": "でも、引っぱりたくても{nl}取っ手もなにもないのよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00423",
+   "jp": "あらあら、まぁまぁ～。{nl}どうしましょ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00483",
+   "jp": "カギ穴{esc:09}{esc:20}…{esc:09}{esc:02}も、ないみたいね。{nl}なにか特別な仕掛けでも{nl}あるのかしら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00501",
+   "jp": "そうじゃなければ、{nl}どこか、別のところから{nl}入るのかもしれないね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00577",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00598",
+   "jp": "上からも探してみる",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:005ac",
+   "jp": "地上をよく調べてみる",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:005de",
+   "jp": "そうね。{nl}地上がダメなら、{nl}上から探してみましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00628",
+   "jp": "塔の途中から入れるなら、{nl}少しはラクかもしれないし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00675",
+   "jp": "それじゃ、ボクたちが調べてくるよ。{nl}ティオちゃん、行こう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:006f6",
+   "jp": "うーん、ダメだわ。{nl}マドもふさがれてるし、入り口なんて{nl}どこにも見当たらないわねー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00753",
+   "jp": "仕方ないよ。{nl}そろそろ下に戻ろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:007c2",
+   "jp": "二人ともご苦労じゃったな。{nl}それでどうじゃ、入れそうな場所は{nl}見つかったかの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00839",
+   "jp": "ダメダメ。上のほうからも、{nl}入れそうになかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00882",
+   "jp": "そっちはどう。{nl}下では、なにも見つからなかったの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:008ec",
+   "jp": "ええ。{nl}なにも見つかりませんでしたわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0092b",
+   "jp": "やっぱりダメか。{nl}結局、手がかりなしね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0096a",
+   "jp": "もうっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ここまで来たって、入れなかったら{nl}なんの意味もないじゃない！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:009c9",
+   "jp": "あの…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:009f9",
+   "jp": "あの村に行ったせいかしら。{nl}なんだか、だんだん運に{nl}見放されてる気がするわっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00a53",
+   "jp": "あ、あの…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00a7a",
+   "jp": "んもう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっきっから、なんなのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00ac4",
+   "jp": "別なところか…。{nl}結局、地道にそれを探すしかないのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00b2f",
+   "jp": "むっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00b76",
+   "jp": "シルクさん。{nl}急にどうしたのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00ba0",
+   "jp": "なにかの気配を感じたのじゃが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00bcb",
+   "jp": "なにもおらぬようじゃ。{nl}ふむ{esc:09}{esc:20}…{esc:09}{esc:02}わらわの気のせいじゃろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00c5b",
+   "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あまり脅かさないでよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00c9a",
+   "jp": "まぁ、許せ。{nl}山に入って、カンがにぶったようじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00ce3",
+   "jp": "入り口でもなんでもいいけど、{nl}それこそ、カンでもいいから{nl}見つけ出して欲しいわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00d49",
+   "jp": "それは、さすがにムリじゃな。{nl}楽をしようと考えず、{nl}地道に探すがよい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00da5",
+   "jp": "それはわかってるんだけど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、今さらなにかが見つかるとは{nl}思えないのよね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00e13",
+   "jp": "もうっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ここまで来たって、入れなかったら{nl}なんの意味もないじゃない！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00e72",
+   "jp": "あの…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00ea2",
+   "jp": "あの村に行ったせいかしら。{nl}なんだか、だんだん運に{nl}見放されてる気がするわっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00efc",
+   "jp": "あ、あの…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00f23",
+   "jp": "んもう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっきっから、なんなのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00f9c",
+   "jp": "{esc:0F}{esc:10}って{nl}あなた…{esc:09}{esc:20}…{esc:09}{esc:02}誰？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00fd7",
+   "jp": "は、はじめまして{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あの、名前はフィジェと言います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0101d",
+   "jp": "僕の村で、あなたたちの話を聞いて{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0107a",
+   "jp": "あとをつけて来たというわけか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:010d1",
+   "jp": "僕の村{esc:09}{esc:20}…{esc:09}{esc:02}ということは、あなた{nl}{esc:05}フローディア{esc:01}の人よね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01128",
+   "jp": "は、はい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0114a",
+   "jp": "まさか、わたしたちの邪魔をしに{nl}来たんじゃないでしょうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0119b",
+   "jp": "い、いえ。違います！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:011e8",
+   "jp": "ティオちゃん。{nl}脅かしちゃダメだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01223",
+   "jp": "フィジェって言ったよね？{nl}ボクはワンダ。よろしく。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0128d",
+   "jp": "コホン{esc:0F}{esc:0E}{esc:10}{nl}では、まず俺たちをつけて来た理由を{nl}教えてもらおうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:012f4",
+   "jp": "は、はい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01316",
+   "jp": "実は、{nl}あなたたちに、お願いがあるんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0137b",
+   "jp": "はいはい。{nl}どうせ、遺跡を踏み荒らすなとか{nl}村から出て行けーとか言うんでしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:013df",
+   "jp": "違います！{nl}そうじゃありません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01409",
+   "jp": "僕にあなたたちの{nl}お手伝いをさせて欲しいんです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01450",
+   "jp": "へ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どういうこと？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01485",
+   "jp": "村に来て、驚かれたと思います{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その{esc:09}{esc:20}…{esc:09}{esc:02}外の争いには関わるなという{nl}村の決まりごとに。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:014ff",
+   "jp": "でも僕は、{esc:05}フローディア{esc:01}さえ平和なら、{nl}それでいいなんて、{nl}耐えられないんです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01567",
+   "jp": "だから、{nl}あなたたちがほかの町の人々を{nl}助けようとしているって、聞いて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:015eb",
+   "jp": "何か手伝いたいと思った。{nl}そういうわけだな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0162e",
+   "jp": "はい。{nl}僕にもなにか、できることが{nl}あると思うんです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0169b",
+   "jp": "うん、そうだね。{nl}ありがとう、フィジェ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01708",
+   "jp": "ならば、さっそくだが{nl}この{esc:05}風の遺跡{esc:01}にある物の正体、{nl}それを教えてもらいたい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0176e",
+   "jp": "はい。この遺跡の最上階には、{nl}風の精霊たちの力を集めた{nl}{esc:05}風の結晶{esc:01}があると聞いています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01802",
+   "jp": "結晶{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それを使えば風を起こして、{nl}あの黒い雲も、吹き飛ばせるのね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01864",
+   "jp": "ええ。{nl}できるとは思いますが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:018bf",
+   "jp": "？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:018d9",
+   "jp": "あっ、なんでもありません。{nl}それより、今は遺跡の扉を開けないと。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01930",
+   "jp": "フィジェは開けられるの？{nl}すごいんだね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:0196f",
+   "jp": "いえ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あの扉にはカギがかかっているんです。{nl}ただ、普通のカギとは違っていて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:019d0",
+   "jp": "色々な手順を踏まないと{nl}開けることができません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01a17",
+   "jp": "まずは、扉を開けるための{nl}カギの元へご案内します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01a9c",
+   "jp": "ちょっと、どこに行くつもりなのよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そっちは、なにもない山道じゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01b20",
+   "jp": "フィジェ、キミを疑うわけではないが、{nl}せめて、目的地くらいは、{nl}教えてもらえないだろうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01b90",
+   "jp": "不安になる者もいるだろうからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01be4",
+   "jp": "はい{esc:09}{esc:20}…{esc:09}{esc:02}すみません。遺跡からは{nl}少し離れますが、一度、西にある{nl}{esc:05}妖精の森{esc:01}に向かいます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01c83",
+   "jp": "なんだか、{nl}話がうまくいきすぎてる感じ。{nl}ちょっと不安になるわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01cdb",
+   "jp": "気にしすぎだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01d01",
+   "jp": "それに、たとえ騙されたとしても、{nl}それは遺跡が重要な場所だという{nl}証明になる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01d65",
+   "jp": "そうね。{nl}それにそこまでして、わたしたちを{nl}騙す理由なんて考えられないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01de4",
+   "jp": "あ…！{esc:09}{esc:20}？{esc:09}{esc:02}　うっかりしていました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今から向かう場所には、カギを守る{nl}ガーディアンがいるんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01e68",
+   "jp": "皆さん、お強いんですよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01eb6",
+   "jp": "う～ん、よくわからないや。{nl}でも、どうして？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01ef9",
+   "jp": "はい。そのガーディアンには{nl}遺跡の力が悪用されることがないよう{nl}カギを守る使命があります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01f5c",
+   "jp": "だから、たとえ村の者でも、{nl}カギを手に入れようと思えば、{nl}戦いはさけられません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:01fe6",
+   "jp": "強力な防御装置のようだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、そうまでして守る価値が{nl}あることの証明とも言える。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:02058",
+   "jp": "どちらにしても、向かう前に{nl}きちんと準備をしたほうが{nl}いいと思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:020d5",
+   "jp": "やっぱりね。{nl}どうせ、そんなことだろうと{nl}思ってたわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:02123",
+   "jp": "はいはい。{nl}それじゃ、準備を済ませて{nl}さっさと行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:02189",
+   "jp": "フィジェが{nl}仲間になった！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

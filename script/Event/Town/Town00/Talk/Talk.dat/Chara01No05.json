@@ -1,0 +1,97 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara01No05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:00057",
+   "jp": "あら、ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}おかえり。{nl}疲れたら、ゆっくりしていきなね。{nl}ここはあんたの故郷なんだから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:000c6",
+   "jp": "ゆっくりしていく",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:000d8",
+   "jp": "先を急ぐ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:000f1",
+   "jp": "そう。なら、{nl}今日はおばちゃんの家に来るといいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:0013a",
+   "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　でも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:0015b",
+   "jp": "ほらほら、遠慮しない。{nl}さぁさぁ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:001e5",
+   "jp": "どうだい{esc:09}{esc:20}？{esc:09}{esc:02}　ゆっくりできたかい？{nl}それじゃあ、気をつけて行くんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:00252",
+   "jp": "そうかい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そりゃあ、残念だねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:00295",
+   "jp": "そうだ。{nl}よかったら、これ持っていきなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:002cb",
+   "jp": "遠慮はいらないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}疲れたら使いなさいね。{nl}じゃあね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:0031b",
+   "jp": "{esc:03}上やくそう{esc:01}を{nl}５個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:0037a",
+   "jp": "疲れたらいつでも戻って来るんだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}誰も、あんたたちを{nl}責めたりはしないからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No05:003db",
+   "jp": "無茶するのは{nl}体にも心にもよくないしね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

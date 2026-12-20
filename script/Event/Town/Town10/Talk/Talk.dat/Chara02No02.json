@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Event/Town/Town10/Talk/Talk.dat/Chara02No02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara02No02:0004c",
+   "jp": "お、おまえら！{nl}魔王を倒すなんて、すげぇな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara02No02:00082",
+   "jp": "さすが星の勇者様、ってやつだな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara02No02:000ba",
+   "jp": "と、まぁ、少し調子に乗ってみたが、{nl}よくがんばったな。感謝する。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town10/Talk/Talk.dat/Chara02No02:00111",
+   "jp": "なにか、困ったことがあれば{nl}オレのところに来いよな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

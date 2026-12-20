@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Town/Town02/Talk/Talk.dat/Chara13Lv00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:00054",
+   "jp": "すまないが、今いいか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:00082",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　かわいいわねぇ。{nl}おねえさんになにか用かしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:000d7",
+   "jp": "あら…{esc:09}{esc:20}？{esc:09}{esc:02}　その服…。{nl}あなたもしかして…。{nl}今、話題の悪徳錬銀術師じゃ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:0013f",
+   "jp": "違う！{nl}俺はそんなことはしない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…人違いだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:0017e",
+   "jp": "それに、今、{nl}俺たちはそいつを捜している{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにか知っていることはあるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:001e6",
+   "jp": "あらあら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしが知ってることはないわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:00233",
+   "jp": "そうか{esc:09}{esc:20}…{esc:09}{esc:02}わかった。{nl}すまない、時間を取らせて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara13Lv00:00280",
+   "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}いいのよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今度、お店に遊びに来てくれれば。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,377 @@
+{
+ "source": "data/_Data/Event/Epilogue/Epilogue.dat/Chara05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00048",
+   "jp": "てぇぇぇえい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:000a7",
+   "jp": "ぐはっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:000f1",
+   "jp": "優勝は、青{esc:09}{esc:20}！{esc:09}{esc:02}　シルク選手！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00123",
+   "jp": "わぁぁぁぁぁぁあああ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00180",
+   "jp": "ぐ{esc:09}{esc:20}…{esc:09}{esc:02}お{esc:09}{esc:20}…{esc:09}{esc:02}女に…{esc:09}{esc:20}…{esc:09}{esc:02}負けるとは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:001c1",
+   "jp": "性別は関係なかろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いかに鍛え、いかに戦ったか。{nl}戦いの答えは、常に公平なもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00231",
+   "jp": "女とあなどったことが{nl}お主の敗因じゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00261",
+   "jp": "く…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00289",
+   "jp": "立てるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:002a0",
+   "jp": "な{esc:09}{esc:20}…{esc:09}{esc:02}情けをかけられる覚えは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:002e0",
+   "jp": "そうではない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まこと、よい戦いであった…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:0032b",
+   "jp": "これはそなたの強さに対する敬意と{nl}受け取るがよい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00369",
+   "jp": "負けた相手を{esc:09}{esc:20}…{esc:09}{esc:02}認めるっていうのか？{nl}{esc:09}{esc:20}…{esc:09}{esc:02}そう言われると悪い気はしない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:003c7",
+   "jp": "ふっ{esc:09}{esc:20}…{esc:09}{esc:02}完敗だ。{nl}あんた{esc:09}{esc:20}…{esc:09}{esc:02}いいやつだな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:0040f",
+   "jp": "ギュ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00448",
+   "jp": "おぉーっと{esc:09}{esc:20}！{esc:09}{esc:02}　両選手！{nl}お互いの健闘を称えあっている！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00495",
+   "jp": "いいぞーーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:004bf",
+   "jp": "シルク選手。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:004f9",
+   "jp": "なんじゃ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:0050e",
+   "jp": "優勝者のシルク選手にはこのあと、{nl}祝賀会にご参加いただきたいと{nl}思っています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00572",
+   "jp": "祝賀会？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00592",
+   "jp": "はい。あちらで、正装してから{nl}会場に来ていただき{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:005df",
+   "jp": "え、遠慮するっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00630",
+   "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　あ{esc:09}{esc:20}！{esc:09}{esc:02}　シルク選手！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00668",
+   "jp": "ドレスはもう嫌じゃ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あのような格好、{nl}外交のときだけで充分なのじゃ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:006d3",
+   "jp": "シルク選手ーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00732",
+   "jp": "ふぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00752",
+   "jp": "（なかなか楽しめたが、{nl}　もう、あの大会には出られぬな…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:007a3",
+   "jp": "んん…{esc:09}{esc:20}…{esc:09}{esc:02}今日もいい天気じゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:007e1",
+   "jp": "（こうしておると、{nl}　あの者たちを思い出すの…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00828",
+   "jp": "（元気でやっておるのじゃろうか…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00862",
+   "jp": "（{esc:09}{esc:09}…………………{esc:09}{esc:02}ふ…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:0088b",
+   "jp": "（あの者たちなら、{nl}　心配は無用じゃな…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:008cc",
+   "jp": "（{esc:09}{esc:20}…{esc:09}{esc:02}次は確か{esc:05}アルシス{esc:01}の街で{nl}　武闘大会があったの…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00923",
+   "jp": "さて{esc:09}{esc:20}…{esc:09}{esc:02}行くとするか{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00971",
+   "jp": "シルク！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00993",
+   "jp": "む…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:009a4",
+   "jp": "また抜け出しおって{esc:09}{esc:20}…{esc:09}{esc:02}{nl}これで何度目じゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:009e0",
+   "jp": "まったく{esc:09}{esc:20}…{esc:09}{esc:02}旅を通して{nl}少しは成長したかと思えば…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00a24",
+   "jp": "シルクよ、ゆくぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00a4e",
+   "jp": "ま、待つのじゃ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今日はただの外交であろう？{nl}わらわがおらずとも{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00aa3",
+   "jp": "確かにそうじゃが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いないよりかはいたほうがよい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00ae7",
+   "jp": "しっかりと族長としての任、{nl}果たすのじゃぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00b1d",
+   "jp": "ほれ、行くぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00b43",
+   "jp": "く…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00ba8",
+   "jp": "（やはり{esc:09}{esc:20}…{esc:09}{esc:02}この格好はなれぬの…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00bdb",
+   "jp": "シルクよ{esc:09}{esc:20}…{esc:09}{esc:02}一刻も早く{nl}族長としての自覚を身につけ、{nl}引退したワシを安心させてくれ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00c4d",
+   "jp": "わ、わかっておるわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃが、ずっとこのように{nl}外交続きでは、わらわも{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00cb2",
+   "jp": "た、たたた大変だーーー！！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}魔物が、魔物が出たぞーーー！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00d16",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00d28",
+   "jp": "やれやれ{esc:09}{esc:20}…{esc:09}{esc:02}これでは{nl}外交どころではないか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00d66",
+   "jp": "シルク。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara05:00dab",
+   "jp": "わかっておる！{nl}わらわに任せるがよい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

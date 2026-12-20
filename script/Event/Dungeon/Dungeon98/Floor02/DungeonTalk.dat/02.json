@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon98/Floor02/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon98/Floor02/DungeonTalk.dat/02:0003c",
+   "jp": "戦闘終了後のイベントを開始します。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon98/Floor02/DungeonTalk.dat/02:0008c",
+   "jp": "なんとか勝てたね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon98/Floor02/DungeonTalk.dat/02:000a9",
+   "jp": "イベント前に戻ります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

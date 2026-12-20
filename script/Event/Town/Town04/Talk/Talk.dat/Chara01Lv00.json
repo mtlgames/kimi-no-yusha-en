@@ -1,0 +1,216 @@
+{
+ "source": "data/_Data/Event/Town/Town04/Talk/Talk.dat/Chara01Lv00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:00048",
+   "jp": "ふぅ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:00059",
+   "jp": "なにがあったのか聞く",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:0006f",
+   "jp": "無視する",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:00089",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　ああ{esc:09}{esc:20}…{esc:09}{esc:02}あんたらか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:000c1",
+   "jp": "ねぇ、なにかあったの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:000e2",
+   "jp": "ああ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:00102",
+   "jp": "よかったら、聞かせてくれるかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:0012f",
+   "jp": "あ、ああ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:00146",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}この街が魔物に襲われただろう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}でだな…{esc:09}{esc:20}。{esc:09}{esc:02}この先もこういったことが{nl}あるんじゃないかとかな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:001c7",
+   "jp": "ほかにも、勇者様がいるってことは{nl}魔王が復活することを{nl}示唆しているし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:0021a",
+   "jp": "こうやって、魔物に襲われると{nl}よく、こう思うんだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:00258",
+   "jp": "もう、この世界には{nl}救いがないのかなぁと…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:0029b",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:002ec",
+   "jp": "大丈夫ですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:0030a",
+   "jp": "奥様…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:0032a",
+   "jp": "この街は魔物に襲われても{nl}今まで、ビクともしなかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:0036a",
+   "jp": "また魔物が攻めてくるのならば、{nl}みんなで協力して撃退すればよい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:003c1",
+   "jp": "我らは今までそうして、{nl}この街を守ってきたではないか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人が申しておりますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:00458",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:00470",
+   "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}ですね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:004c1",
+   "jp": "不安なお心は察しますが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}恐れるだけでは、なにもできませんわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:0051e",
+   "jp": "なにもしないで、誰かが{nl}救ってくれるのを待っているようでは、{nl}ダメですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:00580",
+   "jp": "まずは、自分のできることから{nl}はじめませんか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:005bb",
+   "jp": "奥様…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:005ce",
+   "jp": "怖くても、皆さんが{esc:09}{esc:20}…{esc:09}{esc:02}それに、{nl}星の勇者様もいらっしゃることですし、{nl}救いはきっとありますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:0064a",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}わかりました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:0066d",
+   "jp": "ありがとうございます…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにができるか、{nl}考えてみたいと思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:006c2",
+   "jp": "はい～。{nl}応援しておりますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:006ec",
+   "jp": "では{esc:09}{esc:20}…{esc:09}{esc:02}失礼します…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara01Lv00:0071a",
+   "jp": "（めんどくさそうだし、{nl}　相手にしないほうがいいわよね。{nl}　さ、行きましょう）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara00No03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:00048",
+   "jp": "今日の夕飯はなにかなぁ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ステーキだといいなぁ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:0009b",
+   "jp": "ねぇ、おねえちゃんは{nl}なにがスキなの！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:000cb",
+   "jp": "ディバコのチョコレート",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:000e3",
+   "jp": "みんな好き",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:0010b",
+   "jp": "ディバコ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:0012f",
+   "jp": "ええ、そうよ。{nl}とてもおいしいチョコレートなの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:00176",
+   "jp": "そっかぁ！{nl}ぼくも食べてみたいなぁ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:001a4",
+   "jp": "オススメするわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:001cc",
+   "jp": "それじゃ、{nl}わたしたちは失礼するわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:001fc",
+   "jp": "うん{esc:09}{esc:20}！{esc:09}{esc:02}　バイバーイ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:0023a",
+   "jp": "おねえちゃん、欲張り。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:00268",
+   "jp": "う…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:002aa",
+   "jp": "仕方ないよ、ティオちゃんだし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:002e0",
+   "jp": "ワンダさん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:00306",
+   "jp": "ティオちゃんが怒った！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:00329",
+   "jp": "怒るわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:0034b",
+   "jp": "逃げろーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:0038a",
+   "jp": "待ちなさーい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No03:003cd",
+   "jp": "やれやれ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

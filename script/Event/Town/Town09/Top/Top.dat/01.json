@@ -1,0 +1,307 @@
+{
+ "source": "data/_Data/Event/Town/Town09/Top/Top.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00047",
+   "jp": "さぁ！{nl}ようやく人のいるところに{nl}着いたわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:0008b",
+   "jp": "魔王を退治しましたよって、{nl}さっそく長老さんたちに{nl}教えてあげないと！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:000fa",
+   "jp": "…でも、誰もいないね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00149",
+   "jp": "まぁ、エルフ族ですから、{nl}自分の部屋で、それぞれの研究を{nl}続けているのでしょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:001af",
+   "jp": "やっぱり、ヒキコモリじゃないかぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:0020c",
+   "jp": "は、はいっ、すいませんっ！{nl}おじい{esc:0F}{esc:10}いえ…そ、村長様は、{nl}多分、また研究中なんだと思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00280",
+   "jp": "あ、あたし、呼んできますねっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00306",
+   "jp": "おお！{nl}これは勇者様。{nl}無事に戻られましたか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:0034a",
+   "jp": "うん。{nl}ちゃんと、星鍵は直してもらったよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:0038b",
+   "jp": "ほほぅ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:003ab",
+   "jp": "それと、魔王も倒してきたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:003e1",
+   "jp": "おお！？　なんと……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:0040f",
+   "jp": "しばらく前に、東に現れたはずの{nl}魔の気配が消えたので、{nl}もしやと思いましたが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00499",
+   "jp": "なんだ…知ってたのね。{nl}せっかく、おどろかそうと思ったのに。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:004ec",
+   "jp": "ふぉっふぉっふぉ…。{nl}まぁ、そちらに向かったのは、{nl}あなたがただけじゃからのぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00552",
+   "jp": "…じゃが、{nl}恐らく気付いたのは、ワシらだけじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:0058c",
+   "jp": "人間の街の者たちにも、早く知らせて{nl}驚かせてはいかがかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:005e0",
+   "jp": "うふふふふ…よかった。{nl}またひとつ、楽しみが増えたわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00651",
+   "jp": "ティオ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00671",
+   "jp": "…ほどほどにな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00699",
+   "jp": "さて、そうすると、{nl}このまま樹海を抜けるとして、{nl}一番近いのは{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:006f5",
+   "jp": "{esc:05}ファルコン{esc:01}の街ね。{nl}うん…決まり。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00732",
+   "jp": "それじゃ、{nl}まずは、{esc:05}ファルコン{esc:01}の街を{nl}目指して出発よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:007a3",
+   "jp": "そっか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:007c5",
+   "jp": "それじゃ、リュネートとは、{nl}ここでお別れかな…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:0082a",
+   "jp": "へ…？{nl}あ…い、言われてみればそうですね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:0086b",
+   "jp": "そ、それじゃ、あたしもまた、{nl}知識の探求に戻らせてもらいます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:008e1",
+   "jp": "…まさかとは思うが、{nl}キミの言う、知識の探求とは…{nl}また…あの本のことか……？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00938",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00958",
+   "jp": "こ、今回の経験を生かして、{nl}今までより、ずっとコアな物語を{nl}作ってみせますっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:009e3",
+   "jp": "ちょっと待った！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00a11",
+   "jp": "せっかくなんだから、{nl}リュネートさんにも、もう少し{nl}一緒に来てもらいましょうよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00aa3",
+   "jp": "しかし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00ac5",
+   "jp": "仲間でしょ！{nl}リュネートさんだって、魔王を倒すのに{nl}協力してくれたんだし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00b25",
+   "jp": "魔王を倒した勇者一行の凱旋なんて{nl}なかなか経験できないわよ？{nl}…リュネートさんは気にならない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00bc5",
+   "jp": "あ…あの…。{nl}あたしが一緒に行っても、{nl}邪魔じゃないですか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00c0c",
+   "jp": "ほ、ほんとに、行っても、{nl}その…いいんですか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00c74",
+   "jp": "今、ティオちゃんも言ってた。{nl}それに、リュネートだって{nl}ずっと言ってたよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00cd6",
+   "jp": "ボクたちは仲間なんだって！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00d08",
+   "jp": "は、はいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00d4d",
+   "jp": "…それでは、勇者様。{nl}今しばらく、リュネートのこと{nl}よろしくお願いしますのじゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00db5",
+   "jp": "リュネートや、{nl}…くれぐれも失礼のないようにな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/01:00e18",
+   "jp": "そ、それじゃ、樹海の外までは{nl}あ、あ…あたしが、案内しますね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

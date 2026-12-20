@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/04:0003c",
+   "jp": "暑い…暑いわあ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/04:0007c",
+   "jp": "文句言うな、ティオ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/04:000a8",
+   "jp": "仕方ないじゃない、暑いんだから{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大体、なぁんでそんな涼しそうな顔{nl}してんのよ。おかしいわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/04:00117",
+   "jp": "…キミと違って、{nl}俺は、慣れているからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/04:00158",
+   "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}そういえば、タンゴさんって{nl}{esc:05}アルシス{esc:01}出身だったわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/04:001d9",
+   "jp": "ねぇ、そろそろ進まない{esc:09}{esc:20}？{esc:09}{esc:02}{nl}このまま突っ立ってると{nl}暑くて倒れちゃうよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/04:0023d",
+   "jp": "そ、そうね。{nl}早く塔を見つけましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town08/Talk/Talk.dat/Chara00No04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No04:00048",
+   "jp": "勇者様と従者様たちには{nl}教えていただきたいことが{nl}山ほどありますが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No04:000a4",
+   "jp": "それは勇者様たちの{nl}戦いが終わったら{nl}お願いしたいと思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

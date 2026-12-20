@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Town/Town09/Talk/Talk.dat/Chara09No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara09No00:0004b",
+   "jp": "お、あんたたち、聞いたよ。{nl}{esc:05}魔境{esc:01}に行くんだって{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それなら１個アドバイスだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara09No00:000ac",
+   "jp": "{esc:05}魔境{esc:01}にはな、{nl}ある順番で進まないと{nl}抜けられない場所があるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara09No00:000f9",
+   "jp": "で、その順番なんだけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}まず、花が咲いている十字路を{nl}始点とするんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara09No00:00152",
+   "jp": "そこから、向かって左を行き、{nl}後は、向かって右に進み続けるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara09No00:001a9",
+   "jp": "わ、わかったわ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

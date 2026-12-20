@@ -1,0 +1,104 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_046/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:0004f",
+   "jp": "…その依頼受けてくれるのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:00083",
+   "jp": "ありがてぇ…{esc:09}{esc:20}…{esc:09}{esc:02}緊急事態だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それで倒す相手なんだがな……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:000e4",
+   "jp": "なんなのよ？{nl}早く言ったらどう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:0011b",
+   "jp": "おまえたち{nl}{esc:05}砂漠の王{esc:01}の噂は{nl}聞いているか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:00183",
+   "jp": "{esc:05}砂漠の王{esc:01}？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:001a9",
+   "jp": "ああ、{esc:05}紅鏡の砂漠の支配者{esc:01}って{nl}呼ばれる魔物だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:001f2",
+   "jp": "いや、魔物と呼んでいいものか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何せ、誰も{esc:05}砂漠の王{esc:01}の姿を{nl}見たやつなんていないんだからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:00263",
+   "jp": "とにかく、オアシスだったあの辺を{nl}砂漠に変えた野郎だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:002b0",
+   "jp": "以前は大人しかったんだが、{nl}急に砂漠化が進み始めてな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やつが原因と判断したわけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:00346",
+   "jp": "冒険者たちが何度も倒そうと思って、{nl}捜してはみたが見つからなかったと{nl}聞いている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:003a1",
+   "jp": "それだけ用心深い魔物ってわけだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あの砂漠そのものが魔物だなんて{nl}噂もあるくらいだからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:0043d",
+   "jp": "ちょっと、そんなやつ探すの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}嫌よ、暑い中、ウロウロするなんて。{nl}汗だくになんてなりたくないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:004bb",
+   "jp": "わがままを言うな、ティオ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ以上、砂漠化が進むのを黙って{nl}見ているわけにはいかないだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_046/EventQuest.dat/Entry:00537",
+   "jp": "しょ、しょうがないわねえ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}代えのお洋服、ロクなの持ってきて{nl}ないのに…ブツブツ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

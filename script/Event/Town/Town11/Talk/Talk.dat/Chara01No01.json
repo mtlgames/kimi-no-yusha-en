@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town11/Talk/Talk.dat/Chara01No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara01No01:00038",
+   "jp": "今日もいい天気だねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんな日は買い物と{nl}洗濯物を干すのに限るよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara01No01:0009a",
+   "jp": "さーて、ダンナが帰ってくる前に{nl}全部、家事終わらせておかなきゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

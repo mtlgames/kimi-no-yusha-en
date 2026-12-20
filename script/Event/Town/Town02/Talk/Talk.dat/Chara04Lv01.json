@@ -1,0 +1,104 @@
+{
+ "source": "data/_Data/Event/Town/Town02/Talk/Talk.dat/Chara04Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:00044",
+   "jp": "ん…{esc:09}{esc:20}？{esc:09}{esc:02}　あれは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:0009f",
+   "jp": "おやおや…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんなにキレイに{nl}直してもらえるなんて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:000e8",
+   "jp": "錬銀術はみんなのもんだからな。{nl}これくらいは当然さ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:00126",
+   "jp": "おやまぁ。こりゃ、{nl}なんていい人なんじゃろうねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:00162",
+   "jp": "ほかにもなにか、{nl}壊れてるものがあったら言ってくれ。{nl}直してやるよ。ははっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:001b7",
+   "jp": "そうだねぇ。それじゃあ{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:0020a",
+   "jp": "ふふ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:00240",
+   "jp": "タンゴさん{esc:09}{esc:20}？{esc:09}{esc:02}　どうかしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:0027c",
+   "jp": "いや、なんでもない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:002a8",
+   "jp": "ふーん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだか気持ち悪いわねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:00313",
+   "jp": "タンゴ、よかったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:0033f",
+   "jp": "…はい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:0035f",
+   "jp": "えへへ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town02/Talk/Talk.dat/Chara04Lv01:003a5",
+   "jp": "な、なによ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ワンダさんもタンゴさんも、{nl}ニヤニヤしちゃって。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

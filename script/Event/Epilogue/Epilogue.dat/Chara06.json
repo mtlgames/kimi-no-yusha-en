@@ -1,0 +1,720 @@
+{
+ "source": "data/_Data/Event/Epilogue/Epilogue.dat/Chara06.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:0003c",
+   "jp": "今年もキレイに咲いてくれた{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00088",
+   "jp": "フィジェちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:000b0",
+   "jp": "ノエリアさん。{nl}どうかされましたか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:000eb",
+   "jp": "あ{esc:09}{esc:20}…{esc:09}{esc:02}そこ気をつけてください。{nl}小さな段差がありますから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00142",
+   "jp": "あらあら、フィジェちゃんは{nl}本当に優しいねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00187",
+   "jp": "そんな{esc:09}{esc:20}…{esc:09}{esc:02}{nl}これくらい普通のことですよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:001bf",
+   "jp": "素直にそう思えるのが{nl}いい子だって証明だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00202",
+   "jp": "それにしても…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}今年もキレイに咲いてくれたねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00246",
+   "jp": "はい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今年は気候がよかったから、{nl}花たちもがんばってくれたんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:0029b",
+   "jp": "とくにキレイに見えたのは{nl}そのせいかもしれないねぇ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:002e6",
+   "jp": "ホント、ここの花を見ていると{nl}元気が出て、若返るような気分だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:0033d",
+   "jp": "そうだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ノエリアさん、少し、{nl}待っててください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00380",
+   "jp": "？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:003e9",
+   "jp": "フィジェちゃん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}いけないよ。{nl}せっかく育てた花なのに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00434",
+   "jp": "いいんです{esc:09}{esc:20}。{esc:09}{esc:02}この花を見て、{nl}元気になってくれる人がいれば{esc:09}{esc:20}…{esc:09}{esc:02}{nl}そう思って育てていた花ですから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:004a9",
+   "jp": "それに{esc:09}{esc:20}、{esc:09}{esc:02}大切にしてくれる人の{nl}ところなら心配する必要もないですし{nl}花たちも喜んでくれると思うんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:0051e",
+   "jp": "窓辺にでも飾ってあげてください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00556",
+   "jp": "それじゃ{esc:09}{esc:20}…{esc:09}{esc:02}大事にさせてもらうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ウチのじい様よりもね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:005b5",
+   "jp": "ふふふふっ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:005fa",
+   "jp": "あら、フィジェちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんにちは。{nl}今日は花のお世話かしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00682",
+   "jp": "フィジェ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}約束だろ？{nl}魔法の使い方、教えてよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:006d0",
+   "jp": "こら{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あいさつが先でしょう！{nl}もう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00735",
+   "jp": "二人とも、こんにちは。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00756",
+   "jp": "えっと…{esc:09}{esc:20}…{esc:09}{esc:02}魔法ですか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:0078c",
+   "jp": "今日は、魔法を教えるには{nl}時間が足りないんです…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ごめんなさい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00817",
+   "jp": "ほら、ごらんなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00843",
+   "jp": "フィジェちゃんは忙しいんだから、{nl}あんまりムリを言っちゃ{nl}ダメでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00894",
+   "jp": "えー。{nl}なんでぇー{esc:09}{esc:20}…{esc:09}{esc:02}ケチー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:008d1",
+   "jp": "こら！{nl}{esc:09}{esc:20}…{esc:09}{esc:02}フィジェちゃん、ごめんなさいね。{nl}この子ったら、本当にわがままで…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:0096c",
+   "jp": "いいえ、いいんです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}自分の気持ちを素直に表せるのは{nl}悪いことじゃありませんから…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:009d1",
+   "jp": "うー{esc:09}{esc:09}……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:009ea",
+   "jp": "（{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}ふぅ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00a0f",
+   "jp": "それじゃ、明日ならどうですか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}明日まで待てるなら、僕が魔法を{nl}教えてあげます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00a7d",
+   "jp": "ホントに！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00a94",
+   "jp": "はい、約束です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたのために、ちゃんと予定を{nl}空けておきます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00ae7",
+   "jp": "約束{esc:09}{esc:20}？{esc:09}{esc:02}　…本当{esc:09}{esc:20}？{esc:09}{esc:02}{nl}明日、教えてくれるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00b36",
+   "jp": "はい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00b47",
+   "jp": "やったーーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00b93",
+   "jp": "もう、この子ったら{esc:09}{esc:20}…{esc:09}{esc:02}{nl}フィジェちゃん、ありがとうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00be6",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00c38",
+   "jp": "よう、フィジェ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00c53",
+   "jp": "これ、ウチで採れた自慢の野菜だ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}よかったら、持って行ってくれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00cb2",
+   "jp": "でも、こんなにたくさん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうして僕に{esc:09}{esc:09}……？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00d03",
+   "jp": "フィジェには世話になってるし、{nl}この村にずっといて欲しい{nl}っていうか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00d61",
+   "jp": "いや、この村を自分の村だと思って{nl}欲しいってことで{esc:09}{esc:20}…{esc:09}{esc:02}だな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}別に変な意味じゃないからな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00ddf",
+   "jp": "ありがとうございますっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それじゃ、{nl}今日もいただいていきますね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00e3f",
+   "jp": "あ、ああ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00e82",
+   "jp": "フィジェ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00ea4",
+   "jp": "うちの母ちゃんが、夕食に誘いたいって{nl}言うんだけど、来てもらえないかな…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}今日がダメなら明日でもいいんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00f57",
+   "jp": "なっ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}てめっ……！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:00fba",
+   "jp": "え{esc:09}{esc:20}…{esc:09}{esc:02}はい、夕食ですね？{nl}それなら多分、大丈夫ですけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01011",
+   "jp": "でも、なんだか申し訳ないです…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01049",
+   "jp": "き、気にしなくていいって{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この前の魔法薬のお礼にって{nl}ことなんだからさ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:010a4",
+   "jp": "でも{esc:09}{esc:20}…{esc:09}{esc:02}あれは、ちゃんと代金も{nl}いただいてますし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:010e8",
+   "jp": "いいから、いいから{nl}断られたりしたら、{nl}俺が母ちゃんに怒られちまうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01144",
+   "jp": "わ、わかりました。{nl}それでしたら、お願いします。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:011b4",
+   "jp": "やった{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:011d3",
+   "jp": "はい、どいたどいた！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01390",
+   "jp": "フィジェのために、{nl}昼食のパンを焼いてみたんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}冷めないうちに来てくれよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01416",
+   "jp": "（なにぃ！？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01465",
+   "jp": "パン…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}この前言っていたあのパンですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:014a1",
+   "jp": "ああ。とっておきの自信作だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミに食べてもらうって{nl}約束しただろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01505",
+   "jp": "はい、そうですね{esc:09}{esc:20}。{esc:09}{esc:02}では、{nl}お言葉に甘えさせていただきます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:0158d",
+   "jp": "待て！{nl}オレも一緒に行くぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:015b3",
+   "jp": "その通りだ！{nl}抜けがけは許さないぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:0160d",
+   "jp": "ん…{esc:09}{esc:20}？{esc:09}{esc:02}　畑仕事に道具屋の手伝い{nl}キミたちは忙しいんじゃなかったのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01693",
+   "jp": "そんなことはどうでもいい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:016ee",
+   "jp": "とにかく、オレたちも行くぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01715",
+   "jp": "いいや、ダメだ。{nl}生憎と二人分しか用意してなくてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01781",
+   "jp": "だったら、{nl}キミの分を俺たちに譲ればいい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:017e0",
+   "jp": "てめぇこそ、{nl}夕食の約束があるだろうが！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:0184b",
+   "jp": "皆さん、落ち着いて？{nl}僕の分をわけてあげますから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01894",
+   "jp": "みんなで一緒に食べたほうが{nl}おいしいですよ{esc:09}{esc:20}。{esc:09}{esc:02}ね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:018e3",
+   "jp": "ああ、わかったよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺の分もわけてやる。{nl}仕方ないな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01958",
+   "jp": "ああ、いたいた{esc:09}{esc:20}！{esc:09}{esc:02}{nl}フィジェ、捜してたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:019b4",
+   "jp": "また！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}てめーもかよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01a19",
+   "jp": "なんの話だ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}はい、フィジェ宛てに手紙だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01a57",
+   "jp": "僕に{esc:09}{esc:20}…{esc:09}{esc:02}ですか？{nl}誰からだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01a87",
+   "jp": "タンゴさんだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01ad8",
+   "jp": "タンゴ{esc:09}{esc:20}………{esc:09}{esc:02}男！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01b23",
+   "jp": "（新しい魔法薬の作り方に{nl}　最新の魔物の傾向と分布図{esc:09}{esc:20}…{esc:09}{esc:02}{nl}　さすがタンゴさん…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01b8f",
+   "jp": "{esc:09}{esc:09}………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01bbf",
+   "jp": "（懐かしいな…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01c2e",
+   "jp": "{esc:0F}{esc:10}と言うことだそうだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01c5e",
+   "jp": "なるほど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とても興味深い話ですね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01c96",
+   "jp": "ああ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01ce3",
+   "jp": "ねー{esc:09}{esc:20}…{esc:09}{esc:02}二人ともー{esc:09}{esc:20}…{esc:09}{esc:02}{nl}難しい話なんてしてないで、{nl}早くご飯にしましょうよー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01d55",
+   "jp": "そうだよ{esc:09}{esc:20}。{esc:09}{esc:02}難しい話は逃げないし、{nl}ご飯は冷めないうちに食べなくちゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01de7",
+   "jp": "わかりました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01e0d",
+   "jp": "フィジェ、ひとまず休憩だ。{nl}この話は、食後に検討するとしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01e62",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01ebf",
+   "jp": "（皆さん{esc:09}{esc:20}…{esc:09}{esc:02}今ごろ、{nl}　どうしているんでしょうか…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01f26",
+   "jp": "フィジェちゃん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01f4e",
+   "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　は、はい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01f71",
+   "jp": "どうしたんだい？{nl}ボーっとして…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01faa",
+   "jp": "旅のこと…{esc:09}{esc:20}…{esc:09}{esc:02}ううん、{nl}昔のことを思い出していました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:01ffd",
+   "jp": "そうかい{esc:09}{esc:20}…{esc:09}{esc:02}{nl}きっと、ステキな思い出なんだろうね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:0204c",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:0205d",
+   "jp": "とても優しい顔をしていたよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:02084",
+   "jp": "そういう顔ができるってことは{nl}とてもいい思い出だからじゃ{nl}ないのかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:020e0",
+   "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}かもしれません…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}悲しいことや楽しいこと{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いろいろありました…{esc:09}{esc:20}…{esc:09}{esc:02}でも{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Epilogue/Epilogue.dat/Chara06:0218d",
+   "jp": "{esc:0F}{esc:10}大切な人たちとの{nl}大事な大事な思い出なんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

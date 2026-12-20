@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:0004f",
+   "jp": "みんな、ケガはない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:0006e",
+   "jp": "ええ。大丈夫よ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:000c5",
+   "jp": "キミたちも大丈夫？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:000e2",
+   "jp": "あ、ああ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:00106",
+   "jp": "もう大丈夫だとは思うけど、{nl}残党がいるかもしれないから{nl}気をつけてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:00162",
+   "jp": "おまえ{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:00186",
+   "jp": "じゃあ、ボクたちは行くね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:001f1",
+   "jp": "お、おい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor07/DungeonTalk.dat/02:00208",
+   "jp": "{esc:09}{esc:09}………………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

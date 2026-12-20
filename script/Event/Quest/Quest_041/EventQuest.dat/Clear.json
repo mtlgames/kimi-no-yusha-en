@@ -1,0 +1,104 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_041/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:0004f",
+   "jp": "よう、おかえり{esc:09}{esc:20}。{esc:09}{esc:02}どうした？{nl}なんだか疲れた顔してんな。{nl}今回はそんなに大変だったのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:000c3",
+   "jp": "ええ…{esc:09}{esc:20}。{esc:09}{esc:02}大変も大変。{nl}大変だったわよー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:0010c",
+   "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}それじゃ{nl}なにを言いたいかわからねぇぞ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:00185",
+   "jp": "実は{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:001ca",
+   "jp": "なるほど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そりゃあ、災難だったな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:00211",
+   "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}次からはこのようなことが{nl}ないようにギルドのほうでも{nl}確認してもらいたい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:0027f",
+   "jp": "そうだな{esc:09}{esc:20}。{esc:09}{esc:02}信用問題に発展するからな。{nl}オレのほうでもきちんと、{nl}チェックするようにするぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:002f7",
+   "jp": "依頼書もよくできてるニセモノか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんなミスがあったとは…{nl}今回はすまなかったな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:0038b",
+   "jp": "はー、何とか終わったわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}変なやつらに付き合わされて、{nl}もうクタクタよー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:003f7",
+   "jp": "キミはなにもしていないだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:0042d",
+   "jp": "もう！{nl}精神的な問題よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:00480",
+   "jp": "おいおい、ケンカはよせって{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほら、報酬だ。これでパーっと{nl}気分転換でもしてこいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:004f6",
+   "jp": "{esc:03}３０００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Clear:00526",
+   "jp": "{esc:03}トワイライトメイル{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

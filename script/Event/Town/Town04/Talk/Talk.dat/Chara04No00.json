@@ -1,0 +1,223 @@
+{
+ "source": "data/_Data/Event/Town/Town04/Talk/Talk.dat/Chara04No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00048",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ここはあなたたちには理解できない{nl}部分があると思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:000a1",
+   "jp": "お互いの交流のために{esc:09}{esc:20}…{esc:09}{esc:02}{nl}…なにを知りたいですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:000e6",
+   "jp": "この街のこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:000f4",
+   "jp": "この辺のこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00102",
+   "jp": "あなたのこと",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00129",
+   "jp": "この街は主にドワーフたちによって{nl}構成された街になります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:0016d",
+   "jp": "稀に人間や他種族も訪れたりしますが、{nl}やはり、ドワーフの比率が高いですね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:001c1",
+   "jp": "一応、我々が作る工芸品などが{nl}この街の特産物となっています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00214",
+   "jp": "ご興味があれば、実際に{nl}体験していただくことも可能ですが、{nl}いかがでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00279",
+   "jp": "え、遠慮しておくわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:002a5",
+   "jp": "そうですか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:002d0",
+   "jp": "この辺りは、実際に体験して{nl}いただいたと思いますが、{nl}山々に囲まれています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00335",
+   "jp": "そうね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}登るのが大変だったわー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:0036d",
+   "jp": "ええ。そのため、{nl}ここを訪れる者も少なく{nl}手付かずの資源があります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:003e8",
+   "jp": "手付かずの資源…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なかなか興味深いな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00432",
+   "jp": "我々はそれを有効活用し、{nl}生活しています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00473",
+   "jp": "ただ、やはり山と言えども、{nl}魔物は出ます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:004b4",
+   "jp": "下山される際は、{nl}お気をつけください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00523",
+   "jp": "私のことですか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00540",
+   "jp": "私はこの街で、{nl}主に掟などを族長たちとともに{nl}取り仕切っております。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:0059a",
+   "jp": "ここ最近は、とくに掟を破る者も{nl}おらず、とてもよい感じです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:005e0",
+   "jp": "これも族長と奥様が{nl}我々を導いてくださっているから{nl}だと思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:0066c",
+   "jp": "まぁまぁ、{nl}そんなことはありませんわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:006ab",
+   "jp": "あなたも、{nl}よくがんばってらっしゃったもの{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その影響もありますわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00710",
+   "jp": "奥様…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ありがとうございます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00774",
+   "jp": "さて、駆け足ですが、{nl}こんな感じになっております。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:007c0",
+   "jp": "なるほどねー。{nl}なんとなくわかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:007f0",
+   "jp": "ほかに知りたいことはありますか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:0081c",
+   "jp": "ある",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00822",
+   "jp": "特にない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:00848",
+   "jp": "ご満足いただけたようで{nl}なによりです。{nl}では、私はこれで…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

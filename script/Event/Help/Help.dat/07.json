@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Event/Help/Help.dat/07.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Help/Help.dat/07:0002e",
+   "jp": "メインメニューから{nl}戦闘に参加するパーティーを{nl}選択することができます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/07:0007f",
+   "jp": "パーティーは最大四人まで{nl}選択可能です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/07:000b1",
+   "jp": "ただし、戦闘不能キャラクターや{nl}麻痺しているキャラクターのみの{nl}パーティー編成にはできません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/07:00118",
+   "jp": "戦闘で得る経験値は、値は減りますが{nl}戦闘に参加していないメンバーにも{nl}割り振られます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

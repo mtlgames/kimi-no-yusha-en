@@ -1,0 +1,181 @@
+{
+ "source": "data/_Data/Event/Town/Town07/Top/Top.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:0004f",
+   "jp": "私たちはこれで失礼しますね。{nl}本当に、感謝してもし足りないです…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:000a8",
+   "jp": "気にしないで。{nl}帰り道、気をつけてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:000d8",
+   "jp": "はい。では…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:0012b",
+   "jp": "さて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:00161",
+   "jp": "さて{esc:09}{esc:20}…{esc:09}{esc:02}じゃないわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:00195",
+   "jp": "どうしたの{esc:09}{esc:20}？{esc:09}{esc:02}　ティオちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:001d1",
+   "jp": "依頼…どうするのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:001fd",
+   "jp": "そうだね。{nl}石、渡しちゃったしね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:00236",
+   "jp": "なぁんで、そんなに気楽なのよー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:0028f",
+   "jp": "ティオ、往来で騒ぐな。{nl}みっともない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:002f8",
+   "jp": "ねぇ、グレイ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:0031e",
+   "jp": "…なんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:00340",
+   "jp": "グレイって、優しいんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:00372",
+   "jp": "……{esc:09}{esc:20}…{esc:09}{esc:02}バカバカしい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:00399",
+   "jp": "あの人たちに冷たいこと言ってたけど{nl}岩が落ちてきたとき、助けたし、{nl}それに、あの癒しの石だって{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:00411",
+   "jp": "{esc:0F}{esc:10}ふん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…付き合ってられん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:00479",
+   "jp": "グレイ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:004b1",
+   "jp": "ちょっと！　ワンダさん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:004e1",
+   "jp": "あ、ごめん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:00505",
+   "jp": "ごめんじゃないわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ど{esc:09}{esc:0C}・う・す・る・の・{esc:09}{esc:02}よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:0055a",
+   "jp": "うーん。そうだね。{nl}ここは正直に話そう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:00599",
+   "jp": "正直にって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:005bf",
+   "jp": "ウソをつくのはよくないよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:005f1",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}わかったわよ！{nl}ただし、ワンダさんが説明してよね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/03:00644",
+   "jp": "うん。じゃあ、行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

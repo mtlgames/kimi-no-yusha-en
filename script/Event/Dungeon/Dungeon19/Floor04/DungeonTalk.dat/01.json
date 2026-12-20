@@ -1,0 +1,244 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00044",
+   "jp": "{esc:09}{esc:09}…………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:0008a",
+   "jp": "フィジェさん、どうしたの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}さっきからなにか考えてる{nl}みたいだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:000ee",
+   "jp": "いえ{esc:09}{esc:20}…{esc:09}{esc:02}この塔は、一体なんのために{nl}建てられたんだろうって{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そう考えていたんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00166",
+   "jp": "なんのためにって、さっきタンゴさんが{nl}言ってたみたいに、神様の家とか{nl}ハシゴみたいな物なんじゃないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:001e2",
+   "jp": "…でも{esc:09}{esc:20}、{esc:09}{esc:02}それなら塔にする必要は{nl}ないと思うんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00233",
+   "jp": "例えば{esc:05}風の遺跡{esc:01}は、風の強い高所から{nl}最も効率よく力を集めるために、{nl}塔の形をしているんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:002ca",
+   "jp": "なるほど、塔の存在自体が、{nl}魔法装置になっているというワケか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:0033d",
+   "jp": "すると、この{esc:05}神の塔{esc:01}とやらも{nl}なにかの目的があって、建てられた物{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そう言いたいのじゃな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:003d5",
+   "jp": "そうよねぇ。{nl}一階一階の天井が、やたらと高かったり{nl}変な浮石が置いてあったり…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:0043b",
+   "jp": "それに{esc:09}{esc:20}、{esc:09}{esc:02}ドランコたちの見立てでは、{nl}材質も、地上の物じゃないかも{nl}しれないんでしょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:004cd",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:0050d",
+   "jp": "その通りだ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}と申しておりますわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:0056f",
+   "jp": "あ、あの{esc:09}{esc:20}…{esc:09}{esc:02}さっきから{nl}気になっていたんですけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}は、話してもいいですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:005f8",
+   "jp": "いちいち断らなくたって、{nl}普通に話せばいいじゃない。{nl}それで、なにが気になってるのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00664",
+   "jp": "えと{esc:09}{esc:20}…{esc:09}{esc:02}この塔の中の魔力の流れです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔法の力が、上のほうに向かって{nl}一斉に動いてるみたいなんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00710",
+   "jp": "エルフ族の知覚能力か{esc:09}{esc:20}…{esc:09}{esc:02}すごいな。{nl}それで、上というのは{nl}屋上のことでいいんだな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:0077e",
+   "jp": "は、はいっ！　外から集められた魔力が{nl}一点に向かっていて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ずっと気になっていたんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:007f4",
+   "jp": "まさか、上にいる何者かが、{nl}あの光を作り出すために{nl}魔力を吸い上げているというのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:0088d",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}違う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:008bd",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}最初から{nl}{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}塔にある仕掛け。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00910",
+   "jp": "バカな{esc:09}{esc:20}！{esc:09}{esc:02}　{esc:05}神の塔{esc:01}が、あの光を{nl}作りだすための装置だと言うのか…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさか！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:009a5",
+   "jp": "あ、あたしも、{nl}セラさんの言う通りだと思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:009ec",
+   "jp": "その{esc:09}{esc:20}…{esc:09}{esc:02}神様が作ったものを{nl}あたしたちが、か、簡単に{nl}利用できるなんて思えないですし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00a89",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}攻撃方法{esc:09}{esc:20}…{esc:09}{esc:02}威力。{nl}{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}魔力の循環経路。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00aee",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}子供でもわかる理屈。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00b2c",
+   "jp": "くっ…。{nl}だが、一体何のために…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00b94",
+   "jp": "塔がなんのために作られたのか、{nl}それにグレイが関係あるのか、{nl}そんなの、まだわからないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00c04",
+   "jp": "でも、誰が関わっていたとしても、{nl}あれは止めなくちゃいけないと{nl}思うんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00c64",
+   "jp": "そーそー、ワンダさんの言う通り{esc:09}{esc:20}。{esc:09}{esc:02}{nl}進まないと何もわからないんだから{nl}さっさと上を目指すわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00d02",
+   "jp": "なんというか{esc:09}{esc:20}…{esc:09}{esc:02}シンプルなキミを、{nl}時々うらやましく思う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00d59",
+   "jp": "仕方ないでしょ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00d81",
+   "jp": "わたしは神様じゃないんだから{nl}神様の考えなんてわからない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00dd2",
+   "jp": "だったら、どうすればいい{esc:09}{esc:20}？{esc:09}{esc:02}{nl}先に進むしかないじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon19/Floor04/DungeonTalk.dat/01:00e48",
+   "jp": "マー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

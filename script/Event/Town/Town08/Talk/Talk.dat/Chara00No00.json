@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town08/Talk/Talk.dat/Chara00No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No00:00048",
+   "jp": "勇者様に従者様、{nl}星鍵が折れた今、あまりムリを{nl}なさらないでください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara00No00:000a4",
+   "jp": "あなた方は、{nl}この世界の希望なんですから…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

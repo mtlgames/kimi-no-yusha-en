@@ -1,0 +1,97 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:0003f",
+   "jp": "おぉう…{esc:09}{esc:20}。{esc:09}{esc:02}まだ、ぼくの実力では{nl}おまえたちに勝てないでしか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふはははははは、でし！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:000ae",
+   "jp": "次に来るまでには{nl}また腕をあげておくでし。{nl}またの挑戦をお待ちするでし！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:00139",
+   "jp": "うーーーん！{nl}やっぱり外はいいわねー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:00169",
+   "jp": "オレの手伝いは、ここまでだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:09}{esc:09}…………………………。{esc:09}{esc:02}{nl}限界だな。もう行くぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:001db",
+   "jp": "グレイさん、ありがとう。{nl}わたしたちと戦ってくれて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:00226",
+   "jp": "それは、全く問題ない。{nl}力がまた溜まったら、{nl}いつでも手伝ってやる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:00280",
+   "jp": "じゃあな。{nl}また会おう、魔法使いよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:002e6",
+   "jp": "魔法使いって…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あ！　待ちなさいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:0032b",
+   "jp": "…って。{nl}中に入って行っちゃったわよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}何なの？　あいつ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:003a6",
+   "jp": "{esc:09}{esc:09}………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクのために、ありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:003e0",
+   "jp": "キミ！　ありがとう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}また会おうね～！{nl}約束だよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:00430",
+   "jp": "…へ、変なワンダさん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/04:0046e",
+   "jp": "グレイと別れた",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

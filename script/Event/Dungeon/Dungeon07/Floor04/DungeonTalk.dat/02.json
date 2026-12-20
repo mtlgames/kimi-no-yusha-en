@@ -1,0 +1,321 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00050",
+   "jp": "うわぁぁぁあ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}く、来るなぁぁぁああ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:000ea",
+   "jp": "やぁぁぁああ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:001f3",
+   "jp": "大丈夫？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00229",
+   "jp": "た{esc:09}{esc:20}、{esc:09}{esc:02}助かった…！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もうダメかと思った…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:0027a",
+   "jp": "ティオちゃん。{nl}この人のケガ、治してあげて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:0031a",
+   "jp": "はい、傷はふさがったわ。{nl}これで大丈夫よ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:0035b",
+   "jp": "でも、どうしたの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}こんなところに一人でいるなんて。{nl}わたしたちが通らなかったら{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:003cf",
+   "jp": "そ、そうだった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一人じゃないんだ。この先{esc:09}{esc:20}…{esc:09}{esc:02}{nl}森の奥の砦に、まだ仲間がいるんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00469",
+   "jp": "砦…に仲間が{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それでは、なおさら一人でいる{nl}理由がわからない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:004c7",
+   "jp": "あ、ああ{esc:09}{esc:20}…{esc:09}{esc:02}説明するよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何日か前、森の魔物たちが急に{nl}凶暴になって人を襲いはじめたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00545",
+   "jp": "すぐに収まるだろうって、思ってた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、砦のまわりにもどんどん魔物が{nl}増えていって……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:005bd",
+   "jp": "それで、一人で逃げてきたのか！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00619",
+   "jp": "タンゴ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00639",
+   "jp": "違う{esc:09}{esc:20}！{esc:09}{esc:02}　助けを呼びに来たんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00677",
+   "jp": "うん、そうだよね。{nl}ボクは信じるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:006d3",
+   "jp": "でも変ね{esc:09}{esc:20}。{esc:09}{esc:02}凶暴化した魔物って{nl}言うわりに、さっきの魔物は{nl}星の記憶なんて持ってなかったわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00771",
+   "jp": "魔物の凶暴化には、何か別の原因が{nl}あるかもしれないということか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふむ……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:007ce",
+   "jp": "なぁ、あんたたち。{nl}強いんだろ{esc:09}{esc:20}？{esc:09}{esc:02}　頼むよ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}砦の仲間たちも助けてくれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00830",
+   "jp": "砦に直行する",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:0083e",
+   "jp": "まず、ファルコンに向かう",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00891",
+   "jp": "わかったわ、助けてあげる！{nl}さっそく、砦に案内してちょうだい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:008e6",
+   "jp": "本当に助けてくれるのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あ、{esc:02}ありがとう{esc:01}！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00972",
+   "jp": "でも、ティオちゃん。{nl}その前に仕事が増えたみたいだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:009bf",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00a43",
+   "jp": "この人を追ってきた魔物。{nl}倒さなくっちゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00aac",
+   "jp": "すまないが、先を急ぎたい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺たちは、{esc:05}ファルコン{esc:01}に{nl}向かわせてもらう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00b14",
+   "jp": "そ、そんな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00b3a",
+   "jp": "元々、{esc:05}ファルコン{esc:01}に助けを呼びに{nl}行くつもりだったのだろう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それなら、問題はないはずだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00be3",
+   "jp": "タンゴ…。ボクは反対だよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちにできることがあるなら{nl}助けてあげなくちゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00c51",
+   "jp": "勇者様{esc:09}{esc:20}…{esc:09}{esc:02}理解してください{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これは、より多くの人を救うための{nl}決断なのです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00cc3",
+   "jp": "でもボクは、一人の人を助けることを{nl}あきらめちゃう人が、いつか世界を{nl}救えるなんて思えないんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00d39",
+   "jp": "それに、なんだか放っておいちゃ{nl}いけない気がする。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00d82",
+   "jp": "ですが、魔王復活の可能性もある今{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00de4",
+   "jp": "あれ、タンゴさん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}勇者さまの命令は、{nl}絶対じゃなかったの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00e31",
+   "jp": "どっちにしても{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こういうときのワンダさんは、{nl}絶対に言うこと聞いてくれないわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00ea1",
+   "jp": "ほめられたものじゃないけど、{nl}わたしなんて、最初から{nl}あきらめてるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00efd",
+   "jp": "いや…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確かにほめられたものではないが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00f48",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}わかりました。{nl}では、先に砦に向かいましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00fb8",
+   "jp": "ほんとか！？{nl}と{esc:09}{esc:20}、{esc:09}{esc:02}砦に行ってくれるんだな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:00ff4",
+   "jp": "恩に着るよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そうだ、よかったらこれを使ってくれ。{nl}役に立つかどうか、わからないが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:01064",
+   "jp": "{esc:03}まじかる粉{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:010a6",
+   "jp": "さて、それじゃ{nl}一息ついたら出発よ？{nl}案内はよろしくね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:01127",
+   "jp": "しつこい相手ね。{nl}ほかにも、{nl}まだいるとは思わなかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:0118a",
+   "jp": "さっきの魔物が、{nl}仲間の魔物を呼んだのかもしれない。{nl}ここからすぐに離れましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon07/Floor04/DungeonTalk.dat/02:01213",
+   "jp": "それじゃ、砦に行こう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}案内してよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

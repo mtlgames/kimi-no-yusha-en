@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/01:00060",
+   "jp": "な、なかなか強そうね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/01:000ae",
+   "jp": "みんな！{nl}油断しないでね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

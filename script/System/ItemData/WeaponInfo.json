@@ -1,0 +1,870 @@
+{
+ "source": "data/_Data/System/ItemData/WeaponInfo.dat",
+ "format": "u16seq",
+ "entries": [
+  {
+   "id": "System/ItemData/WeaponInfo:000",
+   "jp": "サクラと言う樹木を削って作った杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:001",
+   "jp": "魔力増幅効果のある初心者用の杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:002",
+   "jp": "魔法使い用に軽量化された棍棒",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:003",
+   "jp": "古代文字が刻印されている杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:004",
+   "jp": "砂漠特有の植物を模した杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:005",
+   "jp": "この杖を扱えれば一人前の魔法使い",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:006",
+   "jp": "精神を鍛えるための杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:007",
+   "jp": "甘い香りが失われた魔力を回復する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:008",
+   "jp": "持ち主の魔力を力に変える魔法の杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:009",
+   "jp": "魔法の膜により装備者を守る",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:010",
+   "jp": "夜になると柄に含まれる鉱石が輝く",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:011",
+   "jp": "精霊の力が宿っている杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:012",
+   "jp": "魔力増幅効果のある杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:013",
+   "jp": "刀身を内包した杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:014",
+   "jp": "近接格闘も可能なように改良した杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:015",
+   "jp": "神聖な雰囲気を漂わせる杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:016",
+   "jp": "古い魔法技術が使われた伝承ある杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:017",
+   "jp": "水晶に強い魔力が込められている",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:018",
+   "jp": "眠りと仲裁を司る杖",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:019",
+   "jp": "死者の国の雨に濡れそぼった傘",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:020",
+   "jp": "乙女に限り魔力消費が減少する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:021",
+   "jp": "壮大な魔力が秘められている",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:022",
+   "jp": "癒しの力で体力を回復する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:023",
+   "jp": "心を持つホウキ。主人には絶対服従",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:024",
+   "jp": "一般的な片手剣で斬ることに長ける",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:025",
+   "jp": "細長いが強靭な金属で製造された剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:026",
+   "jp": "刀身が短く船上でも扱い易い舶刀",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:027",
+   "jp": "幅広の分厚い剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:028",
+   "jp": "刀身にサソリの毒が塗られている",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:029",
+   "jp": "攻撃を受け流すことに優れた短刀",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:030",
+   "jp": "透けるような青さが特徴",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:031",
+   "jp": "赤色を強く反射する石で作った剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:032",
+   "jp": "突きにも斬撃にも優れた小振りの剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:033",
+   "jp": "湾曲した刀身が海竜を想像させる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:034",
+   "jp": "鎧を破壊できるほどの重量剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:035",
+   "jp": "凄まじい切れ味を誇る薄刃の剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:036",
+   "jp": "リーチは短いが殺傷能力の高い剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:037",
+   "jp": "突き刺すことを目的とした細剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:038",
+   "jp": "歩兵部隊用。断ち切るための刀剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:039",
+   "jp": "皇族の紋章があしらわれた剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:040",
+   "jp": "クリスタルの魔力が宿っている",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:041",
+   "jp": "エルフによって作られた剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:042",
+   "jp": "攻撃対象の体力を吸い取る魔剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:043",
+   "jp": "ミディアリアスの力が宿った剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:044",
+   "jp": "雷を斬ったと言う伝承のある刀",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:045",
+   "jp": "数多の星を導いてきた剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:046",
+   "jp": "手のひらサイズの銃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:047",
+   "jp": "単発式の銃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:048",
+   "jp": "着弾と同時に睡眠ガスが発生する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:049",
+   "jp": "命中精度が高く扱い易い",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:050",
+   "jp": "構造が単純で信頼性が高い",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:051",
+   "jp": "魔法使いに絶大な効果を発揮する銃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:052",
+   "jp": "鯨をも沈める威力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:053",
+   "jp": "青い銃身から名づけられた美しい銃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:054",
+   "jp": "素早い装填を可能にした銃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:055",
+   "jp": "小型で携帯性に優れる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:056",
+   "jp": "命中精度を捨て威力を上げた銃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:057",
+   "jp": "発射時に咆哮のような轟音が鳴る",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:058",
+   "jp": "高い命中率から第三の目と呼ばれる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:059",
+   "jp": "雷の弾丸を撃ち出す魔銃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:060",
+   "jp": "光子弾を撃ち出す銃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:061",
+   "jp": "魔を退ける強い心を宿す銃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:062",
+   "jp": "その銃口を向けられた者に死を…",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:063",
+   "jp": "錬銀術師のために作られた銃",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:064",
+   "jp": "最後の一撃となる弾丸を放つ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:065",
+   "jp": "敵の急所を的確に撃ち抜く",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:066",
+   "jp": "両手でも片手でも使用できる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:067",
+   "jp": "波打つ刀身が炎の揺らぎに見える",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:068",
+   "jp": "栄光と破滅をもたらす剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:069",
+   "jp": "報復者の名を持つ剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:070",
+   "jp": "相手の抵抗を許さぬ不敗の剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:071",
+   "jp": "斬られた傷が決して癒えない魔剣",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:072",
+   "jp": "ドワーフ族の一般的な斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:073",
+   "jp": "岩を粉砕する時に使用される",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:074",
+   "jp": "翠鉛石で作られた儀式用の斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:075",
+   "jp": "巨大な紅鉛石を削りだして作った斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:076",
+   "jp": "小さくて扱い易い斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:077",
+   "jp": "イカリの形をした両刃の斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:078",
+   "jp": "大振りで大きな風圧を起こす",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:079",
+   "jp": "分厚く大きな刃で防御も可能",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:080",
+   "jp": "いつまでも熱を帯び続ける槌",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:081",
+   "jp": "神秘の力が宿った小振りの斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:082",
+   "jp": "刃の部分に強固な煌石を使用",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:083",
+   "jp": "鍛冶師ダリルの魂がこもった斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:084",
+   "jp": "醜く歪んだ呪われた斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:085",
+   "jp": "斬るたびに輝きを増す斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:086",
+   "jp": "強大な力を持つ最強の斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:087",
+   "jp": "稲妻を意味するハンマー",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:088",
+   "jp": "攻撃と守備を兼ね揃えた王者の斧",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:089",
+   "jp": "簡素な金属製の爪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:090",
+   "jp": "指にはめて使う曲がった鋭い爪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:091",
+   "jp": "握りこむようにして扱う",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:092",
+   "jp": "カニのハサミを利用した近接武器",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:093",
+   "jp": "鋼鉄をも切り裂く",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:094",
+   "jp": "風の流れを読み先制攻撃確率アップ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:095",
+   "jp": "毒の塗られた暗殺用のカタール",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:096",
+   "jp": "真っ赤なリボンが尾を引く手甲",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:097",
+   "jp": "この爪の前にはどんな獣もひれ伏す",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:098",
+   "jp": "勇敢な戦士の称号とされる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:099",
+   "jp": "野良猫の爪。盗む確率が上がる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:100",
+   "jp": "鳳凰の癒しの力で体力が回復する",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:101",
+   "jp": "疾風のように素早い動きになる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:102",
+   "jp": "噛み合うように鋭く伸びた鉤爪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:103",
+   "jp": "地獄の番犬の名を持つ冥界の爪",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:104",
+   "jp": "硬い木で作られたブーメラン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:105",
+   "jp": "ブーメランを使い易くしたもの",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:106",
+   "jp": "星海に生息する鮫のヒレを使用",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:107",
+   "jp": "嵐を呼ぶ円盤",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:108",
+   "jp": "主に狩猟に使用される",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:109",
+   "jp": "戦闘に特化されたブーメラン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:110",
+   "jp": "炎の力が宿ったブーメラン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:111",
+   "jp": "棘が散りばめられたブーメラン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:112",
+   "jp": "そのフォルムは空に浮かぶ月のよう",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:113",
+   "jp": "クリスタルで作られた円盤",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:114",
+   "jp": "素材は樹齢５００年の神木",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:115",
+   "jp": "暗闇で薄らと輝く円盤",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:116",
+   "jp": "姿形の存在しないブーメラン",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:117",
+   "jp": "無限の力を引き出すといわれる環",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:118",
+   "jp": "風の力の源が記された魔導書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:119",
+   "jp": "雪の力の源が記された魔導書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:120",
+   "jp": "空の魔力が宿っている",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:121",
+   "jp": "分厚い。殴られたら痛そうだ",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:122",
+   "jp": "歴史の闇について書かれている",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:123",
+   "jp": "エルフ族の知識が詰め込まれた本",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:124",
+   "jp": "原本は紛失したとされ行方不明",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:125",
+   "jp": "陽の力である光を宿している",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:126",
+   "jp": "世界創生の記録書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:127",
+   "jp": "読んだ者を狂気へといざなう",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:128",
+   "jp": "時が来ると未来を映し出す予言書",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:129",
+   "jp": "難解な言語と筆致。読むと眠くなる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:130",
+   "jp": "異界者を召還する術が記されている",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:131",
+   "jp": "小さな扱い易い弓",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:132",
+   "jp": "狩猟などに使われる一般的な弓",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:133",
+   "jp": "神聖な木で作られたエルフ族の弓",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:134",
+   "jp": "光り輝く矢を放つ魔法の弓",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:135",
+   "jp": "邪気を振り払う力が宿っている",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:136",
+   "jp": "雷神の力で相手の動きを止める",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:137",
+   "jp": "天使が持つと言われている弓",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:138",
+   "jp": "魔除けの儀式に使われる弓",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:139",
+   "jp": "古の弓の名手が扱った弓",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:140",
+   "jp": "魔族の証",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:141",
+   "jp": "混沌の闇の力が秘められた牙",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:142",
+   "jp": "相手から体力を吸収する牙",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/WeaponInfo:143",
+   "jp": "闇が近づくにつれてこの牙が疼く",
+   "en": "",
+   "max": 65535
+  }
+ ]
+}

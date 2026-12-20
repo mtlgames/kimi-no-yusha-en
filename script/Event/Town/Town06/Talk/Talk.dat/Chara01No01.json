@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Town/Town06/Talk/Talk.dat/Chara01No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No01:0005a",
+   "jp": "おや{esc:09}{esc:20}？{esc:09}{esc:02}　フィジェ？{nl}よそ者となにしてるんだい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No01:000a7",
+   "jp": "あ、その{esc:09}{esc:20}…{esc:09}{esc:02}これは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No01:000db",
+   "jp": "ああ、フィジェは優しいからねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よそ者が村を去る前に{nl}案内してあげてるんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No01:0013c",
+   "jp": "そんな優しいフィジェには{nl}これをあげるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No01:0017d",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No01:0019b",
+   "jp": "ほらほら遠慮はしないの。{nl}大人しくもらっておきなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No01:001e8",
+   "jp": "は、はい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No01:0020b",
+   "jp": "{esc:03}精霊の粉{esc:01}を{nl}２個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No01:00242",
+   "jp": "それじゃあね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No01:002ac",
+   "jp": "フィジェ{esc:09}{esc:20}。{esc:09}{esc:02}適当に案内したら、{nl}さっさと、こいつらを街まで{nl}送り届けるんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara01No01:00309",
+   "jp": "長居させるのは、よくないからね。{nl}いい{esc:09}{esc:20}？{esc:09}{esc:02}　わかったかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

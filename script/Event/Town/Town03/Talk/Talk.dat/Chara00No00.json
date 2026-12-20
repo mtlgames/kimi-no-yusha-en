@@ -1,0 +1,370 @@
+{
+ "source": "data/_Data/Event/Town/Town03/Talk/Talk.dat/Chara00No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:0005a",
+   "jp": "知らない人と口聞いちゃダメって{nl}ママが言ってたから、話しかけないで。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:000a8",
+   "jp": "あら、そう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、行きましょう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00138",
+   "jp": "うーん{esc:09}{esc:20}…{esc:09}{esc:02}ないなぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00185",
+   "jp": "（あら{esc:09}{esc:20}？{esc:09}{esc:02}　どうしたのかしら…？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:001f9",
+   "jp": "ねぇ、あなた、どうかしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:0022d",
+   "jp": "わぁ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:0024d",
+   "jp": "ちょ、ちょっと、{nl}そんなに驚かなくても…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:002bf",
+   "jp": "ティオちゃんの顔が怖いから{nl}驚いたんじゃない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00304",
+   "jp": "ワンダさん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:0034c",
+   "jp": "まったく…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何をやっているんだティオ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00393",
+   "jp": "う、うるさいわねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:003c1",
+   "jp": "まぁいい。{nl}さて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:0041b",
+   "jp": "キミは何をしているんだ？{nl}何かを探しているようだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00468",
+   "jp": "{esc:09}{esc:09}…………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:0049a",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}知らない人とは話さない{esc:09}{esc:20}…{esc:09}{esc:02}か。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:0050b",
+   "jp": "ねぇ{esc:09}{esc:20}！{esc:09}{esc:02}　キミ！{nl}ボクとお友達にならない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00545",
+   "jp": "お友達…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00567",
+   "jp": "うん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00585",
+   "jp": "い、いいけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:005ad",
+   "jp": "じゃあ、ボクたち、{nl}知らない人たちじゃないよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:005e7",
+   "jp": "う、うん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:0060b",
+   "jp": "キミは今、なにを探してるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:0063f",
+   "jp": "その{esc:09}{esc:20}…{esc:09}{esc:02}本{esc:09}{esc:20}…{esc:09}{esc:02}落としちゃって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:006af",
+   "jp": "（さすが勇者様だな）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00707",
+   "jp": "どんな本？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:0071c",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:0075e",
+   "jp": "探すと勇者様は言ってるんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺たちも探してやるから、{nl}本の特徴を言え。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:007b7",
+   "jp": "え、えっと{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:0080c",
+   "jp": "信じられない…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あのタンゴさんが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}子供に優しいだなんて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00870",
+   "jp": "そう？{nl}いつもと変わんないよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:008c9",
+   "jp": "勇者様、手がかりがわかりました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}赤い表紙の本で、青い屋根の家が{nl}描かれている本になります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00943",
+   "jp": "わかった。{nl}それじゃ、探そう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:009b0",
+   "jp": "ほら、これだろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:009da",
+   "jp": "あ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00a19",
+   "jp": "見つかってよかったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00a73",
+   "jp": "そうですね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00a8a",
+   "jp": "タンゴさん、なんで、{nl}あんなに子供だけに優しいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00ad3",
+   "jp": "ん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00aef",
+   "jp": "キミはなにを言ってるんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00b21",
+   "jp": "え？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00b3d",
+   "jp": "従者ならば、困っている人を{nl}助けるのは当然のことだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}無論、大人だろうが子供だろうがな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00bd7",
+   "jp": "そうだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00bf9",
+   "jp": "な、なるほど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00c50",
+   "jp": "おにいちゃん、おねえちゃん、{nl}本探してくれてありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00c9f",
+   "jp": "当然のことをしたまでだ。{nl}礼はいらん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00cdc",
+   "jp": "う…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00d19",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}そういうところだけは{nl}優しくないのね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00d96",
+   "jp": "なにか困ったことがあったら{nl}おねえさんたちに言ってね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なにか手伝えるかもしれないから。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00e0c",
+   "jp": "うん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00e1f",
+   "jp": "じゃあ、おねえちゃん、{nl}おにいちゃん、バイバイ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00e8e",
+   "jp": "おにいちゃん、{nl}この前はありがとう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今度、ご本読んであげるね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town03/Talk/Talk.dat/Chara00No00:00edf",
+   "jp": "楽しみにしててね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

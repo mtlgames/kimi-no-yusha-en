@@ -1,0 +1,41 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon20/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon20/Floor00/DungeonTalk.dat/01:0004f",
+   "jp": "採ってくるとは言ったけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}どこにあるのかしらー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon20/Floor00/DungeonTalk.dat/01:00095",
+   "jp": "ヒントもないですし、{nl}骨が折れそうですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon20/Floor00/DungeonTalk.dat/01:000f9",
+   "jp": "そうねえ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}地図でもあればいいんだけどね。{nl}探しにくいったらありゃしないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon20/Floor00/DungeonTalk.dat/01:00181",
+   "jp": "まずは、動かなきゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon20/Floor00/DungeonTalk.dat/01:001af",
+   "jp": "その通り{esc:09}{esc:20}！{esc:09}{esc:02}　ここで立ち止まってちゃ{nl}見つかるもんも見つからねぇって{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ほらほら！！　行くぞ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

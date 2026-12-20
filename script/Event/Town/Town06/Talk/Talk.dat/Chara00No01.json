@@ -1,0 +1,97 @@
+{
+ "source": "data/_Data/Event/Town/Town06/Talk/Talk.dat/Chara00No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:0005a",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　フィジェ？{nl}なんでよそ者と一緒に…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:000a3",
+   "jp": "あ、あの…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:000c7",
+   "jp": "ああ、そうか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}街までの道案内か。{nl}この辺は迷いやすいからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:00123",
+   "jp": "は、はい…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:00147",
+   "jp": "そうだ、これ、持ってけよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}街まで行く間に、{nl}魔物だって出るだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:001a7",
+   "jp": "だから、ほら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:001cc",
+   "jp": "{esc:03}解毒薬{esc:01}を{nl}３個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:00211",
+   "jp": "あ、ありがとうございます…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:00238",
+   "jp": "いいって、いいって{esc:09}{esc:20}。{esc:09}{esc:02}{nl}んじゃ、無事にこいつらを{nl}街まで送り届けろよな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:0029c",
+   "jp": "は、はい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:002b3",
+   "jp": "じゃあな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:0031c",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　まだ準備できてなかったのか。{nl}まぁ、街まで行くなら魔物も出るし{nl}気をつけて行けよな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No01:00394",
+   "jp": "早めに送り届けてやれよー。{nl}じゃあな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

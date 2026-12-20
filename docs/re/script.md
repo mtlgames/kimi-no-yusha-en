@@ -18,22 +18,24 @@ The layout is: u32 count, u32 member start offsets[count], then names (u8 length
   - `2C`: a choice or option string (u8-length prefixed; e.g. '魔物退治に行く').
   - `A9`: a location caption (e.g. '風港\nディンク').
 - Script sets that parse cleanly: Event/Chapter (25), Event/Dungeon (232), Town Talk/Top (242), Quest (98), Epilogue (10), Help (15), Script/Dungeon, Town, World, Quest and SpecialScene.
-- **Open:** about 60 members fail. Examples are Dungeon33 (26), Dungeon00 Floor05/06, Dungeon09/11/19/36, Quest_049-051 and some Script/Dungeon members. Dungeon00/Floor06 01.dat uses an **older `03` layout** (u8 a, u8 b, u8 len, text, with no c or d). These failures are probably dev leftovers. Phase 4 must decide, with an in-game read check, whether these are live. The per-member results are listed in `work/fs/_scripts.tsv` (regenerate it with `script_emu.py --all`).
+- **Resolved in phase 4:** of the 1665 script members in the live roots, 1444 parse cleanly and hold 17,169 strings (`docs/re/text_coverage.md`). The remaining 221 are 127 all-zero 20480-byte placeholder packs, 44 empty 2-byte `00 00` members, and **50 non-zero old-layout members** (listed in `DEAD_OLD_FORMAT`, `tools/extract_text.py`). They use the pre-release layout (e.g. `03` = a, b, len, text with no c/d); the release loader crashes on them in unicorn, so they cannot be live; Town13 is outside town ids 0..12 and Quest_049-051 outside DataQuest's 49 records. They are dead dev leftovers and are not translated (phase 8 warp shots for dun33/dun36 load normally without them). Pure-Python codec: `tools/script_fmt.py` (byte-identical roundtrip on all 1444; matches the game's loader on all 1469 incl. 25 text-free ChapterEndJump members).
 
-## Data tables: located, field widths partly verified (`tools/re_tables.py`, 0 uncovered JP runs unless noted)
-- u16-length strings: System/ItemData/*Info,*Param (Accessory, Armor, Item, SkillBook, StarDust, Weapon), BaseName (Area, Dungeon, Town), EpilogueList, HelpList. ItemParam has 1 run not yet covered, at 0x13b.
-- u8-length strings: Event/CharaName/CharaName.dat (434 names, starting with a u16 count), StoryPiece/ChapterName.dat.
-- Fixed-width NUL-padded fields: Battle/Enemy/EnemyData.dat (816), Battle/Help/BattleHelpData.dat (stride 18), MagicData (stride 44), MagicInfoData (stride 67), SkillData (stride about 60, mixed), SkillInfoData (stride 67), Town/Dat DataInfo, DataMessage (256) and DataQuest (256-298). The record layouts are for phase 4.
-- arm9.bin: 169 or more NUL-terminated strings in 0x020EBBF0-0x020FADB0 (system and menu messages, printf `%d/%s/%c`), each found through one aligned pointer word (`tools/re_arm9str.py`). This is a lower bound, because the filter needs kana. Phase 4 should sweep by pointer.
+## Data tables: formats verified in phase 4 (`tools/extract_text.py`, `docs/re/text_coverage.md`)
+- u16-length strings: System/ItemData/*Info (sequence, no count), *Param (u16 count, then u16 string + fixed tail: Accessory 32, Armor 10, Item 33, SkillBook 15, StarDust 40, Weapon 10), BaseName/*.dat (u32 count, pair of strings per record), EpilogueList (u32 count; name, u16 index, description), HelpList (u32 count; title, 1 byte category, body; 13 bodies are placeholder `-1`). All parse byte-exactly; ItemParam's old uncovered run at 0x13b was a re_tables boundary artifact, not missed text.
+- u8-length strings: Event/CharaName/CharaName.dat (u16 count 435, first entry empty, 434 names), StoryPiece/ChapterName.dat (25 records: u8 n then n+1 u8 strings = chapter title + story-piece titles, 87 strings).
+- Fixed-width NUL-padded fields: Battle/Enemy/EnemyData.dat (u16 count 295, stride 496: name width 19, 15 attack slots at 96+24*i width 21; `None` placeholders), Battle/Help/BattleHelpData.dat (u8 count 76, stride 18; 3 fields fill all 18 bytes with no NUL), MagicData (u16 count 82, stride 44, name width 19), MagicInfoData (stride 67), SkillData (u16 count 113, stride 60, name width 19), SkillInfoData (stride 67), System/ComboData/ComboData.dat (u16 count 22, stride 76, text at +56 width 20), Town/Dat DataInfo (u32 count 13, stride 266 except last 264: 8-byte prefix, 256-byte text, optional u16 index), DataMessage (u16 count 35, 256), DataQuest (u16 count 49, stride 824: three 256-byte fields at +0/+298/+554). Battle/Enemy/Enemy_59_00.dat and Enemy_66_00.dat carry inline 20-byte message slots in enemy AI scripts (6 and 4).
+- arm9.bin: **181** text strings extracted in 0x020EBBF0-0x020FADB0 (canonical: pointer-referenced, preceded by NUL, non-ASCII, no PUA), plus 8 PUA control-glyph strings excluded (bytes F8F2/F8F3) and 912 ASCII-only reference strings (paths/class names/format strings) left as code data. Verified by `tools/extract_text.py check`; the earlier 169 figure was a kana-filter lower bound.
 
 ## Pointer format and text ranges (summary)
 - **Script files** (Event/*, Script/*, Quest, Epilogue, Help packs): no pointers. Strings are length-prefixed inside
   opcodes (`03`, `2C`, `A9`); the pack header's member offsets are rebuilt by `tools/pack.py`. Range = whole members.
 - **Data tables** (System/ItemData, BaseName, CharaName, ChapterName, EpilogueList, HelpList): u8/u16 length-prefixed
-  records read sequentially (no pointers, guess from layout; verify by roundtrip in phase 4). Fixed-width NUL-padded
-  records in Battle/* and Town/Dat: a longer string must fit the field or the record layout must change.
+  records read sequentially (no pointers; verified by byte-exact roundtrip in phase 4). Fixed-width NUL-padded
+  records in Battle/*, Town/Dat, Magic/Skill/Combo data: a longer string must fit the field (structural max =
+  width - 1; see docs/re/text_coverage.md) or the record layout must change.
 - **arm9.bin**: NUL-terminated SJIS strings in 0x020EBBF0-0x020FADB0, each referenced by a 32-bit absolute pointer
-  (one aligned word per string). A longer string needs relocation and pointer rewrite.
+  (one aligned word per string; phase 4 extracted 181 and verified canonical coverage). A longer string needs
+  relocation and pointer rewrite; `tools/extract_text.py` appends it to arm9 and patches the pointer word.
 - **Graphics text**: see [graphics.md](graphics.md).
 
 ## Font: located

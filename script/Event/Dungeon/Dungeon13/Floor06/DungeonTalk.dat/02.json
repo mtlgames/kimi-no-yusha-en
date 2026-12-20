@@ -1,0 +1,909 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0004c",
+   "jp": "く…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}力をたくわえたはずの我が、{nl}まさかこのような…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00095",
+   "jp": "勇者とはいえ、たかが人間ではないか{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんという…イレギュラー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:000f7",
+   "jp": "一つだけ聞かせて欲しい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミたちはなぜ、こんな戦いを{esc:09}{esc:20}…{esc:09}{esc:02}{nl}人間の世界を滅ぼそうとしているの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0016c",
+   "jp": "それが、当然の権利だからだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:001c1",
+   "jp": "戯言はいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}宝珠は{esc:09}{esc:20}…{esc:09}{esc:02}星の記憶はどこにある！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0020c",
+   "jp": "ククククク{esc:09}{esc:20}…{esc:09}{esc:02}{nl}素直に話すと思うかね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0024f",
+   "jp": "…クソッ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00268",
+   "jp": "そして{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00285",
+   "jp": "このまま{nl}生かして帰すとでも思ったか！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00353",
+   "jp": "グ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}邪魔をしおって…！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}イレギュラー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:003ca",
+   "jp": "てぇぇぇい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00598",
+   "jp": "グァァァァーーーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00608",
+   "jp": "さすがは勇者様だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが…倒したのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00643",
+   "jp": "溶岩の中に落ちたのよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}いくら四天王でも、{nl}助かるわけないでしょ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:006cf",
+   "jp": "グレイ、大丈夫？{nl}ケガはない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00707",
+   "jp": "…なぜ、倒した{esc:09}{esc:20}？{esc:09}{esc:02}{nl}やつにはまだ、聞きたいことがあった！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0077d",
+   "jp": "ちょっと待ちなさい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ワンダさんに助けてもらったくせに、{nl}そんな言い方ってないじゃない！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:007f8",
+   "jp": "クッ……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00855",
+   "jp": "待って、グレイ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00932",
+   "jp": "な、なに{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんなの、この揺れかた！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0096d",
+   "jp": "先ほどより、ずっと大きい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさか、噴火の前兆か！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:009e3",
+   "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　倒されたとたんに噴火だなんて{nl}そんな悪党のお約束、{nl}守らなくたっていいのに。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00a58",
+   "jp": "何が原因かはわからないが、{nl}グズグズしているヒマはなさそうだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00aa0",
+   "jp": "すぐに、脱出しなくては！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00afc",
+   "jp": "ちょっと待って{esc:09}{esc:20}！{esc:09}{esc:02}{nl}グレイは、グレイはどこ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00b48",
+   "jp": "え…あら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}さっきまで、そこにいたのに{esc:09}{esc:20}…{esc:09}{esc:02}{nl}一人で脱出しちゃったのかしら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00bd7",
+   "jp": "さぁ、勇者様。{nl}我々も急ぎましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00c15",
+   "jp": "う、うん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00c5a",
+   "jp": "ほらほら{esc:09}{esc:20}。{esc:09}{esc:02}{nl}急がないと、わたしたちも{nl}丸焼きになっちゃうわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00cef",
+   "jp": "ふぅ{esc:09}{esc:20}…{esc:09}{esc:02}脱出成功。{nl}とりあえず、{nl}ここまでくれば大丈夫よね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00d5a",
+   "jp": "いや、まだ油断はできない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}噴火までに、もう少し離れたほうが{nl}いいだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00dc5",
+   "jp": "それじゃ、砦まで引き返しましょ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}フェイスさんたちのことも心配だし、{nl}早く合流しないとね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00e3d",
+   "jp": "ああ。{nl}うまく、やってくれていればいいが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00ea2",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00ee7",
+   "jp": "ワンダさん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00f0b",
+   "jp": "グレイ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00f2d",
+   "jp": "まさか、グレイさんが{nl}まだあの中にいるっていうの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どうして、そんなことがわかるのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00f94",
+   "jp": "…わからない{esc:09}{esc:20}、{esc:09}{esc:02}でも感じるんだ。{nl}グレイは、あの中にいる！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:00feb",
+   "jp": "ごめん。{nl}みんなは先に逃げて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01020",
+   "jp": "ボクはグレイを助けに行く！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01052",
+   "jp": "ダメよ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今さら、あんなところに戻るなんて{nl}なに考えてるのよ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:010d3",
+   "jp": "同感です。{nl}いくら勇者様の決めたことでも、{nl}今回ばかりは認められません！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01134",
+   "jp": "心配してくれてるんだよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01166",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ありがとう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:011b5",
+   "jp": "あたりまえでしょ。{nl}ワンダさんは勇者さまなんだし…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一緒に旅をしてきた仲間じゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0121f",
+   "jp": "そうだね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一緒に旅をしたり、戦ったり、{nl}そんな仲間だよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0127b",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:012a0",
+   "jp": "…わかったわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしは、降参。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:012e3",
+   "jp": "ティオちゃん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0130f",
+   "jp": "だから、{nl}わたしもついて行くことに決めたわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01352",
+   "jp": "そ、それはダメだよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01371",
+   "jp": "一緒に旅をしてきた仲間なんでしょ？{nl}それは、わたしたちも同じじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:013ef",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01432",
+   "jp": "その通りですわ～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに主人とわたくし、ドワーフ族は{nl}義理堅いことで有名ですのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:014c5",
+   "jp": "ドワーフだけじゃなくて、{nl}アタシたちもね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}断ったりしたら、バチが当たるわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01552",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01591",
+   "jp": "マーも、そう思うって{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダさん。みんなにここまで言わせて{nl}断ったりしたら、許さないからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0162e",
+   "jp": "やれやれ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}止めるべき立場の者が、キミたちに{nl}心を動かされてしまうとはな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01698",
+   "jp": "従者でもない者たちも行くと言うのだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺一人、ここで{nl}待つわけにはいきません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01704",
+   "jp": "勇者様、俺も{nl}お供させてもらいます！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01760",
+   "jp": "タンゴまで…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:017aa",
+   "jp": "グズグズしているヒマはなかろう。{nl}そうと決まれば、急ぐのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:017ff",
+   "jp": "うん{esc:09}{esc:20}…{esc:09}{esc:02}行こう。{nl}グレイを助けに！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0183e",
+   "jp": "（みんな、ありがとう…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0191c",
+   "jp": "クソッ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一体…どこにッ…！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:019bb",
+   "jp": "く{esc:09}{esc:20}…{esc:09}{esc:02}道がふさがれたか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:019f3",
+   "jp": "脱出するには、ガレキを吹き飛ばし{esc:09}{esc:20}て{esc:09}{esc:02}{nl}…いや{esc:09}{esc:20}、{esc:09}{esc:02}まだだ！{nl}あれを見つけ出すまでは！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01aa7",
+   "jp": "ちっ{esc:09}{esc:20}……{esc:09}{esc:02}そろそろ限界か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}意識が遠くなって{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01b2b",
+   "jp": "グレイ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01b40",
+   "jp": "？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01b4d",
+   "jp": "グレイ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01b7f",
+   "jp": "姉さ{esc:09}{esc:20}…{esc:09}{esc:02}ん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01b9c",
+   "jp": "グレイ！？{nl}しっかりして、グレイ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01c00",
+   "jp": "キサマは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なぜ、ここにいる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01c35",
+   "jp": "助けに来たよ。{nl}一緒に帰ろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01c6a",
+   "jp": "余計なマネを…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}先に逃げろと言ったはずだ。{nl}オレはまだ、ここに用がある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01cd2",
+   "jp": "ううん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だったら、ボクたちも手伝うよ。{nl}探し物は、星の記憶でいいのかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01d3a",
+   "jp": "バカか、キサマは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}自分の命が惜しくはないのか！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01d7e",
+   "jp": "惜しいよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクも、ティオちゃんも、みんなも。{nl}それに{esc:09}{esc:20}…{esc:09}{esc:02}グレイだってそうだよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01df4",
+   "jp": "でも、探し物はグレイにとって、{nl}命よりも大切な物なんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01e68",
+   "jp": "大体、バカなのはあなたのほうよ！{nl}こんなところに一人で残って。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01eb0",
+   "jp": "死んだら、なにも残らないじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01eea",
+   "jp": "だから、わたしは生きて帰るの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなたの探し物を見つけ出して{esc:09}{esc:20}…{esc:09}{esc:02}{nl}みんな一緒に！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01f63",
+   "jp": "{esc:09}{esc:09}…………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01fe1",
+   "jp": "くっ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}完全に脱出路がなくなってしまったか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02047",
+   "jp": "それに、時間もありません。{nl}噴火を抑えるのも、もう限界です！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:020c6",
+   "jp": "…ダメだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まだ、グレイの探し物が{nl}見つかってないんだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02116",
+   "jp": "{esc:09}{esc:09}…………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02133",
+   "jp": "おい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02153",
+   "jp": "脱出だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02173",
+   "jp": "え？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02193",
+   "jp": "脱出だと言っている！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:021c3",
+   "jp": "星獣を呼べ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やつの力を使って、{nl}ここから一気に外に出る。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0221b",
+   "jp": "でも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0222e",
+   "jp": "天井か…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そんな物は、どうとでもなる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02296",
+   "jp": "なんの話{esc:09}{esc:20}？{esc:09}{esc:02}　もしかして、{nl}脱出できちゃったりするの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:022ec",
+   "jp": "うん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}アステルを呼ぶ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}みんな、ちょっとだけさがってて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0236d",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:023eb",
+   "jp": "{esc:0F}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0241f",
+   "jp": "…………召喚！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02462",
+   "jp": "成功だな。{nl}おまえらは、そいつに{nl}乗って待っていろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0249f",
+   "jp": "あとは天井だけか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:024cb",
+   "jp": "（オレが{esc:09}{esc:20}…{esc:09}{esc:02}全て吹き飛ばしてやる{esc:0F}{esc:10}）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:0250f",
+   "jp": "（くっ{esc:09}{esc:09}……{esc:09}{esc:02}力が入らない！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　こんなときに…！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02554",
+   "jp": "間に合わせる",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02562",
+   "jp": "先に行かせる",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02586",
+   "jp": "（いや…この程度のことで！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}　必ず…{esc:09}{esc:20}…{esc:09}{esc:02}間に合わせてみせる！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:025eb",
+   "jp": "はぁぁぁぁぁああ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02651",
+   "jp": "すごい…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02666",
+   "jp": "（だが、一歩間違っていたら{nl}　どうなったことか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　無茶をしすぎだ…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:026bd",
+   "jp": "行くよ。{nl}グレイも、早く乗って！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:026e7",
+   "jp": "待っていたのか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ふっ{esc:09}{esc:20}…{esc:09}{esc:02}お人好しどもめ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02729",
+   "jp": "えへへへ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さぁ、脱出だよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02763",
+   "jp": "（だが、力を溜めれば{nl}　やつらの脱出までには間に合う…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:027b2",
+   "jp": "ここは任せて、{nl}キサマらは脱出に専念しろ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}行け！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:027f7",
+   "jp": "グレイ。ボクたちは{nl}どんなときも、みんな一緒だよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}乗って！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02853",
+   "jp": "{esc:09}{esc:09}…………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02870",
+   "jp": "…………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02892",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ああ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:028d9",
+   "jp": "だが、天井はどうするつもりだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もうオレの力だけで、脱出までに{nl}破壊することは不可能だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02965",
+   "jp": "ボクも協力する。{nl}二人なら、きっとできるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:029a8",
+   "jp": "脱出と同時のタイミングか。{nl}フッ{esc:09}{esc:20}…{esc:09}{esc:02}好きにしろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:029f5",
+   "jp": "みんなは、しっかりつかまって{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…行くよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02a5d",
+   "jp": "はぁぁぁぁぁぁああ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02ab7",
+   "jp": "すごい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさか、これほどの力とは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02aef",
+   "jp": "ボク一人の力じゃないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一人きりじゃできないことも{nl}力を合わせれば、きっとできる…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02b56",
+   "jp": "グレイも、{nl}やっとわかってくれたんだよね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:02}ありがとう{esc:01}！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02bc4",
+   "jp": "…しっかりつかまっていろ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}振り落とされるぞ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:02c53",
+   "jp": "駆けて、アステル！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もっと…速く！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

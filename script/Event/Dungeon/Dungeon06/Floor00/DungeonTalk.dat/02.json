@@ -1,0 +1,195 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00025",
+   "jp": "{esc:0F}{esc:10}数日前",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:0005d",
+   "jp": "うーん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00095",
+   "jp": "ハイム様～どうしたでげすか～{esc:09}{esc:20}？{esc:09}{esc:02}{nl}お体の調子でも悪いでげすか～？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:000f2",
+   "jp": "ふん！　違うわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:0010f",
+   "jp": "では、どうしたでげすか～？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00141",
+   "jp": "どうやったら、あのいまいましい{nl}勇者どもに勝てるか、考えてたのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:0018d",
+   "jp": "さ、さすがハイム様でげす～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あっしは勇者のことなんて{nl}忘れてたでげす～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:001f5",
+   "jp": "今から、会議をするわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}セバスチャン！{nl}ベージュコウモリ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00240",
+   "jp": "が、合点でげす～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:0028e",
+   "jp": "がってんだキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:002b9",
+   "jp": "第２６回！　勇者対策会議{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今回の議題{esc:09}{esc:20}は{esc:09}{esc:02}{nl}{esc:05}どうしたら勇者に勝てるか{esc:01}よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00329",
+   "jp": "まずは、セバスチャン。{nl}なにかいいアイデアある？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00394",
+   "jp": "えーと、あのーそのぉ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}料理勝負なら負けねえんでげすが。{nl}とくにオムライスなら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00404",
+   "jp": "なにがオムライスよ！　バカっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}次、ベージュコウモリは！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00481",
+   "jp": "ハイム様、こんなのはどうだキー？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:004b9",
+   "jp": "なに？　その紙は{esc:09}{esc:20}？{nl}{esc:09}{esc:0C}さ・く・せ・ん{esc:09}{esc:20}…{esc:09}{esc:02}{nl}作戦表！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00502",
+   "jp": "勇者をおびき出してやっつければ{nl}探す手間もないし、一石二鳥で{nl}魔王様もお喜びだキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:0055f",
+   "jp": "勇者たちは常にギルドを{nl}利用してるキー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、そこをつくキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:005bf",
+   "jp": "ふむふむ…よくできてるわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ウソの依頼を出して勇者たちが{nl}来るのを待つ。いい作戦ね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00626",
+   "jp": "ハイム様。{nl}ご名答だキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00657",
+   "jp": "そうねぇ、あいつらなら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そうだわ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:0069e",
+   "jp": "村が魔物に襲われているから{nl}助けてくれ{esc:09}{esc:20}！{esc:09}{esc:02}　で一発だわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あいつら、単純だからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00707",
+   "jp": "さすがハイム様だキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00759",
+   "jp": "そ、そうでげすかねえ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あっしには、うさんくさすぎて{nl}上手くいくとは思え…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:007c5",
+   "jp": "セバス？{nl}なにか言った？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:007e7",
+   "jp": "な、なんでもないでげす！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor00/DungeonTalk.dat/02:00817",
+   "jp": "それじゃ、さっそく取り掛かるわよ！{nl}総員、準備しなさぁ～～～～い！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

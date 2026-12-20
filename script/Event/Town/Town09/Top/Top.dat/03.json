@@ -1,0 +1,146 @@
+{
+ "source": "data/_Data/Event/Town/Town09/Top/Top.dat/03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:000bf",
+   "jp": "あら…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あの子、ウロウロして{nl}どうしたのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:0012e",
+   "jp": "あ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:0017d",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:00199",
+   "jp": "どこに行ってたの？{nl}心配したんだよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:001d4",
+   "jp": "これ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:001f4",
+   "jp": "お花…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:00214",
+   "jp": "やる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:00225",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:00247",
+   "jp": "プ、プレゼント{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちいちゃいし、一つしか{nl}ないけど……{esc:09}{esc:20}…{esc:09}{esc:02}やる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:002ab",
+   "jp": "ううん。{nl}うれしい…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}その気持ちが、うれしいの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:0032a",
+   "jp": "そういうことだったのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:0035a",
+   "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}いいわね。{nl}若くって。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:00397",
+   "jp": "わたしにも、ああいう王子様、{nl}現れたりしないかしらー？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:00408",
+   "jp": "王子様というよりも、{nl}下僕になりそうだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:00449",
+   "jp": "ワンダさんっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:0046f",
+   "jp": "あはは。さ、ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ギルドに行こう。{nl}このままじゃ、邪魔になるからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:0050a",
+   "jp": "本当にうれしい…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:0055b",
+   "jp": "（あ{esc:09}{esc:20}…{esc:09}{esc:02}お姉さんたち{esc:09}{esc:20}…{esc:09}{esc:02}いない…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:005a1",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Top/Top.dat/03:005d3",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ありがとう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

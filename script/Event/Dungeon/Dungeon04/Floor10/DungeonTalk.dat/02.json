@@ -1,0 +1,468 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0004b",
+   "jp": "これで襲われる人も{nl}少なくなると思います{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすが勇者様ですね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:000a9",
+   "jp": "タンゴ、違うよ。{nl}みんなで力を合わせた結果だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:000e3",
+   "jp": "そうですね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00107",
+   "jp": "それじゃ、戻ろうか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00177",
+   "jp": "{esc:09}{esc:09}……………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:001e7",
+   "jp": "偵察によると、勇者たちは{nl}この奥にいるキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00240",
+   "jp": "だ、だげんど、ベージュコウモリ、{nl}どうするでげす～？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0028b",
+   "jp": "セバス！　頭を使うキー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}頭がでかいのは伊達か？　キー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:002d7",
+   "jp": "うぅ…{esc:09}{esc:20}。{esc:09}{esc:02}そ、そうでげすね～…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あっしなら、待ち伏せするで{nl}げすかね～…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00347",
+   "jp": "セバスにしてはいいセンいってるキー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だけど、ちょっと足りないキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0039d",
+   "jp": "す、すまんでげす…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:003bc",
+   "jp": "いいか？　キー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者たちが来る前にあの入り口を{nl}ふさいでしまうキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00420",
+   "jp": "そしたら、勇者たちは出られず、{nl}餓えに苦しんだ末に死ぬキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00466",
+   "jp": "あわよくば、その岩の下敷きに{nl}なればよいキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0049e",
+   "jp": "おぉ{esc:09}{esc:20}！{esc:09}{esc:02}　ベージュコウモリ、{nl}さえてるでげす{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっそくやるでげすよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0054a",
+   "jp": "はー…。出口はまだかしら。{nl}早く帰りたいわぁ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:005a5",
+   "jp": "ティオ、もうすぐ外だからと言って、{nl}油断はするな{esc:09}{esc:20}。{esc:09}{esc:02}なにがあるか{nl}わからないんだからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00619",
+   "jp": "はいはい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0063d",
+   "jp": "（もう！　タンゴさんって{nl}　じいみたい…小言ばっかり！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0068c",
+   "jp": "俺がそんなに口うるさいか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:006be",
+   "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　な、なによ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:006f2",
+   "jp": "顔に書いてある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0071a",
+   "jp": "わ、わたし、タンゴさんがじいみたい{nl}なんて思ってないわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0076b",
+   "jp": "…全く{esc:09}{esc:20}…{esc:09}{esc:02}キミにはもっと{nl}従者としての自覚を{nl}持ってもらいたいんだがな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:007d1",
+   "jp": "もう！　なによー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00821",
+   "jp": "二人とも、ほら、出口は{nl}すぐそこだから、ケンカしない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00861",
+   "jp": "ティオちゃんは{nl}ボクの後ろにいてね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0089c",
+   "jp": "なんなのよ、もう。{nl}めんどくさいわねえ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0090d",
+   "jp": "セバス、準備はいいか？　キー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そろそろ勇者たちが来るキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0095b",
+   "jp": "いいでげす～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00997",
+   "jp": "いいでげすが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ベージュコウモリも手伝うでげす～…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:009ea",
+   "jp": "嫌キー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:009fd",
+   "jp": "重いでげすよ～…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00a27",
+   "jp": "来たキー！！{nl}セバス、行くキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00a75",
+   "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}ううぉぉぉぉおおお！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00aee",
+   "jp": "やったキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00b31",
+   "jp": "や、やったでげすか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00b5f",
+   "jp": "見に行くキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00bcc",
+   "jp": "これなら、勇者たちもキー…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}セバス、よくやったキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00c21",
+   "jp": "で、でもベージュコウモリ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者たちが怪我をしてしまったら{nl}かわいそうでげすよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00c84",
+   "jp": "なにを言ってるキー！{nl}そのために岩を落としたんだキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00cca",
+   "jp": "キミたちの仕業だったんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00cfe",
+   "jp": "あぶないじゃない！{nl}なんてことするのよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00d42",
+   "jp": "この声は…{esc:09}{esc:20}！{esc:09}{esc:02}　勇者！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00d9d",
+   "jp": "あんなの落としちゃ、あぶないよ。{nl}もう、やっちゃダメだからね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00de5",
+   "jp": "うるさいキー！{nl}その通りだキー！{nl}あぶなくしたかったキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00e59",
+   "jp": "そうよ！　どういうつもりよ！！{nl}あんなもん、落として{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あやうく死ぬところだったじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00ed1",
+   "jp": "それが狙いだったキー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00f25",
+   "jp": "キミたちは{esc:09}{esc:20}…{esc:09}{esc:02}本当、こりないんだな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00f69",
+   "jp": "黙れ、メガネキー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:00fb9",
+   "jp": "ベ、ベージュコウモリ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これは…やばいでげすよ～…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}囲まれてるでげす～…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0102d",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01061",
+   "jp": "セバス、ガンバルキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01082",
+   "jp": "む、ムリでげす！{nl}それよりも、逃げないと{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:010ba",
+   "jp": "セバス、あとはヨロシクキー！{nl}おまえが勇者を食い止めるキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01100",
+   "jp": "ええっ？{nl}そ、それはひどいでげすっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0112e",
+   "jp": "セバス…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえのことは忘れないキー！{nl}さよならだキー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:011a9",
+   "jp": "……う{esc:09}{esc:20}、{esc:09}{esc:02}うう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}べ、ベージュコウモリー！　あっしを{nl}置いて行かないでげすよ～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01247",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}はぁ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01286",
+   "jp": "い、一体、なんだったのよ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:012db",
+   "jp": "面白かったね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01301",
+   "jp": "面白くないわよ{esc:09}{esc:20}！{esc:09}{esc:02}　こっちはあやうく、{nl}岩の下敷きになるところだったのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01368",
+   "jp": "大丈夫だよ。{nl}岩が落ちる前にあれだけかけ声が{nl}聞こえれば{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:013e2",
+   "jp": "誰でも事前に気づく。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:0140e",
+   "jp": "え？{nl}あなたたち、とっくに気づいてたの？{nl}ひ、ひどいわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon04/Floor10/DungeonTalk.dat/02:01480",
+   "jp": "だからティオちゃんが怪我しないように{nl}ボクの後ろに行ってもらったんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…さて、そろそろギルドに行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

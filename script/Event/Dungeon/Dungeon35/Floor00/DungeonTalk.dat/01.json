@@ -1,0 +1,48 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/01:00044",
+   "jp": "（それにしても、やっぱり変よ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　フェイスさんって、一体…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/01:000b2",
+   "jp": "ティオ、何をしている{esc:09}{esc:20}？{esc:09}{esc:02}{nl}南に砦があるとはいえ、ここも安全と{nl}言える場所ではない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/01:00141",
+   "jp": "それなら知ってるよ。{nl}ユダンはキンモツでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/01:00186",
+   "jp": "は、はい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/01:001cb",
+   "jp": "（ワンダさん。本当に意味が{nl}　わかってるのかしら？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/01:00216",
+   "jp": "（でも、タンゴさんの言う通りだわ。{nl}　今はこの旅に集中しなくっちゃ！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

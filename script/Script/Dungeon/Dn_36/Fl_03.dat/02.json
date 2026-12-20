@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_36/Fl_03.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_36/Fl_03.dat/02:0003c",
+   "jp": "{esc:03}時の宝珠・青{esc:01}を乗せた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_36/Fl_03.dat/02:000ce",
+   "jp": "台座がある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

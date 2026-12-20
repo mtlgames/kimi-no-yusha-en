@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:00047",
+   "jp": "ほぅ…{esc:09}{esc:20}。{esc:09}{esc:02}この氷結の地に、{nl}人間が迷いこむとは、久しいな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:000a0",
+   "jp": "誰っ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:00169",
+   "jp": "ド、ドラゴン…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:00184",
+   "jp": "我の地を荒らす人間ども{esc:09}{esc:20}…{esc:09}{esc:02}{nl}おまえたちに忠告する！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:001c6",
+   "jp": "この場から早々に立ち去れい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:0021e",
+   "jp": "待って{esc:09}{esc:20}！{esc:09}{esc:02}　ボクたち、{nl}そんなつもりじゃ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon38/Floor12/DungeonTalk.dat/01:0025a",
+   "jp": "…忠告を無視するならば{esc:09}{esc:20}…{esc:09}{esc:02}{nl}この地で、朽ち果てるがいい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter18.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:00039",
+   "jp": "先代勇者の神名に会い、{nl}星鍵を直してもらったワンダたち。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:0008a",
+   "jp": "神名から魔王の居場所を聞き、{nl}ウォルフの裂け穴を抜けた一行は{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:00113",
+   "jp": "魔王が封印されている、{nl}死の大地へと向かうのだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:001b3",
+   "jp": "歩いても歩いても、岩ばかり{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今まで、色々な場所を見てきたけど{nl}こんなヒドイところは、初めてだわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:00226",
+   "jp": "景色にだって変化がないし、{nl}火山のほうがまだマシね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:00284",
+   "jp": "土も枯れています{esc:09}{esc:20}。{esc:09}{esc:02}{nl}僕たちの世界に{nl}こんな場所があるなんて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:002fe",
+   "jp": "{esc:05}死の大地{esc:01}か…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:00328",
+   "jp": "いつからそう呼ばれているのかは{nl}わからないが、確かに{nl}ほかに名前のつけようがないな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:003b0",
+   "jp": "そんな場所にあるんだし、{nl}人の気配もないものね{esc:09}{esc:20}。{esc:09}{esc:02}さしずめ、{nl}捨てられた村ってわけか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:00445",
+   "jp": "………姉さま{esc:09}{esc:20}、{esc:09}{esc:02}{nl}……ここは嫌い。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:00484",
+   "jp": "嫌なこと思い出させちゃったのね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも大丈夫。セラは、{nl}なにも心配する必要ないのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:00519",
+   "jp": "どのような形であれ、身を隠せるだけ{nl}ありがたい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おかげで少しは休めそうだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:005a1",
+   "jp": "うむ。滅びた村ならば、魔物にとっても{nl}襲う価値などありはすまい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:00616",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:00652",
+   "jp": "ささ、皆さま{esc:09}{esc:20}。{esc:09}{esc:02}{nl}休めるときに休むのも{nl}戦士の立派な務めですわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:006b0",
+   "jp": "そして、そのあとは{nl}いよいよ門探しに出発ですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:00717",
+   "jp": "ううん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}探す必要なんてないよ。{nl}どっちに行くかは決まってるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:00777",
+   "jp": "魔王に近づいたせいかな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…うまく言えないけど、{nl}ボクにはわかる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:007f8",
+   "jp": "ふぅん…{esc:09}{esc:20}。{esc:09}{esc:02}ワンダさんって、{nl}いつもはアレだけど、今回ばかりは、{nl}さすがに勇者さまって感じね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:00872",
+   "jp": "はっきり道がわかるわけじゃないよ。{nl}なんとなく、進む方向がわかるだけ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter18:008f0",
+   "jp": "それで充分です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}休憩が終わり次第、{nl}すぐに出発しましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

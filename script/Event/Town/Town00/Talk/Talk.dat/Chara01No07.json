@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Town/Town00/Talk/Talk.dat/Chara01No07.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town00/Talk/Talk.dat/Chara01No07:00048",
+   "jp": "ティオちゃん、勇者さん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}都会はあぶないところだから{nl}気をつけるんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

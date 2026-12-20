@@ -1,0 +1,69 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara00No05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:0005a",
+   "jp": "なぁ、あんたらのおかげで{nl}色々と解決したんだって？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:000a3",
+   "jp": "よかったら、これ、{nl}持ってってくれよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:000d3",
+   "jp": "礼だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:000f1",
+   "jp": "あら、いただくわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:0011a",
+   "jp": "{esc:03}上やくそう{esc:01}を{nl}３個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:00160",
+   "jp": "それじゃ、オレはこれで…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:001d6",
+   "jp": "よう、今日はどうしたんだ？{nl}観光か{esc:09}{esc:20}？{esc:09}{esc:02}　ってそんなわけねぇか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:00231",
+   "jp": "魔物退治だろうが、{nl}なんだろうが気をつけろよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara00No05:00269",
+   "jp": "いくらあの一件を解決した{nl}連中だって言っても{nl}まだ子供なんだからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

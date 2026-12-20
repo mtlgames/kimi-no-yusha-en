@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_20/Fl_08.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_20/Fl_08.dat/02:00038",
+   "jp": "{esc:03}煌きの宝珠・赤{esc:01}を乗せた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_20/Fl_08.dat/02:000b5",
+   "jp": "台座がある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

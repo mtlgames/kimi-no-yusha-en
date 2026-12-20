@@ -1,0 +1,118 @@
+{
+ "source": "data/_Data/Event/Town/Town12/Talk/Talk.dat/Chara04Lv02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0004b",
+   "jp": "おおっ{esc:09}{esc:20}！{esc:09}{esc:02}　お主、待っておったぞ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:03}コカトリスタンプ{esc:01}は持ってきたかの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:000c9",
+   "jp": "ええ、持ってきたわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:000fb",
+   "jp": "では、お主には、{nl}これを授けよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:00133",
+   "jp": "{esc:03}コカトリスタンプ{esc:01}を{nl}８個手渡した！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0016b",
+   "jp": "{esc:03}コカトリスのとさか{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:001ab",
+   "jp": "次は、１２個持ってくることじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすれば、{esc:03}コカトリスの魂{esc:01}を{nl}授けよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:00208",
+   "jp": "ワシは、いつもここにおるので{nl}{esc:03}コカトリスタンプ{esc:01}が集まったら、{nl}持ってくるがよい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:00273",
+   "jp": "うむ、少し足りぬようじゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0029a",
+   "jp": "{esc:03}コカトリスタンプ{esc:01}を８個{nl}持ってくることじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:002d4",
+   "jp": "さすれば、{esc:03}コカトリスのとさか{esc:01}を{nl}授けよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0030c",
+   "jp": "ワシは、いつもここにおるので{nl}{esc:03}コカトリスタンプ{esc:01}が集まったら、{nl}持ってくるがよい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0037a",
+   "jp": "持っていないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:00395",
+   "jp": "そうか{esc:09}{esc:20}…{esc:09}{esc:02}それは残念じゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:003c0",
+   "jp": "お主、もし、{esc:03}コカトリスタンプ{esc:01}を{nl}見つけたら、ワシのところに{nl}持ってくるがよい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0041b",
+   "jp": "枚数に応じてアイテムと{nl}交換してやるぞよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara04Lv02:0044f",
+   "jp": "ワシは、いつもここにおるので{nl}{esc:03}コカトリスタンプ{esc:01}が集まったら、{nl}持ってくるがよい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

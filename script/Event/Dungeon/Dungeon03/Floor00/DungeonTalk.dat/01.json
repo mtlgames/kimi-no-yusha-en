@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:00044",
+   "jp": "とうちゃーく{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ギルドのおじさんのためにがんばろう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:00097",
+   "jp": "それと、グレイのためにもね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:000de",
+   "jp": "{esc:09}{esc:09}………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:00127",
+   "jp": "それはいいけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:00151",
+   "jp": "また、暗くて{nl}狭くて汚いところなのね。{nl}うえー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:001ba",
+   "jp": "彼{esc:09}{esc:20}…{esc:09}{esc:02}グレイのセリフではないが、{nl}嫌なら外で待てばいいだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:0023b",
+   "jp": "それは、もっと嫌！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:00265",
+   "jp": "わたしは{nl}勇者さまのソルシィエなんだから{nl}当然、ついて行くわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:00302",
+   "jp": "{esc:09}{esc:09}……………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon03/Floor00/DungeonTalk.dat/01:00369",
+   "jp": "あ、ちょっと、みんな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}先に行かないでよ。{nl}んもう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

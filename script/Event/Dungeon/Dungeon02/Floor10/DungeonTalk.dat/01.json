@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/01:0004f",
+   "jp": "いたわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}きっとあれが砂漠の王だわっ！{nl}見るからに強そうね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/01:0009e",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんなに簡単に見つかるだろうか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/01:0010a",
+   "jp": "ティオちゃん、タンゴ、{nl}とにかく行ってみよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

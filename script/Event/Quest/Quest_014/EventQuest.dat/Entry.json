@@ -1,0 +1,923 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_014/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0004f",
+   "jp": "この依頼はな、{nl}ドワーフの子供の子守りだ。{nl}簡単な仕事でいいだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0009a",
+   "jp": "で、今、依頼人を呼んで来るから{nl}待ってろよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00114",
+   "jp": "ドワーフの子供だなんて、{nl}一体どの家の子でしょうね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00185",
+   "jp": "かわいいのかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:001d1",
+   "jp": "ドワーフの子供か…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00221",
+   "jp": "おい、連れて来たぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00271",
+   "jp": "あ、族長！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさか、族長が今回の依頼の…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:002e0",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00326",
+   "jp": "ふふ。こんにちは。{nl}今日もお元気そうでなによりですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00375",
+   "jp": "あら、奥様、こんにちは{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさか、奥様たちが依頼を受けて{nl}くださるとは思ってませんでしたわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:003ef",
+   "jp": "子守りだなんて、{nl}奥様たちにやらせるのは{nl}忍びないですわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0043f",
+   "jp": "ですが、わたくしたちは{nl}正式に依頼を受けたのですから{nl}その辺は気にしないでください～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:004ab",
+   "jp": "ありがとうございます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:004d9",
+   "jp": "ほら、あなたも、{nl}隠れていないで挨拶しなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00517",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00549",
+   "jp": "すいません…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この子、恥ずかしがりやで…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00594",
+   "jp": "いいえ～。{nl}お気になさらないでください。{nl}こういう時期もありますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0061f",
+   "jp": "随分、話し込んでるな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…時間がかかりそうだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00670",
+   "jp": "ねぇ、どこか別の場所に{nl}行きましょうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこでヒマでも潰しましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:006f8",
+   "jp": "ここで、待っててあげようよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちが、どこかに行っちゃうと{nl}きっと、気を遣っちゃうと思うんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:007a7",
+   "jp": "まぁまぁ。{nl}それでは、大変ではありませんか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:007dd",
+   "jp": "ええ。{nl}それでなかなか見舞いに行けず…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0081c",
+   "jp": "わかりましたわ～。{nl}それではその子をお預かりしますわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00869",
+   "jp": "はい。この子のこと{nl}よろしくお願いしますね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:008db",
+   "jp": "いい子にしてるのよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}はい、これ、おもちゃ。{nl}これで遊んでもらいなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00934",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00962",
+   "jp": "じゃあ、行ってくるわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:009ad",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:009f1",
+   "jp": "なんだか、あんまりしゃべらない子ね。{nl}ドランコさんみたいだわー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00a6e",
+   "jp": "ふふ。きっと恥ずかしいんでしょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}では、皆さんと一緒に{nl}外で遊びましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00b25",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:20}。{esc:09}{esc:02}{nl}えーと…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00b88",
+   "jp": "おーい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00bca",
+   "jp": "…ううむ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00c1b",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00c3c",
+   "jp": "{esc:09}{esc:09}………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00c8c",
+   "jp": "ふふふ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00ccf",
+   "jp": "なぁんで、ドランコさんとしか{nl}遊ばないのよ～～～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00d42",
+   "jp": "ティオちゃん、落ち着いて{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんな怖い顔してちゃ、{nl}怖がらせちゃうだけだよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00db0",
+   "jp": "なっ！{esc:09}{esc:20}？{esc:09}{esc:02}　怖い顔ですって～～！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00e21",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00e33",
+   "jp": "（ガクガクブルブル）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00e5f",
+   "jp": "な{esc:09}{esc:20}…{esc:09}{esc:02}なによ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00eb1",
+   "jp": "（ブルブル）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00ee8",
+   "jp": "（ナデナデ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00f0e",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00f69",
+   "jp": "まぁまぁ、{nl}落ち着いたみたいですわね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00fa8",
+   "jp": "お、落ち着いた…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:00fd2",
+   "jp": "もう少しで泣くところでしたわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0100a",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01028",
+   "jp": "ティオ様、{nl}あまり子供を驚かしてはダメですわよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0106f",
+   "jp": "え、ええ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:010b7",
+   "jp": "ね、ねぇ{esc:09}{esc:20}…{esc:09}{esc:02}な、泣くってわかった？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:010f7",
+   "jp": "うーん{esc:09}{esc:20}…{esc:09}{esc:02}ボクはわかんなかったよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}タンゴは{esc:09}{esc:20}？{esc:09}{esc:02}　わかった？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01182",
+   "jp": "いえ、俺にもわかりませんでした。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:011de",
+   "jp": "ド、ドランコさんと{nl}奥さんって{esc:09}{esc:20}…{esc:09}{esc:02}すごいわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0125e",
+   "jp": "うむ。お互いがお互いの{nl}気持ちを理解しあっているからこそ、{nl}できることなのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:012f9",
+   "jp": "よい夫婦ですね。{nl}憧れちゃいます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01367",
+   "jp": "ふぅん。{nl}ちょっと、妬けるわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:013c2",
+   "jp": "姉さま？{nl}…恋がしたいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:013f3",
+   "jp": "まさか。{nl}ああいうのも、ちょっとステキね{nl}って思っただけよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0147a",
+   "jp": "はぅ…{esc:09}{esc:20}！{esc:09}{esc:02}　ステキです！{nl}ステキすぎますっ！{nl}さっそく、これを小説に…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01524",
+   "jp": "リュ、リュネートさん？{nl}執筆活動もいいけど、お仕事もね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01573",
+   "jp": "は、はぅ{esc:09}{esc:20}！{esc:09}{esc:02}　すいませんっ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:015d5",
+   "jp": "ドワーフにはドワーフにしか{nl}わからないこともあるんだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01675",
+   "jp": "そ、そうね…{esc:09}{esc:20}。{esc:09}{esc:02}って、奥さんは{nl}ドワーフじゃないじゃない…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:016f2",
+   "jp": "そこはあれだよ、ティオちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01728",
+   "jp": "？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01746",
+   "jp": "{esc:05}愛のチカラ{esc:01}ってやつじゃない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0177e",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:017aa",
+   "jp": "あれ{esc:09}{esc:20}？{esc:09}{esc:02}　ティオちゃん、どうしたの？{nl}体調でも悪い…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:017fd",
+   "jp": "へ、平気よ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01823",
+   "jp": "（ワ、ワンダさんの口から、{nl}　そんな言葉が出るとは{nl}　思わなかったわ…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01885",
+   "jp": "ねぇねぇ、ティオちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:018b5",
+   "jp": "な、なぁに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:018d9",
+   "jp": "ドランコって、{nl}いいお父さんになりそうだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0191c",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0193a",
+   "jp": "だって、ほら、あれ見て！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01999",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:019b8",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01ada",
+   "jp": "楽しそうに遊んでるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01afb",
+   "jp": "そうねー{esc:09}{esc:20}。{esc:09}{esc:02}近くで見ると無言で{nl}ちょっと不気味だけど、遠くから見ると{nl}仲のいい親子みたいねー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01b75",
+   "jp": "そうそう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01c34",
+   "jp": "…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01c52",
+   "jp": "{esc:09}{esc:09}……………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01c9e",
+   "jp": "まぁまぁ、そんなにはしゃいでいると{nl}ケガしてしまいますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01ce4",
+   "jp": "それに、そのおもちゃも{nl}壊れてしまいますわよ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01d2b",
+   "jp": "{esc:09}{esc:09}……………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01dfe",
+   "jp": "…！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01e4b",
+   "jp": "あらあら～、{nl}壊れてしまいましたわね～…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01ec4",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01f11",
+   "jp": "ほらほら、泣かないでください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01f58",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01fa8",
+   "jp": "{esc:09}{esc:09}………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01fc6",
+   "jp": "代わりのおもちゃを渡す",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01fde",
+   "jp": "別の遊びに誘う",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0200e",
+   "jp": "な、なにか、代わりのもの{nl}渡したほうがいいわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0207b",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}そんなことしなくても{nl}いいと思うよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:020ce",
+   "jp": "ここは別の遊びに誘って{nl}気を紛らわせましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:02137",
+   "jp": "ティオちゃん、待って。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:02167",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:021a4",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:021e8",
+   "jp": "あら、あなた…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:02210",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:022a3",
+   "jp": "な、直してる…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:022e1",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすがドワーフ族だな。手際がいい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0232c",
+   "jp": "なに、冷静に見てんのよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0235e",
+   "jp": "ん{esc:09}{esc:20}？{esc:09}{esc:02}　直ったみたいだぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:023b5",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:023f7",
+   "jp": "…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:02439",
+   "jp": "直ってよかったですわね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0246b",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:024bb",
+   "jp": "奥様！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:024ef",
+   "jp": "あら、おかえりなさい～。{nl}お見舞いの方はもう済んだのですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:02542",
+   "jp": "はい、おかげさまで。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:02561",
+   "jp": "それはよかったですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:02584",
+   "jp": "本当にありがとうございました。{nl}では、私たちはこれで…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:025f7",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:02616",
+   "jp": "ほら、行くわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0263e",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:026ac",
+   "jp": "ド…ドランコおじちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あ、{esc:02}ありが…と…う{esc:01}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0271d",
+   "jp": "それじゃ、バイバイ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0274a",
+   "jp": "お、おじちゃん…遊んでくれて{nl}とっても楽しかった…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あ、ありがと…う。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:027cf",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:02811",
+   "jp": "ちょっとだけ、寂しいですわね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0283c",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0285e",
+   "jp": "今度、遊びに行ってみましょうね。{nl}あなた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:02892",
+   "jp": "（コックリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:028da",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ドランコさんって、{nl}無口だけど、優しいのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0294b",
+   "jp": "そうだね。{nl}それに子供が好きみたいだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:0298a",
+   "jp": "さ、そろそろギルドに行きましょう。{nl}このままじゃ、日も暮れちゃうし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:029e5",
+   "jp": "じゃあ、しゅっぱーつ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

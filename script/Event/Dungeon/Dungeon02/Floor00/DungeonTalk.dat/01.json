@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/01:00042",
+   "jp": "この砂漠を抜ければ{nl}{esc:05}ティアンディリー{esc:01}はすぐそこね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/01:000a2",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/01:000e1",
+   "jp": "どこを見ても砂だねー。{nl}ティオちゃんが迷わないか心配だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/01:00132",
+   "jp": "うるさいわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それにしても{esc:09}{esc:20}…{esc:09}{esc:02}砂上船とか{nl}竜馬車くらい出てないのかしら…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/01:001a2",
+   "jp": "こんな砂漠を歩いて越えるなんて{nl}ホント{esc:09}{esc:20}、{esc:09}{esc:02}わたしって不幸な少女よねー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/01:00231",
+   "jp": "おとうさま。星の神さま{esc:09}{esc:20}。{esc:09}{esc:02}{nl}カワイソウなわたしを救ってー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/01:0027b",
+   "jp": "ティオちゃん、大丈夫？{nl}頭、熱くなってない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/01:002be",
+   "jp": "失礼ね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…うう{esc:09}{esc:20}、{esc:09}{esc:02}それにしても暑すぎるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/01:0030f",
+   "jp": "ホウキで飛んでも疲れるだけだし、{nl}空を飛んだら、もっと暑そう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勘弁して欲しいわー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/01:00383",
+   "jp": "ティオちゃーん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}先に進まないの{esc:09}{esc:20}？{esc:09}{esc:02}　街に戻る？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon02/Floor00/DungeonTalk.dat/01:003d8",
+   "jp": "進むわよ！{nl}進めばいいんでしょ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

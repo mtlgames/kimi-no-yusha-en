@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Help/Help.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Help/Help.dat/02:0002e",
+   "jp": "探索中に、リジェネーターと呼ばれる{nl}ものを目にすることがあります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/02:00090",
+   "jp": "回復、セーブ、{nl}ワールドマップへの帰還が、{nl}この装置の機能です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/02:000d9",
+   "jp": "回復はＨＰとＳＰ、状態異常を{nl}回復させることができます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/02:0011b",
+   "jp": "セーブは現在進行中のデータを保存し、{nl}次回からは保存した状態から{nl}再開することができます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/02:0017e",
+   "jp": "ワールドマップへの帰還は{nl}探索マップを抜け、ワールドマップへ{nl}戻ることができます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/02:001d9",
+   "jp": "これらの機能は色別に{nl}割り振られていて、",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/02:0020b",
+   "jp": "緑色は回復のみ、{nl}青色はセーブと帰還、{nl}黄色はすべての機能を備えています。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

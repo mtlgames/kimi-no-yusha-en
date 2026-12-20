@@ -1,0 +1,307 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_033/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:0005b",
+   "jp": "今回はな、美食家で名高い貴族{nl}{esc:05}イーター家{esc:01}からの依頼で、{nl}珍味を取ってきて欲しいとのことだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:000cf",
+   "jp": "イーター…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:000e6",
+   "jp": "なんだ？{nl}お嬢ちゃん知ってるのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:0011f",
+   "jp": "い、いえ…{esc:09}{esc:20}。{esc:09}{esc:02}どこかで{nl}聞いたことがあるなって思って…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00198",
+   "jp": "ねぇ、おじさん。{nl}珍味ってなにを取ってくるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:001d0",
+   "jp": "ああ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:001e1",
+   "jp": "{esc:03}コウモリの心臓{esc:01}と、{esc:03}スライムの雫{esc:01}、{nl}{esc:03}ゴブリンの肉{esc:01}をそれぞれ３個ずつだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00248",
+   "jp": "それが珍味なの？{nl}なんだか、まずそうだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:002aa",
+   "jp": "ちょっと{esc:09}{esc:20}…{esc:09}{esc:02}変わってますね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00304",
+   "jp": "ですが、こういうものほど{nl}おいしいというお話もありますし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00357",
+   "jp": "実際に食べてみないと{nl}わかりませんわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:003b4",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:003f7",
+   "jp": "アタシは遠慮したいわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}セラ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…は聞くまでもないか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00476",
+   "jp": "……………………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:004a6",
+   "jp": "おうおうおう{esc:09}{esc:20}！{esc:09}{esc:02}　そんなもん食ったら{nl}体がおかしくなっちまうんじゃねえか？{nl}オレは成長期なんだぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00542",
+   "jp": "あんたは物も食べれないし{nl}成長もしないじゃないの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:005b7",
+   "jp": "とりあえず、おまえら…甘くみるなよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}これはな、今、美食家の間では{nl}大人気の希少食材なんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00626",
+   "jp": "市場からも、なくなってるらしい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから金持ちは、{nl}人を雇って探させてる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00681",
+   "jp": "この依頼も、その一つってわけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:006b9",
+   "jp": "へぇ、そうなんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:0071f",
+   "jp": "おら、どけ。{nl}小便くさいガキだな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:0075c",
+   "jp": "わぁ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:007b8",
+   "jp": "ワンダさん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:007f5",
+   "jp": "マスターはいるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00835",
+   "jp": "お、イーターさん、どうしたんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00860",
+   "jp": "どうしたもこうしたもない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00885",
+   "jp": "私の食材を探す連中はもう{nl}決まったかどうか、{nl}聞きにきたんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:008db",
+   "jp": "お、なら、ちょうどいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここにいるだろ？{nl}頼りになる、冒険者たちだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00963",
+   "jp": "{esc:09}{esc:09}…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00982",
+   "jp": "さっきの小便臭いガキか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんだ？　まさか、こいつらが{nl}今回の珍味探索隊だって？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00a14",
+   "jp": "そのまさかだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00a3a",
+   "jp": "おいおい、マスター、{nl}冗談も休み休み言ってくれよな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00a78",
+   "jp": "こんなガキが{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00aca",
+   "jp": "ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}　さっきっから{nl}黙って聞いてれば、なんなの！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00b14",
+   "jp": "小便臭いガキって{esc:09}{esc:20}！{esc:09}{esc:02}{nl}人をバカにするのも{nl}大概にしなさいよね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00b6e",
+   "jp": "それに、文句を言うなら{nl}腕を見てから言いなさいよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00baa",
+   "jp": "ふん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}キサマらみたいな小僧や小娘に{nl}なにができるというんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00bf9",
+   "jp": "よーしっ！{nl}言ったわね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00c1b",
+   "jp": "わたしたちが依頼を完了できたら{nl}小便臭いガキとか小僧、小娘とか{nl}一切取り消してもらうわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00c7c",
+   "jp": "ふん。いいだろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうせ、おまえみたいなガキは{nl}泣いて帰ってくるのが関の山さ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00d09",
+   "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ケンカなら外でやってくれよな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}客が逃げちまうだろうが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00d9f",
+   "jp": "ワンダさん{esc:09}{esc:20}！{esc:09}{esc:02}　行くわよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_033/EventQuest.dat/Entry:00e01",
+   "jp": "わぁ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

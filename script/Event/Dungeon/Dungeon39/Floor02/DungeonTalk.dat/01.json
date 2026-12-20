@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon39/Floor02/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon39/Floor02/DungeonTalk.dat/01:0003c",
+   "jp": "ふふふふ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}フォイヴォス様には、{nl}かなうまい{esc:09}{esc:20}…{esc:09}{esc:02}でしっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_020/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:0004f",
+   "jp": "おまえら、ここ最近、ある日突然、{nl}次々と人や動物がいなくなる{nl}って噂聞いたことあるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:000bb",
+   "jp": "なぁに、それ？{nl}新しい手品かなにか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:000f6",
+   "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}だったら、{nl}今、オレがそんな話、{nl}しねぇだろうが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:00154",
+   "jp": "そ、それもそうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:0019f",
+   "jp": "でも、おかしな話だよね。{nl}突然いなくなるなんて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:00206",
+   "jp": "ええ。ノンキなことを{nl}言ってる場合ではありませんね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}原因はやはり魔物…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:0028c",
+   "jp": "そうだ。目撃情報によると、{nl}魔物が関わっているらしいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:002d0",
+   "jp": "で、今回はこれを解決してきて欲しい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:0032a",
+   "jp": "うん、わかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:00370",
+   "jp": "魔物が関わっているなら、一刻も早く、{nl}この事件を解決したほうがいいですね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:003fd",
+   "jp": "そうですわね～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:00418",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:00469",
+   "jp": "んで、その魔物が{nl}目撃された場所なんだが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:0049f",
+   "jp": "実は{esc:05}バシャーン{esc:01}の近くにある{nl}{esc:05}潮騒の洞窟{esc:01}なんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:004ee",
+   "jp": "{esc:05}バシャーン{esc:01}って{esc:09}{esc:20}…{esc:09}{esc:02}またそんな遠い…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:00558",
+   "jp": "あらあら、なんでそんな遠くから{nl}依頼が来ているのかしらねぇ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:005ab",
+   "jp": "まぁ、オレもよくわかんねぇが、{nl}あっちじゃ、{nl}誰も受けてくれねぇんだろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:005fc",
+   "jp": "で、流れに流れて{nl}ここに行きついたってわけさ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:00641",
+   "jp": "なにが起こるかわからないからな、{nl}油断だけはするなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:006bd",
+   "jp": "わかったわ。{nl}じゃあ、みんな、行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_020/EventQuest.dat/Entry:00700",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

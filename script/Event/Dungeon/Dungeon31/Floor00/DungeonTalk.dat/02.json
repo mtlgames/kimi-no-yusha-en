@@ -1,0 +1,125 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:0004f",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　ここは…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:00097",
+   "jp": "あ、気がついた？　ティオちゃん。{nl}どこもケガしてない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:000d7",
+   "jp": "え、ええ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:000fb",
+   "jp": "ねぇ、なんでベッドの上に…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}さっきまで塔に…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:0014a",
+   "jp": "うん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}不思議だよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:001a5",
+   "jp": "俺たちは倒れていたらしい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:001d7",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:001e8",
+   "jp": "さっき、聞いてきたんだが、俺たちは、{nl}あの砂漠で倒れていたところを{nl}助けられたそうだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:00254",
+   "jp": "で、でも、塔には{esc:09}{esc:20}…{esc:09}{esc:02}{nl}行った…わよね…！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:0029b",
+   "jp": "俺にもわからない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}夢だったという可能性も{nl}否定出来ないしな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:002f7",
+   "jp": "夢にしては現実味があったし。{nl}普通、みんなで同じ夢を見る？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:00348",
+   "jp": "…………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:00398",
+   "jp": "あ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ねぇ、ティオちゃん！{nl}何を握りしめてるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:003e8",
+   "jp": "え…？{nl}こ、これは、あの塔で見つけた{nl}アクセサリー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:00425",
+   "jp": "うん…。{nl}すごいや、ティオちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:0045e",
+   "jp": "キレイ…。{nl}わたしたち、本当に塔に行ったのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:004a3",
+   "jp": "{esc:05}幻の塔{esc:01}は本当にあったんだね。{nl}それが証拠品だよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっそく、おじさんに報告だ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

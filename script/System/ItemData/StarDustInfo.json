@@ -1,0 +1,132 @@
+{
+ "source": "data/_Data/System/ItemData/StarDustInfo.dat",
+ "format": "u16seq",
+ "entries": [
+  {
+   "id": "System/ItemData/StarDustInfo:000",
+   "jp": "ワンダの初期能力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:001",
+   "jp": "ティオの初期能力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:002",
+   "jp": "タンゴの初期能力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:003",
+   "jp": "グレイの初期能力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:004",
+   "jp": "ドランコの初期能力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:005",
+   "jp": "アロマの初期能力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:006",
+   "jp": "フィジェの初期能力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:007",
+   "jp": "リュネートの初期能力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:008",
+   "jp": "シルクの初期能力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:009",
+   "jp": "ハイムの初期能力",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:010",
+   "jp": "戦士の記憶が宿った星の記憶",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:011",
+   "jp": "白魔術師の記憶が宿った星の記憶",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:012",
+   "jp": "黒魔術師の記憶が宿った星の記憶",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:013",
+   "jp": "盗賊の記憶が宿った星の記憶{nl}先制攻撃を取りやすくなる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:014",
+   "jp": "僧侶の記憶が宿った星の記憶",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:015",
+   "jp": "騎士の記憶が宿った星の記憶",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:016",
+   "jp": "拳戦士の記憶が宿った星の記憶{nl}クリティカル率が上がる",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:017",
+   "jp": "魔法剣士の記憶が宿った星の記憶",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:018",
+   "jp": "勇者の記憶が宿った星の記憶",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:019",
+   "jp": "大魔術師の記憶が宿った星の記憶",
+   "en": "",
+   "max": 65535
+  },
+  {
+   "id": "System/ItemData/StarDustInfo:020",
+   "jp": "キミのたどった戦いの記憶",
+   "en": "",
+   "max": 65535
+  }
+ ]
+}

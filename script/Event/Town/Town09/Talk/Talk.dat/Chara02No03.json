@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Event/Town/Town09/Talk/Talk.dat/Chara02No03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No03:00048",
+   "jp": "{esc:05}魔境{esc:01}の先はどうなっているか{nl}わからないからね。{nl}気をつけるんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

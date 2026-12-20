@@ -1,0 +1,244 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:0006d",
+   "jp": "待って！{nl}誰かいる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:000ab",
+   "jp": "え！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:000ea",
+   "jp": "ティオ、気を抜くな{esc:09}{esc:20}…{esc:09}{esc:02}{nl}近いぞ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00151",
+   "jp": "ほぅ？{nl}誰かと思えば…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00193",
+   "jp": "グ、グレイさん！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:001bd",
+   "jp": "どうして{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なんでこんなところにいるのよ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:0020b",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}キサマらには関係ない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00264",
+   "jp": "また、探し物かな？{nl}今度はみつかるといいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:002aa",
+   "jp": "…ふん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}侵入には、魔物たちが出て行った{nl}隙を利用させてもらったが。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:0030c",
+   "jp": "あれは、キサマらの仕業か？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:0035f",
+   "jp": "ああ、俺たちが{nl}ここに入りこむための陽動だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:003c3",
+   "jp": "それより、グレイも気をつけてね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここには、魔王とか四天王ってやつが{nl}いるかもしれないんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00440",
+   "jp": "魔王…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00463",
+   "jp": "うん。ここが{nl}魔王軍の本拠地だって言うなら、{nl}いてもおかしくないでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:004c1",
+   "jp": "残念だが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}この奥に魔王は存在しない。{nl}ここは、本拠地ではないのだからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:0054a",
+   "jp": "ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}　なんで、{nl}あなたがそんなこと知ってるのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00595",
+   "jp": "{esc:09}{esc:09}…………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:005b2",
+   "jp": "まさか、魔物をかばってるとか、{nl}魔物の仲間ってわけじゃないわよね…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:0060d",
+   "jp": "好きに想像しろ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キサマらにどう思われようが、{nl}オレには関係ない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:0068a",
+   "jp": "ちょっと！{nl}待ちなさいよ、グレイさん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:006e6",
+   "jp": "なにをしている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:0070e",
+   "jp": "先に進むんだろう？{nl}四天王とやらを倒すために…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00781",
+   "jp": "四天王！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}やはり、ここにいる指揮官は{nl}その中の一人だったというわけか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:007e7",
+   "jp": "（だが{esc:09}{esc:20}…{esc:09}{esc:02}ファミル軍さえ知らない情報を{nl}　なぜ彼が知っている？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00847",
+   "jp": "じゃあ、フェイスたちを助けるには{nl}その四天王の人を{nl}倒さなくちゃいけないんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:008a0",
+   "jp": "でも、ありがとう。{nl}グレイも協力してくれるとは{nl}思わなかったよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00917",
+   "jp": "なによ、もー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}協力してくれるなら、{nl}早くそう言いなさいよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00992",
+   "jp": "…ふん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレは自分のために、キサマらを{nl}利用させてもらうだけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00a0b",
+   "jp": "別にいいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00a2f",
+   "jp": "それって、兵士の人たちやボクたちが{nl}助かるだけじゃなくて、グレイの役にも{nl}立てるってことでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00aa8",
+   "jp": "{esc:09}{esc:09}…………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00b01",
+   "jp": "勇者様、外の様子も気がかりです。{nl}そろそろ先に進みましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00b57",
+   "jp": "うん。{nl}それじゃ、みんな行こう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon13/Floor05/DungeonTalk.dat/01:00ba5",
+   "jp": "グレイが{nl}仲間になった！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  }
+ ]
+}

@@ -1,0 +1,1280 @@
+{
+ "source": "data/_Data/Event/Town/Town07/Top/Top.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00062",
+   "jp": "えーと{esc:09}{esc:20}…{esc:09}{esc:02}{nl}コンテスト会場はどこかしらー？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0009c",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}祭りのせいか、人が多いな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00105",
+   "jp": "ねぇねぇ、ティオちゃん。{nl}どうやってそのティアラ、守るの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00156",
+   "jp": "どうって…{esc:09}{esc:20}。{esc:09}{esc:02}会場に行って{nl}待ち伏せしてればいいんじゃない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:001af",
+   "jp": "うーん{esc:09}{esc:20}…{esc:09}{esc:02}でも、それじゃ、{nl}遠くから守ることになるよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00204",
+   "jp": "え、ええ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00228",
+   "jp": "ボク、考えたんだけど、{nl}こういうのはどうかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0026d",
+   "jp": "なぁに？{nl}ワンダさん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0029a",
+   "jp": "ボクたちも、そのミスコンに{nl}出ればいいと思うんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:002e3",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00301",
+   "jp": "だって、ほら、そうしたら{nl}一番近い状況で見張れるでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00350",
+   "jp": "そ、それはそうだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:003a1",
+   "jp": "さすがは勇者様です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:003c0",
+   "jp": "舞台の上からならば、{nl}いち早く危険を察知出来ますし{nl}非常に効率がいいです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0043e",
+   "jp": "確かにそうじゃな。そのほうが、{nl}この辺で待ち伏せするよりもいい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:004b3",
+   "jp": "ちょ、ちょっと待ってよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ミスコンって{esc:09}{esc:20}…{esc:09}{esc:02}誰が出るの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00531",
+   "jp": "ティオちゃんだよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0055b",
+   "jp": "えぇぇぇえ！？{nl}い、嫌よ！　恥ずかしいじゃない！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:005a4",
+   "jp": "ダメ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:005c2",
+   "jp": "わ、わたし一人で出るなんて嫌よ！{nl}だ{esc:09}{esc:20}…{esc:09}{esc:02}だから{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00615",
+   "jp": "シルクさん、フィジェさん、{nl}アロマさん、セラさん、{nl}奥さん、一緒に出るわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:006a6",
+   "jp": "む…？{nl}わ、わらわが？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:006c6",
+   "jp": "え…？{nl}ミ、ミスコンですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00728",
+   "jp": "あら～。{nl}面白いことになってきたわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00758",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}くだらない…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:007a9",
+   "jp": "まぁまぁ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:007e9",
+   "jp": "も、文句は言わせないわ！{nl}み{esc:09}{esc:20}…{esc:09}{esc:02}みんなで出れば怖くないもの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00858",
+   "jp": "わ、わらわは断る！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00882",
+   "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　ダ、ダメよ{esc:09}{esc:20}！{esc:09}{esc:02}　認めないわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:008ee",
+   "jp": "ねぇ、なんでダメなの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0091c",
+   "jp": "に、人魚族の戦士長とあろうものが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}そんな{esc:09}{esc:20}…{esc:09}{esc:02}ミ、ミスコンなどに出るなど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}恥ずかしいのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:009a6",
+   "jp": "でも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:009ea",
+   "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よっぽど自分に自信がないのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00a35",
+   "jp": "なんじゃと！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00a5b",
+   "jp": "だって、ねぇ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そんなに嫌がるだなんて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00aca",
+   "jp": "そうとしか思えない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00af6",
+   "jp": "おうおう、その通りだぜ！{nl}自分に自信がないとしか{nl}思えないぜ～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00b4e",
+   "jp": "戦士長！{esc:09}{esc:20}？{esc:09}{esc:02}　それを盾にして{nl}逃げてるんじゃねぇの！？{nl}ああん！{esc:09}{esc:20}？{esc:09}{esc:02}　どうなんだ、おい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00bca",
+   "jp": "なるほど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…言ってくれるな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00c07",
+   "jp": "勝負はあの舞台でやるのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00c5f",
+   "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　ということは…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00c97",
+   "jp": "わらわも出るのじゃ。{nl}そこまで言われたら、出るしかない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00ce6",
+   "jp": "人魚族、戦士長の名にかけて{nl}わらわは勝つのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00d2d",
+   "jp": "わかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00d75",
+   "jp": "あらあら…{esc:09}{esc:20}。{esc:09}{esc:02}ふふ。{nl}燃えてきたわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00db8",
+   "jp": "それじゃ、行くわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00e05",
+   "jp": "うむ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00e54",
+   "jp": "ハイム様～この街でげす～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00e9c",
+   "jp": "わかったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00ec0",
+   "jp": "ふふふ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}待ってなさい、勇者！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00ef4",
+   "jp": "ここのティアラを使って{esc:09}{esc:20}…{esc:09}{esc:02}{nl}絶対、復讐してやるんだから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00f3c",
+   "jp": "ふ、復讐でげすか～？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00f68",
+   "jp": "あ…{esc:09}{esc:20}。{esc:09}{esc:02}ち、違ったわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:00fc8",
+   "jp": "セバス、なにハイム様に{nl}恥かかせてるんだキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01078",
+   "jp": "ベ、ベージュコウモリ、{nl}痛いでげす～！{nl}殴らないでくれでげす～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:010ec",
+   "jp": "打倒勇者！{nl}さ～、行くわよぉ～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0116a",
+   "jp": "はい、参加証。{nl}これでみんな、参加できるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:011c0",
+   "jp": "参加者はあっちで待つみたいよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01214",
+   "jp": "うむ。{nl}それならば、そちらに向かおう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01247",
+   "jp": "ティオちゃーん{esc:09}{esc:20}！{esc:09}{esc:02}　みんな！{nl}がんばってねー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0129a",
+   "jp": "恥ずかしいわね！{nl}大声出さないでよね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:012d7",
+   "jp": "うむ{esc:09}{esc:20}。{esc:09}{esc:02}…負けないのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01343",
+   "jp": "会場はここねー。{nl}じゃあ、さっそく…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01396",
+   "jp": "ハイム様～？{nl}なにするでげすか～？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:013cf",
+   "jp": "なにって、ミスコン参加登録よ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:013f8",
+   "jp": "さ、参加でげすか～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01417",
+   "jp": "ええ。{nl}ティアラは優勝者に渡されるんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0145a",
+   "jp": "だったら、ティアラは舞台に来る。{nl}それを待っていればいいのよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:014af",
+   "jp": "そして、あわよくば優勝を…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:014d6",
+   "jp": "そ、そうでげすが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、あっしら、この姿じゃ、{nl}魔族だってバレて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0153c",
+   "jp": "それなら大丈夫よ！{nl}とっておきの秘策があるんだから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0157a",
+   "jp": "で、でも…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:015bf",
+   "jp": "セバス、うるさいキー。{nl}黙るキー{esc:09}{esc:20}。{esc:09}{esc:02}ハイム様のことだから{nl}なにかお考えがあるんだキー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0164f",
+   "jp": "さ～て、登録登録ぅ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:016b1",
+   "jp": "すいませーん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:016d7",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:016e6",
+   "jp": "おまえ…もしかして{esc:09}{esc:20}…{esc:09}{esc:02}魔{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01732",
+   "jp": "や、やだぁ！{esc:09}{esc:20}？{esc:09}{esc:02}　違うわよぉ！{nl}これはぁ、作り物よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01783",
+   "jp": "ミスコンっていうから、{nl}気合入れて作ったのよ！{nl}どう{esc:09}{esc:20}？{esc:09}{esc:02}　本物っぽいでしょ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:017ed",
+   "jp": "あ…ああ{esc:09}{esc:20}…{esc:09}{esc:02}ならいいが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そ、そっちのは…なんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさか、魔族じゃ{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01865",
+   "jp": "こっち…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あ、セバスチャンと{nl}ベージュコウモリ…！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:018b9",
+   "jp": "こっちは{esc:09}{esc:20}…{esc:09}{esc:02}えーと……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:018ef",
+   "jp": "きぐるみと、ぬいぐるみよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01921",
+   "jp": "き、きぐるみぃ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0194b",
+   "jp": "ええ{esc:09}{esc:20}！{esc:09}{esc:02}　ワタシの応援のために{nl}きぐるみを着てきてくれたのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:019a6",
+   "jp": "そ、そうか…{esc:09}{esc:20}。{esc:09}{esc:02}わかった…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}じゃあ、参加者は{nl}あっちで待っててくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01a03",
+   "jp": "わかったわ！{nl}さ、行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01a75",
+   "jp": "ハ、ハイム様～…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01a9f",
+   "jp": "ふん、チョロイわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}セバスチャン、ベージュコウモリ、{nl}それじゃ、作戦通りにお願いね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01b06",
+   "jp": "が、合点でげす～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01b51",
+   "jp": "了解キー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01b99",
+   "jp": "さぁ、今年もやって参りました{nl}ミスコン！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01bcb",
+   "jp": "今年は誰が戦乙女に選ばれるのか！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}さぁ、参加者の入場です！！{nl}盛大な拍手でお迎えください！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01c55",
+   "jp": "ワァァ{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01ca6",
+   "jp": "うぅ{esc:09}{esc:20}…{esc:09}{esc:02}緊張するわ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01ccd",
+   "jp": "く{esc:09}{esc:20}…{esc:09}{esc:02}見せ物ではないというのに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01d35",
+   "jp": "優勝はいただくわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01d61",
+   "jp": "む…{esc:09}{esc:20}？{esc:09}{esc:02}　そ、そなたは！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01d9d",
+   "jp": "あぁ{esc:09}{esc:20}！{esc:09}{esc:02}　勇者の仲間の日焼け女！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01ddb",
+   "jp": "誰が日焼け女じゃ！{nl}そなたに言われとうない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01e11",
+   "jp": "それよりも、こんなところで{nl}なにをしておるのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01e5a",
+   "jp": "敵のあんたなんかに{nl}教えてあげないんだから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01e9d",
+   "jp": "なに！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01eec",
+   "jp": "ちょっと、二人ともなにしてるのよ！{nl}目立ってるじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01f30",
+   "jp": "そ、そこの方々…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}舞台上でのケンカは禁止です。{nl}守れないようならば、失格にします。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01fd1",
+   "jp": "く…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:01fef",
+   "jp": "ふふ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そこで指をくわえてみてなさい！{nl}ワタシが優勝するんだから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02051",
+   "jp": "…言わせておけば、この魔族が！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:020be",
+   "jp": "…ハイムが出てくるとは予想外でした{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者様、ここは祭りを中止にして{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02118",
+   "jp": "それはダメだよ。{nl}もう少し様子を見よう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0215b",
+   "jp": "わかりました。{nl}しかし{esc:09}{esc:20}…{esc:09}{esc:02}あいつら…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0219e",
+   "jp": "ん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:021ba",
+   "jp": "目的を忘れてるんじゃないだろうか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:021f6",
+   "jp": "…かもしれないね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02220",
+   "jp": "…はぁ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まったく…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02259",
+   "jp": "でも、なにかあったらボクたちで{nl}カバーすればいいと思うよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:022aa",
+   "jp": "そうですね。そうしましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:022ff",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0233d",
+   "jp": "では、今からアピールタイムです{esc:09}{esc:20}！{esc:09}{esc:02}{nl}各参加者は順に{nl}アピールをお願いしまーす！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:023cd",
+   "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　なにかやるみたいだよ！{nl}楽しみだなぁ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02442",
+   "jp": "く{esc:09}{esc:20}…{esc:09}{esc:02}屈辱じゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02470",
+   "jp": "シ、シルクさん、落ち着いて…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:024a6",
+   "jp": "これも、戦士長としての誇りのため{esc:09}{esc:20}…{esc:09}{esc:02}{nl}我慢は{esc:09}{esc:20}…{esc:09}{esc:02}する…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02501",
+   "jp": "（だ、大丈夫かしら…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02553",
+   "jp": "そんな顔してちゃ、ダメよ。{nl}もっと笑顔にならなきゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0259e",
+   "jp": "く…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:025db",
+   "jp": "さぁ、投票の時間になりました{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今年は誰が、あのティアラを{nl}手にするのでしょうか！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02676",
+   "jp": "あ{esc:09}{esc:20}…{esc:09}{esc:02}キレイ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:026a4",
+   "jp": "あらあら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（かなりの値打ちものね…。{nl}　守るよりも{esc:09}{esc:20}…{esc:09}{esc:02}ふふっ！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0272d",
+   "jp": "姉さま。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0276d",
+   "jp": "チャンス！{esc:09}{esc:20}！{esc:09}{esc:02}　えぇぇい！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:027bf",
+   "jp": "め、目がっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:027d8",
+   "jp": "く{esc:09}{esc:20}…{esc:09}{esc:02}まぶしい…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:027fb",
+   "jp": "セバスチャン、ベージュコウモリ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02828",
+   "jp": "はい、キー！{nl}退路は確保したキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02854",
+   "jp": "ハイム様～こっちでげす～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:028b7",
+   "jp": "あぁ！{esc:09}{esc:20}！{esc:09}{esc:02}　ティ、ティアラがない！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02912",
+   "jp": "あの魔族…{esc:09}{esc:20}！{esc:09}{esc:02}　追うのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02962",
+   "jp": "みんな、こっち！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0297f",
+   "jp": "うむ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:029db",
+   "jp": "あ、ちょっと！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02a42",
+   "jp": "ふふふふふ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やった！　ついに手に入れたわ！{nl}これで、勇者たちを倒せるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02a9f",
+   "jp": "ハ、ハイム様～～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02ac9",
+   "jp": "なによ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02adc",
+   "jp": "ゆ、勇者たちが{nl}あとを追ってきてるでげす～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02b1f",
+   "jp": "く…！　上手くまいたと思ったのに！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02b7d",
+   "jp": "ハイム様！{nl}今日こそ、勇者を倒すキー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02bba",
+   "jp": "そ、そうね！{nl}じゃあ、このティアラを…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02c33",
+   "jp": "待つのじゃ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02c59",
+   "jp": "ええっ！！{nl}もう来たのっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02c7f",
+   "jp": "それを返すのじゃ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02cab",
+   "jp": "ふん！{nl}嫌ったら嫌よっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02cda",
+   "jp": "みんな、行くわよ～～っ！！{nl}突撃～～～っ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02d1d",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02d94",
+   "jp": "はぁはぁ…はぁ…はぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そ、そんなぁ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02dd0",
+   "jp": "さぁ{esc:09}{esc:20}…{esc:09}{esc:02}返してもらおうか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02e08",
+   "jp": "く…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02e49",
+   "jp": "もう一度、この人数とやりあうのは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ちょっと、ムリなんじゃない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02ec9",
+   "jp": "大人しく、返すのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02ef7",
+   "jp": "わ、わかったわよぉ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}返せばいいんでしょーー！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02f43",
+   "jp": "{esc:03}ティアラ{esc:01}を{nl}取り返した！！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02fa3",
+   "jp": "ハイム様～ここは{nl}逃げるでげすよ～～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:02fe2",
+   "jp": "わかってるわよ！{nl}もう{esc:09}{esc:20}！{esc:09}{esc:02}　次こそは{esc:09}{esc:20}…{esc:09}{esc:02}次こそは{nl}負けないんだから～～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0307a",
+   "jp": "首を洗って待ってなさぁい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}総員！　てったぁぁぁぁぁあい！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:030f4",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}何とか、ティアラは取られなくて{nl}すんだのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0315d",
+   "jp": "本当、あの人たち面白いよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:031ad",
+   "jp": "キ、キミたちっ！！{nl}ティ、ティアラはっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:03202",
+   "jp": "ほら、{nl}ここにあるのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:03226",
+   "jp": "こ、これは…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0324c",
+   "jp": "取り返したのじゃ。{nl}騒ぎを起こして申し訳なかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:03295",
+   "jp": "い、いや！{nl}魔族相手によく…{esc:09}{esc:20}！{esc:09}{esc:02}　感謝する！{nl}これで祭りが続けられるよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:032f9",
+   "jp": "では、早く戻るがいい。{nl}皆、心配しておると思うぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:03335",
+   "jp": "そ、そうだな！{nl}本当にありがとう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0338a",
+   "jp": "さて、わらわたちも戻るとしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:033fc",
+   "jp": "今年は、バーバラさんに決定しました！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:03448",
+   "jp": "ワァァァァ{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0349d",
+   "jp": "結局{esc:09}{esc:20}…{esc:09}{esc:02}誰も優勝できなかったのねー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:034e1",
+   "jp": "うむ。それでよいのじゃ。{nl}わらわたちには、やることがある{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それのほうが大事じゃ…{esc:09}{esc:20}…{esc:09}{esc:02}の。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:03583",
+   "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　落ち込んでるの？{nl}ふふっ。{nl}かわいいのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:035d3",
+   "jp": "だ、誰が！{nl}そのような戯言を…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:0362e",
+   "jp": "依頼は果たしたし、{nl}そろそろ{esc:05}ヴィンジー村{esc:01}に戻りましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town07/Top/Top.dat/02:03674",
+   "jp": "うむ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

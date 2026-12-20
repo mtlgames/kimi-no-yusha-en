@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara01No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara01No01:0004b",
+   "jp": "やったー！！！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}魔王が倒れた{esc:09}{esc:20}！{esc:09}{esc:02}　魔王が倒れた！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara01No01:00097",
+   "jp": "これで…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これで、僕はなにも気にせず{nl}勉強ができるぞーーー！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara01No01:000ea",
+   "jp": "ヒャッホウ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara01No01:00110",
+   "jp": "（あの人{esc:09}{esc:20}…{esc:09}{esc:02}なんだかすごいわね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　怪しいから{nl}　近づかないでおきましょう）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

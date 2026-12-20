@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Event/Town/Town08/Talk/Talk.dat/Chara01No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara01No01:00038",
+   "jp": "はは{esc:09}{esc:20}…{esc:09}{esc:02}魔王が倒れちまうなんてな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うれしいぜ…！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara01No01:00084",
+   "jp": "あとは残った魔物退治だろ？{nl}これで{esc:09}{esc:20}…{esc:09}{esc:02}やる気も出るってもんだ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town08/Talk/Talk.dat/Chara01No01:000df",
+   "jp": "よっしゃぁ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さーって、剣の手入れでも{nl}してくるかっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

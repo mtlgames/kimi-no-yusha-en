@@ -1,0 +1,153 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_031/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:0005e",
+   "jp": "なぁおまえら、今度{esc:05}ヴィンジー村{esc:01}で{nl}じゃんけん大会が{nl}あるそうなんだが知ってるか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:000c8",
+   "jp": "じゃんけん大会{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ぜんぜん知らないわ。{nl}何それ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00116",
+   "jp": "今回の依頼はそこの大会で{nl}優勝してくるってことだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:0015f",
+   "jp": "え！{esc:09}{esc:20}？{esc:09}{esc:02}　優勝！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00182",
+   "jp": "ああ{esc:09}{esc:20}…{esc:09}{esc:02}なんでも今回の依頼人が、{nl}優勝したらもらえるハニィ像が{nl}欲しいとのことなんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:001f4",
+   "jp": "だから、がんばれ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00220",
+   "jp": "が、がんばれって言われてもねぇ…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00289",
+   "jp": "じゃんけん大会かあ。{nl}平和そうでいいね。{nl}早く行こうよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:002cc",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}確率の問題だが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}優勝となると、{nl}どうやって心理戦に持ち込むかが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:0036d",
+   "jp": "ふふ{esc:09}{esc:20}…{esc:09}{esc:02}確率だなんて、{nl}こんなのは運よ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:003a5",
+   "jp": "…ハニィ像…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}価値あるのかな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00415",
+   "jp": "優勝商品よりも、{nl}人間のお祭りが楽しみですわー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:0044f",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:004a0",
+   "jp": "は、はぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あ、あたしなんかが{nl}勝てるのでしょうか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:004e9",
+   "jp": "どんな勝負であろうと{nl}わらわは全力を尽くすのじゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00553",
+   "jp": "皆さん、頑張りましょうね。{nl}僕も勝てるように、風の神様に{nl}お祈りをしておきます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:005e8",
+   "jp": "なんだか、頼りになるんだか{nl}ならないんだか、わからないわねー…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:0063f",
+   "jp": "ま、まぁ{esc:09}{esc:20}…{esc:09}{esc:02}がんばれ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00673",
+   "jp": "さっきっからそればっかりじゃないの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ちょっとは、勝てるように祈ってるとか{nl}言ってくれればいいのに！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:006f5",
+   "jp": "それなら、勝てるように{nl}この幸運の像を売ってやろう。{nl}１００ＴＩＭでどうだい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_031/EventQuest.dat/Entry:00759",
+   "jp": "なに商売してるのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もう！！　ワンダさん、{nl}タンゴさん、行きましょう！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

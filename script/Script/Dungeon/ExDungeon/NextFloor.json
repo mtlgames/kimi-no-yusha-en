@@ -1,0 +1,27 @@
+{
+ "source": "data/_Data/Script/Dungeon/ExDungeon/NextFloor.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/ExDungeon/NextFloor:0000f",
+   "jp": "転送魔方陣がある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/ExDungeon/NextFloor:00029",
+   "jp": "次のフロアへ進む",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/ExDungeon/NextFloor:0003b",
+   "jp": "なにもしない",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  }
+ ]
+}

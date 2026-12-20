@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_041/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:0004f",
+   "jp": "{esc:05}暗紫の森{esc:01}の奥にある{nl}小さな村を魔物の手から{nl}守って欲しいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:000a7",
+   "jp": "森の奥に小さな村…？{nl}噂にも聞いたことがないな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:000ee",
+   "jp": "ああ。オレも聞いたことがねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ただ、依頼書も正規のものだったし。{nl}調査がてら、頼めねえかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:0016a",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}妙だな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:001cb",
+   "jp": "そう{esc:09}{esc:20}？{esc:09}{esc:02}　村って言っても、{nl}新しくできた村とかじゃないかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:00226",
+   "jp": "そうねぇ、その可能性はあるわね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_041/EventQuest.dat/Entry:0027f",
+   "jp": "考えるよりも、{nl}その村があるのか確認してみよう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}実際に行くのが一番だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

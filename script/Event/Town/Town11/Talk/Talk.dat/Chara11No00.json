@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Town/Town11/Talk/Talk.dat/Chara11No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara11No00:0004b",
+   "jp": "よう、おまえら。{nl}オレの武勇伝を聞いていかないか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara11No00:00094",
+   "jp": "悪いけど{esc:09}{esc:20}…{esc:09}{esc:02}今、ちょっと急いでるの。{nl}また今度にして{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara11No00:000ed",
+   "jp": "実はな、この前冒険したところなんだけ{nl}どよ{esc:09}{esc:20}、{esc:09}{esc:02}なんと、崖から飛び降りないと{nl}先に進めないところだったんだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara11No00:00175",
+   "jp": "そりゃあ、おめぇ、{nl}あの高さから飛び降りるんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}かなり勇気が必要だったぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara11No00:001df",
+   "jp": "あ、もちろん、{nl}飛び降りるときは注意しろよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara11No00:00215",
+   "jp": "今、どの場所にいるか{nl}把握してから飛び降りないと{nl}痛い目を見るぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara11No00:0026d",
+   "jp": "おまえらも、そういうのがある{nl}ダンジョンに行くなら、{nl}気をつけろよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town11/Talk/Talk.dat/Chara11No00:002c7",
+   "jp": "え、ええ…{esc:09}{esc:20}。{esc:09}{esc:02}わかったわ。{nl}それじゃ、失礼するわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

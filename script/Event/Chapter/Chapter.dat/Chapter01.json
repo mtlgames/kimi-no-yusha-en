@@ -1,0 +1,622 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00040",
+   "jp": "はじまりの街リバーヒルを出発した{nl}ワンダとティオ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0008b",
+   "jp": "大陸に渡る手段を求める一行は{nl}進路を北へ{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:000d2",
+   "jp": "飛空船の発着場をようする{nl}風港ディンクへと向かうのだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00154",
+   "jp": "風港{nl}ディンク",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0018b",
+   "jp": "うわぁ{esc:09}{esc:20}！{esc:09}{esc:02}　人がたくさんいるね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:001df",
+   "jp": "人が多くてあたりまえよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんてったって、飛空船の発着場は{nl}島でここだけ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00247",
+   "jp": "大陸に渡る人が、みーんな集まる{nl}場所なんですからね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…ほんと、なにも知らないのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:002ac",
+   "jp": "（ここまで、何日か一緒に過ごしたけど{nl}　イメージしてた勇者さまとは大違い）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0030d",
+   "jp": "（こんな勇者さまなら、ワンダさんって{nl}　呼んじゃっても構わないわよね）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0036a",
+   "jp": "ふぅん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、発着場って言う割には{nl}なにも飛んでないんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:003c6",
+   "jp": "そう{esc:09}{esc:20}？{esc:09}{esc:02}{nl}出発の時間じゃないんでしょ。{nl}それより、乗り場はどこかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00428",
+   "jp": "ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}探すよりも、{nl}人に聞いた方が早そうだよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0047e",
+   "jp": "はいはい。わかってるわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:004ea",
+   "jp": "…ん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ああ。あんたたち、旅行者だろ？{nl}残念だけど、ここで足止めだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0054e",
+   "jp": "ええっ！{esc:09}{esc:20}？{esc:09}{esc:02}　どういうこと！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0058a",
+   "jp": "どうもこうも、{nl}飛空船が出発できないんだとよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:005cf",
+   "jp": "詳しい話が聞きたければ、{nl}船長を訪ねてみたらどうだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0060d",
+   "jp": "船が出ないから、ヒマだろうし{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっきもその辺にいたな…{nl}ちょっと呼んで来てやるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:006a5",
+   "jp": "飛空船が…飛んでない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:006c6",
+   "jp": "大陸に行けなかったら、{nl}魔王探しどころじゃないじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00715",
+   "jp": "飛空船の飛ばない風港なんて、{nl}なんの価値もないわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一体、どういうことなの！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00794",
+   "jp": "ボクに聞かれても知らないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それがわからないから、{nl}船長さんに聞くんでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00838",
+   "jp": "よう。オレに用があるって言うのは、{nl}お嬢ちゃんたちか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00885",
+   "jp": "あなたが、飛空船の船長さん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:008b9",
+   "jp": "ああ。確かにオレが、{nl}アルトディンク号、船長のジップだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:008fb",
+   "jp": "あんたらの顔を見りゃ、{nl}大体の用件はわかるぜ。{nl}どうして、船が出ないのか{esc:09}{esc:20}…{esc:09}{esc:02}だろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0098d",
+   "jp": "うん。{nl}理由がわかれば、なにか{nl}力になれるかもしれないでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:009e1",
+   "jp": "ん～{esc:09}{esc:20}…{esc:09}{esc:02}実はだな。{nl}船を出そうとすると、魔物が現れて、{nl}邪魔をして来やがってな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00a71",
+   "jp": "なんで！？　どこから！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00aa1",
+   "jp": "ああ、場所は{esc:05}街外れの洞窟{esc:01}らしいんだが{nl}理由までは知らねぇよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やつらの考えなんてわかるかっての！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00b16",
+   "jp": "まぁ、これはオレの推測だけどよ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}魔物どもは、街の近くからオレたちを{nl}監視してやがるみたいなんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00b96",
+   "jp": "もっとも、浮翼{esc:09}{esc:20}…{esc:09}{esc:02}って{nl}{esc:05}船の部品{esc:01}が消えちまったから、{nl}どのみち船は飛べねぇんだがな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00c0a",
+   "jp": "そんな…たかが部品でしょう。{nl}代わりくらい用意してないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00c5b",
+   "jp": "いや、残念だが{nl}あれは船の中心とも言える{nl}とんでもなく高価な部品でな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00cb7",
+   "jp": "そうそう代わりは、用意できねぇんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}探しに行こうにも、こう魔物が多いと{nl}あぶなっかしくてな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00d33",
+   "jp": "なにをするにも魔物が邪魔なのね。{nl}うーん…困ったわねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00da6",
+   "jp": "ねぇ、ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それなら、ボクたちで魔物を{nl}退治しにいけばいいんじゃないかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00e18",
+   "jp": "い{esc:09}{esc:0C}・や・で・{esc:09}{esc:02}す{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それじゃ結局、足止めでしょう？{nl}なんだか面倒くさそうだし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00e8c",
+   "jp": "そう{esc:09}{esc:20}！{esc:09}{esc:02}　そうよ、名案があるわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}空を飛んで行けばいいのよ！！{nl}わたしは魔法で…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00ef5",
+   "jp": "ワンダさんは、ほら{esc:09}{esc:20}！{esc:09}{esc:02}{nl}勇者の武具の一つ、{nl}{esc:05}ウイングブーツ{esc:01}があるじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00f83",
+   "jp": "なんの話かよく分からんが、{nl}本当に自力で飛んでいくつもりなら{nl}やめておいたほうがいいぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:00fe4",
+   "jp": "そもそも大陸まで、{nl}どれだけ距離があると思ってる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01020",
+   "jp": "途中でバテて、{nl}墜落するのが関の山だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0105d",
+   "jp": "で、でも、やってみなくちゃ{nl}わからないじゃない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あきらめないのが勇者の第一条件よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:010cf",
+   "jp": "無謀と勇気をはきちがえるなって{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今までだって、{nl}誰一人成功しちゃいねぇんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0112e",
+   "jp": "半分も進まないうちに疲れ果てて{nl}飛空船で引きあげてやったやつが{nl}一体、何人いたことか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:011c8",
+   "jp": "ふぅん。それで、{nl}ティオちゃんが出発するのは、いつ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01241",
+   "jp": "行かないわよっ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}んもう{esc:09}{esc:20}！{esc:09}{esc:02}　結局、{nl}魔物を退治するしかないじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:012ad",
+   "jp": "オレに怒るなって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まぁ最悪、部品だけでも見つかれば{nl}一応、船は出せると思うんだがな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01323",
+   "jp": "船の部品探しか、魔物退治か{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうしようかしら…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01374",
+   "jp": "うん{esc:09}{esc:20}…{esc:09}{esc:02}決めたわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01398",
+   "jp": "魔物退治に行く",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:013a8",
+   "jp": "部品を探す",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:013c8",
+   "jp": "魔物を退治しに行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:013fc",
+   "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いくらなんでもそりゃあ、無理だろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0144b",
+   "jp": "おまえらみたいな子供に{nl}なにが出来るってんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01490",
+   "jp": "ふふっ。聞いて驚かないでよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:014b7",
+   "jp": "わたしは厳しい試練を乗り越えた{nl}ソルシィエ、ティオ＝リッヂモンド。{nl}そして{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01543",
+   "jp": "ソルシィエだぁ{esc:09}{esc:20}？{esc:09}{esc:02}　さっきもそんなこと{nl}言ってたが{esc:09}{esc:20}…{esc:09}{esc:02}それじゃなんだ。{nl}このちっこいほうは勇者だってか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:015c0",
+   "jp": "そう、{esc:05}星の勇者{esc:01}ワンダさんよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:015eb",
+   "jp": "へいへい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者ごっこも大概にしとけよ。{nl}でねぇと、命を落とすことになるぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0164a",
+   "jp": "{esc:05}勇者ごっこ{esc:01}じゃないわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}本物なの！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01686",
+   "jp": "ティオちゃん。{nl}だったら、がんばらないとね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:016bc",
+   "jp": "わかってるわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、ワンダさん。{nl}魔物退治に出発よ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01746",
+   "jp": "まさか、あいつら…{nl}本気じゃねぇだろうな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0178d",
+   "jp": "船の部品を探しに行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:017c3",
+   "jp": "すまねぇな。物を探すには、{nl}人手が多いに越したことはねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01814",
+   "jp": "オレらも、探してみるが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}まぁ、見つかったら知らせてくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:0189e",
+   "jp": "船の部品かぁ。{nl}でも、どうして行方不明なのかな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}部品は、一人で歩いたりしないよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01910",
+   "jp": "それって、{nl}誰かが盗んだってことかしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}う～ん………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:019d6",
+   "jp": "あれっ？{nl}ちょっと、ワンダさん！{nl}ねぇ、どこに行ったの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01a4d",
+   "jp": "こっちこっち{esc:09}{esc:20}！{esc:09}{esc:02}{nl}この子がなにか言いたそうだったから、{nl}さっきから気になってたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01abd",
+   "jp": "う、うん。ボク見たんだ。{nl}魔物が洞窟に何か運んでいるのを！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01b0e",
+   "jp": "きっと船の部品じゃないかと{nl}思うんだけど、{nl}大人の人は聞いてくれないし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01b92",
+   "jp": "魔物が盗んだって言うの？　まさか！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}（でも、この前の魔物の例もあるし…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01bfb",
+   "jp": "ちょっと！{nl}今の話、本当なんでしょうね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01c5c",
+   "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}うぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こ、このお姉ちゃん怖い。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01ccd",
+   "jp": "大丈夫。大して怖くないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それよりさっきの話、{nl}もう少し詳しく教えてよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01d64",
+   "jp": "ちょっと待ってて。{nl}地図を描いてあげる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01dcb",
+   "jp": "へー。上手なんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01dea",
+   "jp": "ねぇ。{nl}もしかして、洞窟に行くの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01e16",
+   "jp": "そーよ！　船が動かないと困るでしょ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}はぁ…結局、{nl}魔物とは戦うことになるわけね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01e79",
+   "jp": "よかったね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この怖いお姉ちゃんが、{nl}魔物を退治してくれるって。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01eca",
+   "jp": "なんだか納得いかないけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いいわ。洞窟の魔物は、{nl}わたしたちが退治してみせる！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01f5e",
+   "jp": "あ{esc:09}{esc:20}…{esc:09}{esc:02}あの…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01fa0",
+   "jp": "まだ何か用なの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ハッキリいいなさい。{nl}男の子でしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:01ff4",
+   "jp": "が、がんばって…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter01:02020",
+   "jp": "へ…！{esc:09}{esc:20}？{esc:09}{esc:02}　あ、うん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほら、ワンダさん。出発するわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

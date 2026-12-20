@@ -1,0 +1,699 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00058",
+   "jp": "ようやく、ここまで来たね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0009d",
+   "jp": "こ、これが{esc:09}{esc:20}…{esc:09}{esc:02}{esc:05}魔界の門{esc:01}？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:000fb",
+   "jp": "ああ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}門は、まだ開かれていない。{nl}どうやら、間に合ったようだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0015d",
+   "jp": "それで、これからどうすればいいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:001bb",
+   "jp": "星鍵の力を使って、{nl}新しい封印をかける！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:001fa",
+   "jp": "封印って…それだけ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00247",
+   "jp": "ああ{esc:09}{esc:20}。{esc:09}{esc:02}勇者様の使う封印の術には、{nl}魔物の力を弱める効果が{nl}あると伝えられている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:002d6",
+   "jp": "それを、タンゴたちの力で{nl}もっと強くしてもらうんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00321",
+   "jp": "そうすれば、今までよりずっと強い{nl}封印になるんだって。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00392",
+   "jp": "従者の力も合わせた封印強化{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それこそが、俺たち錬銀術師の{nl}長年の研究の成果だ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00400",
+   "jp": "ふ～ん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだかスゴそうなのはわかったけど{nl}本当に大丈夫なんでしょうね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0046a",
+   "jp": "当然だ{esc:09}{esc:20}。{esc:09}{esc:02}さらに星の記憶の力も加えれば{nl}理論上、この封印を破れる魔物は{nl}存在しなくなる。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:004de",
+   "jp": "万一、{nl}封印を破ることに成功したとしても{nl}力の多くを失うことになるだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00531",
+   "jp": "魔王といえど、{nl}消滅する可能性さえある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00570",
+   "jp": "とにかく{esc:09}{esc:20}、{esc:09}{esc:02}{nl}その封印さえ済ませちゃえば{nl}もう一安心なわけね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:005ed",
+   "jp": "ならば、さっさと準備を始めろ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00627",
+   "jp": "それと{esc:09}{esc:20}…{esc:09}{esc:02}{nl}そこでコソコソしているやつ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0066e",
+   "jp": "…出て来い！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:006db",
+   "jp": "ぬぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とうとう、{nl}ここまで来てしまいましたか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00720",
+   "jp": "しかし{esc:09}{esc:20}！{esc:09}{esc:02}　門を守りながら、{nl}ここまで封印を弱らせた我らの悲願{esc:0F}{esc:10}{nl}邪魔はさせません！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:007ba",
+   "jp": "フン{esc:09}{esc:20}…{esc:09}{esc:02}そうまで吠えるのなら{nl}かかって来い。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:007f6",
+   "jp": "キサマを倒して、{nl}このくだらん戦いは終わりだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0085a",
+   "jp": "愚かな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0086f",
+   "jp": "アナタたちと戦い、勝つことだけが、{nl}私たちの悲願をかなえるすべだと{nl}思っているのですか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0090e",
+   "jp": "まさか、あいつ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ムリやり門を開けるつもりなの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00950",
+   "jp": "バカな…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そんなことをすれば{nl}自分が消滅するぞ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:009c1",
+   "jp": "…どちらにして{esc:09}{esc:20}も{esc:09}{esc:02}{nl}このまま戦えば、消え逝くさ…だめ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ならば…私の命など……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00a63",
+   "jp": "…無駄死にだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キサマの命を投げ出した程度で{nl}破られる封印ではない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00aec",
+   "jp": "この光…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}まさか星の記憶！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00b29",
+   "jp": "いけない！{nl}止めなきゃ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00b79",
+   "jp": "す{esc:09}{esc:20}、{esc:09}{esc:02}全ては…{nl}魔王様{esc:09}{esc:20}…{esc:09}{esc:02}ため{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00bec",
+   "jp": "ギャァァァァァァァァアア！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00c41",
+   "jp": "そんな{esc:09}{esc:20}…{esc:09}{esc:02}門が{esc:09}{esc:20}…{esc:09}{esc:02}門が開いてく…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00cc0",
+   "jp": "これが{esc:09}{esc:20}…{esc:09}{esc:02}魔王……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00d1b",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}オオ……！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00d3c",
+   "jp": "…この{esc:09}{esc:20}…{esc:09}{esc:02}光……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…これが、我が大地{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…これが、我が世界。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00d99",
+   "jp": "この大地も{esc:09}{esc:20}、{esc:09}{esc:02}風も{esc:09}{esc:09}、{esc:09}{esc:02}海のうねりも{nl}生きとし生ける者の全て{esc:09}{esc:20}、{esc:09}{esc:02}血の一滴{esc:09}{esc:09}、{esc:09}{esc:02}{nl}苦悶にゆがむ感情の一片さえ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00e24",
+   "jp": "今こそ、{nl}約束された物、全てを我が手に！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00e90",
+   "jp": "約束…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00ea3",
+   "jp": "ちょ、ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんだか、とんでもないこと{nl}言ってるわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00f1c",
+   "jp": "……？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00f2d",
+   "jp": "…ほぅ{esc:09}{esc:20}？{esc:09}{esc:02}　人間か……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:00f97",
+   "jp": "それに、星鍵の力を感じるぞ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なるほど…今の時代の勇者{esc:09}{esc:20}。{esc:09}{esc:02}また…{nl}我の邪魔をしようと言うのか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0100e",
+   "jp": "その前に{nl}キミに話したいことがあるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0104d",
+   "jp": "このまま、大人しく門の中に{esc:09}{esc:20}…{esc:09}{esc:02}{nl}魔界に戻ってくれないかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01097",
+   "jp": "{esc:09}{esc:09}………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:010b4",
+   "jp": "ク{esc:09}{esc:20}…{esc:09}{esc:02}ハハハハハハハッ……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:010e1",
+   "jp": "…魔界に戻れ{esc:09}{esc:20}…{esc:09}{esc:02}だと？{nl}しかも、それが勇者のセリフとは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}これはケッサクだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01151",
+   "jp": "キミの仲間は、みんな倒れたよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちの方も、多くの人が傷ついた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:011a7",
+   "jp": "もう、{nl}こんな戦いは終わりにしたいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:011d9",
+   "jp": "それがどうした…{esc:09}{esc:20}。{esc:09}{esc:02}聖も魔も…{nl}全ての命は、等しく我が物。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01223",
+   "jp": "生死の決定さえも{nl}我の持つ当然の権利なのだ…！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01290",
+   "jp": "権利{esc:09}{esc:20}…{esc:09}{esc:02}だと？{nl}どういう意味だ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:012c2",
+   "jp": "愚かなる人間どもよ……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:012e5",
+   "jp": "おまえたちは、この数千年の間{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なにも知らず…また知ろうともせず、{nl}ただ、生きてきたのであろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01356",
+   "jp": "おまえたちが、真実の大地を{nl}失った理由も、この大陸が浮かべられた{nl}本当の理由も…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:013e2",
+   "jp": "そ、それくらい知ってるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01414",
+   "jp": "昔の勇者さまが、{nl}あなたに勝てなかったから…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、地上は奪われて{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0146f",
+   "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}全てを奪われそうになった神は{nl}大地を捨てさり、大陸を浮かべ…{nl}この空へと逃げたのだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:014da",
+   "jp": "残されたのは、枯れ果てた大地のみ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ミディアリアスが影を落とす大地に…{nl}…命が芽生えることはなかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01553",
+   "jp": "我らは、その不毛な地上で{nl}空に浮かぶ大地をねたみ{esc:09}{esc:20}…{esc:09}{esc:02}焦がれながら{nl}生きてきたのだ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:015e4",
+   "jp": "{esc:09}{esc:09}………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01630",
+   "jp": "だから、手に入れようというのか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}このミディアリアスの全てを！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01682",
+   "jp": "それは違う{esc:09}{esc:20}。{esc:09}{esc:02}{nl}手に入れたいわけではない{esc:09}{esc:20}…{esc:09}{esc:02}{nl}枯らしたいのだ…全ての命を。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:016ee",
+   "jp": "枯らしたい{esc:09}{esc:20}…{esc:09}{esc:02}だと？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01713",
+   "jp": "わからぬか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ならば、教えてやろう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0174b",
+   "jp": "初めから不毛な大地では{nl}意味がない…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0177b",
+   "jp": "豊かな土地だからこそ、{nl}枯らす意味が生まれるのだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:017b7",
+   "jp": "命があるからこそ、{nl}奪う喜びが得られるのだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえたちには、わからぬだろう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0184f",
+   "jp": "わからないよ{esc:09}{esc:64}。{esc:09}{esc:02}{nl}そして、よくわかったよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0189a",
+   "jp": "キミが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}許せない存在なんだってことが！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:018d4",
+   "jp": "ククククク……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ならば、どうする…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0190c",
+   "jp": "数千年の憎しみをたくわえ続けた我と{esc:09}{esc:20}！{esc:09}{esc:02}{nl}戦い、勝利し、{nl}止めるとでも言うつもりか…！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01971",
+   "jp": "のぼせ上がるな。{nl}…勇者ふぜいが。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:019cb",
+   "jp": "くっ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01a0e",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}物覚え…悪すぎ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01a48",
+   "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}バカみたい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01a9f",
+   "jp": "フッ{esc:09}{esc:20}…{esc:09}{esc:02}まったくだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01ad1",
+   "jp": "キサマこそ、何様のつもりだ？{nl}一度は負けた、魔王ふぜいが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01b17",
+   "jp": "ぬぅっ…！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01b5c",
+   "jp": "魔王とやら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どうやら、クチでは{nl}お主の負けのようじゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01bb4",
+   "jp": "それと{esc:09}{esc:20}…{esc:09}{esc:02}もう一つ覚えておくがいい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01bf6",
+   "jp": "お主が戦おうとしているのは、{nl}クチ以上に手加減を知らぬ連中じゃぞ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01c73",
+   "jp": "それに{esc:09}{esc:20}…{esc:09}{esc:02}気持ちだって負けません{esc:09}{esc:20}。{esc:09}{esc:02}{nl}僕たちには、負けられない理由が{nl}あるから！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01cd8",
+   "jp": "気持ちだと…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}愚かな{esc:09}{esc:20}…{esc:09}{esc:02}それがなんになる？{nl}そのようなもので我に{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01d66",
+   "jp": "当然、勝たせてもらうつもりよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}アタシたちだけ、逃げるわけには{nl}いかないみたいだし……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01ddc",
+   "jp": "もう二度と{esc:09}{esc:20}、{esc:09}{esc:02}大切な物を{nl}奪わせるわけにはいかないもの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01e24",
+   "jp": "生意気な…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者一行とはいえ、たかが人間……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01e66",
+   "jp": "滅ぼしてくれる！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01eb1",
+   "jp": "に、人間だけじゃありません{esc:09}{esc:20}！{esc:09}{esc:02}{nl}エルフだけど、あたしだって{nl}勇者さんの仲間なんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01f21",
+   "jp": "皆さんが仲間だって{esc:09}{esc:20}…{esc:09}{esc:02}{nl}従者と同じ心を持つ仲間だって{nl}認めてくれました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01f85",
+   "jp": "だ、だからあたしも{esc:09}{esc:20}…{esc:09}{esc:02}皆さんのため、{nl}最後まで戦うって決めたんです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:02007",
+   "jp": "はい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ドワーフも{esc:09}{esc:20}、{esc:09}{esc:02}エルフも{esc:09}{esc:09}、{esc:09}{esc:02}人魚も{esc:09}{esc:09}、{esc:09}{esc:02}獣人も{nl}みんな{esc:09}{esc:20}、{esc:09}{esc:02}勇者様の仲間なのですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:02088",
+   "jp": "その仲間たちが、勇者様の下に{nl}手を取り合ったのですから{nl}負ける理由はありませんわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:02113",
+   "jp": "（コクリ！！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0215a",
+   "jp": "その通りだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この世界に生きる命{esc:09}{esc:20}…{esc:09}{esc:02}{nl}全ておまえの敵だと思え！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:021df",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0221b",
+   "jp": "…そうよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0223d",
+   "jp": "あなたなんかに、{nl}わたしたちの世界は渡さないっ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}絶対に、絶対に勝ってみせる！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

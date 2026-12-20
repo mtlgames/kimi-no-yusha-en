@@ -1,0 +1,76 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/01:00052",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/01:0008c",
+   "jp": "ウソ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}コイツまで生きていたっていうの！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/01:000f5",
+   "jp": "魔族の双子さん{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なんてことはないよね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/01:0015a",
+   "jp": "変なこと言わないの{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんなのがゾロゾロしてたら{nl}物騒で仕方ないでしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/01:001b6",
+   "jp": "クククッ。{nl}久しぶりだな{esc:09}{esc:20}…{esc:09}{esc:02}勇者。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/01:00216",
+   "jp": "やっぱり、本人みたいだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/01:00239",
+   "jp": "…この人も、さっきの魔族と一緒{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだか、おかしな気配がする。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/01:002b6",
+   "jp": "…ふふっ{esc:09}{esc:20}。{esc:09}{esc:02}そのようなこと、{nl}気にする必要はなかろう{esc:09}{esc:20}？{esc:09}{esc:02}　むしろ{nl}喜ばしいことと言えるのじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/01:00336",
+   "jp": "一族を苦しめた相手をもう一度、{nl}滅ぼすことができるのじゃからな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon17/Floor05/DungeonTalk.dat/01:00383",
+   "jp": "気の短いやつめ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}来るがいい{esc:09}{esc:20}…{esc:09}{esc:02}{nl}返り討ちにしてくれるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

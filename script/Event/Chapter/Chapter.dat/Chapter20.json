@@ -1,0 +1,1196 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter20.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00040",
+   "jp": "グレイを仲間にし、{nl}魔王が封印されている門へと{nl}向かったワンダたち。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0008d",
+   "jp": "だが、突如現れた{nl}ネメシスロードの手によって、{nl}無情にも魔王は復活してしまった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:000e6",
+   "jp": "激しい戦闘の末、{nl}ワンダとグレイの手によって、{nl}魔王を倒すことができたのだった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:001e1",
+   "jp": "ふぅ{esc:09}{esc:20}…{esc:09}{esc:02}終わったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00226",
+   "jp": "ええ。なんだか、{nl}あっという間だったけど、思い返せば{nl}いろんなことがあったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:002ae",
+   "jp": "だが、それらを全て乗り越えて、{nl}俺たちは、ここまでたどり着き、{nl}大きな使命を果たしたのだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00311",
+   "jp": "そのことは間違いなく、{nl}誇っても構わないはずだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}少なくとも、俺はそう思っている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00381",
+   "jp": "うん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:003c2",
+   "jp": "あの～…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}思い出話は結構なのですが～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00409",
+   "jp": "もう少し落ち着ける場所で{nl}話されたほうが良いのではないかと{nl}思いますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0048a",
+   "jp": "ああ。確かにここが、{nl}落ち着ける場所だとは言いがたい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:004f8",
+   "jp": "まったく同感じゃな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00524",
+   "jp": "勝者には、祝われるに相応しい{nl}場所があるというものじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00594",
+   "jp": "それもそうよね。{nl}街も村も、なんにもないし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:005fd",
+   "jp": "それに、ここには{nl}祝福してくれる人だっていないもの！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00648",
+   "jp": "大体、魔王を倒したっていうのに{nl}空が晴れるわけでも、{nl}花が咲き乱れるわけでもないし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:006b2",
+   "jp": "結局ここは、{nl}なーんにも変わらないまま{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ホント、助けがいのない場所だわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0073b",
+   "jp": "ううん、そんなことないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今はまだ、こんな場所で、{nl}空も暗いままだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:007a5",
+   "jp": "でも、晴れるよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いつか、きっと！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00807",
+   "jp": "はい、僕もそう思います{esc:09}{esc:20}。{esc:09}{esc:02}もしかしたら{nl}ミディアリアスで一番キレイな場所に{nl}なるかもしれませんね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:008a6",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:008e2",
+   "jp": "はいはい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ホントあなたたちって、相変わらず{nl}楽天的でいいわね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00942",
+   "jp": "ともかく、そろそろ行きましょうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔王を倒したってこと、みんなに{nl}教えてあげなくっちゃ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:009db",
+   "jp": "{esc:09}{esc:09}……………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00a03",
+   "jp": "そうだな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そろそろ、オレも行かせてもらおう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00a73",
+   "jp": "グレイ…{esc:09}{esc:20}。{esc:09}{esc:02}キミはまだ、{nl}一人で歩き続けるつもりなの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00aea",
+   "jp": "どうして！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}みんなで帰れば、英雄扱いでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}お祝いよ？　パレードなのよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00b4f",
+   "jp": "グレイさんだって、{nl}がんばってくれたじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00b94",
+   "jp": "…ガラじゃない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに、オレは……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00bd9",
+   "jp": "いや…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とにかく、オレはここまでだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00c42",
+   "jp": "グレイが、自分で決めたことなら{nl}ボクには止められないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00c91",
+   "jp": "グレイ、また会おう。{nl}いつか…どこかで！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00cd0",
+   "jp": "ああ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00d29",
+   "jp": "ちょっと、待って{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00d6d",
+   "jp": "ティオ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…そっとしておいてやれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00dae",
+   "jp": "どうして{esc:09}{esc:20}？{esc:09}{esc:02}{nl}グレイさんは、わたしたちと一緒に{nl}命がけで、戦ってくれたのよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00e16",
+   "jp": "ここで止めないなんて、タンゴさん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなた、それでも仲間なの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00e73",
+   "jp": "当然だ{esc:09}{esc:20}。{esc:09}{esc:02}そして、馴れ合うだけではなく{nl}相手の意見を冷静に受けとめるのも、{nl}仲間の務めだと考えている。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00ef5",
+   "jp": "う{esc:09}{esc:20}…{esc:09}{esc:02}相変わらず、{nl}ヘリクツだけは得意なんだから…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00f63",
+   "jp": "（グレイさんか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　最初は、怪しいやつだって{nl}　思ってたけど…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:00fc3",
+   "jp": "（あぶないときには、{nl}　いつも助けてもらった気がする）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01010",
+   "jp": "（グレイさんがいたから{esc:09}{esc:20}…{esc:09}{esc:02}ううん、{nl}　みんながいたから、わたしも{nl}　ここまで来れたんだと思う）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:010a0",
+   "jp": "どうしたの、ティオちゃん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:010d2",
+   "jp": "ううん。なんでもないわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01102",
+   "jp": "それじゃ、今度こそ帰りましょう。{nl}わたしたちのいるべき場所に！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0116a",
+   "jp": "グレイと別れた",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:011d0",
+   "jp": "神名、デューク。{nl}ただいまー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0121b",
+   "jp": "ちゃんと、約束通り{nl}帰って来たわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01256",
+   "jp": "…あれ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}二人とも留守なのかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01295",
+   "jp": "もー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いい報せを持ってきたっていうのに{esc:09}{esc:20}…{esc:09}{esc:02}{nl}こんな時に、どこに行ったのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01330",
+   "jp": "仮にも、相手は先代勇者様だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01357",
+   "jp": "俺たちの考えの及ばないような、重要な{nl}使命を果たしに行ったのかもしれない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:013b8",
+   "jp": "キミのようなヒマ人とは、{nl}ものが違うと言うわけだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:013f6",
+   "jp": "フンだ。悪かったわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、魔王も倒しちゃったし、{nl}ソルシィエは用済み。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0145e",
+   "jp": "そういう、タンゴさんだって{nl}今ではただの、ヒマ人でしょ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:014ad",
+   "jp": "うむ…。{nl}確かにそれは、認めないわけには{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いかなく{esc:09}{esc:20}…{esc:09}{esc:02}なくも{esc:09}{esc:20}…{esc:09}{esc:02}ない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0151f",
+   "jp": "どっちよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もう、相変わらずハッキリしない人ね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0156e",
+   "jp": "…でも、会いたかったな、神名さんに。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:015cb",
+   "jp": "大丈夫、いつかまた会えるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01623",
+   "jp": "はい。{nl}先代勇者様たちには、{nl}色々と助けていただきました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01673",
+   "jp": "その礼は、彼女たちに{nl}改めて伝えるつもりです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}従者の名にかけて。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:016d3",
+   "jp": "（……そうだわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　グレイさんだけじゃない）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0171e",
+   "jp": "（神名さんみたいな人たちの{nl}　協力があったから{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　だから、わたしたちは…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:017ac",
+   "jp": "うーん、残念だけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}神名たちも、いつ帰ってくるか{nl}わからないし、そろそろ出発する？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0181e",
+   "jp": "そうね。{nl}また、いつか会いに来ればいいもの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01885",
+   "jp": "それに、魔王退治の目撃者がいない以上{nl}俺たち自身が、一つ一つの街に報告を{nl}運ばなくてはならない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:018fb",
+   "jp": "そっか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}でも、みんなビックリするでしょうね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うふふふっ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01952",
+   "jp": "帰り道って言うなら、次の目的地は{nl}必然的に{esc:05}エルフの集落{esc:01}に決まりだわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さぁ、行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01a16",
+   "jp": "さぁ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ようやく人のいるところに{nl}到着よ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01a5e",
+   "jp": "魔王を退治しましたよって、{nl}さっそく長老さんたちに{nl}教えてあげましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01acf",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}でも、誰もいないね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01b26",
+   "jp": "まぁ、エルフ族ですから。{nl}自分の部屋で、それぞれの研究を{nl}続けているのでしょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01b8c",
+   "jp": "やっぱり、ヒキコモリじゃないかぁ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01be9",
+   "jp": "は、はいっ、すいませんっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おじい{esc:0F}{esc:10}いえ{esc:09}{esc:20}…{esc:09}{esc:02}ちょ、長老様は、{nl}多分、また研究中なんだと思います。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01c6f",
+   "jp": "あ、あたし、呼んできますねっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01cf8",
+   "jp": "おお{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これは勇者様。{nl}よくぞご無事で…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01d40",
+   "jp": "うん。{nl}ちゃんと、星鍵は直してもらったよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01d81",
+   "jp": "ほほぅ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01da1",
+   "jp": "それと、魔王も倒してきたんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01dd7",
+   "jp": "おお！？　なんと……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01e05",
+   "jp": "しばらく前に、東に現れた{nl}巨大な魔の気配が忽然と消えたので{nl}もしやとは思いましたが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01e95",
+   "jp": "なんだ、知ってたのね。{nl}せっかく驚かそうと思ったのに…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01ee4",
+   "jp": "ふぉっふぉっふぉ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まぁ、そちらに向かったのは、{nl}あなたがただけじゃからのぅ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01f52",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}じゃが恐らく、{nl}気づいておるのはワシらだけ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01f92",
+   "jp": "人間の街の者たちにも、早々に報せ{nl}驚かせてはいかがかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:01fe4",
+   "jp": "そう…そうよね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}うふふふふ、よかった。{nl}また一つ楽しみが増えたわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0206a",
+   "jp": "ティオ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…ほどほどにな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:020a3",
+   "jp": "さて、このまま樹海を抜けるとして、{nl}一番近い街は{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:020f2",
+   "jp": "{esc:05}ファルコン{esc:01}ね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}うん{esc:09}{esc:0C}…{esc:09}{esc:02}決まりよ。{nl}さぁ、さっそく出発しましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0217d",
+   "jp": "そっか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0219f",
+   "jp": "それじゃ、リュネートとは、{nl}ここでお別れだね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02204",
+   "jp": "へ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あ{esc:09}{esc:20}…{esc:09}{esc:02}い、言われてみればそうですね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02255",
+   "jp": "そ、それじゃ、あたしもまた、{nl}知識の探求に戻らせてもらいます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:022da",
+   "jp": "まさかとは思うが、{nl}キミの言う、知識の探求とは{nl}また{esc:09}{esc:20}…{esc:09}{esc:02}あの本のことか……？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02335",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02355",
+   "jp": "こ、今回の経験を生かして、{nl}今までより、ずっとコアな物語を{nl}作ってみせますっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:023e8",
+   "jp": "ちょっと待った！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02416",
+   "jp": "せっかくなんだから、{nl}リュネートさんにも、もう少し{nl}一緒に来てもらいましょうよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:024a8",
+   "jp": "しかし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:024ca",
+   "jp": "仲間でしょ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}リュネートさんだって、魔王を倒すのに{nl}協力してくれたんだし。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02532",
+   "jp": "魔王を倒した勇者一行の凱旋なんて{nl}なかなか経験できないわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…リュネートさんも気になるでしょ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:025dc",
+   "jp": "あ{esc:09}{esc:20}…{esc:09}{esc:02}あの…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あたしが一緒に行っても、{nl}お邪魔じゃないんですか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02637",
+   "jp": "ほ、ほんとに、行っても、{nl}その{esc:09}{esc:20}…{esc:09}{esc:02}いいんでしょうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:026a9",
+   "jp": "答えなら、ティオちゃんが言ってたよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに、リュネートだって、{nl}ずっと言ってたよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0271d",
+   "jp": "ボクたちは、仲間なんだって！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02751",
+   "jp": "は、はいっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02796",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}それでは、勇者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今しばらく、リュネートのこと{nl}よろしくお願いいたしますのじゃ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02812",
+   "jp": "リュネートや、{nl}くれぐれも失礼のないようにの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02873",
+   "jp": "ま、任せてくださいっ！{nl}それじゃ、樹海の外までは{nl}あ{esc:09}{esc:20}…{esc:09}{esc:02}あたしが、案内しますね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02936",
+   "jp": "よう、あんたら{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やっと帰って来やがったな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02994",
+   "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あなたは…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:029ff",
+   "jp": "フェイス！？{nl}ねぇ、どうしてこんなところにいるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02a48",
+   "jp": "ああ、そのことか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あんたたちが樹海の奥に向かったって{nl}聞いたんでな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02aae",
+   "jp": "戻って来れば、{nl}まずこの街に寄るだろうと思ってな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}待たせてもらったってわけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02b4a",
+   "jp": "なるほど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}情報の出どころは、ジップ船長{nl}と言ったところか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02bc5",
+   "jp": "船長さん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02be7",
+   "jp": "よかった…。{nl}ちゃんと無事に帰ってきてたのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02c2c",
+   "jp": "元気も元気。城のおエラ方から、{nl}飛空船の修理代をぶんどって、{nl}大喜びで帰っていったぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02c98",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}それで、{nl}あんたらのほうはどうなんだ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02d03",
+   "jp": "どう{esc:09}{esc:20}…{esc:09}{esc:02}って、なにが？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02d2a",
+   "jp": "いや、なにがじゃねぇだろ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}例の星鍵を直しに行ってたんだからよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}聞くことって言ったら、一つだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02dd8",
+   "jp": "星鍵…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02df8",
+   "jp": "ふふん{esc:09}{esc:20}。{esc:09}{esc:02}そんなものは、{nl}とっくの昔に直してあるわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02e49",
+   "jp": "そいつは、よかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そのついでってワケでもないんだが、{nl}こっちにもいい報せがあるんだぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02ee5",
+   "jp": "？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02eff",
+   "jp": "理由はわからねぇが、{nl}火山の先に逃げた魔王軍が、また一気に{nl}後退し始めたって話だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02f5a",
+   "jp": "数も相当減っていて、兵の間じゃ戦争が{nl}終わるって噂も出るくらいだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…本当にそうなりゃいいんだがな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:02fdc",
+   "jp": "終わったよ。{nl}ね、ティオちゃん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03037",
+   "jp": "そうよねぇ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…ふふ{esc:09}{esc:20}…{esc:09}{esc:02}ふふふふふふふふ{esc:09}{esc:09}……{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03094",
+   "jp": "な、なんだ…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どうしたんだ、あんた？{nl}いきなり笑い出したりして。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:030f4",
+   "jp": "あのね、フェイスさん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}魔王はね……。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0313d",
+   "jp": "とっくの昔に{esc:09}{esc:0C}、た・お・し・た・{esc:09}{esc:02}の！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03186",
+   "jp": "お、おい{esc:09}{esc:20}…{esc:09}{esc:02}冗談だろ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いや、冗談にしては度が過ぎる…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさか{esc:09}{esc:20}…{esc:09}{esc:02}本当の話なのか！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0322f",
+   "jp": "うん、本当だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03278",
+   "jp": "簡単には信じられないだろうが、{nl}事実だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:032b7",
+   "jp": "{esc:05}死の大地{esc:01}で魔王を倒し、{nl}{esc:05}魔界の門{esc:01}も確実に封印した。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03308",
+   "jp": "まさか、魔王まで倒しちまうとは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}まったく、あんたらには{nl}驚かされっぱなしだぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03376",
+   "jp": "それで、魔王退治の証拠なんだが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いや、いらねーか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:033c9",
+   "jp": "魔王軍の退却が、なによりの証拠だ。{nl}よし{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ちょっと待っててくれ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0346e",
+   "jp": "フェイスさん{esc:09}{esc:20}…{esc:09}{esc:02}{nl}急にどうしたのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:034c9",
+   "jp": "悪かった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}随分と、待たせちまったな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0350e",
+   "jp": "あやまらなくてもいいから、{nl}理由くらいは説明してよね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今まで一体、なにをしてたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03573",
+   "jp": "ああ。各地に向けて伝令を{nl}走らせてもらった。いい報せは、{nl}早く分け合いたいからな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:035db",
+   "jp": "勇者の凱旋{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あと２、３日もすれば、{nl}大陸中に知れ渡るだろうぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0365d",
+   "jp": "うむ。良い心がけじゃな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}吉報が、早く届いて{nl}悪いことは一つもなかろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:036c3",
+   "jp": "わらわたちが、報せて回る手間も{nl}はぶけるというものじゃ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03712",
+   "jp": "それで、あんたたちは{nl}これからどうするつもりだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ファミル城にでも来るかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0379d",
+   "jp": "お城{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もしかして、わたしたちの{nl}凱旋パーティーとか！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03814",
+   "jp": "それに、魔王退治のご褒美{esc:09}{esc:20}…{esc:09}{esc:02}{nl}なんてこともあるかもしれないわね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03871",
+   "jp": "あー{esc:09}{esc:20}…{esc:09}{esc:02}その辺は多分、ムリだな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今度の戦いは、魔物相手の守り戦だ。{nl}領土もお宝も、手に入れてないだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:038fd",
+   "jp": "ま{esc:09}{esc:20}…{esc:09}{esc:02}もらえたとして、{nl}いいとこ、小むずかしい名前の{nl}肩書きくらいじゃねぇのか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:0398a",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}それだけ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:039d7",
+   "jp": "いや、それだけではない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}騎士以上の位を与えるとなれば{nl}式典の準備が必要だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03a41",
+   "jp": "礼服の仕立てや礼儀作法の勉強も{nl}あるだろう。しばらく身動きが{nl}とれなくなるはずだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03aa9",
+   "jp": "そんなの冗談じゃないわ！{nl}わたしは、絶対に行かないわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03b19",
+   "jp": "あ～、そういうのはアタシもパス。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03b6f",
+   "jp": "ま、経験者から言わせてもらえば、{nl}確かに、オススメはできねぇな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03be4",
+   "jp": "と言うわけで、ティオちゃんは{nl}次の街に旅立つのでありました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03c58",
+   "jp": "ワンダさん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうしてあなたがわたしの行動を{nl}勝手に決めているのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03cc0",
+   "jp": "じゃあ、お城に行くの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03cee",
+   "jp": "行くわけないでしょ{esc:09}{esc:20}…{esc:09}{esc:02}そんなとこ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03d21",
+   "jp": "行くなら、{esc:05}ティアンディリー{esc:01}でしょ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お城とは反対方向よ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03da0",
+   "jp": "さて…と{esc:09}{esc:20}、{esc:09}{esc:02}オレはそろそろ、{nl}あんたらの言う{esc:05}そんなトコ{esc:01}に{nl}戻らせてもらうとしますか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03e14",
+   "jp": "あれ{esc:09}{esc:20}…{esc:09}{esc:02}もう、戻っちゃうの？{nl}騎士っていうのも、大変なのね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03e60",
+   "jp": "まぁな{esc:09}{esc:20}。{esc:09}{esc:02}あんたたちも、{nl}近くまで来ることがあったら、{nl}顔くらいは見せてくれよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03ecc",
+   "jp": "それじゃ、元気でな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03f3c",
+   "jp": "行っちゃったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03f85",
+   "jp": "ええ。この街で一息ついたら{nl}俺たちも、すぐに出発です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:03fd2",
+   "jp": "そして、次の街に着くころには{nl}わたしたちの活躍も{nl}知れ渡ってるだろうし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter20:04032",
+   "jp": "{esc:05}ティアンディリー{esc:01}の街では、{nl}いよいよ、勇者さまの凱旋パレードよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,684 @@
+{
+ "source": "data/_Data/System/SkillData/SkillData.dat",
+ "format": "fixed",
+ "entries": [
+  {
+   "id": "System/SkillData/SkillData:000",
+   "jp": "２連撃",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:001",
+   "jp": "３連撃",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:002",
+   "jp": "４連撃",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:003",
+   "jp": "吹き飛ばし",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:004",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:005",
+   "jp": "斬り抜け",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:006",
+   "jp": "気合",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:007",
+   "jp": "堅い守り",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:008",
+   "jp": "集中",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:009",
+   "jp": "瞑想",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:010",
+   "jp": "連陣・デルタ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:011",
+   "jp": "連陣・クワド",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:012",
+   "jp": "連陣・ヘキサ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:013",
+   "jp": "マジックスラップ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:014",
+   "jp": "フォースボール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:015",
+   "jp": "マジックライズ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:016",
+   "jp": "フォースウェーブ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:017",
+   "jp": "精神集中",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:018",
+   "jp": "炎竜斬",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:019",
+   "jp": "炎竜破斬",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:020",
+   "jp": "炎竜裂斬",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:021",
+   "jp": "氷牙",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:022",
+   "jp": "氷砕牙",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:023",
+   "jp": "閃光の一撃",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:024",
+   "jp": "グランドクロス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:025",
+   "jp": "サモンアステル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:026",
+   "jp": "聖なる波動",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:027",
+   "jp": "星鍵の力",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:028",
+   "jp": "フレアストライク",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:029",
+   "jp": "フレアクラッシュ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:030",
+   "jp": "フォールロック",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:031",
+   "jp": "マジックミサイル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:032",
+   "jp": "ドライブアタック",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:033",
+   "jp": "ドライブチャージ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:034",
+   "jp": "ドライブブレイズ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:035",
+   "jp": "マジックショット",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:036",
+   "jp": "フォールブロック",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:037",
+   "jp": "マジックウラン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:038",
+   "jp": "応急処置",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:039",
+   "jp": "ヴォルトショット",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:040",
+   "jp": "しびれ弾",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:041",
+   "jp": "貫通弾",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:042",
+   "jp": "乱れ撃ち",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:043",
+   "jp": "チャージングプラス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:044",
+   "jp": "電光石火",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:045",
+   "jp": "煙幕弾",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:046",
+   "jp": "爆裂煙幕弾",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:047",
+   "jp": "錬銀轟撃砲",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:048",
+   "jp": "錬銀の壁",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:049",
+   "jp": "治療",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:050",
+   "jp": "紅蓮燕",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:051",
+   "jp": "風伯",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:052",
+   "jp": "霜衝刹",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:053",
+   "jp": "鳴神",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:054",
+   "jp": "サモンシュテルン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:055",
+   "jp": "疾風斬",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:056",
+   "jp": "疾風破斬",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:057",
+   "jp": "疾風裂斬",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:058",
+   "jp": "火炎斬り",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:059",
+   "jp": "焔斬り",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:060",
+   "jp": "龍炎の舞",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:061",
+   "jp": "アーマーブレイク",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:062",
+   "jp": "無言の一撃",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:063",
+   "jp": "フレアラッシュ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:064",
+   "jp": "鋼鉄の守り",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:065",
+   "jp": "セラの缶詰",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:066",
+   "jp": "盗む",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:067",
+   "jp": "セラの盗む",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:068",
+   "jp": "猫アッパー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:069",
+   "jp": "スーパー猫アッパー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:070",
+   "jp": "セラの悪戯",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:071",
+   "jp": "セラのトラップ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:072",
+   "jp": "トムクラッシュ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:073",
+   "jp": "ウィングクロウ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:074",
+   "jp": "セラの暴走",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:075",
+   "jp": "ターンスロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:076",
+   "jp": "フリーズスロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:077",
+   "jp": "スピンスロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:078",
+   "jp": "アクアマリン輪舞",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:079",
+   "jp": "オーシャン輪舞",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:080",
+   "jp": "ポイズンスロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:081",
+   "jp": "アクアウェーブ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:082",
+   "jp": "オーシャンアサルト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:083",
+   "jp": "スノーキュア",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:084",
+   "jp": "スノーキュアプラス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:085",
+   "jp": "アイスヴァイン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:086",
+   "jp": "氷の魔方陣",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:087",
+   "jp": "フラッシュアイス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:088",
+   "jp": "アイスブロック",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:089",
+   "jp": "吹雪",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:090",
+   "jp": "雪だるま召喚",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:091",
+   "jp": "アイスシールド",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:092",
+   "jp": "キュアアローレイン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:093",
+   "jp": "スリープアロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:094",
+   "jp": "ウィンドアロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:095",
+   "jp": "トルネードアロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:096",
+   "jp": "マインドクラッシュ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:097",
+   "jp": "アローレイン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:098",
+   "jp": "パラライズクロウ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:099",
+   "jp": "吸血",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:100",
+   "jp": "ファングハイ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:101",
+   "jp": "セバスチャン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:102",
+   "jp": "ベージュコウモリ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:103",
+   "jp": "エクナハルバード",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:104",
+   "jp": "フェニックスレイヴ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:105",
+   "jp": "雷覇　疾風迅雷撃",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:106",
+   "jp": "剣帝奥義　幻武",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:107",
+   "jp": "ドラゴンクロウ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:108",
+   "jp": "獣拳蘭舞　琥蝶蘭",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:109",
+   "jp": "ダイヤモンドダスト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:110",
+   "jp": "アクアシュトローム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:111",
+   "jp": "プリズムシュート",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "System/SkillData/SkillData:112",
+   "jp": "グラビティゲイト",
+   "en": "",
+   "max": 18
+  }
+ ]
+}

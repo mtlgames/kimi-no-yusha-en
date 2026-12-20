@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town09/Talk/Talk.dat/Chara00No03.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No03:00048",
+   "jp": "勇者様に従者様{nl}リュネートのこと頼みましたぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No03:000aa",
+   "jp": "リュネート、たくさんの物を見て、{nl}たくさんの経験をして、{nl}立派に成長をするのじゃぞ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:0004c",
+   "jp": "ク{esc:09}{esc:20}…{esc:09}{esc:02}クソ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00090",
+   "jp": "これでもう大丈夫だね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:000e7",
+   "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00140",
+   "jp": "あ、おい{esc:09}{esc:20}。{esc:09}{esc:02}ドランコ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:0019d",
+   "jp": "あなた～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:001b2",
+   "jp": "{esc:09}{esc:09}……………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:001db",
+   "jp": "もう会えないかと思いましたわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00206",
+   "jp": "……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00230",
+   "jp": "助けてくれてありがとうですわ～。{nl}あなた{esc:09}{esc:20}…{esc:09}{esc:02}とてもステキでしたわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00282",
+   "jp": "{esc:09}{esc:09}………………………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:002b6",
+   "jp": "ふふふ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:002fc",
+   "jp": "ケガはない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00320",
+   "jp": "はい、大丈夫ですわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダ様も皆さまも{nl}ありがとうございます～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00380",
+   "jp": "無事でよかったね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:003aa",
+   "jp": "ご迷惑おかけして{nl}申し訳ありませんわ～…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:0040f",
+   "jp": "もう、急にいなくなるから{nl}驚いちゃったじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00456",
+   "jp": "す、すいません…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わ、わたくし、{nl}つい{esc:09}{esc:20}…{esc:09}{esc:02}あの香りに誘われてしまい…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:004e6",
+   "jp": "あの香り…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:004fd",
+   "jp": "わたくし、我慢できずについ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}魔物のワナだとつゆ知らず…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00556",
+   "jp": "わたくし、もう二度とこのようなことが{nl}起きないように気をつけますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:005d7",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:005f9",
+   "jp": "さぁ、早くここから出ましょう～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00652",
+   "jp": "そ、そうね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（一体、なんの香りなのかしら？）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:006bf",
+   "jp": "あ、ああ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}助けた人たちを街まで{nl}送り届けないとな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:0073f",
+   "jp": "ドランコ、奥さんが無事でよかったね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:0076e",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

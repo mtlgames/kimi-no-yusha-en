@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/02:00042",
+   "jp": "ん～～～！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}広いところってやっぱりいいわね～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/02:000a7",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}本当ね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/02:000d1",
+   "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　セラさんどうかしたの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/02:0010d",
+   "jp": "おうおう！　お嬢ちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}バカとなんとかは、{nl}広いところが好きっていうよな！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/02:00177",
+   "jp": "お嬢ちゃんは広いところが{nl}好きだから{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/02:001b8",
+   "jp": "失礼ね！　この人形は！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}つきあってられないわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon08/Floor00/DungeonTalk.dat/02:001fa",
+   "jp": "さ、行きましょう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

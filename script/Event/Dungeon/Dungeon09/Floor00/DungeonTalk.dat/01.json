@@ -1,0 +1,83 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:0004f",
+   "jp": "うえー…。ジメジメしてる…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いやねえ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:00096",
+   "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、こういうところにこそ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:00101",
+   "jp": "{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}お宝が…ある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:00137",
+   "jp": "それはわかるけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、空気がジメジメして、{nl}壁も…なんだかヌルヌルしてるし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:001a9",
+   "jp": "セラさんたちは{nl}気持ち悪くないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:001e2",
+   "jp": "……別に{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…これくらいなら。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:0021f",
+   "jp": "おうおう！　こんな程度でビビんなよ！{nl}ヒドイだけなら、{nl}この世の中には色々あるぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:00287",
+   "jp": "例えば、おまえが朝見る鏡の中とかな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ケケケッ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:002d6",
+   "jp": "…っるさいわねぇ！！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あんたになんか、言われたくないわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:00331",
+   "jp": "見てなさい{esc:09}{esc:20}！{esc:09}{esc:02}　こうなったら、{nl}お宝だろうが、秘宝だろうが、{nl}何だって見つけてやるわよ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon09/Floor00/DungeonTalk.dat/01:003a7",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}バカだわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

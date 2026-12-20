@@ -1,0 +1,118 @@
+{
+ "source": "data/_Data/Event/Town/Town04/Talk/Talk.dat/Chara05Lv01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:0005b",
+   "jp": "あ、族長！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:0007d",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:0008c",
+   "jp": "ボク、師匠に認められて{nl}やっと一人前になれました！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:000f9",
+   "jp": "まぁまぁ～～！{nl}それはおめでとうございます～！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:00131",
+   "jp": "はい{esc:09}{esc:20}！{esc:09}{esc:02}　ありがとうございます！{nl}これも皆さんのおかげです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:0018a",
+   "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}それで、あの時のお礼…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}成長した自分を見て欲しくて、{nl}これを作ったんです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:001f5",
+   "jp": "よかったら…これ{esc:09}{esc:20}…{esc:09}{esc:02}使ってください！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:00237",
+   "jp": "こんないい武器をもらってもいいのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}と、この人も申しておりますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:0029c",
+   "jp": "はい{esc:09}{esc:20}！{esc:09}{esc:02}　族長のために作ったんです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:002de",
+   "jp": "わかった。{nl}では、ありがたくちょうだいする{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人も言っておりますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:0034a",
+   "jp": "では、族長…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:0038c",
+   "jp": "{esc:03}ダリルアクス{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:003c3",
+   "jp": "{esc:09}{esc:02}……………{esc:09}{esc:02}。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:00410",
+   "jp": "ドランコ、よかったね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:00431",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:00477",
+   "jp": "では、ボクはこの辺で…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

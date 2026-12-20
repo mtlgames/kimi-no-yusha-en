@@ -1,0 +1,48 @@
+{
+ "source": "data/_Data/Event/Help/Help.dat/10.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Help/Help.dat/10:0002e",
+   "jp": "特定の条件を満たすことで、{nl}コンボの最後に、特殊な星技を{nl}発動させることができます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/10:0008b",
+   "jp": "これを上級星技と呼びます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/10:000b0",
+   "jp": "上級星技は、大前提として、{nl}複数人でのコンボが{nl}発動していること。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/10:000fb",
+   "jp": "そして、そのコンボ中に{nl}火・氷・雷・風の属性値が{nl}多く蓄積していること。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/10:0017f",
+   "jp": "以上の二つの条件が{nl}必要となります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Help/Help.dat/10:001ad",
+   "jp": "多くの属性値を溜めた方が、{nl}より強力な上級星技を{nl}発動させることができます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

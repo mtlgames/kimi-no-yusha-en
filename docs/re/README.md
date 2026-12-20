@@ -13,5 +13,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | [script.md](script.md) | encoding (SJIS), escapes, pack container, event bytecode (no pointers), data tables, arm9 strings, font, free space | encoding/pack/loader verified; escape meanings guessed |
+| [text_coverage.md](text_coverage.md) | phase-4 extraction format (`script/**/*.json`), all table/script/arm9 formats, counts, dead old-layout members, exclusions, apply/check tools | extraction roundtrip + coverage check green |
 | [debug.md](debug.md) | scene manager (proc ids), town/field/event request bytes, text box SetText and message command, string viewer | proc warps, field flag, SetText verified in the emulator |
 | [graphics.md](graphics.md) | graphics-text survey: every tile/texture-drawn Japanese element, with source files | survey of all 2D renders + 3D textures |

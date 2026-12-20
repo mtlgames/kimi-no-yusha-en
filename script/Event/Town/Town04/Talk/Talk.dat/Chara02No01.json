@@ -1,0 +1,20 @@
+{
+ "source": "data/_Data/Event/Town/Town04/Talk/Talk.dat/Chara02No01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara02No01:00048",
+   "jp": "魔王が倒されたのか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これで{esc:09}{esc:20}…{esc:09}{esc:02}平和になるんだな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town04/Talk/Talk.dat/Chara02No01:00096",
+   "jp": "安心して暮らせるって、{nl}どれだけ大切なものなのか{nl}よくわかったよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_02/Fl_00.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_02/Fl_00.dat/02:0002b",
+   "jp": "反応しないわね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_02/Fl_00.dat/02:00052",
+   "jp": "リジェネーター付近まで転送します。{nl}よろしいですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Script/Dungeon/Dn_02/Fl_00.dat/02:0008d",
+   "jp": "はい",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Script/Dungeon/Dn_02/Fl_00.dat/02:00093",
+   "jp": "いいえ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  }
+ ]
+}

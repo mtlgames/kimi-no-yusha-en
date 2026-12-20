@@ -1,0 +1,111 @@
+{
+ "source": "data/_Data/Event/Town/Town12/Talk/Talk.dat/Chara00No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:0005a",
+   "jp": "今日のお夕飯はなにかなぁ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}カプレリーゾファートだといいなぁ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:000b7",
+   "jp": "カプレリーゾファート？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:00109",
+   "jp": "この村特有の料理です。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:00137",
+   "jp": "へぇ～。どんな料理なんだろう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:0016d",
+   "jp": "主に子山羊の肉と米を煮たもの{esc:09}{esc:20}…{esc:09}{esc:02}{nl}そうですね、{nl}シチューみたいなものです。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:001d3",
+   "jp": "一般的には{nl}子山羊と米のシチューと{nl}呼ばれていますが、",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:00212",
+   "jp": "その発祥の地では、{nl}先ほどの名のように本来の名で{nl}呼ばれていることが多いですね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:00278",
+   "jp": "ちなみに、カプレリーゾファートは{nl}家庭によっては、色々野菜を加える{nl}とも書物で読んだことがあります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:002f2",
+   "jp": "とってもおいしそうだね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:00346",
+   "jp": "おいしいよ！{nl}わたし、大好きなの！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:00381",
+   "jp": "機会があったら食べてみたいなぁ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:003dd",
+   "jp": "はいはい、機会があればね。{nl}さ、そろそろ行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:0042a",
+   "jp": "うん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:00469",
+   "jp": "バイバーイ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town12/Talk/Talk.dat/Chara00No00:004c1",
+   "jp": "今日のお夕飯はなにかなぁ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}おイモのパンとかも食べたいなぁ。{nl}ママにお願いしてみようかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

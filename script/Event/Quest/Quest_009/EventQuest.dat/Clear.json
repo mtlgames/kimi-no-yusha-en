@@ -1,0 +1,279 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_009/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:0005e",
+   "jp": "おう、帰ったか。{nl}首尾はどうだった？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00099",
+   "jp": "マスター、彼女たちのおかげで{nl}無事、彼に会うことができたわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}本当に感謝してるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00109",
+   "jp": "ほう…{esc:09}{esc:20}。{esc:09}{esc:02}そいつぁ、よかったな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00176",
+   "jp": "皆さん、お世話になりました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}また何かあったら、ぜひあなたたちに{nl}依頼したいと思ってるわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00218",
+   "jp": "おつかれさん。{nl}ほら、成功報酬だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:0024e",
+   "jp": "{esc:03}５００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00280",
+   "jp": "{esc:03}ハートフルストーン{esc:01}を{nl}２個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:002d1",
+   "jp": "ええ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうも…ありがとう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00314",
+   "jp": "なんだぁ？　どうした{esc:09}{esc:20}？{esc:09}{esc:02}{nl}悩み事かよ？　嬢ちゃん？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00367",
+   "jp": "…なかなか会うことができないのって{nl}なんだか、かわいそうだなあって{nl}思って…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:003cb",
+   "jp": "ああ。{nl}さっきの依頼人から話を聞いたんだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00401",
+   "jp": "まぁ、世の中にゃ、会いたくても{nl}会えないやつがいるのは事実だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00449",
+   "jp": "だがな、寂しいから、{nl}泣いたからって、{nl}どうにかなるわけじゃねぇんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00498",
+   "jp": "そういう場合は、{nl}笑顔で送ってやればいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}笑って別れるんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:004e7",
+   "jp": "お別れは悲しいかもしれないが{nl}裏を返せば、再会への始まりだからな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}人生なんてそんなもんよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00561",
+   "jp": "まぁ、これは相手が{nl}生きているってことが前提だがな…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:005ae",
+   "jp": "そうね。おじさん、{nl}話を聞いてくれてありが{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:005f3",
+   "jp": "おっと、礼はいいぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それより、また次も{nl}いい仕事ぶりを見せてくれよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00657",
+   "jp": "おじさん…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00688",
+   "jp": "よう、お疲れさん。{nl}こいつらの仕事ぶり、{nl}首尾のほうはどうだったい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:006d5",
+   "jp": "問題ないわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この人たちのおかげで、{nl}彼に会うこともできたし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00728",
+   "jp": "そいつは良かった。{nl}妙にしんみりしてるのは気になるが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:0076a",
+   "jp": "まぁいい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それじゃ、依頼は成功ってことで{nl}構わねぇんだな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:007b7",
+   "jp": "ええ。あなたたちには、{nl}本当にお世話になったわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}色々ありがとうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00819",
+   "jp": "それじゃ、私はこれで{esc:09}{esc:20}。{esc:09}{esc:02}{nl}セーガルさんも待たせているし、{nl}そろそろ失礼させてもらうわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:008cf",
+   "jp": "…なんだか、よくわからんが{nl}依頼人も満足してるみてぇだし、{nl}ほらよ、成功報酬だ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00939",
+   "jp": "{esc:03}５００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00967",
+   "jp": "{esc:03}ハートフルストーン{esc:01}を{nl}２個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:009bc",
+   "jp": "ええ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:009e0",
+   "jp": "なんだぁ、おまえらまで。{nl}一体どうしたっていうんだよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00a2d",
+   "jp": "ううん…なんでもないわ。{nl}気にしないで！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00a5f",
+   "jp": "まぁ依頼によっては、色々複雑なことも{nl}あるだろうがよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00aac",
+   "jp": "そういった依頼人の事情も受け止めて{nl}いくからこそ、冒険者のほうも{nl}成長していけるんじゃねーのかな？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00b48",
+   "jp": "なるほど。理にかなった言葉のようだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さすがはギルドの長。{nl}年季が違うということか。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00bba",
+   "jp": "うんにゃ！{nl}これは先代からのウケウリだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00c21",
+   "jp": "もう、相変わらずいい加減ね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00c59",
+   "jp": "お！？{nl}いつもの調子が{nl}出てきたみてぇじゃねーか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00c94",
+   "jp": "あんたらには、これからも色々と{nl}がんばってもらうつもりなんだ。{nl}よろしく頼むぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_009/EventQuest.dat/Clear:00cfa",
+   "jp": "はいはい、わかってるわよ。{nl}それじゃ、マスター。{nl}またね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

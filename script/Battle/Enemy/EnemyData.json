@@ -1,0 +1,4872 @@
+{
+ "source": "data/_Data/Battle/Enemy/EnemyData.dat",
+ "format": "enemydata",
+ "entries": [
+  {
+   "id": "Battle/Enemy/EnemyData:000.name",
+   "jp": "イエロースライム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:001.name",
+   "jp": "レッドスライム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:001.atk01",
+   "jp": "ブラインドアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:002.name",
+   "jp": "ブルースライム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:002.atk01",
+   "jp": "スリープアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:003.name",
+   "jp": "グリーンスライム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:003.atk01",
+   "jp": "ポイズンアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:004.name",
+   "jp": "パープルスライム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:004.atk01",
+   "jp": "パラライズアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:005.name",
+   "jp": "スライム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:006.name",
+   "jp": "スライム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:007.name",
+   "jp": "ヘルスライム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:007.atk01",
+   "jp": "パラライズアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:008.name",
+   "jp": "コウモリ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:009.name",
+   "jp": "コウモリ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:010.name",
+   "jp": "コウモリ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:011.name",
+   "jp": "使い魔",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:011.atk01",
+   "jp": "パラライズファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:011.atk02",
+   "jp": "リピートバイト",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:012.name",
+   "jp": "バンパイアバット",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:012.atk01",
+   "jp": "ポイズンファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:013.name",
+   "jp": "ジーナフォイロ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:013.atk01",
+   "jp": "パラライズファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:013.atk02",
+   "jp": "クラッシュバイト",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:014.name",
+   "jp": "フィネストバット",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:014.atk01",
+   "jp": "パラライズファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:014.atk02",
+   "jp": "クラッシュバイト",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:015.name",
+   "jp": "ゴブリン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:016.name",
+   "jp": "ゴブリン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:017.name",
+   "jp": "ゴブリン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:018.name",
+   "jp": "ボブゴブリン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:019.name",
+   "jp": "ゴブリンウォーリア",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:019.atk01",
+   "jp": "ステップインブロウ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:020.name",
+   "jp": "ゴブリン切込み隊",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:020.atk01",
+   "jp": "ワン・ツー・スリー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:021.name",
+   "jp": "ゴブリンシャーマン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:022.name",
+   "jp": "ゴブリンフォレスト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:023.name",
+   "jp": "ゴブリンブレイブ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:023.atk01",
+   "jp": "ワン・ツー・スリー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:024.name",
+   "jp": "コウモリライダー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:024.atk01",
+   "jp": "ポイズンファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:024.atk02",
+   "jp": "強襲",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:025.name",
+   "jp": "吸血バットライダー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:025.atk01",
+   "jp": "ラッシュ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:025.atk02",
+   "jp": "プルバック・改",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:026.name",
+   "jp": "使い魔ライダー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:026.atk01",
+   "jp": "プルバック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:026.atk02",
+   "jp": "ラッシュ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:027.name",
+   "jp": "ジーナライダー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:027.atk01",
+   "jp": "ラッシュ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:027.atk02",
+   "jp": "プルバック・改",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:028.name",
+   "jp": "ローンウルフ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:028.atk01",
+   "jp": "ステップインブロウ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:028.atk02",
+   "jp": "ポイズンファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:028.atk03",
+   "jp": "ワン・ツー・スリー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:029.name",
+   "jp": "ローンウルフ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:029.atk01",
+   "jp": "ステップインブロウ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:029.atk02",
+   "jp": "ポイズンファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:029.atk03",
+   "jp": "ワン・ツー・スリー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:030.name",
+   "jp": "ゴブリンウルフ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:030.atk01",
+   "jp": "ワン・ツー・スリー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:030.atk02",
+   "jp": "ラッシュ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:031.name",
+   "jp": "ゴブリンウルフ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:031.atk01",
+   "jp": "ワン・ツー・スリー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:031.atk02",
+   "jp": "ラッシュ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:032.name",
+   "jp": "狼使い",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:032.atk01",
+   "jp": "パラライズファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:032.atk02",
+   "jp": "スイッチ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:033.name",
+   "jp": "ウルフマネージ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:033.atk01",
+   "jp": "パラライズファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:033.atk02",
+   "jp": "スイッチ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:034.name",
+   "jp": "コンドルライダー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:034.atk01",
+   "jp": "突進",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:035.name",
+   "jp": "カラス使い",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:035.atk01",
+   "jp": "ダークブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:035.atk02",
+   "jp": "炎の舞",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:036.name",
+   "jp": "ガルダライダー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:036.atk01",
+   "jp": "ダークブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:036.atk02",
+   "jp": "フレアブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:036.atk03",
+   "jp": "焔の舞",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:037.name",
+   "jp": "エグゼス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:037.atk01",
+   "jp": "フレアブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:037.atk02",
+   "jp": "焔の舞",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:038.name",
+   "jp": "オーク",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:039.name",
+   "jp": "オークファイター",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:039.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:039.atk02",
+   "jp": "スイッチ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:040.name",
+   "jp": "オーク隊長",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:040.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:040.atk02",
+   "jp": "スラッガー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:041.name",
+   "jp": "オークルテナン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:041.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:042.name",
+   "jp": "ホッグオーク",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:042.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:043.name",
+   "jp": "荒くれ者",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:043.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:044.name",
+   "jp": "ゴロツキ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:044.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:045.name",
+   "jp": "蛮族",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:045.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:045.atk02",
+   "jp": "ポイズンナックル",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:045.atk03",
+   "jp": "ワン・ツー・スリー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:046.name",
+   "jp": "ファイター",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:046.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:046.atk02",
+   "jp": "ポイズンナックル",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:046.atk03",
+   "jp": "ワン・ツー・スリー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:047.name",
+   "jp": "バーサーカー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:047.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:047.atk02",
+   "jp": "フリップアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:048.name",
+   "jp": "格闘家",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:048.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:048.atk02",
+   "jp": "フリップアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:049.name",
+   "jp": "デビルファイター",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:049.atk01",
+   "jp": "フレアナックル",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:049.atk02",
+   "jp": "レイジターゲット",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:050.name",
+   "jp": "ダークファイター",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:050.atk01",
+   "jp": "フリーズナックル",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:050.atk02",
+   "jp": "ルーンアッパー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:050.atk03",
+   "jp": "レイジターゲット",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:051.name",
+   "jp": "デミヒューマン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:051.atk01",
+   "jp": "フリーズナックル",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:051.atk02",
+   "jp": "ルーンアッパー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:051.atk03",
+   "jp": "レイジターゲット",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:052.name",
+   "jp": "盗賊",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:053.name",
+   "jp": "盗賊",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:054.name",
+   "jp": "コマンドシーフ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:054.atk01",
+   "jp": "ラピッドサマー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:055.name",
+   "jp": "アサシン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:056.name",
+   "jp": "ハンター",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:056.atk01",
+   "jp": "カットバック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:057.name",
+   "jp": "アサシンヘッド",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:057.atk01",
+   "jp": "ラピッドサマー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:058.name",
+   "jp": "シャドウ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:058.atk01",
+   "jp": "ソニッククロウ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:059.name",
+   "jp": "クナイ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:059.atk01",
+   "jp": "暗殺",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:060.name",
+   "jp": "トロル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:060.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:061.name",
+   "jp": "オーガ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:061.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:062.name",
+   "jp": "ギガス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:062.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:063.name",
+   "jp": "キュプロス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:063.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:064.name",
+   "jp": "フレアジャイアント",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:064.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:065.name",
+   "jp": "グレンデル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:065.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:066.name",
+   "jp": "タイタン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:066.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:066.atk02",
+   "jp": "大暴れ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:067.name",
+   "jp": "アイスジャイアント",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:067.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:068.name",
+   "jp": "マイントロル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:068.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:068.atk02",
+   "jp": "クラッシュエンド",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:069.name",
+   "jp": "ヘカトンケイル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:069.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:069.atk02",
+   "jp": "大暴れ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:070.name",
+   "jp": "ポリュペーモス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:070.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:071.name",
+   "jp": "デストロル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:071.atk01",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:071.atk02",
+   "jp": "大暴れ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:072.name",
+   "jp": "クレイゴーレム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:072.atk01",
+   "jp": "ロケットパンチ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:073.name",
+   "jp": "泥人形",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:073.atk01",
+   "jp": "ロケットパンチ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:074.name",
+   "jp": "古代の石像",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:074.atk01",
+   "jp": "ロケットパンチ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:074.atk02",
+   "jp": "叩き伏せる",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:075.name",
+   "jp": "シルバーアイドル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:075.atk01",
+   "jp": "ロケットパンチ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:075.atk02",
+   "jp": "叩き伏せる",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:076.name",
+   "jp": "ガーディアン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:076.atk01",
+   "jp": "パワーナックル",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:077.name",
+   "jp": "クリスタルマン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:077.atk01",
+   "jp": "ロケットパンチ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:077.atk02",
+   "jp": "叩き伏せる",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:078.name",
+   "jp": "魔界兵器",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:078.atk01",
+   "jp": "ロケットパンチ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:079.name",
+   "jp": "エウレカ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:080.name",
+   "jp": "エント",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:080.atk01",
+   "jp": "眠りの息",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:080.atk02",
+   "jp": "森の警告",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:081.name",
+   "jp": "おばけ海草",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:081.atk01",
+   "jp": "毒の息",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:081.atk02",
+   "jp": "海の警告",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:082.name",
+   "jp": "トレント",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:082.atk01",
+   "jp": "痺れの息",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:083.name",
+   "jp": "バオバブ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:083.atk01",
+   "jp": "痺れの息",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:084.name",
+   "jp": "木霊",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:084.atk01",
+   "jp": "毒の息",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:084.atk02",
+   "jp": "森の怒り",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:085.name",
+   "jp": "ユグドラシル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:085.atk01",
+   "jp": "眠りの息",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:085.atk02",
+   "jp": "森の怒り",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:086.name",
+   "jp": "ダークエント",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:086.atk01",
+   "jp": "キリングダンス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:086.atk02",
+   "jp": "毒の息",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:087.name",
+   "jp": "デビルエント",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:087.atk01",
+   "jp": "痺れの息",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:088.name",
+   "jp": "ヘルアルラウネ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:088.atk01",
+   "jp": "ヘルブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:089.name",
+   "jp": "ピクシー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:090.name",
+   "jp": "シルフ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:091.name",
+   "jp": "ニンフ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:091.atk01",
+   "jp": "封印の精霊",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:092.name",
+   "jp": "フラウ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:092.atk01",
+   "jp": "封印の精霊",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:093.name",
+   "jp": "ウィスプ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:093.atk01",
+   "jp": "毒の雫",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:094.name",
+   "jp": "ウンディーネ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:094.atk01",
+   "jp": "沈黙の精霊",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:095.name",
+   "jp": "ゾンビ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:095.atk01",
+   "jp": "噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:096.name",
+   "jp": "グール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:096.atk01",
+   "jp": "ポイズンチョップ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:096.atk02",
+   "jp": "スリープチョップ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:097.name",
+   "jp": "オグル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:097.atk01",
+   "jp": "毒噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:097.atk02",
+   "jp": "眠り噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:098.name",
+   "jp": "腐乱人形",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:098.atk01",
+   "jp": "ディレイファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:098.atk02",
+   "jp": "毒噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:099.name",
+   "jp": "デッドマン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:099.atk01",
+   "jp": "ディレイファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:099.atk02",
+   "jp": "毒噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:100.name",
+   "jp": "ゾンビヘッド",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:100.atk01",
+   "jp": "ディレイファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:100.atk02",
+   "jp": "ボディブレイク",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:100.atk03",
+   "jp": "眠り噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:101.name",
+   "jp": "実験体",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:101.atk01",
+   "jp": "ディレイファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:101.atk02",
+   "jp": "ボディブレイク",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:101.atk03",
+   "jp": "眠り噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:102.name",
+   "jp": "アンホーリデッド",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:102.atk01",
+   "jp": "ディレイファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:102.atk02",
+   "jp": "ボディブレイク",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:102.atk03",
+   "jp": "眠り噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:103.name",
+   "jp": "ネクロロード",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:103.atk01",
+   "jp": "ディレイファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:103.atk02",
+   "jp": "ボディブレイク",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:103.atk03",
+   "jp": "眠り噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:104.name",
+   "jp": "オクトパス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:104.atk01",
+   "jp": "毒墨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:105.name",
+   "jp": "アークオクトパス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:105.atk01",
+   "jp": "毒吸盤",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:105.atk02",
+   "jp": "ブラインドブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:106.name",
+   "jp": "テンタクス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:106.atk01",
+   "jp": "振り回す",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:106.atk02",
+   "jp": "暗闇墨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:107.name",
+   "jp": "シーモンク",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:107.atk01",
+   "jp": "毒吸盤",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:107.atk02",
+   "jp": "粘着墨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:108.name",
+   "jp": "グロブスター",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:108.atk01",
+   "jp": "麻痺吸盤",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:109.name",
+   "jp": "ダゴン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:109.atk01",
+   "jp": "麻痺吸盤乱れ打ち",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:110.name",
+   "jp": "キングクラーケン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:110.atk01",
+   "jp": "麻痺吸盤乱れ打ち",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:110.atk02",
+   "jp": "振り回す",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:111.name",
+   "jp": "ハルピュアイ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:112.name",
+   "jp": "堕天使",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:113.name",
+   "jp": "闇の使い",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:114.name",
+   "jp": "アークエンジェル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:114.atk01",
+   "jp": "ルーンスラッシュ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:115.name",
+   "jp": "ノルン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:115.atk01",
+   "jp": "ルーンスラッシュ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:116.name",
+   "jp": "ドラゴネット",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:116.atk01",
+   "jp": "噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:117.name",
+   "jp": "ファイアドラゴン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:117.atk01",
+   "jp": "なぎ払う",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:117.atk02",
+   "jp": "暴れる",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:118.name",
+   "jp": "フロストドラゴン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:118.atk01",
+   "jp": "噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:118.atk02",
+   "jp": "ドラゴンテイル",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:118.atk03",
+   "jp": "大暴れ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:119.name",
+   "jp": "バハムート",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:119.atk01",
+   "jp": "竜の息吹",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:119.atk02",
+   "jp": "竜の息吹",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:120.name",
+   "jp": "テンペスト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:120.atk01",
+   "jp": "噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:120.atk02",
+   "jp": "なぎ払う",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:120.atk03",
+   "jp": "竜の息吹",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:121.name",
+   "jp": "グランドドラゴン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:121.atk01",
+   "jp": "噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:121.atk02",
+   "jp": "竜の息吹",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:122.name",
+   "jp": "ドレイク",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:122.atk01",
+   "jp": "噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:122.atk02",
+   "jp": "竜の息吹",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:122.atk03",
+   "jp": "なぎ払う",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:123.name",
+   "jp": "フィリガディア",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:123.atk01",
+   "jp": "なぎ払う",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:123.atk02",
+   "jp": "大暴れ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:123.atk03",
+   "jp": "ドラゴンテイル",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:124.name",
+   "jp": "ソウルドラゴン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:124.atk01",
+   "jp": "噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:124.atk02",
+   "jp": "ドラゴンテイル",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:124.atk03",
+   "jp": "大暴れ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:124.atk04",
+   "jp": "なぎ払う",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:125.name",
+   "jp": "コンドル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:126.name",
+   "jp": "闇カラス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:126.atk01",
+   "jp": "突撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:127.name",
+   "jp": "フェニックス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:127.atk01",
+   "jp": "突撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:128.name",
+   "jp": "ダークコンドル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:128.atk01",
+   "jp": "急降下",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:129.name",
+   "jp": "ガルダ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:129.atk01",
+   "jp": "突撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:129.atk02",
+   "jp": "急降下",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:130.name",
+   "jp": "獄炎鳥",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:130.atk01",
+   "jp": "突撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:130.atk02",
+   "jp": "急降下",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:131.name",
+   "jp": "イーグル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:131.atk01",
+   "jp": "突撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:132.name",
+   "jp": "サンダーバード",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:132.atk01",
+   "jp": "突撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:133.name",
+   "jp": "ベンヌ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:133.atk01",
+   "jp": "急降下",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:134.name",
+   "jp": "ワイバーン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:134.atk01",
+   "jp": "噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:135.name",
+   "jp": "ゴールドドラゴン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:135.atk01",
+   "jp": "噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:136.name",
+   "jp": "ホーリードラゴン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:136.atk01",
+   "jp": "噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:137.name",
+   "jp": "プテラノドン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:137.atk01",
+   "jp": "カッティングエッジ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:138.name",
+   "jp": "プテラノドン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:138.atk01",
+   "jp": "カッティングエッジ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:139.name",
+   "jp": "ランフォリンクス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:139.atk01",
+   "jp": "毒の息",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:139.atk02",
+   "jp": "カッティングブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:140.name",
+   "jp": "コンガマトー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:140.atk01",
+   "jp": "毒の息",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:140.atk02",
+   "jp": "カッティングブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:141.name",
+   "jp": "ヘルカイト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:141.atk01",
+   "jp": "毒の息",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:142.name",
+   "jp": "ソラノツカイ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:143.name",
+   "jp": "ウィングマスター",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:143.atk01",
+   "jp": "ポイズンブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:144.name",
+   "jp": "ライトニング",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:144.atk01",
+   "jp": "高速突進",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:145.name",
+   "jp": "ビッグバード",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:145.atk01",
+   "jp": "スリープブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:145.atk02",
+   "jp": "高速突進",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:146.name",
+   "jp": "ケツァルコアトル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:147.name",
+   "jp": "ジャターユ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:148.name",
+   "jp": "大蛇",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:149.name",
+   "jp": "アポピス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:149.atk01",
+   "jp": "ベンドウィップ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:149.atk02",
+   "jp": "ポイズンアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:150.name",
+   "jp": "ケイブドラゴン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:150.atk01",
+   "jp": "ホールアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:150.atk02",
+   "jp": "ライズウィップ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:150.atk03",
+   "jp": "ポイズンボルト",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:151.name",
+   "jp": "スカイシャドー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:151.atk01",
+   "jp": "ホールアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:151.atk02",
+   "jp": "ポイズンファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:152.name",
+   "jp": "ウィルム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:152.atk01",
+   "jp": "ホールアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:152.atk02",
+   "jp": "スリープファング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:152.atk03",
+   "jp": "ポイズンボルト",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:153.name",
+   "jp": "サンドヴァイパー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:153.atk01",
+   "jp": "スリープアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:153.atk02",
+   "jp": "ポイズンボルト",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:154.name",
+   "jp": "ナーガ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:154.atk01",
+   "jp": "スリープアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:154.atk02",
+   "jp": "ラッシュ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:154.atk03",
+   "jp": "ポイズンボルト",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:155.name",
+   "jp": "ヒドラ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:155.atk01",
+   "jp": "ポイズンボルト",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:156.name",
+   "jp": "ワイアーム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:156.atk01",
+   "jp": "スリープアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:156.atk02",
+   "jp": "ラッシュ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:156.atk03",
+   "jp": "ホールアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:157.name",
+   "jp": "マーマン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:157.atk01",
+   "jp": "フルスイング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:158.name",
+   "jp": "マーマンソルジャー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:158.atk01",
+   "jp": "ワン・ツー・スリー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:159.name",
+   "jp": "マーマンプリースト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:159.atk01",
+   "jp": "ワン・ツー・スリー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:160.name",
+   "jp": "マーマンナイト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:160.atk01",
+   "jp": "セットプレイ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:161.name",
+   "jp": "洞窟の門番",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:161.atk01",
+   "jp": "マーマンメナス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:162.name",
+   "jp": "メロウ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:162.atk01",
+   "jp": "ワン・ツー・スリー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:163.name",
+   "jp": "メイジ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:164.name",
+   "jp": "アークメイジ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:165.name",
+   "jp": "アデプト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:166.name",
+   "jp": "闇の魔術師",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:167.name",
+   "jp": "魔界術師",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:168.name",
+   "jp": "地獄の魔導師",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:169.name",
+   "jp": "ダークマスター",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:170.name",
+   "jp": "偽勇者",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:171.name",
+   "jp": "バルア",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:171.atk01",
+   "jp": "古代魔法",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:172.name",
+   "jp": "ドゥーン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:173.name",
+   "jp": "アストラルマスター",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:174.name",
+   "jp": "インプ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:175.name",
+   "jp": "ジーニー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:176.name",
+   "jp": "ガーゴイル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:176.atk01",
+   "jp": "麻痺爪",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:176.atk02",
+   "jp": "３連爪",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:177.name",
+   "jp": "死神の使い",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:177.atk01",
+   "jp": "麻痺爪",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:177.atk02",
+   "jp": "３連爪",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:178.name",
+   "jp": "魔人",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:178.atk01",
+   "jp": "トリプルスクラッチ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:179.name",
+   "jp": "炎魔人",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:179.atk01",
+   "jp": "デビルクロー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:180.name",
+   "jp": "ヴァサーゴ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:180.atk01",
+   "jp": "デビルクロー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:181.name",
+   "jp": "バンパイア",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:182.name",
+   "jp": "ベルフェゴール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:182.atk01",
+   "jp": "デビルクロー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:183.name",
+   "jp": "カオス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:183.atk01",
+   "jp": "トリプルスクラッチ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:183.atk02",
+   "jp": "ポイズンアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:184.name",
+   "jp": "イフリート",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:184.atk01",
+   "jp": "火炎斬り",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:185.name",
+   "jp": "トーチマン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:185.atk01",
+   "jp": "双刃魔導斬",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:186.name",
+   "jp": "ゲートキーパー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:186.atk01",
+   "jp": "双刃連斬",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:187.name",
+   "jp": "ルシファー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:187.atk01",
+   "jp": "火炎斬り",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:188.name",
+   "jp": "ガードナー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:188.atk01",
+   "jp": "ジグザグ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:189.name",
+   "jp": "サージェント",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:189.atk01",
+   "jp": "ジグザグ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:189.atk02",
+   "jp": "重い一撃",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:190.name",
+   "jp": "闇の騎士",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:190.atk01",
+   "jp": "半月斬",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:190.atk02",
+   "jp": "三日月斬",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:191.name",
+   "jp": "ホロウアーマー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:191.atk01",
+   "jp": "半月斬",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:191.atk02",
+   "jp": "三日月斬",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:192.name",
+   "jp": "光の騎士",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:192.atk01",
+   "jp": "三日月斬",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:193.name",
+   "jp": "ラグナナイト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:193.atk01",
+   "jp": "乱れだんびら",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:193.atk02",
+   "jp": "三日月斬",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:194.name",
+   "jp": "バグアイ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:194.atk01",
+   "jp": "３連速射",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:195.name",
+   "jp": "ボムクラゲ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:195.atk01",
+   "jp": "３連速射",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:196.name",
+   "jp": "フレアボム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:196.atk01",
+   "jp": "封印光線",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:197.name",
+   "jp": "魔王の目",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:197.atk01",
+   "jp": "スリープレーザー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:197.atk02",
+   "jp": "５連速射",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:198.name",
+   "jp": "イビルアイ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:199.name",
+   "jp": "バグメガトン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:199.atk01",
+   "jp": "パラライズレーザー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:199.atk02",
+   "jp": "ランダムエイム",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:200.name",
+   "jp": "ヘルボール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:200.atk01",
+   "jp": "ヘルズレーザー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:200.atk02",
+   "jp": "乱射",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:201.name",
+   "jp": "ファントム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:202.name",
+   "jp": "ゴースト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:203.name",
+   "jp": "ワイト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:203.atk01",
+   "jp": "幽魂の呪縛",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:203.atk02",
+   "jp": "ボディブレイク",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:203.atk03",
+   "jp": "マインドブレイク",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:204.name",
+   "jp": "スペクター",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:204.atk01",
+   "jp": "パラライズ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:204.atk02",
+   "jp": "アクトブレイク",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:204.atk03",
+   "jp": "マジックブレイク",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:205.name",
+   "jp": "ポルターガイスト",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:205.atk01",
+   "jp": "パラライズ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:205.atk02",
+   "jp": "マジックブレイク",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:206.name",
+   "jp": "砂漠の王",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:207.name",
+   "jp": "リッチ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:208.name",
+   "jp": "オールドソウル",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:208.atk01",
+   "jp": "猛毒",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:209.name",
+   "jp": "祟り神",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:209.atk01",
+   "jp": "昏睡",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:210.name",
+   "jp": "砂漠の王",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:211.name",
+   "jp": "ヘルマスター",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:211.atk01",
+   "jp": "昏睡",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:212.name",
+   "jp": "ドラゴンライダー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:212.atk01",
+   "jp": "ローリングタックル",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:212.atk02",
+   "jp": "ブラインドブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:213.name",
+   "jp": "竜騎士",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:213.atk01",
+   "jp": "飛燕斬牙",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:213.atk02",
+   "jp": "ポイズンブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:214.name",
+   "jp": "闇の竜騎士",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:214.atk01",
+   "jp": "飛燕斬牙",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:214.atk02",
+   "jp": "ブラインドブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:215.name",
+   "jp": "魔王親衛隊",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:215.atk01",
+   "jp": "パラライズブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:216.name",
+   "jp": "光の竜騎士",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:216.atk01",
+   "jp": "クイックターン",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:217.name",
+   "jp": "ヴァルガード",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:217.atk01",
+   "jp": "ブラインドブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:218.name",
+   "jp": "ドラゴンマスター",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:218.atk01",
+   "jp": "クイックターン",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:219.name",
+   "jp": "野犬",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:219.atk01",
+   "jp": "噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:220.name",
+   "jp": "狼",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:220.atk01",
+   "jp": "噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:221.name",
+   "jp": "ダイアウルフ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:221.atk01",
+   "jp": "ひっかき",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:222.name",
+   "jp": "ダミアン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:222.atk01",
+   "jp": "食いちぎる",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:223.name",
+   "jp": "ケルベロス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:223.atk01",
+   "jp": "ヘルスティング",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:224.name",
+   "jp": "凶暴化した狼",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:224.atk01",
+   "jp": "連続噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:225.name",
+   "jp": "ガルム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:225.atk01",
+   "jp": "ひっかき",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:225.atk02",
+   "jp": "連続噛み付き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:226.name",
+   "jp": "コカゾー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:227.name",
+   "jp": "コカジロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:227.atk01",
+   "jp": "ためいき",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:228.name",
+   "jp": "コカサブロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:228.atk01",
+   "jp": "ためいき",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:229.name",
+   "jp": "コカミ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:229.atk01",
+   "jp": "ためいき",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:230.name",
+   "jp": "キメラ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:231.name",
+   "jp": "キメラ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:232.name",
+   "jp": "シメール",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:232.atk01",
+   "jp": "スリープブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:233.name",
+   "jp": "スフィンク",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:233.atk01",
+   "jp": "スリープブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:234.name",
+   "jp": "マンティコア",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:234.atk01",
+   "jp": "咆哮",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:235.name",
+   "jp": "グリフォン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:235.atk01",
+   "jp": "ポイズンブレス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:235.atk02",
+   "jp": "ダスクロア",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:236.name",
+   "jp": "盗っ人キメラ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:236.atk01",
+   "jp": "雄叫び",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:237.name",
+   "jp": "バロン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:237.atk01",
+   "jp": "咆哮",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:238.name",
+   "jp": "ヌエ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:238.atk01",
+   "jp": "雄叫び",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:239.name",
+   "jp": "フォイヴォス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:239.atk01",
+   "jp": "サラウンドスピア",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:239.atk02",
+   "jp": "スリーピングレイン",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:240.name",
+   "jp": "フォイヴォス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:240.atk01",
+   "jp": "クリスタルダスト",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:241.name",
+   "jp": "フォイヴォス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:241.atk01",
+   "jp": "クリスタルダスト",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:242.name",
+   "jp": "エクサス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:242.atk01",
+   "jp": "クリスタルダスト",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:242.atk02",
+   "jp": "スリーピングレイン",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:242.atk03",
+   "jp": "ピアシングニードル",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:243.name",
+   "jp": "ダゴンキング",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:243.atk01",
+   "jp": "ダゴンビーム",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:243.atk02",
+   "jp": "オクトスパイラル",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:243.atk03",
+   "jp": "ダゴンチャージ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:244.name",
+   "jp": "ダゴンキング",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:244.atk01",
+   "jp": "ダゴンビーム",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:244.atk02",
+   "jp": "漆黒の墨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:244.atk03",
+   "jp": "ダゴンチャージ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:244.atk04",
+   "jp": "ラプチャータイム",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:245.name",
+   "jp": "ダゴンキング",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:245.atk01",
+   "jp": "ダゴンビーム",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:245.atk02",
+   "jp": "漆黒の墨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:245.atk03",
+   "jp": "ダゴンチャージ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:245.atk04",
+   "jp": "ラプチャータイム",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:246.name",
+   "jp": "ヘルクラーク",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:246.atk01",
+   "jp": "クラーケンアイ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:246.atk02",
+   "jp": "地獄の闇",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:246.atk03",
+   "jp": "気合溜め",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:246.atk04",
+   "jp": "怒り",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:247.name",
+   "jp": "ゼロス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:247.atk01",
+   "jp": "クリムゾン",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:248.name",
+   "jp": "ゼロス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:248.atk01",
+   "jp": "クリムゾン",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:248.atk02",
+   "jp": "シザーズツイスト",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:249.name",
+   "jp": "ゼロス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:249.atk01",
+   "jp": "レッドヘリックス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:250.name",
+   "jp": "ゼロス",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:250.atk01",
+   "jp": "レッドヘリックス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:251.name",
+   "jp": "破壊神",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:251.atk01",
+   "jp": "ダイナブラス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:251.atk02",
+   "jp": "ヘビーツイスト",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:252.name",
+   "jp": "ネメシスロード",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:252.atk01",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:252.atk02",
+   "jp": "シザーズクロス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:252.atk03",
+   "jp": "ウェーブアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:252.atk04",
+   "jp": "義憤の鎌",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:252.atk05",
+   "jp": "冥府への誘い",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:253.name",
+   "jp": "ネメシスロード",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:253.atk01",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:253.atk02",
+   "jp": "シザーズクロス",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:253.atk03",
+   "jp": "ウェーブアタック",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:253.atk04",
+   "jp": "義憤の鎌",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:253.atk05",
+   "jp": "冥府への誘い",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:254.name",
+   "jp": "死を司る者",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:254.atk01",
+   "jp": "極寒の裁き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:254.atk02",
+   "jp": "死神の鎌",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:254.atk03",
+   "jp": "闇の裁き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:255.name",
+   "jp": "ハイム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:255.atk01",
+   "jp": "ファングハイ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:256.name",
+   "jp": "ハイム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:256.atk01",
+   "jp": "ファングハイ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:257.name",
+   "jp": "ハイム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:257.atk01",
+   "jp": "ファングハイ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:258.name",
+   "jp": "セバスチャン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:258.atk01",
+   "jp": "ドゲザ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:259.name",
+   "jp": "セバスチャン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:259.atk01",
+   "jp": "ドゲザ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:260.name",
+   "jp": "セバスチャン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:260.atk01",
+   "jp": "ドゲザ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:261.name",
+   "jp": "バンパイアファット",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:261.atk01",
+   "jp": "怪力",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:261.atk02",
+   "jp": "押しつぶす",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:262.name",
+   "jp": "ベージュコウモリ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:262.atk01",
+   "jp": "こうもりふぉーゆー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:262.atk02",
+   "jp": "ぽかぽか",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:263.name",
+   "jp": "ベージュコウモリ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:263.atk01",
+   "jp": "こうもりふぉーゆー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:263.atk02",
+   "jp": "ぽかぽか",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:264.name",
+   "jp": "ベージュコウモリ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:264.atk01",
+   "jp": "こうもりふぉーゆー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:264.atk02",
+   "jp": "ぽかぽか",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:265.name",
+   "jp": "ベージュレッド",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:265.atk01",
+   "jp": "レッドバット",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:265.atk02",
+   "jp": "りーだーあたっく",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:266.name",
+   "jp": "ベージュイエロー",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:266.atk01",
+   "jp": "イエローバット",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:267.name",
+   "jp": "ベージュブラック",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:267.atk01",
+   "jp": "ブラックバット",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:268.name",
+   "jp": "ベージュグリーン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:268.atk01",
+   "jp": "グリーンバット",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:269.name",
+   "jp": "ゾルヴァ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:269.atk01",
+   "jp": "生命を摘む爪",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:270.name",
+   "jp": "ゾルヴァ（上）",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:270.atk01",
+   "jp": "終焉の炎",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:270.atk02",
+   "jp": "怨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:270.atk03",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:270.atk05",
+   "jp": "再生",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:271.name",
+   "jp": "ゾルヴァ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:271.atk01",
+   "jp": "終焉の炎",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:271.atk02",
+   "jp": "怨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:271.atk03",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:271.atk05",
+   "jp": "再生",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:272.name",
+   "jp": "ゾルヴァ（上）",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:272.atk01",
+   "jp": "終焉の炎",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:272.atk02",
+   "jp": "怨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:272.atk03",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:272.atk05",
+   "jp": "再生",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:273.name",
+   "jp": "ゾルヴァ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:273.atk01",
+   "jp": "終焉の炎",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:273.atk02",
+   "jp": "怨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:273.atk03",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:273.atk05",
+   "jp": "再生",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:274.name",
+   "jp": "ゾルヴァ（上）",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:274.atk01",
+   "jp": "終焉の炎",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:274.atk02",
+   "jp": "怨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:274.atk03",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:274.atk05",
+   "jp": "再生",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:275.name",
+   "jp": "ゾルヴァ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:275.atk01",
+   "jp": "終焉の炎",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:275.atk02",
+   "jp": "怨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:275.atk03",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:275.atk05",
+   "jp": "再生",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:276.name",
+   "jp": "グレイ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:276.atk01",
+   "jp": "紅蓮燕",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:276.atk02",
+   "jp": "風伯",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:276.atk03",
+   "jp": "霜衝刹",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:276.atk04",
+   "jp": "鳴神",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:277.name",
+   "jp": "プロキオン（上）",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:277.atk01",
+   "jp": "星光の矢",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:277.atk02",
+   "jp": "シャインノイズ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:277.atk03",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:278.name",
+   "jp": "プロキオン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:278.atk01",
+   "jp": "星光の矢",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:278.atk02",
+   "jp": "シャインノイズ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:278.atk03",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:279.name",
+   "jp": "プロキオン（上）",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:279.atk01",
+   "jp": "星光の矢",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:279.atk02",
+   "jp": "朽ちた骨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:279.atk03",
+   "jp": "腐食の雨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:279.atk04",
+   "jp": "侵食",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:279.atk05",
+   "jp": "自己修復",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:280.name",
+   "jp": "プロキオン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:280.atk01",
+   "jp": "星光の矢",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:280.atk02",
+   "jp": "朽ちた骨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:280.atk03",
+   "jp": "腐食の雨",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:280.atk04",
+   "jp": "侵食",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:280.atk05",
+   "jp": "自己修復",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:281.name",
+   "jp": "プロキオン（上）",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:281.atk01",
+   "jp": "星光の矢",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:281.atk02",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:281.atk03",
+   "jp": "未来への礎",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:281.atk04",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:281.atk05",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:281.atk06",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:281.atk11",
+   "jp": "魔力充填",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:281.atk12",
+   "jp": "充填率４０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:281.atk13",
+   "jp": "充填率７０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:281.atk14",
+   "jp": "充填完了",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:281.atk15",
+   "jp": "充填失敗",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:282.name",
+   "jp": "プロキオン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:282.atk01",
+   "jp": "星光の矢",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:282.atk02",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:282.atk03",
+   "jp": "未来への礎",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:282.atk04",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:282.atk05",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:282.atk06",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:282.atk11",
+   "jp": "魔力充填",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:282.atk12",
+   "jp": "充填率４０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:282.atk13",
+   "jp": "充填率７０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:282.atk14",
+   "jp": "充填完了",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:282.atk15",
+   "jp": "充填失敗",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:283.name",
+   "jp": "プロキオン（上）",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:283.atk01",
+   "jp": "星光の矢",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:283.atk02",
+   "jp": "ノーブルアイヴィ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:283.atk03",
+   "jp": "未来への礎",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:283.atk04",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:283.atk05",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:283.atk06",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:283.atk11",
+   "jp": "魔力充填",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:283.atk12",
+   "jp": "充填率４０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:283.atk13",
+   "jp": "充填率７０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:283.atk14",
+   "jp": "充填完了",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:283.atk15",
+   "jp": "充填失敗",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:284.name",
+   "jp": "プロキオン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:284.atk01",
+   "jp": "星光の矢",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:284.atk02",
+   "jp": "ノーブルアイヴィ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:284.atk03",
+   "jp": "未来への礎",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:284.atk04",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:284.atk05",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:284.atk06",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:284.atk11",
+   "jp": "魔力充填",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:284.atk12",
+   "jp": "充填率４０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:284.atk13",
+   "jp": "充填率７０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:284.atk14",
+   "jp": "充填完了",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:284.atk15",
+   "jp": "充填失敗",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:285.name",
+   "jp": "プロキオン（上）",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:285.atk01",
+   "jp": "リベンジテラー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:285.atk02",
+   "jp": "トラップスフィア",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:285.atk03",
+   "jp": "未来への礎",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:285.atk04",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:285.atk05",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:285.atk06",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:285.atk08",
+   "jp": "リベンジテラー解除",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:285.atk11",
+   "jp": "魔力充填",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:285.atk12",
+   "jp": "充填率４０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:285.atk13",
+   "jp": "充填率７０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:285.atk14",
+   "jp": "充填完了",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:285.atk15",
+   "jp": "充填失敗",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:286.name",
+   "jp": "プロキオン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:286.atk01",
+   "jp": "リベンジテラー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:286.atk02",
+   "jp": "トラップスフィア",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:286.atk03",
+   "jp": "未来への礎",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:286.atk04",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:286.atk05",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:286.atk06",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:286.atk08",
+   "jp": "リベンジテラー解除",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:286.atk11",
+   "jp": "魔力充填",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:286.atk12",
+   "jp": "充填率４０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:286.atk13",
+   "jp": "充填率７０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:286.atk14",
+   "jp": "充填完了",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:286.atk15",
+   "jp": "充填失敗",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:287.name",
+   "jp": "プロキオン（上）",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:287.atk01",
+   "jp": "理念の鞭",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:287.atk02",
+   "jp": "破滅への導き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:287.atk03",
+   "jp": "吸引",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:287.atk04",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:287.atk05",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:287.atk06",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:287.atk11",
+   "jp": "魔力充填",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:287.atk12",
+   "jp": "充填率４０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:287.atk13",
+   "jp": "充填率７０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:287.atk14",
+   "jp": "充填完了",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:287.atk15",
+   "jp": "充填失敗",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:288.name",
+   "jp": "プロキオン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:288.atk01",
+   "jp": "理念の鞭",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:288.atk02",
+   "jp": "破滅への導き",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:288.atk03",
+   "jp": "吸引",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:288.atk04",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:288.atk05",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:288.atk06",
+   "jp": "天叫地裂",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:288.atk11",
+   "jp": "魔力充填",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:288.atk12",
+   "jp": "充填率４０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:288.atk13",
+   "jp": "充填率７０％",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:288.atk14",
+   "jp": "充填完了",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:288.atk15",
+   "jp": "充填失敗",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:289.name",
+   "jp": "シルク",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:289.atk01",
+   "jp": "ターンスロー",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:290.name",
+   "jp": "シュテルン",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:290.atk01",
+   "jp": "排熱",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:290.atk02",
+   "jp": "暗斬刀",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:290.atk03",
+   "jp": "闇断刀",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:291.name",
+   "jp": "エクサ（上）",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:291.atk01",
+   "jp": "加粒子砲",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:291.atk02",
+   "jp": "自己修復",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:291.atk03",
+   "jp": "紫光弾",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:291.atk04",
+   "jp": "暴走",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:291.atk05",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:292.name",
+   "jp": "古代兵器エクサ",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:292.atk01",
+   "jp": "加粒子砲",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:292.atk02",
+   "jp": "自己修復",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:292.atk03",
+   "jp": "紫光弾",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:292.atk04",
+   "jp": "暴走",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:292.atk05",
+   "jp": "浄化",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:293.name",
+   "jp": "でかスライム（上）",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:293.atk01",
+   "jp": "スライムボール",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:293.atk02",
+   "jp": "スライムビーム",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:293.atk03",
+   "jp": "スライムスタンプ",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:294.name",
+   "jp": "でかスライム",
+   "en": "",
+   "max": 18
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:294.atk01",
+   "jp": "スライムボール",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:294.atk02",
+   "jp": "スライムビーム",
+   "en": "",
+   "max": 20
+  },
+  {
+   "id": "Battle/Enemy/EnemyData:294.atk03",
+   "jp": "スライムスタンプ",
+   "en": "",
+   "max": 20
+  }
+ ]
+}

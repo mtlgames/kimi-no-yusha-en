@@ -1,0 +1,195 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:00044",
+   "jp": "荒れてるわね。{nl}戦いのあともあるし、{nl}きっとここに間違いないわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:000ad",
+   "jp": "ああ。{nl}だが星の記憶はどこに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:000e5",
+   "jp": "はいはい。{nl}探せばいいんでしょ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}どーせ、その辺に転がってるわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:00166",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}なんだろう？{nl}嫌な感じがする。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:001b5",
+   "jp": "！？{nl}あら、なにかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:001fb",
+   "jp": "（魔物…{esc:09}{esc:20}…{esc:09}{esc:02}狙いはワンダさん…！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　ダメ、魔法じゃ間に合わない！！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:0025a",
+   "jp": "ワンダをかばう",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:0026a",
+   "jp": "叫んで報せる",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:002a5",
+   "jp": "ワンダさんっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:0030a",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:0031b",
+   "jp": "ワンダさん、大丈夫{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ケガはない？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:0034f",
+   "jp": "うん、ボクは平気だよ。{nl}{esc:02}ありがとう{esc:01}{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ティオちゃんこそ、大丈夫？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:003c5",
+   "jp": "ふふっ、わたしはソルシィエよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ヒザが震えてるけど…{nl}全然、平気{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}多分。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:0042c",
+   "jp": "タンゴ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物は！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:00452",
+   "jp": "今はまた、森の影に{esc:09}{esc:20}！{esc:09}{esc:02}{nl}申し訳ありません。{nl}油断していました。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:0049f",
+   "jp": "みんな、集まって！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}きっと、また来るはず。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:004dd",
+   "jp": "わかりました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者様のため、従者として{nl}力をふるわせてもらいます！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:00558",
+   "jp": "ワンダさんっ{esc:09}{esc:20}！{esc:09}{esc:02}　あぶないっっ！！！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:0059f",
+   "jp": "！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:005de",
+   "jp": "任せてっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:00649",
+   "jp": "勇者様{esc:09}{esc:20}！{esc:09}{esc:02}　ご無事ですか！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:00676",
+   "jp": "大丈夫、アロマが助けてくれた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:0069f",
+   "jp": "ううん、アタシは助けただけ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオが叫ばなかったら、{nl}アタシでも間に合わなかったかもね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:0070a",
+   "jp": "そっか…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:0071f",
+   "jp": "ただ、残念ながら魔物も無事。{nl}ほとんど無傷なはずよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:0075d",
+   "jp": "……今は、隙を狙ってる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…森の影から…{esc:09}{esc:20}…{esc:09}{esc:02}また来るわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon06/Floor02/DungeonTalk.dat/01:007ad",
+   "jp": "勇者様を狙うとは…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}許せん！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

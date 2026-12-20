@@ -1,0 +1,139 @@
+{
+ "source": "data/_Data/Event/Town/Town01/Talk/Talk.dat/Chara02No00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00048",
+   "jp": "ああ、ちょっと、あんた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}聞きたいことがあるんだけど、{nl}今、いいかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:0009d",
+   "jp": "ええ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:000a3",
+   "jp": "忙しいからダメよ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:000d1",
+   "jp": "そうかい。それじゃ{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:000ff",
+   "jp": "もし、世界が明日、滅びるとしたら、{nl}あんたはなにをするかい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00152",
+   "jp": "え…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00163",
+   "jp": "さ、答えを。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00187",
+   "jp": "そ、そうねぇ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:001af",
+   "jp": "おとうさまやじいと話や食事をしたり、{nl}友達と遊んだり、いたずらしたり、{nl}買い物したり、あとは{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:0021c",
+   "jp": "もう、いいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00242",
+   "jp": "そ、そう…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00266",
+   "jp": "今、言ったように、{nl}あんたにはまだやりたいことが{nl}たくさんあるんだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:002c2",
+   "jp": "え、ええ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:002e6",
+   "jp": "今、魔王が復活するとか{nl}言われてるけど、そのときまでに、{nl}後悔しないように生きなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00350",
+   "jp": "死んでからじゃ、{nl}なにもできないからね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:0038f",
+   "jp": "わ、わかったわ。{nl}そうさせてもらうわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:003bf",
+   "jp": "そ、それじゃ、{nl}わたしたちは失礼させてもらうわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00406",
+   "jp": "ああ。がんばんなよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town01/Talk/Talk.dat/Chara02No00:00439",
+   "jp": "そうかい。{nl}冷たいねぇ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

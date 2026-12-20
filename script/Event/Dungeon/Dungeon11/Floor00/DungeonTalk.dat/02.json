@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/02:00042",
+   "jp": "それじゃ、フィジェさん。{nl}頼んだわよ{esc:09}{esc:20}？{esc:09}{esc:02}　扉を開けてちょうだい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/02:000b2",
+   "jp": "はい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/02:00107",
+   "jp": "{esc:0F}{esc:0E}{esc:10}終わりました。{nl}これで、中に入れます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/02:0014a",
+   "jp": "えっ{esc:09}{esc:20}…{esc:09}{esc:02}本当にもう終わり{esc:09}{esc:20}？{esc:09}{esc:02}{nl}これで入れるの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/02:0019b",
+   "jp": "（なにか変わったようには{nl}　見えないんだけど…）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/02:00203",
+   "jp": "行こうよ、ティオちゃん。{nl}きっと入れるよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/02:00262",
+   "jp": "はい。ワンダさんの言う通りです。{nl}そのまま進んでみてください。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/02:002ba",
+   "jp": "う、うん。それじゃあ…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}行くわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

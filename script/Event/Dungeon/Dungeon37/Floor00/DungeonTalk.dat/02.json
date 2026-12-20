@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:00044",
+   "jp": "～♪",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:00076",
+   "jp": "ティオちゃん、ウキウキしてるね。{nl}そんなにうれしいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:000b6",
+   "jp": "あったり前じゃない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わたしの憧れの人よ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:00101",
+   "jp": "そうなんだ。{nl}じゃあ、楽しみだね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:0012d",
+   "jp": "ええ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:0016f",
+   "jp": "おい、浮かれるのはいいが、{nl}{esc:05}会えるかも{esc:01}という程度だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あまり過度に期待するな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:001fb",
+   "jp": "う…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そ、それはそうだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon37/Floor00/DungeonTalk.dat/02:0025e",
+   "jp": "まぁまぁ。{nl}さ、{esc:03}聖者の像{esc:01}、探しに行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

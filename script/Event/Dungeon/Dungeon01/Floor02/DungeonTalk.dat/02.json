@@ -1,0 +1,195 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00047",
+   "jp": "ふぅ、やっと倒せたわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも変よね、どうして魔物が{nl}船の部品なんて盗んだのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:000cf",
+   "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}不思議だけど、きっとこれで{nl}飛空船も出発できるよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:0012a",
+   "jp": "まぁね。{nl}でも、やっぱり気になるじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:0016b",
+   "jp": "今回のことといい、{nl}遺跡で会った魔物といい、{nl}おかしなことが多すぎるもの…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:001d0",
+   "jp": "そうだね。{nl}だったら、ちゃんと確かめに行こうよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00217",
+   "jp": "ええ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それじゃまずは、この船の部品ってのを{nl}船長さんに届けてあげないと。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:0027f",
+   "jp": "…でも、こんな大きいものを{nl}持って帰るなんて、なんだか面倒ね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:002d4",
+   "jp": "どうして{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ティオちゃんのホウキに乗せれば{nl}ラクチンだと思うよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00332",
+   "jp": "ビューっと街までひとっ飛びっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}すごいね、ティオちゃん！{nl}マジックドライバー大活躍！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:003a4",
+   "jp": "あのね{esc:09}{esc:20}…{esc:09}{esc:02}いくらわたしが魔法学園首席の{nl}{esc:05}マジックドライバー{esc:01}だからって、{nl}そんなこと、できるわけないでしょ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:0042e",
+   "jp": "えー！？　そんなに重くないのに…。{nl}どうして？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00473",
+   "jp": "ワンダさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさかとは思うけど…あなた{esc:09}{esc:20}、{esc:09}{esc:02}{nl}形重くらいは知ってるわよね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:004e1",
+   "jp": "ケイジュー？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00505",
+   "jp": "し、信じられない！？{nl}本当に知らないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00544",
+   "jp": "うん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00562",
+   "jp": "はぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}形重も知らないなんて…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:005a3",
+   "jp": "いい{esc:09}{esc:20}？{esc:09}{esc:02}　形重っていうのはね、{nl}魔力がかかった道具{nl}（アーティファクト）の性質なの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00606",
+   "jp": "そういった力を使って{nl}わたしたちマジックドライバーは{nl}空を飛ぶの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:0065e",
+   "jp": "ようするに、{nl}物の形や大きさに合わせて、{nl}飛ぶための魔法を作るってわけね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:006be",
+   "jp": "魔力がかかった道具{esc:09}{esc:20}、{esc:09}{esc:02}{nl}例えばこのホウキは{esc:05}重さ{esc:01}じゃなくて{nl}{esc:05}形{esc:01}で判断してるの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00721",
+   "jp": "これが、形が重さになる単位、{esc:05}形重{esc:01}よ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00761",
+   "jp": "つまり、いくら重いものでも、形さえ{nl}合っていれば、飛ばすことができるの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:007c0",
+   "jp": "どう、理解できたかしら{esc:09}{esc:20}？{esc:09}{esc:02}　この大陸で{nl}魔法を使う人には、常識中の常識だと{nl}思ってたんだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:0083c",
+   "jp": "うーん。{nl}なんとなくだけど…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00871",
+   "jp": "ティオちゃんが、ここじゃ全然{nl}役に立たないことはわかったよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:008c4",
+   "jp": "ぐっ……うるさいわね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}わかったなら、さっさと街に戻るわよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:0091f",
+   "jp": "うん！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

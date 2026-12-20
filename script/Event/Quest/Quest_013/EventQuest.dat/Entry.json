@@ -1,0 +1,139 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_013/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:0004f",
+   "jp": "さっそく説明させてもらう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}依頼内容は、早い話が盗賊退治って{nl}ところだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:000aa",
+   "jp": "{esc:05}荒廃の遺跡{esc:01}を根城にして{nl}襲撃してくる盗賊団を、{nl}なんとかして欲しいんだとさ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:00110",
+   "jp": "だだし、依頼主はドワーフたちだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}異種族からの依頼なんで、{nl}くれぐれも慎重に頼むぜ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:00182",
+   "jp": "平気、平気{esc:09}{esc:20}。{esc:09}{esc:02}こっちには{nl}ドランコさんや奥さんもいるんだし、{nl}そんな心配いらないわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:001f4",
+   "jp": "ドワーフの仲間連れか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}そいつは心強い！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:0023b",
+   "jp": "それじゃあ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}事情のほうも、わかってるんだろ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:002ac",
+   "jp": "いや、初耳だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そもそもドワーフ族が、盗賊程度に{nl}後れをとるとは思えないが…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:0033c",
+   "jp": "それは、{nl}わたくしが説明いたしますわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:0037b",
+   "jp": "確かに、戦って済ませることも{nl}できたのですが、わたくしたちは、{nl}それを望んでおりませんの。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:003eb",
+   "jp": "そこで、こちらのギルドに{nl}お願いすることにしたのですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:00460",
+   "jp": "同じ人間同士なら、{nl}話し合いで解決できるって{nl}思ったんだね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:004b2",
+   "jp": "はい～、この依頼には、{nl}無駄な血を流したくないという願いが{nl}込められているのですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:00542",
+   "jp": "ま、なるべく穏便に盗賊たちを{nl}止めてくれってわけだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:005b1",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:005d3",
+   "jp": "そうだね。{nl}戦わなくていいなら、それが一番だよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:0063e",
+   "jp": "ええ。そうですわ～。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:0068e",
+   "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}わかった。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:006c0",
+   "jp": "もう一度確認させてくれ。{nl}賊どもの根城は、どこの遺跡だ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_013/EventQuest.dat/Entry:00733",
+   "jp": "{esc:05}荒廃の遺跡{esc:01}さ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}気をつけて行ってこいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

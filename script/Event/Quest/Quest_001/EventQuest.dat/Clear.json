@@ -1,0 +1,153 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_001/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:0004f",
+   "jp": "ティ、ティオ様{esc:09}{esc:20}！{esc:09}{esc:02}{nl}おかえりなさいませ。{nl}ど、どうでしたか…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:000a9",
+   "jp": "一通り聞いてきたわ。{nl}はい、これ、メモよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:000ea",
+   "jp": "あ、ありがたくちょうだいします{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こ{esc:09}{esc:20}…{esc:09}{esc:02}こんなに取って来て{nl}くださったんですね！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:0018f",
+   "jp": "おいおい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}依頼人なんだから、{nl}相手がどうであれ堂々としてろよ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00229",
+   "jp": "依頼人も喜んでるし…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほらよ、報酬だ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00273",
+   "jp": "{esc:03}やくそう{esc:01}を{nl}３個手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:002a1",
+   "jp": "{esc:03}聖者の十字架{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:002f8",
+   "jp": "あ、あの{esc:09}{esc:20}…{esc:09}{esc:02}ティオ様…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:0032e",
+   "jp": "なぁに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00341",
+   "jp": "そ、その…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00358",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00386",
+   "jp": "ハッキリいいなさいよ！{nl}イライラするじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:003cb",
+   "jp": "は、はい！{nl}申し訳ございませんっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00406",
+   "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}普通に接してくれて構わないから{nl}ちゃんと言ってくれる？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:0045d",
+   "jp": "あ、ありがとうございます！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:0048f",
+   "jp": "父君に今後ともアカツキ屋を{nl}よろしくお願いしますと{nl}お伝えいただけますか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:004ef",
+   "jp": "ふふっ、それくらい別にいいわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}次も何かあったら引き受けてあげる。{nl}でも、報酬はちゃんとちょうだいね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00575",
+   "jp": "もちろんです！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:005bf",
+   "jp": "またなにかあったら{nl}頼むぜ。お嬢ちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:005fe",
+   "jp": "ええ。{nl}さ、マー、行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_001/EventQuest.dat/Clear:00656",
+   "jp": "マー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

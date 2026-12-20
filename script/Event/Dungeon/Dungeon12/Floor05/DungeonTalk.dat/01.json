@@ -1,0 +1,62 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:00053",
+   "jp": "水のニオイが強くなってきた。{nl}そろそろ、泉が近いはずだよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:000b7",
+   "jp": "そうね。{nl}水面が揺れる音も感じるし、{nl}間違いなさそうね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:00123",
+   "jp": "あなたたち、そんなのよくわかるわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まぁ、いいわ。{nl}早く進みましょう？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:001b5",
+   "jp": "ま、待ってください{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ以上進むと、ガーディアンとの{nl}戦いになります。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:0021b",
+   "jp": "皆さん、準備はいいですか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:00241",
+   "jp": "いいわ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:00249",
+   "jp": "まだ",
+   "en": "",
+   "max": 255,
+   "op": "choice"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:0028e",
+   "jp": "では行きましょう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

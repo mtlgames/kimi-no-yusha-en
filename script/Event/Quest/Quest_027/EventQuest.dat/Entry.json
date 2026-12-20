@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_027/EventQuest.dat/Entry.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Entry:0004f",
+   "jp": "じゃあ、早速だが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}この花を、{esc:05}星海の海岸{esc:01}に{nl}届けてきて欲しいんだ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Entry:000b2",
+   "jp": "{esc:03}花束{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Entry:000f1",
+   "jp": "わかったわ。{nl}でも、なんで自分で届けないの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Entry:00134",
+   "jp": "オレだって色々と忙しいんだ。{nl}ほらほら、早く行ってこい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Entry:001a7",
+   "jp": "ねぇ、おじさん。{nl}海岸のどこに届ければいいの？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Entry:001ec",
+   "jp": "行けばわかるさ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_027/EventQuest.dat/Entry:00214",
+   "jp": "わかった。それじゃ、みんな行こう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

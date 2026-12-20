@@ -1,0 +1,13 @@
+{
+ "source": "data/_Data/Script/Dungeon/Dn_10/Fl_03.dat/05.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Script/Dungeon/Dn_10/Fl_03.dat/05:0000d",
+   "jp": "全ての結界を解除することで扉は開く。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

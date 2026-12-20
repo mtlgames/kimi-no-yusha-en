@@ -1,0 +1,272 @@
+{
+ "source": "data/_Data/Event/Chapter/Chapter.dat/Chapter06.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:0004b",
+   "jp": "慟哭の塔で魔族を倒し、{nl}その後、一緒に旅をすることになった{nl}アロマとセラ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:0009e",
+   "jp": "星の記憶の力を知った一行は、{nl}星の記憶集めをすることにし{esc:0F}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:000f3",
+   "jp": "手がかりを求め、{nl}ティアンディリーへ戻った。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00184",
+   "jp": "ダゴンキングが墜ちたか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それにしても、{nl}やつが裏切りを企てていたとはな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00203",
+   "jp": "元々、不穏な行動の多いやつだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}裏切りの可能性は{nl}考えておくべきだったかもしれぬ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00266",
+   "jp": "だが、むしろ気になるのは{nl}勇者を名乗るあの連中。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:002a0",
+   "jp": "まったくもってイレギュラーな存在よ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:002fc",
+   "jp": "{esc:09}{esc:09}……………………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:0034d",
+   "jp": "さて、我の計画も、じき仕上げに入る{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そろそろ{nl}星海に戻らせてもらうとしよう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:003ac",
+   "jp": "人間どもの抵抗も考えられ、{nl}客人も訪れる頃合だ…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00428",
+   "jp": "我の全ての行動は、{nl}魔王様復活のために！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:0045a",
+   "jp": "{esc:09}{esc:0C}…{esc:09}{esc:20}…{esc:09}{esc:02}ユ{esc:09}{esc:0C}…………{esc:09}{esc:20}…{esc:09}{esc:02}ケ{esc:09}{esc:0C}………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:0049b",
+   "jp": "仰せのままに。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:0050c",
+   "jp": "さー！　はりきって{nl}星の記憶探しの再開よー！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:0054f",
+   "jp": "魔物なんかに渡すわけにはいかないわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}みんなの力を合わせて、{nl}断固阻止あるのみよ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:005bf",
+   "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　でも、ドランコさんたちとは{nl}もう、お別れなのよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}例の魔物は退治しちゃったんだし…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00654",
+   "jp": "いいえ、ティオさま{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これはもはや、ドワーフだけの{nl}問題ではありません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:006db",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:006fd",
+   "jp": "この人とわたくしは、一族を代表して、{nl}皆さまのお手伝いを{nl}させていただきますわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00784",
+   "jp": "（一族って…どう見ても、奥さんは{nl}　ネコにしか見えないのよね）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:007fa",
+   "jp": "よかった！{nl}これからもよろしくね。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00851",
+   "jp": "（コクリ）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00891",
+   "jp": "ねぇねぇ。それで、例のお宝{esc:09}{esc:20}！{esc:09}{esc:02}{nl}じゃなくて、星の記憶ってのは、{nl}どうやって探せばいいのかしら？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00929",
+   "jp": "以前は、{nl}勇者に関係ある場所を探したが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}今回は一つ、新しい手がかりがある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00986",
+   "jp": "星の記憶で、凶暴化した魔物たちだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そしてこの街には、そういった魔物の{nl}情報を扱う場所がある。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00a20",
+   "jp": "ギルドだね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それじゃ、いつものおじさんに{nl}話を聞きに行こう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00ac3",
+   "jp": "おう、昨日の今日で、もう仕事か{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それで、今日はなんの用だい？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00b20",
+   "jp": "この前と同じ質問になるのだが、{nl}実は{esc:0F}{esc:0E}{esc:10}",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00b90",
+   "jp": "なるほど。それっぽい話なら、{nl}いくつか新しい情報が入ってるぜ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00be5",
+   "jp": "ええと{esc:09}{esc:20}…{esc:09}{esc:02}魔物に商品を奪われた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}街道沿いで旅人が襲われた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}平原で魔物の集団を見かけた。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00c6b",
+   "jp": "弱いな{esc:09}{esc:20}…{esc:09}{esc:02}決め手に欠ける。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00c96",
+   "jp": "それと、もう一つ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}暗紫の森{esc:01}で、行方不明者続出。{nl}現在までで２１人。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00cfc",
+   "jp": "輸送隊が消息不明らしいな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}捜索隊も出たそうだが、{nl}こいつらも、戻って来ない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00d5b",
+   "jp": "凶暴な魔物に襲われて{nl}壊滅なんて噂もあるな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00d9e",
+   "jp": "決まりだな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00de6",
+   "jp": "うん。{nl}{esc:05}暗紫の森{esc:01}だね。行こう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00e1f",
+   "jp": "もう止めねえよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そう言うと思ってたからな。{nl}あんたらならやれる{esc:09}{esc:20}…{esc:09}{esc:02}信じてるぜ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Chapter/Chapter.dat/Chapter06:00ecc",
+   "jp": "やれやれ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それにしても、あいつら一体何者だ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}本物の勇者…{esc:09}{esc:20}…{esc:09}{esc:02}いや、まさかな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

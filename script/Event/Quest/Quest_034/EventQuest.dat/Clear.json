@@ -1,0 +1,160 @@
+{
+ "source": "data/_Data/Event/Quest/Quest_034/EventQuest.dat/Clear.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:0004f",
+   "jp": "よう、おかえり。どうだった？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:00083",
+   "jp": "どうもこうもないわよー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あの悪運が人にも伝染するなんて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}色々とひどい目にあったわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:00101",
+   "jp": "せ、説明しなかったっけか？{nl}ま、まぁ{esc:09}{esc:20}…{esc:09}{esc:02}落ち着けって…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:0017a",
+   "jp": "あ、マスター！　これ、見てください{esc:09}{esc:20}！{esc:09}{esc:02}{nl}女神像ですよ！　女神像！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これで僕も人並みの人生を送れます！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:00204",
+   "jp": "あ、ああ…よかったな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}効果あるといいな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:00242",
+   "jp": "ええ！{nl}本当にありがとうございました{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それじゃ、僕はこれで…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:002a0",
+   "jp": "おう、またなにかあったら来いよー。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:002cd",
+   "jp": "では。{nl}さようなら、皆さん！{nl}お世話になりました！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:0034c",
+   "jp": "ほら、これ報酬だ。{nl}これでまた、一人の人間が{nl}救われたな。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:0038f",
+   "jp": "ありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…踏んだり蹴ったりだけど、{nl}あの人が幸せそうで良かったわ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:003f9",
+   "jp": "{esc:03}４３００ＴＩＭ{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:00429",
+   "jp": "{esc:03}魔法の帽子{esc:01}を{nl}手に入れた！",
+   "en": "",
+   "max": 255,
+   "op": "caption"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:0047e",
+   "jp": "ねぇ、ティオちゃん。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:004aa",
+   "jp": "なぁに？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:004c1",
+   "jp": "このテーブルの上のって{esc:09}{esc:20}…{esc:09}{esc:02}{nl}女神像…だよね…。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:0050c",
+   "jp": "あっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あの人！　大事な像を{nl}忘れて行っちゃったんだわ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:0056f",
+   "jp": "ギャーッ！{nl}誰か、た、助けてぇ～～～～！！{nl}ヒイイィィィィィ～～～！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:005be",
+   "jp": "グルルルルルッ！{nl}ワンワン！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:005f7",
+   "jp": "さ、さっそく、{nl}大変な目にあってるわね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:0065a",
+   "jp": "ティオ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}自らの注意力不足が不幸を呼ぶという{nl}俺の話もまんざら嘘ではないだろう。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:006ec",
+   "jp": "そ、そんなことより。{nl}は、早く渡しに行ってあげようっ！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Quest/Quest_034/EventQuest.dat/Clear:00732",
+   "jp": "お、お助けぇ～～～っ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

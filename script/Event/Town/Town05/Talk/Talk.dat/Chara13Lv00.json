@@ -1,0 +1,167 @@
+{
+ "source": "data/_Data/Event/Town/Town05/Talk/Talk.dat/Chara13Lv00.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:0005d",
+   "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　お弁当だ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:000c2",
+   "jp": "うわっ！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:00115",
+   "jp": "ちょっと、気をつけなさいよ！{nl}あぶないじゃない！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:00172",
+   "jp": "（ビクッ！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:001bf",
+   "jp": "ティオちゃん、ケガとかしてないし。{nl}別にいいよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:00224",
+   "jp": "勇者様の言うとおり。{nl}子供を脅かすとはなにごとだ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}従者として恥を知れっ！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:002b2",
+   "jp": "（ビクッ！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:002ff",
+   "jp": "なによ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}大きな声を出して、脅かしてるのは{nl}タンゴさんのほうでしょう！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:00365",
+   "jp": "なんだと{esc:09}{esc:20}！{esc:09}{esc:02}{nl}キミというやつは…{nl}俺に責任をなすりつけるつもりか！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:003ea",
+   "jp": "（ビクッ！）",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:00437",
+   "jp": "ティオちゃん！　タンゴ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}二人とも、そんなに怒っちゃダメだよ？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:00494",
+   "jp": "う…わかったわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:004e2",
+   "jp": "俺としたことが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一生の不覚…申し訳ありません。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:00533",
+   "jp": "わかってくれればいいんだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それと、{nl}キミもこれからは気をつけてね？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:005b8",
+   "jp": "う、うん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ごめんなさい。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:00611",
+   "jp": "こちらも、思わず声を荒げてしまった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すまなかったな、少年。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:0068d",
+   "jp": "わたしも、脅かしちゃってゴメンね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それと…これはあなたの分。{nl}今度は、ちゃんと受け取って？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:00707",
+   "jp": "あ…お弁当！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:0072d",
+   "jp": "ありがとう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}お兄ちゃん、それとお姉ちゃん。{nl}それじゃ、またね！！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:007b3",
+   "jp": "こ、こら！　またそんなに慌てて！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:00800",
+   "jp": "行ってしまったか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}彼は、{nl}本当にわかってくれたのだろうか？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:0087a",
+   "jp": "まぁまぁ。{nl}元気がいいのは、悪いことじゃないよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Town/Town05/Talk/Talk.dat/Chara13Lv00:008c1",
+   "jp": "そんなことよりお弁当も届けたんだし、{nl}さぁ、次の人の所に行こう！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}

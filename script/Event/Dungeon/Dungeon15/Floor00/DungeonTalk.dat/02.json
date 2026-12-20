@@ -1,0 +1,55 @@
+{
+ "source": "data/_Data/Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/02.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/02:00047",
+   "jp": "うわぁ{esc:09}{esc:09}………。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/02:00071",
+   "jp": "すごいね！",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/02:000a9",
+   "jp": "なによこれ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}全然、景色が変わっちゃったじゃない。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/02:0011a",
+   "jp": "こ{esc:09}{esc:20}…{esc:09}{esc:02}これは…！？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/02:0014a",
+   "jp": "常用結界の永久化に封印を重ねていた？{nl}しかも、視覚作用まで…幻覚効果か{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いや、むしろこれは転視効果では…？",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/02:001f2",
+   "jp": "あ、あの{esc:09}{esc:20}…{esc:09}{esc:02}あの、急いでください！{nl}早く下に降りないと{nl}また、結界が閉じてしまいます。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  },
+  {
+   "id": "Event/Dungeon/Dungeon15/Floor00/DungeonTalk.dat/02:00282",
+   "jp": "ほら、タンゴさん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いつまでもブツブツ言ってないで、{nl}さっさと進むわよ。",
+   "en": "",
+   "max": 255,
+   "op": "msg"
+  }
+ ]
+}
