@@ -5,35 +5,35 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor00/DungeonTalk.dat/01:00042",
    "jp": "ねぇ、どうしてさっきから、{nl}クネクネとまわり道ばかりしてるの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}普通にまっすぐ進めばいいじゃない。",
-   "en": "",
+   "en": "Hey, why do we keep{nl}zigzagging all over the place{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Why not just go straight ahead?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor00/DungeonTalk.dat/01:000d5",
    "jp": "そのことか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}この辺りは、結界が張られている。",
-   "en": "",
+   "en": "Oh, that..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Barriers have been set up here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor00/DungeonTalk.dat/01:00127",
    "jp": "結界？{nl}そんなもの、どこにも見えないけど…",
-   "en": "",
+   "en": "Barriers?{nl}I don't see anything like that...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor00/DungeonTalk.dat/01:00189",
    "jp": "でも、通ろうとすると{nl}カベみたいに弾かれちゃうんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにもないように見えるのにね。",
-   "en": "",
+   "en": "But when you try to walk through,{nl}it bounces you back like a wall{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Even though you can't see anything.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor00/DungeonTalk.dat/01:001fe",
    "jp": "はいはい。それを避けながら{nl}進まなくちゃならないんでしょ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いいわよ、やってやろうじゃないの！",
-   "en": "",
+   "en": "Yeah, yeah. So we have to go{nl}around them as we go, right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Fine, bring it on!",
    "max": 255,
    "op": "msg"
   }

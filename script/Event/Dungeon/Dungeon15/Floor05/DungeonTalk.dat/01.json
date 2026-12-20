@@ -194,7 +194,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00a4e",
    "jp": "うふふっ{nl}賞金をかけるとしたら{nl}いくらくらいになるのかしら？",
-   "en": "",
+   "en": "Ufufu.{nl}If someone put a bounty on it,{nl}how much do you think it'd fetch?",
    "max": 255,
    "op": "msg"
   },
@@ -208,28 +208,28 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00ade",
    "jp": "どちらにせよ。{nl}勇者様のために、{nl}先に進むことに変わりはない。",
-   "en": "",
+   "en": "Either way.{nl}For the Hero's sake, we press on.{nl}That does not change.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00b4e",
    "jp": "どうして、うちのメンバーは{nl}こんなに図太いのよ！",
-   "en": "",
+   "en": "Why is everyone in this party{nl}so thick-skinned!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00bab",
    "jp": "ね、ティオちゃん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}このまま進んだら、{nl}今の大きいのに会えるかな？",
-   "en": "",
+   "en": "Hey, Tio-chan{esc:09}{esc:20}?{esc:09}{esc:02}{nl}If we keep going, do you think{nl}we'll meet that big one again?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor05/DungeonTalk.dat/01:00c0b",
    "jp": "会えなくていいわよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ほら、変なこと言ってないで{nl}先に進むわよ！",
-   "en": "",
+   "en": "I'd rather we didn't..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come on, quit saying weird stuff{nl}and let's keep moving!",
    "max": 255,
    "op": "msg"
   }

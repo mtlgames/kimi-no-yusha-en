@@ -5,35 +5,35 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00044",
    "jp": "いないわねぇー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一体、どこにいるのかしらー…？",
-   "en": "",
+   "en": "It's not heeere..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Where in the world could it beee...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:000a8",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}おい。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Hey.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:000ee",
    "jp": "グレイ…。{nl}うん、そうだね。",
-   "en": "",
+   "en": "Gray...{nl}Yeah, you're right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00142",
    "jp": "ワンダさん{esc:09}{esc:20}？{esc:09}{esc:02}　どうかしたの？",
-   "en": "",
+   "en": "Wanda-san{esc:09}{esc:20}?{esc:09}{esc:02} What's wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00175",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}なにかが近づいてくる！",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Something's coming!",
    "max": 255,
    "op": "msg"
   },
@@ -54,49 +54,49 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00265",
    "jp": "な{esc:09}{esc:20}…{esc:09}{esc:02}なんだエルグかぁー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もう{esc:09}{esc:20}…{esc:09}{esc:02}驚かさないでよー…。",
-   "en": "",
+   "en": "Wh{esc:09}{esc:20}...{esc:09}{esc:02}oh, it's just an Elk..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Geez{esc:09}{esc:20}...{esc:09}{esc:02}don't scare me like that...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:002dd",
    "jp": "でも、珍しいわね。{nl}エルグがこんな人前に現れるなんて。",
-   "en": "",
+   "en": "But that's rare.{nl}Elk hardly ever show up near people.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00340",
    "jp": "そうなの？{nl}いかにもいそうな場所なんだけどな。",
-   "en": "",
+   "en": "Really?{nl}This looks like just their kind{nl}of place, though.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00385",
    "jp": "魔物が街のまわりを{nl}徘徊するようになってから、{nl}森で見る機会が少なくなってたのよ。",
-   "en": "",
+   "en": "Ever since monsters started prowling{nl}around the towns, you hardly get{nl}to see them in the forest anymore.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:003ed",
    "jp": "そっか…{esc:09}{esc:20}。{esc:09}{esc:02}棲みか{esc:09}{esc:20}…{esc:09}{esc:02}{nl}奪われちゃってるんだね…。",
-   "en": "",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02} Their home{esc:09}{esc:20}...{esc:09}{esc:02}{nl}it's been taken from them...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00435",
    "jp": "…そうね。{nl}かわいそうね…。",
-   "en": "",
+   "en": "...Yeah.{nl}Poor things...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:0048c",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}逃げられる場所があるだけマシだ。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}They have somewhere to run.{nl}That is something.",
    "max": 255,
    "op": "msg"
   },
@@ -124,14 +124,14 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:0056a",
    "jp": "ワンダさん…？",
-   "en": "",
+   "en": "Wanda-san...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00590",
    "jp": "し、静かに。",
-   "en": "",
+   "en": "Sh-shh. Quiet.",
    "max": 255,
    "op": "msg"
   },
@@ -145,28 +145,28 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:005e1",
    "jp": "ねぇ、一体どうしたの？",
-   "en": "",
+   "en": "Hey, what's going on?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00602",
    "jp": "声が聞こえる…。",
-   "en": "",
+   "en": "I hear a voice...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:0062a",
    "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　聞こえないわよ？",
-   "en": "",
+   "en": "Huh...{esc:09}{esc:20}?{esc:09}{esc:02} I don't hear anything.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00662",
    "jp": "…でも…。",
-   "en": "",
+   "en": "...But...",
    "max": 255,
    "op": "msg"
   },
@@ -180,35 +180,35 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:006ad",
    "jp": "あ、ほら！",
-   "en": "",
+   "en": "There, listen!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:006cf",
    "jp": "いいえ。聞こえないわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}も、もしかして、魔物…？",
-   "en": "",
+   "en": "No. I don't hear it..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}C-could it be a monster...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00720",
    "jp": "わからない。{nl}でも{esc:09}{esc:20}…{esc:09}{esc:02}警戒だけはしておいて。",
-   "en": "",
+   "en": "I don't know.{nl}But{esc:09}{esc:20}...{esc:09}{esc:02}stay on your guard.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00769",
    "jp": "え、ええ…。",
-   "en": "",
+   "en": "O-okay...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:00780",
    "jp": "この奥から、聞こえるみたいだ。{nl}行ってみよう。",
-   "en": "",
+   "en": "It sounds like it's coming from{nl}further in. Let's go see.",
    "max": 255,
    "op": "msg"
   }

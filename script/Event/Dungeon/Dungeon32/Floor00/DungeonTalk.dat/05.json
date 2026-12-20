@@ -5,105 +5,105 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:0004f",
    "jp": "どこにいるのかしら…？",
-   "en": "",
+   "en": "Where could it be...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:00070",
    "jp": "考えても仕方ないよ。{nl}今は、とにかく捜そう。",
-   "en": "",
+   "en": "No use thinking about it.{nl}For now, let's just look.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:000b3",
    "jp": "そうね。",
-   "en": "",
+   "en": "You're right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:000c6",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:00115",
    "jp": "あなたもお願いね。{nl}見つけたらすぐに教えるのよ。",
-   "en": "",
+   "en": "I'm counting on you too.{nl}Tell me the moment you find it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:0015c",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:0017a",
    "jp": "じゃあ、行きましょ{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Okay, let's g{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:001a1",
    "jp": "ちょっと待つんじゃ！",
-   "en": "",
+   "en": "Hold on there, I say!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:001d0",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:00229",
    "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}はぁ{esc:09}{esc:20}…{esc:09}{esc:02}やっと追いついた。",
-   "en": "",
+   "en": "*huff*{esc:09}{esc:20}...{esc:09}{esc:02}*puff*{esc:09}{esc:20}...{esc:09}{esc:02}finally caught up.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:00262",
    "jp": "あなたは…？",
-   "en": "",
+   "en": "And you are...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:00279",
    "jp": "ワシか{esc:09}{esc:20}？{esc:09}{esc:02}　ワシはこの件の依頼人じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワシがいないとメルかどうか判断{nl}できないからのぅ。",
-   "en": "",
+   "en": "Me{esc:09}{esc:20}?{esc:09}{esc:02} Why, I'm the client{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Without me, you can't tell whether{nl}it's Mel or not, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:002ea",
    "jp": "マスターとも話して{nl}同行するつもりじゃったんだが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お主ら行動に移すのが早すぎじゃ…。",
-   "en": "",
+   "en": "I told the Master I'd be coming{nl}along with you, but{esc:09}{esc:20}...{esc:09}{esc:02}{nl}you young'uns move far too fast...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:00384",
    "jp": "早く見つけてあげなきゃって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}きっと、その子は寂しい思いを{nl}していると思ったんだ。",
-   "en": "",
+   "en": "I just thought we had to find her{nl}fast{esc:09}{esc:20}.{esc:09}{esc:02} I bet she's feeling{nl}really lonely.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/05:003e9",
    "jp": "その気持ち、感謝するぞい。{nl}さぁ、捜しに行くのじゃ。",
-   "en": "",
+   "en": "I'm grateful for that, sonny.{nl}Now then, off we go to find her.",
    "max": 255,
    "op": "msg"
   }

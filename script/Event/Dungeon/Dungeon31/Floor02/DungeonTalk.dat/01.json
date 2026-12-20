@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:0003c",
    "jp": "結構上がってきたんじゃない{esc:09}{esc:20}？{esc:09}{esc:02}{nl}外はどうなってるのかしら？",
-   "en": "",
+   "en": "We've climbed pretty high, huh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I wonder what it's like outside?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:0009a",
    "jp": "みんな、外見て！！",
-   "en": "",
+   "en": "Everyone, look outside!!",
    "max": 255,
    "op": "msg"
   },
@@ -26,42 +26,42 @@
   {
    "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:000fc",
    "jp": "これは…。",
-   "en": "",
+   "en": "This is...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:00111",
    "jp": "うん{esc:09}{esc:20}…{esc:09}{esc:02}なにも…ない{esc:09}{esc:20}…{esc:09}{esc:02}ね。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}...{esc:09}{esc:02}there's...nothing{esc:09}{esc:20}...{esc:09}{esc:02}{nl}out there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:00144",
    "jp": "見渡す限り白…。{nl}おかしいな…。",
-   "en": "",
+   "en": "White as far as the eye can see...{nl}Strange...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:0019f",
    "jp": "ど{esc:09}{esc:20}…{esc:09}{esc:02}どういうことなの…？",
-   "en": "",
+   "en": "Wh{esc:09}{esc:20}...{esc:09}{esc:02}what's going on...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:001db",
    "jp": "…最上階まで行こう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}上から見ればなにか、{nl}見えるかもしれない。",
-   "en": "",
+   "en": "...Let's go to the top floor{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Looking down from above, we may{nl}be able to see something.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor02/DungeonTalk.dat/01:00239",
    "jp": "そ、そうね。{nl}じゃあ、急ぎましょう！",
-   "en": "",
+   "en": "R-right.{nl}Then let's hurry!",
    "max": 255,
    "op": "msg"
   }

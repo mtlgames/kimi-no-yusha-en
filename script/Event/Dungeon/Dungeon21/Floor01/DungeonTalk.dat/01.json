@@ -5,77 +5,77 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:0004f",
    "jp": "すごい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}遺跡の中に{nl}こんな場所があるなんて…。",
-   "en": "",
+   "en": "Amazing..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I never knew there was a place{nl}like this inside the ruins...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:0009f",
    "jp": "でも、さすがよね。{nl}こんな場所を探し出してまで{nl}魔物退治をしようっていうんだから。",
-   "en": "",
+   "en": "But that's the Hero for you.{nl}He even sought out a place like{nl}this to slay monsters.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:000fa",
    "jp": "そんな勇者さまなら、{nl}旅の間もずっと頼りにできそうだわ。",
-   "en": "",
+   "en": "With a Hero like that, I can count{nl}on him the whole journey.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:0015c",
    "jp": "マー…。",
-   "en": "",
+   "en": "Maa...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:0017f",
    "jp": "それにしても、勇者さまはどこ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もっと奥に行ったのかしら…。",
-   "en": "",
+   "en": "Still, where's the Hero{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Did he go further in...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:001cd",
    "jp": "マー…。",
-   "en": "",
+   "en": "Maa...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:001ed",
    "jp": "なぁに、マー。どうしたの？",
-   "en": "",
+   "en": "What is it, Maa? What's wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:0021f",
    "jp": "マッマッ！",
-   "en": "",
+   "en": "Ma! Ma!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:00241",
    "jp": "そんな所でじっとしてるなら{nl}おいて行くわよ？",
-   "en": "",
+   "en": "If you're going to just sit there,{nl}I'll leave you behind, got it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:00277",
    "jp": "マー…！",
-   "en": "",
+   "en": "Maa...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor01/DungeonTalk.dat/01:00297",
    "jp": "わたしは、早く勇者さまを捜さなくちゃ{nl}いけないんだから{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ほら、行くわよ。",
-   "en": "",
+   "en": "I have to find the Hero,{nl}and fast{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Come on, let's go.",
    "max": 255,
    "op": "msg"
   }

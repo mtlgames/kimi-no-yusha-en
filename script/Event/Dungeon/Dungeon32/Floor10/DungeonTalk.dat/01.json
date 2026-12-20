@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00044",
    "jp": "いないわね…{esc:09}{esc:20}。{esc:09}{esc:02}強力な魔物{esc:09}{esc:20}…{esc:09}{esc:02}{nl}どこに行ったのかしらー…？",
-   "en": "",
+   "en": "It's not here..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That strong monster{esc:09}{esc:20}...{esc:09}{esc:02}{nl}where could it have gone...?",
    "max": 255,
    "op": "msg"
   },
@@ -19,21 +19,21 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:000d8",
    "jp": "まただ…。",
-   "en": "",
+   "en": "There it is again...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:000fa",
    "jp": "ね、ねぇ{esc:09}{esc:20}…{esc:09}{esc:02}ワンダさん、{nl}本当に大丈夫{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どこか調子悪いとかじゃ…？",
-   "en": "",
+   "en": "H-hey{esc:09}{esc:20}...{esc:09}{esc:02}Wanda-san,{nl}are you really okay{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You're not feeling sick or...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00162",
    "jp": "大丈夫だよ。{nl}ボクは何ともない。{nl}ティオちゃん、心配はいらないよ。",
-   "en": "",
+   "en": "I'm fine.{nl}Nothing's wrong with me.{nl}You don't need to worry, Tio-chan.",
    "max": 255,
    "op": "msg"
   },
@@ -47,42 +47,42 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:001e0",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}こっち！",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}This way!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:0021d",
    "jp": "あ{esc:09}{esc:20}！{esc:09}{esc:02}　ワンダさん{esc:09}{esc:20}！{esc:09}{esc:02}　待ってっ！",
-   "en": "",
+   "en": "Ah{esc:09}{esc:20}!{esc:09}{esc:02} Wanda-san{esc:09}{esc:20}!{esc:09}{esc:02} Wait!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:002be",
    "jp": "どこ…？",
-   "en": "",
+   "en": "Where...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:002d1",
    "jp": "{esc:0F}{esc:0E}{esc:0E}{esc:10}けて…。",
-   "en": "",
+   "en": "{esc:0F}{esc:0E}{esc:0E}{esc:10}lp me...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:002f9",
    "jp": "向こう！",
-   "en": "",
+   "en": "Over there!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:0030c",
    "jp": "たす{esc:09}{esc:20}…{esc:09}{esc:02}けて…。",
-   "en": "",
+   "en": "He{esc:09}{esc:20}...{esc:09}{esc:02}lp me...",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:003b2",
    "jp": "キミ{esc:09}{esc:20}…{esc:09}{esc:02}ケガして{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "You{esc:09}{esc:20}...{esc:09}{esc:02}you're hurt{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -117,49 +117,49 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:0040e",
    "jp": "あ！{esc:09}{esc:20}？{esc:09}{esc:02}　待って！",
-   "en": "",
+   "en": "Ah!{esc:09}{esc:20}?{esc:09}{esc:02} Wait!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00431",
    "jp": "ワンダさーん！！",
-   "en": "",
+   "en": "Wanda-saaan!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:00459",
    "jp": "あ…。",
-   "en": "",
+   "en": "Oh...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:004ab",
    "jp": "ワンダさん！",
-   "en": "",
+   "en": "Wanda-san!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:004c2",
    "jp": "ティオちゃん…。",
-   "en": "",
+   "en": "Tio-chan...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:004dd",
    "jp": "ちょっと{esc:09}{esc:20}！{esc:09}{esc:02}{nl}勝手に一人でどっか行かないでよ！{nl}心配するじゃない！",
-   "en": "",
+   "en": "Hey{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Don't just wander off on your own!{nl}You had me worried!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor10/DungeonTalk.dat/01:0055f",
    "jp": "いくら勇者様といえど、{nl}魔物の徘徊する森で{nl}一人になるのは危険です。",
-   "en": "",
+   "en": "Even for you, Hero, being alone{nl}in a forest where monsters prowl{nl}is dangerous.",
    "max": 255,
    "op": "msg"
   },

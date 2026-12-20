@@ -5,77 +5,77 @@
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:0004f",
    "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}　ここは…？",
-   "en": "",
+   "en": "Huh...{esc:09}{esc:20}?{esc:09}{esc:02} Where...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:00097",
    "jp": "あ、気がついた？　ティオちゃん。{nl}どこもケガしてない？",
-   "en": "",
+   "en": "Oh, you're awake, Tio-chan?{nl}You're not hurt anywhere?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:000d7",
    "jp": "え、ええ…。",
-   "en": "",
+   "en": "Y-yeah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:000fb",
    "jp": "ねぇ、なんでベッドの上に…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}さっきまで塔に…。",
-   "en": "",
+   "en": "Hey, why am I in a bed...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We were just in the tower...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:0014a",
    "jp": "うん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}不思議だよね。",
-   "en": "",
+   "en": "Yeah..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's weird, huh.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:001a5",
    "jp": "俺たちは倒れていたらしい。",
-   "en": "",
+   "en": "Apparently we had collapsed.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:001d7",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:001e8",
    "jp": "さっき、聞いてきたんだが、俺たちは、{nl}あの砂漠で倒れていたところを{nl}助けられたそうだ。",
-   "en": "",
+   "en": "I asked around just now. It seems{nl}we were found collapsed in that{nl}desert and rescued.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:00254",
    "jp": "で、でも、塔には{esc:09}{esc:20}…{esc:09}{esc:02}{nl}行った…わよね…！？",
-   "en": "",
+   "en": "B-but we did{esc:09}{esc:20}...{esc:09}{esc:02}{nl}go to the tower...right...!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:0029b",
    "jp": "俺にもわからない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}夢だったという可能性も{nl}否定出来ないしな。",
-   "en": "",
+   "en": "I cannot say either{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I cannot rule out the possibility{nl}that it was all a dream.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:002f7",
    "jp": "夢にしては現実味があったし。{nl}普通、みんなで同じ夢を見る？",
-   "en": "",
+   "en": "It was way too real for a dream.{nl}Besides, do people share dreams?",
    "max": 255,
    "op": "msg"
   },
@@ -89,35 +89,35 @@
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:00398",
    "jp": "あ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ねぇ、ティオちゃん！{nl}何を握りしめてるの？",
-   "en": "",
+   "en": "Oh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hey, Tio-chan!{nl}What are you holding so tight?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:003e8",
    "jp": "え…？{nl}こ、これは、あの塔で見つけた{nl}アクセサリー！",
-   "en": "",
+   "en": "Huh...?{nl}Th-this is the accessory{nl}I found in that tower!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:00425",
    "jp": "うん…。{nl}すごいや、ティオちゃん。",
-   "en": "",
+   "en": "Yeah...{nl}That's amazing, Tio-chan.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:0045e",
    "jp": "キレイ…。{nl}わたしたち、本当に塔に行ったのね。",
-   "en": "",
+   "en": "It's beautiful...{nl}We really did go to that tower.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/02:004a3",
    "jp": "{esc:05}幻の塔{esc:01}は本当にあったんだね。{nl}それが証拠品だよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっそく、おじさんに報告だ！",
-   "en": "",
+   "en": "So the {esc:05}Phantom Tower{esc:01} was real.{nl}That's our proof{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's hurry and tell the man!",
    "max": 255,
    "op": "msg"
   }

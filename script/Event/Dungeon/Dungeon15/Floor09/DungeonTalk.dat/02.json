@@ -5,42 +5,42 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor09/DungeonTalk.dat/02:0004b",
    "jp": "は{esc:09}{esc:20}…{esc:09}{esc:02}はぁ{esc:09}{esc:20}…{esc:09}{esc:02}はぁ…。",
-   "en": "",
+   "en": "Hah{esc:09}{esc:20}...{esc:09}{esc:02}hah{esc:09}{esc:20}...{esc:09}{esc:02}hah...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor09/DungeonTalk.dat/02:00078",
    "jp": "あ、あの{esc:09}{esc:20}…{esc:09}{esc:02}だ、大丈夫…ですかっ！？",
-   "en": "",
+   "en": "U-um{esc:09}{esc:20}...{esc:09}{esc:02} a-are you...okay!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor09/DungeonTalk.dat/02:000ad",
    "jp": "わ…悪かった…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}も、もう{esc:09}{esc:20}…{esc:09}{esc:02}遊びで…狩りはしない…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ゆ{esc:09}{esc:20}…{esc:09}{esc:02}許してくれっ！！",
-   "en": "",
+   "en": "I...I'm sorry..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I-I won't{esc:09}{esc:20}...{esc:09}{esc:02}hunt for sport...again{esc:09}{esc:20}.{esc:09}{esc:02}{nl}P{esc:09}{esc:20}...{esc:09}{esc:02}please, forgive me!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor09/DungeonTalk.dat/02:00131",
    "jp": "え、ええ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ほ…本当ですか…？",
-   "en": "",
+   "en": "R-really{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Y...you mean it...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor09/DungeonTalk.dat/02:0016e",
    "jp": "あ、ああ{esc:09}{esc:20}！{esc:09}{esc:02}　本当だ！！{nl}だから、今すぐ俺をここから{nl}連れ出してくれ！！",
-   "en": "",
+   "en": "Y-yeah{esc:09}{esc:20}!{esc:09}{esc:02} I mean it!!{nl}So get me out of here{nl}right now!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor09/DungeonTalk.dat/02:001d2",
    "jp": "は、はいっ{esc:09}{esc:20}！{esc:09}{esc:02}　で、では、{nl}うちの集落に行きましょうっ！",
-   "en": "",
+   "en": "Y-yes{esc:09}{esc:20}!{esc:09}{esc:02} W-well then,{nl}let's go to our village!",
    "max": 255,
    "op": "msg"
   }

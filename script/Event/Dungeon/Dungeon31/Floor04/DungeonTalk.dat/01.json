@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:0004f",
    "jp": "どこを見ても{esc:09}{esc:20}…{esc:09}{esc:02}白…。",
-   "en": "",
+   "en": "Everywhere I look{esc:09}{esc:20}...{esc:09}{esc:02}white...",
    "max": 255,
    "op": "msg"
   },
@@ -19,28 +19,28 @@
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:000c9",
    "jp": "ねぇ、二人とも。{nl}ここに宝箱があるよ。",
-   "en": "",
+   "en": "Hey, you two.{nl}There's a treasure chest here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:00119",
    "jp": "え？　あら、本当だわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}半開きで、罠もなさそうだし{nl}開けてみようかしら。",
-   "en": "",
+   "en": "Huh? Oh, so there is{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's half open and doesn't look{nl}trapped. Maybe I'll open it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:00184",
    "jp": "{esc:03}紅鏡の指輪{esc:01}を{nl}手に入れた！",
-   "en": "",
+   "en": "Obtained a{nl}{esc:03}Red Mirror Ring{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:001c9",
    "jp": "まあ、キレイ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}すごいわ、ここはひょっとして{nl}宝の塔？",
-   "en": "",
+   "en": "Oh, how pretty{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Amazing! Could this place be{nl}a treasure tower?",
    "max": 255,
    "op": "msg"
   },
@@ -54,77 +54,77 @@
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:00288",
    "jp": "この揺れ…。",
-   "en": "",
+   "en": "This shaking...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:002d0",
    "jp": "わ、わたし？{nl}わたしのせい？",
-   "en": "",
+   "en": "M-me?{nl}Is it my fault?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:00303",
    "jp": "そんなことはどうでもいい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}勇者様！　塔が崩れるかもしれません！{nl}早く外に行きましょう！！",
-   "en": "",
+   "en": "That hardly matters now{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Hero! The tower may collapse!{nl}We must get outside, quickly!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:0039f",
    "jp": "わかったよ！　急ごう！",
-   "en": "",
+   "en": "Got it! Let's hurry!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:003f1",
    "jp": "そ、外って{esc:09}{esc:20}…{esc:09}{esc:02}出口がないのよ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どうやって外に出るのよ！！",
-   "en": "",
+   "en": "O-outside{esc:09}{esc:20}...{esc:09}{esc:02}there's no exit!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}How are we supposed to get out!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:00452",
    "jp": "ティオちゃん。もしかすると、{nl}この揺れで、どこかの階に穴が{nl}開いてるかもしれないよ。",
-   "en": "",
+   "en": "Tio-chan, maybe this shaking{nl}has opened up a hole{nl}on one of the floors.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:004bc",
    "jp": "とりあえず、降りてみよう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}開いていたら脱出。{nl}どうかな、ボクの作戦。",
-   "en": "",
+   "en": "Let's head down for now{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If there's a hole, we escape.{nl}How's that for a plan?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:00520",
    "jp": "そんな都合のいい話ないわよ～！{nl}もしなかったら、どうするの？",
-   "en": "",
+   "en": "Nothing's ever that convenient!{nl}What if there isn't one?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:00573",
    "jp": "あ～～～ん！{nl}生き埋めなんて嫌よ～～！",
-   "en": "",
+   "en": "Waaaaah!{nl}I don't wanna be buried aliiive!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:005d4",
    "jp": "ティオ、急ぐぞ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どのみち、ここは長く持たない。",
-   "en": "",
+   "en": "Tio, hurry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Either way, this place won't last.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor04/DungeonTalk.dat/01:00623",
    "jp": "（星の神さま…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　どうか{esc:09}{esc:20}…{esc:09}{esc:02}あわれなわたしを{nl}　救ってください～～！！）",
-   "en": "",
+   "en": "(Oh, God of the Stars..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Please{esc:09}{esc:20}...{esc:09}{esc:02}save poor little{nl}me-eee!!)",
    "max": 255,
    "op": "msg"
   }

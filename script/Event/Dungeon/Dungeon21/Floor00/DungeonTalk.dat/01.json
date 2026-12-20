@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00044",
    "jp": "とうちゃーく！　うふふふ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}急ぎすぎて、追いこしちゃったかも。",
-   "en": "",
+   "en": "Here at last! Ufufufu..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I was so fast I might've beat him.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:000a3",
    "jp": "でも、遺跡の入口は一つなんだし。{nl}ここで待ってれば会えるはずよ！",
-   "en": "",
+   "en": "Anyway, the ruins have one entrance.{nl}If I wait here, we're bound to meet!",
    "max": 255,
    "op": "msg"
   },
@@ -26,14 +26,14 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:0014d",
    "jp": "全然、来ないわね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっぱり、どこかで{nl}すれ違ったのかしら？",
-   "en": "",
+   "en": "He's just not coming..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Did we pass each other{nl}somewhere after all?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:001a9",
    "jp": "ええ、そうよ。勇者さまだもの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}きっと、辺りの魔物を退治しながら、{nl}ここに向かっているはずだわ！！",
-   "en": "",
+   "en": "No, of course not. He's the Hero{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I bet he's slaying all the monsters{nl}around here on his way over!!",
    "max": 255,
    "op": "msg"
   },
@@ -47,245 +47,245 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00268",
    "jp": "（今までも、いろんな街で{nl}　ソルシィエ候補が{nl}　選ばれて来たみたいだけど）",
-   "en": "",
+   "en": "(It seems Sorciere candidates{nl}have been chosen in all sorts{nl}of towns before, but...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:002bb",
    "jp": "（こんな気持ちで、{nl}　勇者さまを待っていたのかしら）",
-   "en": "",
+   "en": "(I wonder if they waited for{nl}the Hero feeling like this, too.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00306",
    "jp": "（でも今度は、勇者さまが現れた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　わたしは勇者さまを助けるための{nl}　本当のソルシィエ！）",
-   "en": "",
+   "en": "(But this time, the Hero has come{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm a true Sorciere, here to{nl}help the Hero!)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:0037e",
    "jp": "（{esc:05}魔王復活{esc:01}の予兆なんて{nl}　言う人もいるけど、関係ないわ）",
-   "en": "",
+   "en": "(Some people say it's a sign of{nl}the {esc:05}Demon King's revival{esc:01},{nl}but who cares.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:003c4",
    "jp": "（だって勇者さまと{nl}　一緒なんですもの！）",
-   "en": "",
+   "en": "(After all, I'll be together{nl}with the Hero!)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:003f8",
    "jp": "（そんな名誉な使命を与えられるなんて{nl}　これはもう、わたしの実力の証明ね）",
-   "en": "",
+   "en": "(Being handed such an honorable{nl}mission is proof of my talent!)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00459",
    "jp": "{esc:09}{esc:09}…………………………{esc:09}{esc:20}…{esc:09}{esc:02}ふぅ。",
-   "en": "",
+   "en": "{esc:09}{esc:09}..................{esc:09}{esc:20}...{esc:09}{esc:02}*sigh*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:0048c",
    "jp": "勇者さま…{esc:09}{esc:20}…{esc:09}{esc:02}まだかなぁ……。",
-   "en": "",
+   "en": "Hero{esc:09}{esc:20}...{esc:09}{esc:02}where are youuu...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:004bb",
    "jp": "いい加減、飽きてきたわー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ブツブツ…。",
-   "en": "",
+   "en": "I'm getting sooo bored of this..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}*grumble grumble*...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:004f2",
    "jp": "勇者を待つ",
-   "en": "",
+   "en": "Wait for the Hero",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:004fe",
    "jp": "１回街に戻る",
-   "en": "",
+   "en": "Go back to town for now",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00522",
    "jp": "もう少し待ちましょう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}きっと来る途中に{nl}人助けもしているんだわ。",
-   "en": "",
+   "en": "Let's wait a little longer..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I bet he's helping people{nl}along the way.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00597",
    "jp": "マー。",
-   "en": "",
+   "en": "Maa.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:005b8",
    "jp": "なによ？　マー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}静かにしてなさい。",
-   "en": "",
+   "en": "What is it? Maa{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Be quiet.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:005ee",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00632",
    "jp": "んもう{esc:09}{esc:20}！{esc:09}{esc:02}　なによ！",
-   "en": "",
+   "en": "Ugh{esc:09}{esc:20}!{esc:09}{esc:02} What now!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00677",
    "jp": "あれ？",
-   "en": "",
+   "en": "Huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00698",
    "jp": "え…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}（子供…！？）",
-   "en": "",
+   "en": "Eh...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}(A kid...!?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:006cd",
    "jp": "ねぇ、そんなところでなにしてるの？{nl}この辺は魔物が出てあぶないよ。",
-   "en": "",
+   "en": "Hey, what are you doing out here?{nl}There are monsters around here.{nl}It's dangerous.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00726",
    "jp": "な、なにって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}人を待ってるの。{nl}それも大事な人をね。",
-   "en": "",
+   "en": "Wh-what am I doing{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I'm waiting for someone.{nl}Someone very important, at that.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:0077c",
    "jp": "ふーん…。{nl}だったら、もっと安全なところで{nl}待ったらいいんじゃないかな？",
-   "en": "",
+   "en": "Hmm...{nl}Then wouldn't it be better to wait{nl}somewhere safer?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:007cd",
    "jp": "もし、キミになにかあったら、{nl}待たせてる人は{nl}きっと悲しむと思うよ。",
-   "en": "",
+   "en": "If something happened to you,{nl}I think the person you're waiting{nl}for would be really sad.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00827",
    "jp": "で、でも、わたしは{nl}ここで待たなきゃいけないのよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それよりもあなたのほうこそ{esc:0F}{esc:10}",
-   "en": "",
+   "en": "B-but I have to{nl}wait right here{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Besides, it's you who should{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00899",
    "jp": "キミ、変わってるね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこまでして{nl}待たなきゃいけない人なの？",
-   "en": "",
+   "en": "You're kind of strange{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Is this person really worth{nl}waiting for that badly?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:008f5",
    "jp": "し、失礼ね{esc:09}{esc:20}。{esc:09}{esc:02}そうよ！{nl}わたしはここで待ってなきゃ{nl}いけないのっ！！",
-   "en": "",
+   "en": "H-how rude{esc:09}{esc:20}.{esc:09}{esc:02} Yes, they are!{nl}I have to wait{nl}right here!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00948",
    "jp": "ずっと{esc:09}{esc:20}…{esc:09}{esc:02}ずっーーーと{nl}会いたかった人なんだから！",
-   "en": "",
+   "en": "He's someone I've wanted to meet{nl}for so{esc:09}{esc:20}...{esc:09}{esc:02}sooo long!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00997",
    "jp": "キミにとって、大事な人なんだね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でもやっぱりあぶな{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "He must be important to you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But it's still danger{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:009f2",
    "jp": "あっ！　あなた、その腕{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ケガしてるじゃない！{nl}ちょっと見せて！",
-   "en": "",
+   "en": "Ah! Your arm{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You're hurt!{nl}Here, let me see!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00a50",
    "jp": "これくらい平気だよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}心配しないで。{nl}こんなのすぐに治るしね。",
-   "en": "",
+   "en": "This is nothing{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Don't worry.{nl}It'll heal up in no time.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00a9f",
    "jp": "冗談言わないで{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ちょ、ちょっと待ってなさい。{nl}確か、ハンカチがあったはずよ。",
-   "en": "",
+   "en": "Don't be silly{esc:09}{esc:20}!{esc:09}{esc:02}{nl}J-just wait right there.{nl}I'm sure I had a handkerchief.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00b0b",
    "jp": "大丈夫だって。{nl}それに、そんなことしたら{nl}キミのハンカチが汚れちゃうよ。",
-   "en": "",
+   "en": "It's okay, really.{nl}Besides, if you do that,{nl}your handkerchief will get dirty.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00b5d",
    "jp": "ムリやり治療する",
-   "en": "",
+   "en": "Bandage him anyway",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00b6f",
    "jp": "放っておく",
-   "en": "",
+   "en": "Leave him be",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00b94",
    "jp": "いいのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そんなハンカチなら、{nl}うちにいくらでもあるもの。",
-   "en": "",
+   "en": "It's fine{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I've got handkerchiefs{nl}like this by the dozen at home.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00be1",
    "jp": "それに、あなたに気にされるほど{nl}わたしは貧乏じゃないわ。",
-   "en": "",
+   "en": "Besides, I'm not so poor that{nl}you need to worry about me.",
    "max": 255,
    "op": "msg"
   },
@@ -299,84 +299,84 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00c88",
    "jp": "これでいいわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}家に帰ったらちゃんと{nl}お医者さまに診てもらうのよ？",
-   "en": "",
+   "en": "That should do it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}When you get home, make sure{nl}a doctor looks at it, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00cdb",
    "jp": "…{esc:02}ありがとう{esc:01}{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミ、意外とやさしいんだね。",
-   "en": "",
+   "en": "...{esc:02}Thank you{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You're surprisingly nice.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00d45",
    "jp": "い、意外とだなんて{nl}失礼しちゃうわ。",
-   "en": "",
+   "en": "S-surprisingly!?{nl}How rude can you get?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00d8c",
    "jp": "そう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（そこまで言うんだからこれ以上、{nl}　心配する必要はないわね）",
-   "en": "",
+   "en": "Fine..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}(If he insists that much, I don't{nl}need to worry about him anymore.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00e10",
    "jp": "マ、マー{esc:09}{esc:20}…{esc:09}{esc:02}{nl}（ペロペロ…）",
-   "en": "",
+   "en": "M-Maa{esc:09}{esc:20}...{esc:09}{esc:02}{nl}(*lick lick*)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00e4e",
    "jp": "キミ、やさしいね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、傷口なんてなめちゃ{nl}キミの体に悪いよ。",
-   "en": "",
+   "en": "You're nice{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But licking a wound{nl}is bad for you, you know.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00ea4",
    "jp": "マー。",
-   "en": "",
+   "en": "Maa.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00ef9",
    "jp": "（マーったら…）",
-   "en": "",
+   "en": "(Oh, Maa...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00f29",
    "jp": "ねぇ、腕貸して。",
-   "en": "",
+   "en": "Hey, give me your arm.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00f44",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00f6d",
    "jp": "いいから、ほら！",
-   "en": "",
+   "en": "Just do it, come on!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:00f9b",
    "jp": "わぁ！",
-   "en": "",
+   "en": "Whoa!",
    "max": 255,
    "op": "msg"
   },
@@ -390,14 +390,14 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01070",
    "jp": "マー！！",
-   "en": "",
+   "en": "Maa!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:010a9",
    "jp": "マー？{nl}今度はどうしたのよ？",
-   "en": "",
+   "en": "Maa?{nl}What is it this time?",
    "max": 255,
    "op": "msg"
   },
@@ -418,224 +418,224 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01163",
    "jp": "ゆ、勇者さま！？",
-   "en": "",
+   "en": "Th-the Hero!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:0118b",
    "jp": "やっぱり追いこしていたんだわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ここで待ってて、本当に良かった…。",
-   "en": "",
+   "en": "I knew I'd gotten ahead of him{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'm so glad I waited here...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:0123b",
    "jp": "ま、待ってください！{nl}勇者さまっ！！",
-   "en": "",
+   "en": "P-please wait!{nl}Heroooo!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01276",
    "jp": "マー{esc:09}{esc:20}！{esc:09}{esc:02}　行くわよ！",
-   "en": "",
+   "en": "Maa{esc:09}{esc:20}!{esc:09}{esc:02} Let's go!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:012d0",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:0132e",
    "jp": "あなたも自分でここは危険だって{nl}言ったんだから、{nl}早く街に戻りなさいね！",
-   "en": "",
+   "en": "You said yourself it's dangerous{nl}around here, so hurry{nl}back to town, okay!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:013bc",
    "jp": "おなかもすいたし、{nl}１回街に戻りましょう。",
-   "en": "",
+   "en": "I'm getting hungry, too.{nl}Let's head back to town for now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:013fd",
    "jp": "魔物退治してるなら{nl}時間もかかるでしょうし、{nl}すぐに戻ってくれば大丈夫よね。",
-   "en": "",
+   "en": "If he's out slaying monsters,{nl}he'll take a while anyway.{nl}If I hurry back, it'll be fine.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01478",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:014de",
    "jp": "うーん…。",
-   "en": "",
+   "en": "Hmmm...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:014f3",
    "jp": "ずっと外にいたからかしら？{nl}なんだか服がホコリっぽいわ。",
-   "en": "",
+   "en": "Maybe from being outside so long?{nl}My clothes feel kind of dusty.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01535",
    "jp": "屋敷に戻って、{nl}お風呂にでも入ろうかしら。",
-   "en": "",
+   "en": "Maybe I'll go back to the manor{nl}and take a nice bath.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:015ee",
    "jp": "きゃあ！？",
-   "en": "",
+   "en": "Eek!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01642",
    "jp": "いたたたた…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もう{esc:09}{esc:20}！{esc:09}{esc:02}　どこ見て歩いてるの！",
-   "en": "",
+   "en": "Owowowow..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hey{esc:09}{esc:20}!{esc:09}{esc:02} Watch where you're going!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01698",
    "jp": "ごめんね{esc:09}{esc:20}！{esc:09}{esc:02}　大丈夫？",
-   "en": "",
+   "en": "Sorry{esc:09}{esc:20}!{esc:09}{esc:02} Are you okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:016cc",
    "jp": "まぁいいわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あら{esc:09}{esc:20}？{esc:09}{esc:02}　ちょっと待って！{nl}あなたケガしてるじゃない！",
-   "en": "",
+   "en": "Well, whatever{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Oh{esc:09}{esc:20}?{esc:09}{esc:02} Hold on a second!{nl}You're hurt!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01734",
    "jp": "大丈夫。{nl}それにキミのせいじゃないよ。",
-   "en": "",
+   "en": "I'm fine.{nl}Besides, it's not your fault.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01771",
    "jp": "ケガ人にぶつかってあやまらせた{nl}なんて、気分が悪いでしょ。",
-   "en": "",
+   "en": "I bumped into an injured person and{nl}made him apologize. I'd feel awful.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:017b5",
    "jp": "ちょっと待ってて{esc:09}{esc:20}。{esc:09}{esc:02}{nl}確か、ハンカチがあったと{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Wait right there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm sure I had a handkerchief{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:0182b",
    "jp": "よし、これでカンペキね。",
-   "en": "",
+   "en": "There, that's perfect.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:0184e",
    "jp": "キミ、やさしいんだね。",
-   "en": "",
+   "en": "You're really nice, aren't you?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:0186f",
    "jp": "いい{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あとでちゃんとお医者様に{nl}診てもらうのよ？",
-   "en": "",
+   "en": "Listen{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Make sure a doctor{nl}looks at it later, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:018ea",
    "jp": "ねぇ、それより、{nl}この近くにあるはずなんだけど、{nl}{esc:05}街外れの遺跡{esc:01}って知らないかな？",
-   "en": "",
+   "en": "Hey, more importantly, do you know{nl}where the {esc:05}Outskirts Ruins{esc:01} are?{nl}They should be near here somewhere.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01947",
    "jp": "場所がよくわからないんだ。",
-   "en": "",
+   "en": "I'm not sure where they are.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:0196c",
    "jp": "遺跡{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…悪いことは言わないわ。{nl}危険だからやめておきなさい。",
-   "en": "",
+   "en": "The ruins{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...Take my advice.{nl}It's dangerous, so forget it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:019bb",
    "jp": "でも、ボク、{nl}そこへ行かなくちゃならないんだ。",
-   "en": "",
+   "en": "But I{nl}have to go there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:019f3",
    "jp": "だから、やめておきなさいってば。",
-   "en": "",
+   "en": "And I'm telling you to forget it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01a1e",
    "jp": "…お願い。",
-   "en": "",
+   "en": "...Please.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01a33",
    "jp": "（うっ{esc:09}{esc:20}…{esc:09}{esc:02}そんなに{nl}　見つめなくてもいいじゃない…）",
-   "en": "",
+   "en": "(Ugh{esc:09}{esc:20}...{esc:09}{esc:02}he doesn't have to{nl}stare at me like that...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01a77",
    "jp": "一人じゃあぶないし{esc:09}{esc:20}…{esc:09}{esc:02}仕方ないわね。{nl}わたしが案内してあげる。",
-   "en": "",
+   "en": "It's dangerous alone{esc:09}{esc:20}...{esc:09}{esc:02}oh, fine.{nl}I'll show you the way.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01ac5",
    "jp": "{esc:02}ありがとう{esc:01}{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミみたいな人に会えてよかったよ。",
-   "en": "",
+   "en": "{esc:02}Thank you{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm glad I met someone like you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/01:01b59",
    "jp": "ほらほら、変なこと言ってないで{nl}しっかりついて来なさいよ？",
-   "en": "",
+   "en": "Come on, quit saying weird stuff{nl}and keep up, got it?",
    "max": 255,
    "op": "msg"
   }

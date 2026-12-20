@@ -5,35 +5,35 @@
   {
    "id": "Event/Dungeon/Dungeon20/Floor00/DungeonTalk.dat/01:0004f",
    "jp": "採ってくるとは言ったけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}どこにあるのかしらー…。",
-   "en": "",
+   "en": "I did say I'd go fetch it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but where could it beee...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon20/Floor00/DungeonTalk.dat/01:00095",
    "jp": "ヒントもないですし、{nl}骨が折れそうですわ～。",
-   "en": "",
+   "en": "We haven't a single clue, either.{nl}This will be hard work, my dears~!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon20/Floor00/DungeonTalk.dat/01:000f9",
    "jp": "そうねえ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}地図でもあればいいんだけどね。{nl}探しにくいったらありゃしないわ。",
-   "en": "",
+   "en": "Yeah, really{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If only we had a map or something.{nl}Searching like this is a total pain.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon20/Floor00/DungeonTalk.dat/01:00181",
    "jp": "まずは、動かなきゃ…。",
-   "en": "",
+   "en": "First...we have to move...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon20/Floor00/DungeonTalk.dat/01:001af",
    "jp": "その通り{esc:09}{esc:20}！{esc:09}{esc:02}　ここで立ち止まってちゃ{nl}見つかるもんも見つからねぇって{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ほらほら！！　行くぞ！！",
-   "en": "",
+   "en": "Exactly{esc:09}{esc:20}!{esc:09}{esc:02} Standin' around here,{nl}ya won't find squat, ya hear{esc:09}{esc:20}!{esc:09}{esc:02}{nl}C'mon, c'mon!! Let's move it!!",
    "max": 255,
    "op": "msg"
   }

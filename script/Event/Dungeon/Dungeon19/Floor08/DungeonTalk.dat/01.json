@@ -5,49 +5,49 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:00044",
    "jp": "ここだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…この先にグレイがいる。",
-   "en": "",
+   "en": "This is it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Gray is up ahead.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:00087",
    "jp": "間違いない。",
-   "en": "",
+   "en": "I'm sure of it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:000c1",
    "jp": "へぇ{esc:09}{esc:20}…{esc:09}{esc:02}それも、勇者の力なのかしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そんなことまでわかるなんて{nl}意外と便利なのね。",
-   "en": "",
+   "en": "Ohh{esc:09}{esc:20}...{esc:09}{esc:02}is that a Hero power too{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You can even sense that?{nl}That's surprisingly handy.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:00139",
    "jp": "勇者だからわかるってわけじゃないよ。{nl}この感じ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}多分、グレイが呼んでるんだと思う。",
-   "en": "",
+   "en": "It's not because I'm the Hero.{nl}This feeling{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I think Gray is calling me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:001cf",
    "jp": "勇者様、行きましょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}彼がなにかに巻き込まれているなら{nl}助け出さなくては！",
-   "en": "",
+   "en": "Let us go, Hero{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If he is caught up in something,{nl}we must rescue him!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:00239",
    "jp": "どちらにしても、{nl}戦闘になる可能性もあります{esc:09}{esc:20}。{esc:09}{esc:02}{nl}気を引きしめて進んでください。",
-   "en": "",
+   "en": "Either way, it may come to a fight{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Please proceed with caution.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor08/DungeonTalk.dat/01:002a5",
    "jp": "うん。わかってる。{nl}それじゃ{esc:09}{esc:20}…{esc:09}{esc:02}行こう！",
-   "en": "",
+   "en": "Yeah. I know.{nl}Well then{esc:09}{esc:20}...{esc:09}{esc:02}let's go!",
    "max": 255,
    "op": "msg"
   }

@@ -5,70 +5,70 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:0004f",
    "jp": "やった！{nl}これでもう、この森は安全ね！",
-   "en": "",
+   "en": "Yes!{nl}Now this forest is safe!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:0008c",
    "jp": "でも、ギルドマスターの話だと{nl}ゴブリンが何とかって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ま、いいか…帰りましょう。",
-   "en": "",
+   "en": "But the Guild Master said something{nl}about goblins..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Oh, whatever...let's head back.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:000fc",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:0011a",
    "jp": "なによ？　マー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこに何かあるの？",
-   "en": "",
+   "en": "What is it? Maa{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Is something over there?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:0015d",
    "jp": "はっ！{nl}こ、これは！",
-   "en": "",
+   "en": "Ah!{nl}Wh-what's this!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:00214",
    "jp": "こんなところに、城が…。",
-   "en": "",
+   "en": "A castle, in a place like this...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:00245",
    "jp": "ゴブリンや魔物がこんなにたくさん！{nl}魔物が大量発生した理由はこれね。",
-   "en": "",
+   "en": "So many goblins and monsters!{nl}This is why they've been swarming.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:00293",
    "jp": "森を切り開いて{nl}アジトにしてるなんて。",
-   "en": "",
+   "en": "They cleared out the forest{nl}to make themselves a hideout!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:00364",
    "jp": "あわわっ！{nl}み、見つかっちゃった！",
-   "en": "",
+   "en": "Eep!{nl}Th-they spotted me!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor02/DungeonTalk.dat/02:0039d",
    "jp": "こうなったらヤケよ！！{nl}やるっきゃないわね！！",
-   "en": "",
+   "en": "Fine, I've got nothing to lose!!{nl}Bring it on!!",
    "max": 255,
    "op": "msg"
   }

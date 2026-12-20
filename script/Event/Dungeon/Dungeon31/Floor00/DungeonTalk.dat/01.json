@@ -5,28 +5,28 @@
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/01:00054",
    "jp": "あ！　出口…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ワンダさんの言う通り、{nl}穴が開いてるわっ！",
-   "en": "",
+   "en": "Ah! An exit...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Just like Wanda-san said,{nl}there's a hole!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/01:000ac",
    "jp": "で、でも！　外にはなにもないわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}真っ白よ！{nl}ど、ど、どうするの！！",
-   "en": "",
+   "en": "B-but! There's nothing out there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's all white!{nl}Wh-wh-what do we do!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/01:0010e",
    "jp": "生き埋めになるよりかはマシだろう。",
-   "en": "",
+   "en": "Better than being buried alive.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon31/Floor00/DungeonTalk.dat/01:00169",
    "jp": "みんな！{nl}飛び込むよ！",
-   "en": "",
+   "en": "Everyone!{nl}Jump!",
    "max": 255,
    "op": "msg"
   }

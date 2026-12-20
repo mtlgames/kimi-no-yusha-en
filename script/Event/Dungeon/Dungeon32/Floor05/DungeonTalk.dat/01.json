@@ -5,28 +5,28 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/01:00040",
    "jp": "ああ{esc:09}{esc:20}！{esc:09}{esc:02}　これデス！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}これデスヨ！！",
-   "en": "",
+   "en": "Ahh{esc:09}{esc:20}!{esc:09}{esc:02} This is it!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}This is the one, yes!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/01:000a1",
    "jp": "見つかってよかったね！",
-   "en": "",
+   "en": "I'm glad we found it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/01:000c2",
    "jp": "はい！{nl}さっそく採って帰りましょう！",
-   "en": "",
+   "en": "Yes!{nl}Let us pick it and go home at once!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor05/DungeonTalk.dat/01:0014d",
    "jp": "あぶない！",
-   "en": "",
+   "en": "Look out!",
    "max": 255,
    "op": "msg"
   }

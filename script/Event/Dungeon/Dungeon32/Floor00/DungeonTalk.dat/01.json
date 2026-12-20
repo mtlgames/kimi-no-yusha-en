@@ -5,49 +5,49 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:00042",
    "jp": "さーて、どこにいるのかしら。",
-   "en": "",
+   "en": "Okay, now where could it be?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:00076",
    "jp": "わざわざ捜すなんて、面倒ね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}向こうから来てくれないかしら？",
-   "en": "",
+   "en": "Going out of our way to look for it{nl}is such a pain..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Can't it just come to us?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:000f5",
    "jp": "ティオちゃん、{nl}そんな都合のいいことが{nl}そう起こるわけないよ。",
-   "en": "",
+   "en": "Tio-chan,{nl}things don't just work out{nl}that conveniently.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:00167",
    "jp": "マー。",
-   "en": "",
+   "en": "Maa.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:00188",
    "jp": "わ{esc:09}{esc:20}…{esc:09}{esc:02}わかってるわよ。{nl}さ、行きましょう。",
-   "en": "",
+   "en": "I{esc:09}{esc:20}...{esc:09}{esc:02}I know that.{nl}Come on, let's go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:001e6",
    "jp": "マー。",
-   "en": "",
+   "en": "Maa.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/01:00207",
    "jp": "わ{esc:09}{esc:20}…{esc:09}{esc:02}わかってるわよ。{nl}さ、行きましょう。",
-   "en": "",
+   "en": "I{esc:09}{esc:20}...{esc:09}{esc:02}I know that.{nl}Come on, let's go.",
    "max": 255,
    "op": "msg"
   }

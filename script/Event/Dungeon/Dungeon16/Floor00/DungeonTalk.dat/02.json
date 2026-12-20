@@ -5,56 +5,56 @@
   {
    "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:00042",
    "jp": "デュークが言った通りだね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}封印が解けちゃったよ。",
-   "en": "",
+   "en": "It's just like Duke said{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The seal came undone!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:000a6",
    "jp": "は、はいっ！{nl}すごいです。さすがは勇者さんです。",
-   "en": "",
+   "en": "Y-yes!{nl}Amazing! That's the Hero for you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:000ed",
    "jp": "そして、ここからまた勇者さんたちの{nl}あ、新しい冒険が始まるんですねっ！？",
-   "en": "",
+   "en": "And from here, the Hero and company{nl}begin a n-new adventure, right!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:00170",
    "jp": "リュネートさん{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もう少し自覚しなさいよ。",
-   "en": "",
+   "en": "Lunate-san{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You're part of this too, you know.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:001b9",
    "jp": "その勇者さんたちの中には、{nl}あなたも入ってるんですからね！",
-   "en": "",
+   "en": "And \"the Hero and company\"{nl}includes you too, you know!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:0020a",
    "jp": "はぅ…。あ…あたしも勇者一行{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そうだったんですか！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}いつの間に…。",
-   "en": "",
+   "en": "Hauu... M-me, in the Hero's party{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Really!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Since when...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:00276",
    "jp": "充分協力してくれてるでしょ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんなことより、わたしはこんな洞窟{nl}さっさと抜けたいの。",
-   "en": "",
+   "en": "You've been helping plenty{esc:09}{esc:20}.{esc:09}{esc:02}{nl}More importantly, I want out of{nl}this cave, and fast.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor00/DungeonTalk.dat/02:002ea",
    "jp": "そ、それでは、あたしも{nl}もっと協力して{nl}がんばらせてもらいます！",
-   "en": "",
+   "en": "Th-then I'll{nl}help out even more{nl}and do my very best!",
    "max": 255,
    "op": "msg"
   }

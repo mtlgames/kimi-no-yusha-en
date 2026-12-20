@@ -5,196 +5,196 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00044",
    "jp": "よぉし{esc:09}{esc:20}！{esc:09}{esc:02}　邪魔な魔物は倒したし、{nl}後は一気に進むだけ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さぁ、行くわよ！",
-   "en": "",
+   "en": "Alright{esc:09}{esc:20}!{esc:09}{esc:02} The monsters in our way{nl}are gone, so now we just charge on{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come on, let's go!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:000c8",
    "jp": "ふむ{esc:09}{esc:20}…{esc:09}{esc:02}それはよいのじゃが。{nl}目印にしている肝心の煙が{nl}今にも消えそうじゃぞ？",
-   "en": "",
+   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02} that is well and good.{nl}But the very smoke we steer by{nl}looks about to vanish, does it not?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00132",
    "jp": "どうするつもりじゃ？",
-   "en": "",
+   "en": "And what dost thou intend to do?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:0015e",
    "jp": "見失ったら、大変だわ。{nl}先を急ぎましょう！",
-   "en": "",
+   "en": "If we lose sight of it, we're sunk.{nl}Let's hurry!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:001c0",
    "jp": "新手の魔物と出会う危険性はあるが、{nl}ティオの言いたいこともわかる。",
-   "en": "",
+   "en": "We may run into fresh monsters,{nl}but I see Tio's point.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00219",
    "jp": "よし、先を急ごう！",
-   "en": "",
+   "en": "Right, let us hurry on!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00261",
    "jp": "は、はい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}昔の従者さんに会えるなんて、レア体験{nl}見過ごす手はありません。",
-   "en": "",
+   "en": "Y-yes{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Meeting a servant from the old days?{nl}That's a rare treat not to miss!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:002e7",
    "jp": "（そうよ、ワンダさんの星鍵を{nl}　早く元通りに直さないと…！）",
-   "en": "",
+   "en": "(Right, we have to get Wanda-san's{nl}Star Key fixed, and fast...!)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00372",
    "jp": "待てっ！！{nl}全員、止まれ！",
-   "en": "",
+   "en": "Wait!!{nl}Everyone, stop!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:003b9",
    "jp": "なによ、タンゴさん。{nl}いきなり、どうしたって言うのよ？",
-   "en": "",
+   "en": "What is it, Tango-san?{nl}What's with you all of a sudden?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00406",
    "jp": "自分の目で、しっかりと前を見ろ。{nl}それでも納得できなければ、{nl}先に進めばいい。",
-   "en": "",
+   "en": "Look ahead with your own eyes.{nl}If you are still not convinced,{nl}then go on ahead.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00496",
    "jp": "こ、これって{esc:09}{esc:20}…{esc:09}{esc:02}魔物同士のケンカ！？{nl}それ以前に、なんなのよ。{nl}あのバカでかいやつは！",
-   "en": "",
+   "en": "Th-this is{esc:09}{esc:20}...{esc:09}{esc:02} a monster brawl!?{nl}Wait, more importantly, what is{nl}that ginormous thing!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:004fb",
    "jp": "マ{esc:09}{esc:20}…{esc:09}{esc:02}マー…。",
-   "en": "",
+   "en": "M{esc:09}{esc:20}...{esc:09}{esc:02}Maa...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:0051a",
    "jp": "マー{esc:09}{esc:20}？{esc:09}{esc:02}{nl}こ、怖かったら、{nl}わたしのそばを離れちゃダメよ。",
-   "en": "",
+   "en": "Maa{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I-if you're scared,{nl}don't leave my side, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00563",
    "jp": "マー……。",
-   "en": "",
+   "en": "Maa......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00578",
    "jp": "…{esc:09}{esc:20}…{esc:09}{esc:02}あのドラゴン{nl}…{esc:09}{esc:20}…{esc:09}{esc:02}さっき飛んでたやつ。",
-   "en": "",
+   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}That dragon{nl}...{esc:09}{esc:20}...{esc:09}{esc:02}was flying earlier.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:005bc",
    "jp": "すごいね～、大きいね～！",
-   "en": "",
+   "en": "Wowww, it's sooo big!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:005df",
    "jp": "ね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ティオちゃんと戦ったら{nl}どっちが勝つかな？",
-   "en": "",
+   "en": "Hey{esc:09}{esc:20}?{esc:09}{esc:02}{nl}If it fought you, Tio-chan,{nl}who do you think would win?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00620",
    "jp": "わたしがあんなのと{nl}戦うわけないじゃない！",
-   "en": "",
+   "en": "As if I'd ever fight{nl}something like that!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00654",
    "jp": "大体{esc:09}{esc:20}…{esc:09}{esc:02}あんたたちは、どうして{nl}そんなに落ち着いてるのよ！！",
-   "en": "",
+   "en": "And anyway{esc:09}{esc:20}...{esc:09}{esc:02} why are you all{nl}so calm about this!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:006a0",
    "jp": "さわいでる場合ではない。{nl}始まるぞ…。",
-   "en": "",
+   "en": "This is no time for a fuss.{nl}It is starting...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:006e1",
    "jp": "グォォォォォオオオオ！！！",
-   "en": "",
+   "en": "Grooooooaaaaaarrrrr!!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:008bc",
    "jp": "お{esc:09}{esc:20}…{esc:09}{esc:02}終わったの…？",
-   "en": "",
+   "en": "I-{esc:09}{esc:20}...{esc:09}{esc:02}is it over...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00901",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}一方的{esc:09}{esc:20}…{esc:09}{esc:02}つまらない。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}One-sided{esc:09}{esc:20}...{esc:09}{esc:02}boring.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00968",
    "jp": "でも{esc:09}{esc:20}…{esc:09}{esc:02}邪悪な気は感じない。{nl}やっぱり、{nl}悪いドラゴンじゃないみたいだね。",
-   "en": "",
+   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02} I don't sense anything evil.{nl}I knew it, it doesn't seem{nl}like a bad dragon.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:009ce",
    "jp": "おお～い。{nl}ドラゴンの人～～っ！！",
-   "en": "",
+   "en": "Heyyy!{nl}Mister Dragonnn!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00a07",
    "jp": "ちょっと、なにしてるのよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あんなの呼んで、{nl}どうするつもりなの！？",
-   "en": "",
+   "en": "Hey, what are you doing{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What do you think you'll do{nl}calling that thing over here!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00a88",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}もう遅い。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Too late.",
    "max": 255,
    "op": "msg"
   },
@@ -215,126 +215,126 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00b34",
    "jp": "まさか、人間が結界を越えるとはな…。",
-   "en": "",
+   "en": "To think a human would cross{nl}the barrier...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00b63",
    "jp": "この地に{esc:09}{esc:20}…{esc:09}{esc:02}なんの用だ？",
-   "en": "",
+   "en": "Here{esc:09}{esc:20}...{esc:09}{esc:02} what is your business?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00b99",
    "jp": "ド、ドラゴンがしゃべった…。",
-   "en": "",
+   "en": "Th-the dragon talked...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00bf1",
    "jp": "言葉が通じるのか！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}助かる…。",
-   "en": "",
+   "en": "It understands us!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That is a relief...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00c30",
    "jp": "最初に言っておく{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺たちは、この場所を無意味に{nl}荒らすために来たわけではない。",
-   "en": "",
+   "en": "Let me say this first{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We have not come here to disturb{nl}this place without reason.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00c91",
    "jp": "わけあって、この先にいるという{nl}星に仕える者、先代従者に会いに来た。",
-   "en": "",
+   "en": "We have our reasons: we seek the one{nl}who serves the stars, the previous{nl}servant, said to dwell beyond here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00cdf",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}出来ることなら、通してもらいたい。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}If at all possible,{nl}we would ask you to let us pass.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00d16",
    "jp": "…ほぅ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}従者捜しか？",
-   "en": "",
+   "en": "...Hoh{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Seeking a servant, are you?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00d6f",
    "jp": "うん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちは、星鍵を直してもらいたくて{nl}ここまで来たんだ。",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We came all this way to get{nl}the Star Key fixed.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00dc0",
    "jp": "従者の人は、やっぱりこの先にいるの？{nl}知ってるなら、教えてよ？",
-   "en": "",
+   "en": "Is the servant person up ahead?{nl}If you know, will you tell us?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00e08",
    "jp": "ふ…{esc:09}{esc:20}…{esc:09}{esc:02}星鍵か。{nl}ならば教えてやろう。",
-   "en": "",
+   "en": "Heh...{esc:09}{esc:20}...{esc:09}{esc:02} the Star Key, is it?{nl}Then I shall tell you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00e3e",
    "jp": "おまえたちの捜している従者とやら{esc:09}{esc:20}…{esc:09}{esc:02}{nl}それは、おそらく{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "This servant you are seeking{esc:09}{esc:20}...{esc:09}{esc:02}{nl}is, in all likelihood{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00e92",
    "jp": "我のことであろうな。",
-   "en": "",
+   "en": "Myself, I would imagine.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00ee2",
    "jp": "な{esc:09}{esc:20}…{esc:09}{esc:02}ド、ドラゴンが{esc:09}{esc:20}…{esc:09}{esc:02}ソルシィエ！？",
-   "en": "",
+   "en": "Wh{esc:09}{esc:20}...{esc:09}{esc:02}a d-dragon{esc:09}{esc:20}...{esc:09}{esc:02}is the Sorciere!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00f1f",
    "jp": "別に不思議がることもなかろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}従者が人でなければならない{nl}決まりなどあるまい。",
-   "en": "",
+   "en": "There is nothing strange in that{esc:09}{esc:20}.{esc:09}{esc:02}{nl}No rule says that a servant{nl}must be human.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00f80",
    "jp": "…さて、{nl}星鍵を直して欲しいと言っていたな{esc:09}{esc:20}？{esc:09}{esc:02}{nl}だが…我一人の力ではムリだ。",
-   "en": "",
+   "en": "...Now then,{nl}you wish the Star Key repaired{esc:09}{esc:20}?{esc:09}{esc:02}{nl}But...I cannot do it alone.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:0100c",
    "jp": "無理…？",
-   "en": "",
+   "en": "You cannot...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:0102c",
    "jp": "だが、俺たちはあなたに{esc:0F}{esc:10}{nl}先代の従者に会えば{nl}星鍵を直せると聞いた。",
-   "en": "",
+   "en": "Yet we were told that you{esc:0F}{esc:10}{nl}that meeting the previous servant{nl}would let us repair the Star Key.",
    "max": 255,
    "op": "msg"
   },
@@ -348,49 +348,49 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:010d8",
    "jp": "一人ではムリなんだね。{nl}それじゃ、必要なのは誰の力？",
-   "en": "",
+   "en": "So you can't do it alone, huh.{nl}Then whose help do you need?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:01123",
    "jp": "…ふっ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}随分と察しがいいようだな。",
-   "en": "",
+   "en": "...Heh{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You are rather quick on the uptake.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:0115d",
    "jp": "このまま進め{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やがて、多少ひらけた場所に{nl}出られるだろう。",
-   "en": "",
+   "en": "Keep going this way{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Before long, you will come out{nl}into a somewhat open space.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:011aa",
    "jp": "そこで、先に待つがいい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おまえたちの望みは、{nl}叶えられるはずだ。",
-   "en": "",
+   "en": "Go there and wait{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What you seek should{nl}be granted to you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:0122b",
    "jp": "どういうことだ…？",
-   "en": "",
+   "en": "What does that mean...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:01273",
    "jp": "どうせ、考えてたってわからないわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だったら、進むしかないでしょ！{nl}さぁ、出発よ！！",
-   "en": "",
+   "en": "Thinking about it won't help anyway{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So all we can do is push on, right!{nl}Come on, move out!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:01305",
    "jp": "そうそう、{nl}ティオちゃんの計画通り、{nl}考えなしにしゅっぱ～つ！",
-   "en": "",
+   "en": "Right, right!{nl}Just like Tio-chan planned:{nl}no thinking, just gooo!",
    "max": 255,
    "op": "msg"
   }

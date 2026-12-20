@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor08/DungeonTalk.dat/02:0003c",
    "jp": "またしても{esc:09}{esc:20}…{esc:09}{esc:02}届かぬ。{nl}またしても{esc:09}{esc:20}…{esc:09}{esc:02}{nl}負けるというのか…。",
-   "en": "",
+   "en": "Once again{esc:09}{esc:20}...{esc:09}{esc:02}out of reach.{nl}Once again{esc:09}{esc:20}...{esc:09}{esc:02}{nl}am I to be defeated...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor08/DungeonTalk.dat/02:000d7",
    "jp": "これで３匹目か。{nl}こんなやつまで……。",
-   "en": "",
+   "en": "That makes three.{nl}Even this one......",
    "max": 255,
    "op": "msg"
   }

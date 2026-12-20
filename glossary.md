@@ -125,6 +125,12 @@ these when the JP names the stat (item descriptions: "Strength +5").
 prologue's セイケン is the holy sword, and later scenes (Dungeon21) joke on the two. Keep the joke landing in English
 (e.g. "holy sword" vs "Star Key" mixed up as near-homophones is impossible: make the joke about the name).
 星術 (not enforced: 18-cell book names drop it): "Star Art" in prose and descriptions.
+Not enforced (inflected or contextual): イレギュラー anomaly/anomalies (Zeros' word for the party); 族長 Chief
+(merfolk); 姉さま/姉さん "Sister" (Sera to Aroma), Gray: "Sis" to her face, "my sister" about her; じい "Gramps",
+お嬢様 "milady" / "young lady" (Tio's retainer); 大陸 "the mainland" in dialogue, but "this continent" when the
+Higher God means the whole floating land; 門 alone "the Gate"; 依頼人 "Client"; 雪使い snow wielder; 先代の従者 the
+previous Hero's servant; 英雄 lowercase "hero" (not the title); 鍵技 "Key Skill" in prose, "Key: X" in the
+18-cell skill-book names (SkillBookParam).
 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
@@ -159,8 +165,17 @@ prologue's セイケン is the holy sword, and later scenes (Dungeon21) joke on 
 | メタモル | Metamor | | | |
 | ソルシィエ | Sorciere | | Tio's title: a sorceress who passed the trial (ASCII, no accent) | Sorceress |
 | 錬銀術師 | Silver Alchemist | | Tango's craft | |
-| ブラックバード隊 | Blackbird Squad | | Haim's unit | |
+| ブラックバード隊 | Blackbird Squad | | Heim's unit | |
 | オリハルコン | Orichalcum | | | |
+| 軍神 | God of War | | Face's title | |
+| エンシェントドラゴン | Ancient Dragon | | | |
+| 風の結晶 | Wind Crystal | | | |
+| 上級神 | Higher God | | | |
+| 戦士長 | Warrior Chief | | | |
+| 星光の矢 | Starlight Arrow | | Procyon's attack | |
+| 勇者日記 | Hero's Diary | | | |
+| 聞き耳頭巾 | Listening Hood | | | |
+| 形重 | Formweight | | | |
 
 ## Decisions from earlier batches
 - <batch> <JP> -> <EN> (reason)

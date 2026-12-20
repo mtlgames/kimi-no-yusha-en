@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0005b",
    "jp": "予想通りだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そろそろ来るころだと思っていたぞ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}……ワンダ。",
-   "en": "",
+   "en": "Just as I expected{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I had a feeling you would come{esc:09}{esc:20}.{esc:09}{esc:02}{nl}......Wanda.",
    "max": 255,
    "op": "msg"
   },
@@ -19,273 +19,273 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0014b",
    "jp": "ティオちゃん！{esc:09}{esc:20}？{esc:09}{esc:02}　タンゴ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}みんな！？",
-   "en": "",
+   "en": "Tio-chan!{esc:09}{esc:20}?{esc:09}{esc:02} Tango!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Everyone!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0018d",
    "jp": "何よこれ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}か、体が動かない…。",
-   "en": "",
+   "en": "What is this{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I-I can't move...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:001e0",
    "jp": "みんなに{esc:09}{esc:20}…{esc:09}{esc:02}なにをしたの？",
-   "en": "",
+   "en": "What did you do{esc:09}{esc:20}...{esc:09}{esc:02}to everyone?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00234",
    "jp": "心配するな…{esc:09}{esc:20}。{esc:09}{esc:02}動きを封じただけだ。{nl}邪魔者は、そこで待たせておけばいい。",
-   "en": "",
+   "en": "Relax..{esc:09}{esc:20}.{esc:09}{esc:02} I only froze them in place.{nl}The meddlers can just wait there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0029b",
    "jp": "そんなことより{esc:09}{esc:20}…{esc:09}{esc:02}{nl}オレに話があるんじゃなかったのか？",
-   "en": "",
+   "en": "Enough of that{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Weren't you here to talk to me?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00314",
    "jp": "ワンダ{esc:09}{esc:20}…{esc:09}{esc:02}さん。",
-   "en": "",
+   "en": "Wanda{esc:09}{esc:20}...{esc:09}{esc:02}-san.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0035e",
    "jp": "何をしている{esc:09}{esc:20}？{esc:09}{esc:02}{nl}フン、そいつらが気になるか…。",
-   "en": "",
+   "en": "What are you doing{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Hmph. Worried about them...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:003ab",
    "jp": "ならば、キサマの{nl}その心配ごとを消してやろうか…。",
-   "en": "",
+   "en": "Then perhaps I should rid you{nl}of that worry...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0041a",
    "jp": "くっ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（このままじゃ、ティオちゃんたちが{esc:09}{esc:20}！{esc:09}{esc:02}{nl}　ボクは、一体どうすれば…）",
-   "en": "",
+   "en": "Ngh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}(At this rate, Tio-chan and the{nl}rest{esc:09}{esc:20}!{esc:09}{esc:02} What am I supposed to do...?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0047d",
    "jp": "笑顔で前に進む",
-   "en": "",
+   "en": "Step forward with a smile",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0048d",
    "jp": "ティオたちの側にいる",
-   "en": "",
+   "en": "Stay by Tio and the others",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:004bc",
    "jp": "わかった…。",
-   "en": "",
+   "en": "All right...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:004f1",
    "jp": "ティオちゃん。{nl}ちょっと行ってくるよ。",
-   "en": "",
+   "en": "Tio-chan.{nl}I'll be right back.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00551",
    "jp": "ちょっと、ワンダさん！？",
-   "en": "",
+   "en": "H-hey, Wanda-san!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0059a",
    "jp": "勇者様！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}一人では危険です！{nl}くっ、体さえ動けば…。",
-   "en": "",
+   "en": "Hero!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}It is too dangerous alone!{nl}Ngh, if only I could move...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00617",
    "jp": "笑ってた…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうしてワンダさんは、{nl}いつもあんなに余裕があるのかしら？",
-   "en": "",
+   "en": "He was smiling..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}How is Wanda-san always{nl}so calm about everything?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00670",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ずっと、一緒に旅してたわりには{nl}ティオも、案外ニブイのね。",
-   "en": "",
+   "en": "Ohh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}For someone who's been with him all{nl}along, you're kinda dense, Tio.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:006d0",
    "jp": "どういう意味よ！？",
-   "en": "",
+   "en": "What's that supposed to mean!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:006fa",
    "jp": "意味なんて一つしかないでしょ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんなときに笑うだなんて、{nl}本当に健気な子よね…。",
-   "en": "",
+   "en": "It can only mean one thing{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Smiling at a time like this...{nl}He's such a brave little thing...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00789",
    "jp": "うむ。だが、それだけではなかろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}動けぬわらわたちの安全も考えての{nl}判断じゃろうな。",
-   "en": "",
+   "en": "Mm. Yet that is not all, surely{esc:09}{esc:20}.{esc:09}{esc:02}{nl}He also had in mind the safety{nl}of us who cannot move, I'd wager.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00826",
    "jp": "ワンダさんが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}わたしたちのために…？",
-   "en": "",
+   "en": "Wanda-san{esc:09}{esc:20}...{esc:09}{esc:02}{nl}did that for us...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:008af",
    "jp": "でも、ティオちゃんたちを{nl}放っておけないよ…。",
-   "en": "",
+   "en": "But I can't just leave{nl}Tio-chan and the others...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00910",
    "jp": "好きにしろ。",
-   "en": "",
+   "en": "Suit yourself.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00934",
    "jp": "…だが{esc:09}{esc:20}、{esc:09}{esc:02}{nl}もしオレと戦うつもりで来たのなら、{nl}少し離れてやったほうがいいぞ。",
-   "en": "",
+   "en": "...But{esc:09}{esc:20},{esc:09}{esc:02}{nl}if you came here to fight me,{nl}best do it a little farther off.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0099e",
    "jp": "そいつらも、{nl}巻きぞえで死にたくはないだろう。",
-   "en": "",
+   "en": "I doubt they want to die{nl}in the crossfire.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00a0c",
    "jp": "…わかったよ。",
-   "en": "",
+   "en": "...All right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00a32",
    "jp": "それじゃ、みんな、{nl}ちょっと行ってくる。",
-   "en": "",
+   "en": "Okay, everyone,{nl}I'll be right back.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00a71",
    "jp": "ワ、ワンダさん！？",
-   "en": "",
+   "en": "W-Wanda-san!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00aba",
    "jp": "勇者様！？",
-   "en": "",
+   "en": "Hero!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00b05",
    "jp": "わたしたちは、どうなるのよ！？",
-   "en": "",
+   "en": "And what happens to us!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00b3b",
    "jp": "ごめん、ティオちゃん。{nl}でも、今はボクから離れていたほうが{nl}安全だと思う。",
-   "en": "",
+   "en": "Sorry, Tio-chan.{nl}But right now I think you're safer{nl}away from me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00b9b",
    "jp": "少しだけ、そこで待ってて。",
-   "en": "",
+   "en": "Just wait there a little while.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00c24",
    "jp": "グレイ…。",
-   "en": "",
+   "en": "Gray...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00c39",
    "jp": "キミに聞きたいことがあって、{nl}ボクはここに来たんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかるよね？",
-   "en": "",
+   "en": "I came here because there's{nl}something I want to ask you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You know that, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00c99",
    "jp": "ああ。だが、話すまでもない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレの答え{esc:09}{esc:20}…{esc:09}{esc:02}おまえには、{nl}もうわかっているだろう？",
-   "en": "",
+   "en": "Yeah. But words are unnecessary{esc:09}{esc:20}.{esc:09}{esc:02}{nl}My answer{esc:09}{esc:20}...{esc:09}{esc:02}you already{nl}know it, do you not?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00d65",
    "jp": "塔の力を集結させる{nl}神の兵器{esc:05}プロキオン{esc:01}…。",
-   "en": "",
+   "en": "The weapon of God that focuses{nl}the tower's power: {esc:05}Procyon{esc:01}...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00d9d",
    "jp": "こいつの星光の矢{esc:0F}{esc:10}{nl}あの光を放ち、{nl}大地を焼いたのはオレだ。",
-   "en": "",
+   "en": "Its Starlight Arrow{esc:0F}{esc:10}{nl}I am the one who fired that light{nl}and scorched the land.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00df1",
    "jp": "違う…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクが聞きたいのは、{nl}そんなことじゃない！",
-   "en": "",
+   "en": "No..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That's not what I want to know!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00e43",
    "jp": "そうじゃなくて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}もうこんなことはしないって{esc:09}{esc:20}…{esc:09}{esc:02}グレイ{esc:09}{esc:09}、{esc:09}{esc:02}{nl}キミにそう約束して欲しいんだ。",
-   "en": "",
+   "en": "No, I mean{esc:09}{esc:20}...{esc:09}{esc:02}{nl}that you'll stop all this{esc:09}{esc:20}...{esc:09}{esc:02}Gray{esc:09}{esc:09},{esc:09}{esc:02}{nl}I want you to promise me that.",
    "max": 255,
    "op": "msg"
   },
@@ -299,483 +299,483 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00ee4",
    "jp": "グレイ！",
-   "en": "",
+   "en": "Gray!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00f04",
    "jp": "…どうしても約束できないなら、{nl}グレイが、そんなことをする理由{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それを教えて！",
-   "en": "",
+   "en": "...If you really can't promise,{nl}then your reason for doing this{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Tell me that, Gray!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00f72",
    "jp": "どうでもいい…。",
-   "en": "",
+   "en": "None of it matters...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00f9a",
    "jp": "…えっ？",
-   "en": "",
+   "en": "...Huh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00fba",
    "jp": "真実を知った今、{nl}この世界の存在、なにもかもが{nl}どうでもよくなった。",
-   "en": "",
+   "en": "Now that I know the truth,{nl}nothing in this world, not even{nl}its existence, matters anymore.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01007",
    "jp": "それだけのことだ…。",
-   "en": "",
+   "en": "That is all there is to it...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01037",
    "jp": "真実{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それが…理由。",
-   "en": "",
+   "en": "The truth{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That's...your reason?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01072",
    "jp": "こことは違う世界に一人の少女がいた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…千年以上前の話だ。",
-   "en": "",
+   "en": "In a world other than this one,{nl}there was a girl{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...More than a thousand years ago.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:010cb",
    "jp": "異世界の人間は、この世界で強い力を{nl}使うことができる…。",
-   "en": "",
+   "en": "People from another world can wield{nl}great power in this one...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0110d",
    "jp": "ただそれだけの理由で、彼女は{nl}神に、この世界を守るための{nl}戦いを強いられた。",
-   "en": "",
+   "en": "For that reason alone, she was{nl}forced by God to fight{nl}to protect this world.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0116f",
    "jp": "激しい戦いだったそうだ。{nl}恐らく、もう生きてはいないだろう…。",
-   "en": "",
+   "en": "They say it was a fierce battle.{nl}She is likely no longer alive...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:011c4",
    "jp": "（異世界の人間…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　そうか…{esc:09}{esc:20}。{esc:09}{esc:02}やっぱり、{nl}　グレイは知ってるんだ）",
-   "en": "",
+   "en": "(From another world...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I see..{esc:09}{esc:20}.{esc:09}{esc:02} So Gray{nl}really does know.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01221",
    "jp": "{esc:0F}{esc:10}彼女には双子の弟がいた。",
-   "en": "",
+   "en": "{esc:0F}{esc:10}She had a younger twin brother.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01255",
    "jp": "血のつながりとは、怖いもんだな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そいつは少ない手がかりから、やがて{nl}姉が召喚された事実にたどりついた。",
-   "en": "",
+   "en": "Blood is a fearsome thing..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}From scant clues, he eventually{nl}found out his sister was summoned.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:012dd",
    "jp": "そして{esc:09}{esc:20}…{esc:09}{esc:02}少女という強力な兵士を失った{nl}神が、その弟の存在に目をつけたのも、{nl}ちょうど同じころだった。",
-   "en": "",
+   "en": "And{esc:09}{esc:20}...{esc:09}{esc:02}it was around that same time{nl}that God, who had lost the girl,{nl}his mighty soldier, set eyes on him.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01352",
    "jp": "（双子{esc:09}{esc:09}……{esc:09}{esc:02}？{nl}{esc:09}{esc:20}　{esc:09}{esc:02}もう一つの{esc:09}{esc:20}……{esc:09}{esc:02}力…？）",
-   "en": "",
+   "en": "(Twins{esc:09}{esc:09}......{esc:09}{esc:02}?{nl}{esc:09}{esc:20} {esc:09}{esc:02}Another{esc:09}{esc:20}......{esc:09}{esc:02}power...?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0139a",
    "jp": "この世界で強い力を使える異世界人。",
-   "en": "",
+   "en": "Otherworlders who wield great power{nl}in this world.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:013c7",
    "jp": "その中でも、とくに優れた者に{nl}双子の弟がいたというのなら{nl}当然の話だ。",
-   "en": "",
+   "en": "And if the most gifted among them{nl}had a twin brother, it stands{nl}to reason.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01416",
    "jp": "この世界への召喚に応じ、数々の事実を{nl}知らされる中、やがてそいつは{nl}神への疑いを深めていった。",
-   "en": "",
+   "en": "He answered the summons here,{nl}and as he learned fact after fact,{nl}he came to doubt God more and more.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0148a",
    "jp": "自分たちは都合のいい捨てゴマ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}姉の死も、身勝手な神のせいでは{nl}ないのかとな。",
-   "en": "",
+   "en": "That they were just throwaway pawns{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That his sister's death, too, was{nl}a selfish God's doing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:014f6",
    "jp": "そして、与えられた使命を放り捨て、{nl}旅を続けたある日{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "So he cast aside the mission{nl}he was given, and as he traveled,{nl}one day{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0153a",
    "jp": "勇者の記憶を秘めた宝珠の存在を知り、{nl}その中に埋もれているであろう、{nl}ただ一つを探し求めることになった。",
-   "en": "",
+   "en": "He learned of Orbs that held the{nl}memories of Heroes, and sought out{nl}the one that must lie among them.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:015b8",
    "jp": "だが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}結局、見つけることはできなかった。",
-   "en": "",
+   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}{nl}in the end, he never found it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:015f4",
    "jp": "真実を知るために、他人の力を、{nl}人も{esc:09}{esc:20}…{esc:09}{esc:02}魔族も{esc:09}{esc:20}…{esc:09}{esc:02}あらゆる物を{nl}利用したというのにな。",
-   "en": "",
+   "en": "Even after using others' power to{nl}learn the truth--people{esc:09}{esc:20}...{esc:09}{esc:02}demons{esc:09}{esc:20}...{esc:09}{esc:02}{nl}anything and everything.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0166c",
    "jp": "別の世界から来た、双子の弟……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それは、グレイ。{nl}…キミのことだよね？",
-   "en": "",
+   "en": "A twin brother from another world..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That's you, Gray.{nl}...Isn't it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:016d2",
    "jp": "ああ{esc:09}{esc:20}…{esc:09}{esc:02}その通りだ。",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}...{esc:09}{esc:02}exactly.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:016f7",
    "jp": "そして、利用させてもらったのは{nl}おまえたちも例外ではない。",
-   "en": "",
+   "en": "And you were no exception.{nl}I used all of you too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01748",
    "jp": "それは{esc:09}{esc:20}…{esc:09}{esc:02}ウソだよ！",
-   "en": "",
+   "en": "That's{esc:09}{esc:20}...{esc:09}{esc:02}a lie!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0177a",
    "jp": "だって、それじゃボクたちを{nl}助けてくれた理由にはならないよ。",
-   "en": "",
+   "en": "Because that doesn't explain{nl}why you helped us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:017d1",
    "jp": "黙れっ！",
-   "en": "",
+   "en": "Shut up!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:017f5",
    "jp": "…キサマらと一緒にいるうちに、{nl}オレはいつの間にか{nl}神への復讐をあきらめてしまった。",
-   "en": "",
+   "en": "...While I was with you lot,{nl}before I knew it, I had given up{nl}on my revenge against God.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0185f",
    "jp": "姉さんのことを{nl}忘れようと思ったことさえある…。",
-   "en": "",
+   "en": "There were times I even tried{nl}to forget my sister...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01899",
    "jp": "オレと姉さんから、全てを奪った者を{nl}どうして許そうと思ったのか…。",
-   "en": "",
+   "en": "Why did I ever think of forgiving{nl}the one who took everything from{nl}my sister and me...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:018f2",
    "jp": "なぜ、復讐をあきらめようとしたのか{esc:09}{esc:20}！{esc:09}{esc:02}{nl}オレは、そんな自分が許せない…！！",
-   "en": "",
+   "en": "Why would I abandon my revenge{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I cannot forgive myself for it...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01959",
    "jp": "復讐…？",
-   "en": "",
+   "en": "Revenge...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01979",
    "jp": "そうだ！　この塔を見ろ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}オレやキサマを魔王に差し向けながら、{nl}神はこんな物を用意している…。",
-   "en": "",
+   "en": "Yes! Look at this tower{esc:09}{esc:20}!{esc:09}{esc:02}{nl}While sending you and me against{nl}the Demon King, God prepared this...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:019e8",
    "jp": "オレたちは、{nl}時間稼ぎのためのコマじゃない！",
-   "en": "",
+   "en": "We are not pawns{nl}to buy him time!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01a2b",
    "jp": "命をその程度にしか感じられない{nl}身勝手な神を{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "A selfish God who values{nl}life so cheaply{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01a76",
    "jp": "オレは許さない…！",
-   "en": "",
+   "en": "I will not forgive him...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01a93",
    "jp": "だから、オレも同じように{nl}神の全てを奪おうと決めた！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やつの作った物を利用して…。",
-   "en": "",
+   "en": "So I decided I would do the same{nl}and take everything from God!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Using the very things he made...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01af8",
    "jp": "そう、魔王{esc:09}{esc:20}…{esc:09}{esc:02}神{esc:09}{esc:20}…{esc:09}{esc:02}{nl}そして全ての原因。",
-   "en": "",
+   "en": "Yes, the Demon King{esc:09}{esc:20}...{esc:09}{esc:02}God{esc:09}{esc:20}...{esc:09}{esc:02}{nl}and the source of it all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01b36",
    "jp": "やつらが欲しがった、この世界を{esc:09}{esc:20}…{esc:09}{esc:02}{nl}オレから姉さんを奪った{nl}この世界の全てを{esc:0F}{esc:10}",
-   "en": "",
+   "en": "This world they coveted{esc:09}{esc:20}...{esc:09}{esc:02}{nl}This world that took my sister{nl}from me. All of it{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01ba2",
    "jp": "無に帰す{esc:09}{esc:20}…{esc:09}{esc:02}{nl}滅ぼし尽くしてやる！！",
-   "en": "",
+   "en": "I will reduce it to nothing{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I will destroy it completely!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01be3",
    "jp": "ダメだよ、グレイ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そんなことして、なんになるの？{nl}悲しむ人を増やすだけだ。",
-   "en": "",
+   "en": "No, Gray{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What good would that do?{nl}It'll only make more people sad.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01c40",
    "jp": "そんなこと、誰も{esc:0F}{esc:10}{nl}グレイのお姉さんだって{nl}喜んだりしないはずだよ！",
-   "en": "",
+   "en": "Nobody would be happy about that{esc:0F}{esc:10}{nl}Not even your sister, Gray.{nl}I just know it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01c9c",
    "jp": "フッ{esc:09}{esc:20}…{esc:09}{esc:02}勇者様らしい、{nl}月並みなセリフだな。",
-   "en": "",
+   "en": "Heh{esc:09}{esc:20}...{esc:09}{esc:02}how trite. Spoken just{nl}like a proper Hero.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01ce5",
    "jp": "そうとも{esc:09}{esc:20}！{esc:09}{esc:02}{nl}死んでしまった姉さんは、{nl}もう、喜ぶことすらない…。",
-   "en": "",
+   "en": "Exactly{esc:09}{esc:20}!{esc:09}{esc:02}{nl}My sister is dead. She will{nl}never feel joy again...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01d43",
    "jp": "グレイ…。",
-   "en": "",
+   "en": "Gray...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01d65",
    "jp": "…この世界が消えれば、全て解決する。",
-   "en": "",
+   "en": "...If this world disappears,{nl}everything is solved.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01d94",
    "jp": "召喚などという、くだらない悲劇は{nl}二度と起きなくなる。",
-   "en": "",
+   "en": "The pointless tragedy called{nl}summoning will never happen again.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01de1",
    "jp": "ワンダ、オレに力を貸せ！",
-   "en": "",
+   "en": "Wanda, lend me your strength!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01e04",
    "jp": "この世界を滅ぼすために…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレたちの世界を守るために！！",
-   "en": "",
+   "en": "To destroy this world..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}To protect our own world!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01e5d",
    "jp": "それは、できないよ。{nl}グレイ…。",
-   "en": "",
+   "en": "I can't do that.{nl}Gray...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01e94",
    "jp": "やっぱり、キミは間違ってる！",
-   "en": "",
+   "en": "I knew it. You're wrong!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01ec8",
    "jp": "何が間違いだ？{nl}何が違うと言う…？",
-   "en": "",
+   "en": "Wrong? Wrong how?{nl}What is so wrong about it...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01f01",
    "jp": "ここは、オレたちの世界じゃない。{nl}そんな物をかばう必要が、どこにある{esc:09}{esc:20}！{esc:09}{esc:02}{nl}答えろっ！！",
-   "en": "",
+   "en": "This is not our world.{nl}Why should we protect it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Answer me!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01f73",
    "jp": "…ボクは、この世界が好きなんだ。",
-   "en": "",
+   "en": "...I love this world.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01fab",
    "jp": "ティオちゃんがいて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}タンゴがいて…",
-   "en": "",
+   "en": "Tio-chan is here{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Tango is here...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01fe1",
    "jp": "ドランコや{esc:09}{esc:20}、{esc:09}{esc:02}奥さんや{esc:09}{esc:20}、{esc:09}{esc:02}アロマにセラ{esc:09}{esc:20}、{esc:09}{esc:02}{nl}シルクにフィジェにリュネート…。",
-   "en": "",
+   "en": "Dranco{esc:09}{esc:20},{esc:09}{esc:02} the Missus{esc:09}{esc:20},{esc:09}{esc:02} Aroma and Sera{esc:09}{esc:20},{esc:09}{esc:02}{nl}Silk and Fije and Lunate...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:02049",
    "jp": "それにフェイスやジップ船長{esc:0F}{esc:10}{nl}街のみんなだっている{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いろんな人と出会って、話して…。",
-   "en": "",
+   "en": "And Face, and Captain Zip{esc:0F}{esc:10}{nl}and everyone in the towns, too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Meeting people, talking with them...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:020bf",
    "jp": "うまく言えないけど、{nl}そこには、グレイだっていたんだ。",
-   "en": "",
+   "en": "I can't say it well, but{nl}you were there too, Gray.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0210c",
    "jp": "ここだって、ボクたちの世界なんだ。{nl}ボクの大好きな世界なんだ！",
-   "en": "",
+   "en": "This is our world too.{nl}It's a world I really love!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:02161",
    "jp": "だから{esc:0F}{esc:10}",
-   "en": "",
+   "en": "So{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:02183",
    "jp": "ボクは、その世界を守りたい！！",
-   "en": "",
+   "en": "I want to protect this world!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:021b9",
    "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ならば好きにしろ。{nl}だが…あまり時間はないぞ？",
-   "en": "",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Then do as you like.{nl}But...time is running short.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:02204",
    "jp": "試し撃ちも終わり、間もなく{nl}本格的に起動する。そうなれば、{nl}もう誰にも止められない。",
-   "en": "",
+   "en": "The test firing is done. Soon it{nl}will fully activate. Once it does,{nl}no one will be able to stop it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0226e",
    "jp": "グレイ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクは、キミを{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Gray..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm going to{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:022ab",
    "jp": "止めてみせる！！",
-   "en": "",
+   "en": "stop you!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:022d3",
    "jp": "だったら、力ずくで来い{esc:09}{esc:20}！{esc:09}{esc:02}{nl}オレを{esc:09}{esc:20}…{esc:09}{esc:02}止めて見せろっ！！",
-   "en": "",
+   "en": "Then come and make me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Go on{esc:09}{esc:20}...{esc:09}{esc:02}stop me!!",
    "max": 255,
    "op": "msg"
   }

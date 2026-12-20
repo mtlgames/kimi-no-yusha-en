@@ -5,119 +5,119 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:0003c",
    "jp": "くぅぅぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさか、アナタたちの強さが{nl}これほどだとは…",
-   "en": "",
+   "en": "Nnngh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I never imagined you would{nl}be this strong...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00087",
    "jp": "仕方ありません…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}この場は一度{nl}退かせていただくとしましょう。",
-   "en": "",
+   "en": "It cannot be helped...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}For now, I shall{nl}take my leave.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00109",
    "jp": "あ！？{nl}ま、待ちなさい！",
-   "en": "",
+   "en": "Ah!?{nl}W-wait right there!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00126",
    "jp": "ネメシスロードを追撃する",
-   "en": "",
+   "en": "Pursue Nemesis Lord",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00140",
    "jp": "村に戻り体勢を立て直す",
-   "en": "",
+   "en": "Return to the village and regroup",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00176",
    "jp": "そうカンタンに{nl}逃がしてたまるものですか！",
-   "en": "",
+   "en": "Like I'd let you get away{nl}that easily!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:001eb",
    "jp": "ティオちゃん！？",
-   "en": "",
+   "en": "Tio-chan!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00216",
    "jp": "仕方ありません…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺たちも追いかけましょう。",
-   "en": "",
+   "en": "It cannot be helped..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let us go after her as well.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00263",
    "jp": "こうなれば、あの魔族を追いつめて{nl}魔王もろとも、一気に倒しましょう！",
-   "en": "",
+   "en": "In that case, let us run that demon{nl}down and defeat it, Demon King and{nl}all, in one fell swoop!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:002e1",
    "jp": "…そうはいかぬぞ！",
-   "en": "",
+   "en": "...Not so fast!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00328",
    "jp": "ここから先、容易く通しはせぬ！",
-   "en": "",
+   "en": "From here on, you shall not{nl}pass so easily!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00388",
    "jp": "何っ！{esc:09}{esc:20}？{esc:09}{esc:02}　待ち伏せだと！？",
-   "en": "",
+   "en": "What!{esc:09}{esc:20}?{esc:09}{esc:02} An ambush!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:003c5",
    "jp": "バカな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こやつらには、確かに{nl}トドメをさしたはずじゃ…。",
-   "en": "",
+   "en": "Impossible{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We surely finished{nl}these knaves off...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:0043e",
    "jp": "これって、どういうこと！？",
-   "en": "",
+   "en": "What is going on!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00492",
    "jp": "この力…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そして、我らは屈辱さえも受け入れた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}全てはおまえたちを倒すため…。",
-   "en": "",
+   "en": "This power..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We have even swallowed humiliation{esc:09}{esc:20}.{esc:09}{esc:02}{nl}All to defeat you...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:004fb",
    "jp": "…そのためならば、{nl}我らは、何度でも蘇る。",
-   "en": "",
+   "en": "...For that purpose,{nl}we shall rise again and again.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:0056d",
    "jp": "あらら{esc:09}{esc:20}…{esc:09}{esc:02}何度でもだなんて、{nl}随分しつこい魔族さんたちね。",
-   "en": "",
+   "en": "Oh my{esc:09}{esc:20}...{esc:09}{esc:02} \"again and again\"?{nl}What clingy little demons you are.",
    "max": 255,
    "op": "msg"
   },
@@ -131,168 +131,168 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:0060d",
    "jp": "通さないと言うならば、{nl}何度倒してでも通るまでだ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}と、この人も申しておりますわ～。",
-   "en": "",
+   "en": "If they won't let us pass, we'll{nl}beat them as many times as it takes{esc:09}{esc:20}!{esc:09}{esc:02}{nl}...or so my husband says!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:0067f",
    "jp": "かっこいいですわ…。",
-   "en": "",
+   "en": "Isn't he dashing...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:006c9",
    "jp": "そうだったな…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ドランコの言う通りだ。",
-   "en": "",
+   "en": "Of course..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Dranco is right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00710",
    "jp": "俺が従者である以上、{nl}ここで退く理由はない。{nl}何度でも相手になってやろう！",
-   "en": "",
+   "en": "As long as I am a servant,{nl}I have no reason to retreat here.{nl}I will fight them again and again!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:0078e",
    "jp": "そうですっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あたしも、勇者さんの仲間…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}仲間…{esc:09}{esc:20}？{esc:09}{esc:02}　仲間{esc:09}{esc:20}…{esc:09}{esc:02}ふふふ。",
-   "en": "",
+   "en": "That's right{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'm the Hero's companion too...{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Companion...{esc:09}{esc:20}?{esc:09}{esc:02} Companion{esc:09}{esc:20}...{esc:09}{esc:02}hehehe.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00808",
    "jp": "はぅ…！？",
-   "en": "",
+   "en": "Hauu...!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:0082a",
    "jp": "と、とにかく、あたしだって、{nl}勇者さんたちの仲間なんです。{nl}力の限り戦わせてもらいますっ！！",
-   "en": "",
+   "en": "A-anyway, I'm one of the Hero's{nl}companions too.{nl}I'll fight with all my might!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:008bd",
    "jp": "うん。",
-   "en": "",
+   "en": "Yeah.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:008db",
    "jp": "みんな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}行こう……前に！！",
-   "en": "",
+   "en": "Everyone{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Let's go......forward!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00990",
    "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}はぁ……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これで{esc:09}{esc:20}…{esc:09}{esc:02}何匹目…？",
-   "en": "",
+   "en": "Hah{esc:09}{esc:20}...{esc:09}{esc:02}hah..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That makes{esc:09}{esc:20}...{esc:09}{esc:02}how many...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00a5f",
    "jp": "なんなの、こいつら。{nl}どうして、何回も何回も何回も{nl}生き返ってくるのよ！？",
-   "en": "",
+   "en": "What is with these guys?{nl}Why do they keep coming back{nl}again and again and again!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00b4d",
    "jp": "ティオ、気を抜くな{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こうなった以上、{nl}戦い続けるほか、道はない…。",
-   "en": "",
+   "en": "Tio, stay sharp{esc:09}{esc:20}!{esc:09}{esc:02}{nl}At this point, we have no choice{nl}but to keep fighting...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00baf",
    "jp": "一歩でも前に{esc:09}{esc:20}…{esc:09}{esc:02}{nl}魔王の下に急ぐんだ！",
-   "en": "",
+   "en": "Even one step further{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Press on toward the Demon King!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00c0e",
    "jp": "くっ……。",
-   "en": "",
+   "en": "Ngh......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00c30",
    "jp": "（このままじゃ、みんなが…）",
-   "en": "",
+   "en": "(At this rate, everyone will...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00c64",
    "jp": "（そうだ、アステルを！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　でも{esc:09}{esc:20}…{esc:09}{esc:02}今、力を使い果たしたら）",
-   "en": "",
+   "en": "(That's it, Astel!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}But{esc:09}{esc:20}...{esc:09}{esc:02} if I use up all my power now)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00d18",
    "jp": "ダメ、そろそろ逃げないと{esc:09}{esc:20}！{esc:09}{esc:02}{nl}このままじゃ、全滅しちゃうわ！？",
-   "en": "",
+   "en": "No good, we have to run{esc:09}{esc:20}!{esc:09}{esc:02}{nl}At this rate, we'll be wiped out!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00dbb",
    "jp": "同感だな。{nl}ここは一度、退いたほうが賢明だろう。",
-   "en": "",
+   "en": "Agreed.{nl}Retreating for now would be wise.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00e02",
    "jp": "もっとも、{nl}相手が逃がしてくれればだがな。",
-   "en": "",
+   "en": "Assuming, of course,{nl}they let us get away.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00e62",
    "jp": "（もう、限界だよね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　召喚{esc:09}{esc:20}…{esc:09}{esc:02}{nl}　来て{esc:09}{esc:20}…{esc:09}{esc:02}ボクの声に応えて！）",
-   "en": "",
+   "en": "(We're at our limit, aren't we..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I summon{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Come{esc:09}{esc:20}...{esc:09}{esc:02} answer my call!)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00ece",
    "jp": "{esc:09}{esc:0C}ア・ス・{esc:09}{esc:02}テ{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "{esc:09}{esc:0C}A-s-{esc:09}{esc:02}te{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00ef7",
    "jp": "消えろっ！！！",
-   "en": "",
+   "en": "Vanish!!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00fba",
    "jp": "なにごとだ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}この光{esc:09}{esc:20}…{esc:09}{esc:02}熱{esc:09}{esc:20}…{esc:09}{esc:02}これは一体…。",
-   "en": "",
+   "en": "What's happening!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}This light{esc:09}{esc:20}...{esc:09}{esc:02}heat{esc:09}{esc:20}...{esc:09}{esc:02}what is this...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01006",
    "jp": "みんな見て{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あそこ{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Everyone, look{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Over there{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -306,98 +306,98 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01092",
    "jp": "誰か{esc:09}{esc:20}…{esc:09}{esc:02}いるわ。",
-   "en": "",
+   "en": "Someone{esc:09}{esc:20}...{esc:09}{esc:02}is there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:010b3",
    "jp": "キ、キミは……！？",
-   "en": "",
+   "en": "Y-you're......!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01105",
    "jp": "ティオちゃん、どうするの？{nl}今なら、追いつけるかもしれないよ。",
-   "en": "",
+   "en": "Tio-chan, what do we do?{nl}We might be able to catch up now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:0115a",
    "jp": "ううん。やめておきましょ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今の戦いで、みんな思った以上に{nl}力を使っちゃったみたいだもの。",
-   "en": "",
+   "en": "No. Let's not{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That fight took more out of{nl}everyone than I thought.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:011d2",
    "jp": "さっきの村に戻って、{nl}態勢を立て直したほうがいいと思うわ。",
-   "en": "",
+   "en": "I think we'd better go back to that{nl}village and regroup.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01244",
    "jp": "同感だな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}時間は惜しいが、仕方あるまい。{nl}ここは万全の態勢で進むとしよう。",
-   "en": "",
+   "en": "Agreed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Time is short, but so be it.{nl}Let us advance fully prepared.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:012ab",
    "jp": "ククククククク……ッ。",
-   "en": "",
+   "en": "Kukukukukukuku......!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01307",
    "jp": "誰っ！？",
-   "en": "",
+   "en": "Who's there!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01346",
    "jp": "…残念だが、おまえたちを{nl}このまま帰すわけにはいかなくてな。",
-   "en": "",
+   "en": "...Regrettably, I cannot let you{nl}leave here as you are.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:013b0",
    "jp": "キミは…！？",
-   "en": "",
+   "en": "You're...!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:013f5",
    "jp": "なによコイツ。{nl}さっき、倒したばかりじゃない{esc:09}{esc:20}！{esc:09}{esc:02}{nl}どうして、また……。",
-   "en": "",
+   "en": "What's with this guy?{nl}We just beat him a minute ago{esc:09}{esc:20}!{esc:09}{esc:02}{nl}How is he back again......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:0144a",
    "jp": "この力{esc:09}{esc:20}…{esc:09}{esc:02}屈辱{esc:09}{esc:20}…{esc:09}{esc:02}{nl}全てはキサマらを倒すために{nl}受け入れたもの！",
-   "en": "",
+   "en": "This power{esc:09}{esc:20}...{esc:09}{esc:02}this humiliation{esc:09}{esc:20}...{esc:09}{esc:02}{nl}All of it, I accepted{nl}to destroy you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:014ca",
    "jp": "言ったところでわからぬだろうて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ならば、そのまま死ぬがいい！！",
-   "en": "",
+   "en": "You would not understand anyway{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Then die in ignorance!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:0154a",
    "jp": "（クソッ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}　これは一体、どういうことだ？）",
-   "en": "",
+   "en": "(Damn{esc:09}{esc:20}...{esc:09}{esc:02}{nl}What on earth is going on?)",
    "max": 255,
    "op": "msg"
   },
@@ -411,126 +411,126 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:015f7",
    "jp": "勇者様、さがってください{esc:09}{esc:20}！{esc:09}{esc:02}{nl}相手の力の正体が、わからない以上、{nl}このまま戦うのは、危険すぎます。",
-   "en": "",
+   "en": "Hero, please stand back{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Until we know the source of their{nl}power, fighting on is too dangerous.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01675",
    "jp": "最初の予定通り、村まで退いて{nl}態勢を立て直しましょう！",
-   "en": "",
+   "en": "As first planned, let us fall back{nl}to the village and regroup!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01700",
    "jp": "くっ、しつこい連中め。{nl}どこまで追ってくる気だ。",
-   "en": "",
+   "en": "Tch, what a persistent lot.{nl}How far do they intend to chase us?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01747",
    "jp": "考えろ、やつらを倒す方法を{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なにか、なにか方法があるはずだ…。",
-   "en": "",
+   "en": "Think--of a way to beat them{esc:09}{esc:20}!{esc:09}{esc:02}{nl}There must be something, some way...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:017bc",
    "jp": "倒すどころじゃないわ。{nl}ほかの魔物まで、{nl}どんどん増えてるわよ！？",
-   "en": "",
+   "en": "Forget beating them!{nl}Other monsters keep{nl}piling in too!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01814",
    "jp": "早くなんとかしないと！",
-   "en": "",
+   "en": "We have to do something, fast!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:0185b",
    "jp": "決めたよ……。",
-   "en": "",
+   "en": "I've decided......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01881",
    "jp": "アステルを呼ぼう！",
-   "en": "",
+   "en": "Let's call Astel!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:0189e",
    "jp": "そこに星鍵の力を合わせるんだ。",
-   "en": "",
+   "en": "And add the Star Key's power to it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:018e7",
    "jp": "しかし、万一それで力を使い果たしたら{nl}{esc:05}魔界の門{esc:01}を封印できなくなる{nl}可能性もあります！",
-   "en": "",
+   "en": "But if that uses up all your power,{nl}we may be unable to seal{nl}the {esc:05}Demon Gate{esc:01}!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01973",
    "jp": "そうよ！{nl}もし、また星鍵が壊れたりしたら…。",
-   "en": "",
+   "en": "Exactly!{nl}What if the Star Key breaks again...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:019b9",
    "jp": "大丈夫、なんとかなるよ。{nl}きっと…。",
-   "en": "",
+   "en": "It's okay, it'll work out.{nl}I'm sure...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:019f4",
    "jp": "…{esc:09}{esc:20}…{esc:09}{esc:02}ウソ。",
-   "en": "",
+   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}Liar.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01a1e",
    "jp": "ワンダさんが、{nl}本当にそう思っているかどうかくらい、{nl}わたしにだってわかるわよ！",
-   "en": "",
+   "en": "Wanda-san...even I can tell whether{nl}you really believe that or not!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01a84",
    "jp": "でも、そうしないと！{nl}進むことも、退がることもできない。",
-   "en": "",
+   "en": "But if we don't!{nl}We can't go forward or back.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01ad3",
    "jp": "…それは、本当のことでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ボクにだって、{nl}守りたい大切な物があるんだ。",
-   "en": "",
+   "en": "...That's the truth, isn't it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Even I have{nl}precious things I want to protect.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01b5c",
    "jp": "勇者様…。",
-   "en": "",
+   "en": "Hero...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01b9c",
    "jp": "ワンダさん…。",
-   "en": "",
+   "en": "Wanda-san...",
    "max": 255,
    "op": "msg"
   },
@@ -544,35 +544,35 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01bd9",
    "jp": "（神様{esc:09}{esc:20}…{esc:09}{esc:02}星の神様{esc:09}{esc:20}…{esc:09}{esc:02}{nl}　お願い、わたしたちを{nl}　ワンダさんを{esc:0F}{esc:10}）",
-   "en": "",
+   "en": "(God{esc:09}{esc:20}...{esc:09}{esc:02} God of the stars{esc:09}{esc:20}...{esc:09}{esc:02}{nl}please, save us...{nl}save Wanda-san{esc:0F}{esc:10})",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01c74",
    "jp": "さがっていろ…！",
-   "en": "",
+   "en": "Stand back...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01c8f",
    "jp": "えっ！？",
-   "en": "",
+   "en": "Huh!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01ca2",
    "jp": "キ、キミは{esc:0F}{esc:10}",
-   "en": "",
+   "en": "Y-you're{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:01cbb",
    "jp": "はぁぁぁぁぁぁぁ！！！！！！",
-   "en": "",
+   "en": "Haaaaaaaah!!!!!!",
    "max": 255,
    "op": "msg"
   }

@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/02:00049",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あの子、どこに行ったのかしら。",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Where did that kid go?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/02:0008e",
    "jp": "さすがに、遺跡の中に{nl}入ったってことはないわよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}帰ったのならいいんだけど…。",
-   "en": "",
+   "en": "Surely he didn't go{nl}into the ruins{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I hope he just went home...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/02:000fc",
    "jp": "心配だわ…。",
-   "en": "",
+   "en": "I'm worried...",
    "max": 255,
    "op": "msg"
   },
@@ -40,28 +40,28 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/02:001a4",
    "jp": "…あれは！？{nl}勇者さまっ！！",
-   "en": "",
+   "en": "...Is that!?{nl}The Hero!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/02:00236",
    "jp": "ああ…行っちゃう！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ま、待ってください、勇者さまっ！！",
-   "en": "",
+   "en": "Oh no...he's leaving!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}P-please wait, Hero!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/02:0028d",
    "jp": "急いで追いかけないと！{nl}マー、行くわよ！",
-   "en": "",
+   "en": "I have to hurry after him!{nl}Maa, let's go!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon21/Floor00/DungeonTalk.dat/02:002f4",
    "jp": "マー！",
-   "en": "",
+   "en": "Maa!",
    "max": 255,
    "op": "msg"
   }

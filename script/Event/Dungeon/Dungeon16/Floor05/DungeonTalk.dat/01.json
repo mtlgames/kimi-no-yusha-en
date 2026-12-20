@@ -12,154 +12,154 @@
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:0008d",
    "jp": "みんな、どうしたの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ほらほら、止まってないで{nl}先に進むわよ。",
-   "en": "",
+   "en": "What's wrong, everyone{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Come on, come on, no stopping.{nl}Let's keep moving.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:0010a",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}いる。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Something's here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:0014d",
    "jp": "う～ん{esc:09}{esc:20}…{esc:09}{esc:02}そこそこの大物ね。{nl}結構強そうな相手だわ。",
-   "en": "",
+   "en": "Hmmm{esc:09}{esc:20}...{esc:09}{esc:02} a pretty big one.{nl}Looks like a tough customer.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:001bf",
    "jp": "は、はい{esc:09}{esc:20}…{esc:09}{esc:02}あたしにもわかります。",
-   "en": "",
+   "en": "Y-yes{esc:09}{esc:20}...{esc:09}{esc:02} even I can tell.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00220",
    "jp": "とは言っても、ここまで来て{nl}引き返すわけにはいかぬじゃろ？",
-   "en": "",
+   "en": "Even so, having come this far,{nl}we cannot turn back now, can we?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00271",
    "jp": "それに、魔王を相手にしようという{nl}わらわたちが、闇の中の獣ごときを{nl}恐れるわけにはいかぬのじゃ！",
-   "en": "",
+   "en": "Besides, we who would face the{nl}Demon King cannot cower before{nl}some mere beast in the dark!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00308",
    "jp": "そうだね。{nl}シルクの言う通りだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}みんな、行こうよ！",
-   "en": "",
+   "en": "Yeah.{nl}Silk's right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come on, everyone, let's go!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:003c5",
    "jp": "相手にとって不足はない。{nl}本番前の肩慣らしだ…{esc:09}{esc:20}…{esc:09}{esc:02}{nl}一気に仕留めてみせる！！",
-   "en": "",
+   "en": "A worthy opponent.{nl}A warm-up for the real fight...{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I shall finish it in one stroke!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00493",
    "jp": "とりあえず魔物は倒したけど…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダさん。星鍵の調子はどう？",
-   "en": "",
+   "en": "Well, the monster's beaten, but..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Wanda-san. How's the Star Key doing?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00503",
    "jp": "うん、なんともないよ。{nl}絶好調！",
-   "en": "",
+   "en": "Yep, it's totally fine.{nl}In tip-top shape!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:0053d",
    "jp": "本当かしら…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんだか軽すぎて、{nl}イマイチ信用できないのよね。",
-   "en": "",
+   "en": "I wonder..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You say it so lightly that{nl}I can't quite believe you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:005bc",
    "jp": "あら、でもそれは旅をする上では{nl}すごい長所だと思うわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お姉さんの経験上は…ね？",
-   "en": "",
+   "en": "Oh my, but on a journey, I'd say{nl}that's a great strength to have{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Take it from your big sis...okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:0064d",
    "jp": "そうそうそう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}その点、アロマなんかは完全合格だ。{nl}この中じゃ、あとはセラくらいだな？",
-   "en": "",
+   "en": "Yup, yup, yup{esc:09}{esc:20}!{esc:09}{esc:02}{nl}On that front, Aroma's a total pass.{nl}'Sides her, only Sera makes it, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:006c1",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}どうも。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Thanks.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:006f6",
    "jp": "どうして、いつもそうなるのよ！？{nl}あんた、ヒイキしてるんじゃないの！",
-   "en": "",
+   "en": "Why does it always go like this!?{nl}You're totally playing favorites!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00772",
    "jp": "あ、あの{esc:09}{esc:20}…{esc:09}{esc:02}ティオさん。{nl}それって、に、人形ですよね？",
-   "en": "",
+   "en": "U-um{esc:09}{esc:20}...{esc:09}{esc:02} Tio-san.{nl}That's a, a d-doll, isn't it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:007c8",
    "jp": "言われなくたって、{nl}それくらい、わかってるわよ！",
-   "en": "",
+   "en": "I know that much{nl}without being told!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00802",
    "jp": "でも、いくら人形だからって、{nl}言っていいことと{nl}悪いことがあるでしょ！",
-   "en": "",
+   "en": "But doll or not,{nl}there are things you can say{nl}and things you can't!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00861",
    "jp": "はぅっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ご、ごめんなさい{esc:09}{esc:0C}！{esc:09}{esc:02}　ごめんなさい！",
-   "en": "",
+   "en": "Hauu{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I-I'm sorry{esc:09}{esc:0C}!{esc:09}{esc:02} I'm sorry!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:008d5",
    "jp": "マー…。",
-   "en": "",
+   "en": "Maa...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00911",
    "jp": "さて、あの連中は放っておくとして{nl}出口を探さなくてはな…。",
-   "en": "",
+   "en": "Now, leaving that lot aside,{nl}we must find the exit...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00975",
    "jp": "そうですわね～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも、ここは行き止まりのようですし、{nl}道を間違えたのかもしれませんわね。",
-   "en": "",
+   "en": "Quite so{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But this looks like a dead end, so{nl}perhaps we took a wrong turn, dear.",
    "max": 255,
    "op": "msg"
   },
@@ -173,28 +173,28 @@
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00a59",
    "jp": "フィジェ、どうしたの？",
-   "en": "",
+   "en": "Fije, what's wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00a8a",
    "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}かすかにですが、{nl}風を感じます。",
-   "en": "",
+   "en": "Um{esc:09}{esc:20}...{esc:09}{esc:02} it's very faint, but{nl}I feel a breeze.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00af0",
    "jp": "気のせいではないのか？{nl}俺は、なにも感じないが…。",
-   "en": "",
+   "en": "Isn't that just your imagination?{nl}I feel nothing at all...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00b3c",
    "jp": "いいえ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あ{esc:09}{esc:20}…{esc:09}{esc:02}いえ、間違いありません。",
-   "en": "",
+   "en": "No{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Oh{esc:09}{esc:20}...{esc:09}{esc:02} I mean, I'm quite certain.",
    "max": 255,
    "op": "msg"
   },
@@ -208,91 +208,91 @@
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00bed",
    "jp": "カベが新しい。岩がくずれて{nl}出口がふさがれた可能性が高い{esc:09}{esc:20}。{esc:09}{esc:02}{nl}と、この人が申しておりますわ～。",
-   "en": "",
+   "en": "The wall is new. Falling rock most{nl}likely blocked off the exit{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...is what my dear husband says!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00c88",
    "jp": "岩か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうだ、砕けそうか？",
-   "en": "",
+   "en": "Rock, is it..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Well? Can you break through?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00cd9",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00d1c",
    "jp": "皆さま、{nl}この人が岩を砕くそうですわ～{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さがってくださいまし～。",
-   "en": "",
+   "en": "Everyone,{nl}my husband shall smash the rock{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Do stand back, if you please!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00e35",
    "jp": "開きましたわ～。{nl}さぁ、皆さま外へ～。",
-   "en": "",
+   "en": "It's open!{nl}Now then, everyone, outside!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00e93",
    "jp": "うわぁ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すごいや、さすがドランコだね！",
-   "en": "",
+   "en": "Wow..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Amazing! That's Dranco for you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00f06",
    "jp": "あら？　なに、どうしたの{esc:09}{esc:20}？{esc:09}{esc:02}{nl}出口じゃない！？{nl}いつの間に…。",
-   "en": "",
+   "en": "Hm? What's going on{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Isn't that the exit!?{nl}When did that happen...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:00f73",
    "jp": "ま、お主たちが、じゃれている間にも{nl}しっかりと仕事をしていた者が、{nl}おるということじゃな。",
-   "en": "",
+   "en": "Well, it simply means that while{nl}ye were all frolicking, others{nl}were doing their work properly.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:01001",
    "jp": "話はあとだ。{nl}とにかく、一度外に出るぞ！",
-   "en": "",
+   "en": "Talk later.{nl}For now, we get outside!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:01085",
    "jp": "ここが、{esc:05}死の大地{esc:01}…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔王のいる場所。",
-   "en": "",
+   "en": "So this is the {esc:05}Dead Land{esc:01}..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Where the Demon King is.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:010e1",
    "jp": "なにもないところね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんな誰も来ないところじゃ{nl}見つからないわけだわ。",
-   "en": "",
+   "en": "There's nothing here..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}No wonder no one found it,{nl}if nobody ever comes here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:0116a",
    "jp": "ああ。{nl}だが、ついに探し当てた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここまで来れば、あと一息だ。",
-   "en": "",
+   "en": "Yes.{nl}But we have finally found it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Now, we are almost there.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon16/Floor05/DungeonTalk.dat/01:011c9",
    "jp": "うん、行こうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちは、{nl}そのために旅をしてきたんだから！",
-   "en": "",
+   "en": "Yeah, let's go{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That's what we've been{nl}traveling all this way for!",
    "max": 255,
    "op": "msg"
   }

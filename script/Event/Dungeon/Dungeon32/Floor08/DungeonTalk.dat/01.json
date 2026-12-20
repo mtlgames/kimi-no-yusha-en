@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:00080",
    "jp": "いないわね…。",
-   "en": "",
+   "en": "She's not here...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:000e6",
    "jp": "メルちゃーん！！",
-   "en": "",
+   "en": "Mel-chaaan!!",
    "max": 255,
    "op": "msg"
   },
@@ -26,21 +26,21 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:0015e",
    "jp": "メルー{esc:09}{esc:20}！{esc:09}{esc:02}　メルーー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}どこじゃぁぁぁああーー！！",
-   "en": "",
+   "en": "Mel{esc:09}{esc:20}!{esc:09}{esc:02} Meeel{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Where are youuuuu!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:001b5",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}メルちゃーん。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Mel-chaaan.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:00206",
    "jp": "マー！！",
-   "en": "",
+   "en": "Maa!!",
    "max": 255,
    "op": "msg"
   },
@@ -54,42 +54,42 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:00276",
    "jp": "まさか、魔物に…。",
-   "en": "",
+   "en": "Don't tell me a monster got her...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:002c2",
    "jp": "ぐぅ{esc:09}{esc:20}…{esc:09}{esc:02}メルー{esc:09}{esc:20}！{esc:09}{esc:02}　メルー！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}返事をするのじゃ、メルー！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}メルゥゥゥゥーーーーーーー！！",
-   "en": "",
+   "en": "Ngh{esc:09}{esc:20}...{esc:09}{esc:02}Mel{esc:09}{esc:20}!{esc:09}{esc:02} Mel!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Answer me, Mel!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Meeeeeeeeel!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:00376",
    "jp": "あ！！",
-   "en": "",
+   "en": "Ah!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:003aa",
    "jp": "追いかけよう。{nl}一人にしちゃ、危険だよ。",
-   "en": "",
+   "en": "Let's go after him.{nl}It's dangerous for him alone.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:003e9",
    "jp": "ええ！",
-   "en": "",
+   "en": "Right!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:00435",
    "jp": "うぎゃぁぁぁあ！",
-   "en": "",
+   "en": "Gyaaaaaah!",
    "max": 255,
    "op": "msg"
   },
@@ -103,21 +103,21 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:00479",
    "jp": "急ぎましょう！",
-   "en": "",
+   "en": "Let's hurry!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:004de",
    "jp": "来るなぁ{esc:09}{esc:20}！{esc:09}{esc:02}　寄るなぁ！！",
-   "en": "",
+   "en": "Stay back{esc:09}{esc:20}!{esc:09}{esc:02} Get away!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor08/DungeonTalk.dat/01:0050c",
    "jp": "おじいさん{esc:09}{esc:0C}！{esc:09}{esc:02}　さがって！！",
-   "en": "",
+   "en": "Grandpa{esc:09}{esc:0C}!{esc:09}{esc:02} Get back!!",
    "max": 255,
    "op": "msg"
   }

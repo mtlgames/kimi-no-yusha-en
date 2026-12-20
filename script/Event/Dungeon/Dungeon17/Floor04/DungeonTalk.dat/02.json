@@ -5,63 +5,63 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:0003a",
    "jp": "勝つには勝ったが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}勇者様のおっしゃる通りだ。{nl}確かに前よりも強くなっていた。",
-   "en": "",
+   "en": "We won, but{esc:09}{esc:20}...{esc:09}{esc:02}{nl}it is as the Hero said.{nl}He had clearly grown stronger.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:000a8",
    "jp": "いや、それ以前に確実に倒したはずの{nl}魔族がなぜ生きている{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…気になるな。",
-   "en": "",
+   "en": "No--before that, why is a demon{nl}we surely finished off alive{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...It concerns me.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:00130",
    "jp": "どっちにしたって、{nl}わたしたちの敵じゃなかったわね！",
-   "en": "",
+   "en": "Either way,{nl}he was no match for us!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:0017b",
    "jp": "今度は、ちゃんとトドメを{nl}さしたんだし、結果は一緒よ。",
-   "en": "",
+   "en": "This time we finished him off for{nl}good, so it all works out the same.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:001cb",
    "jp": "それはそうだが…。",
-   "en": "",
+   "en": "That may be so, but...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:001e8",
    "jp": "相変わらず、いい加減というか、{nl}単純というか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まったく、キミというやつは…。",
-   "en": "",
+   "en": "Sloppy as ever, or should I say{nl}simple-minded{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Honestly, you are impossible...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:00275",
    "jp": "それがティオちゃんのいいところだよ。",
-   "en": "",
+   "en": "That's what's good about Tio-chan.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:002b4",
    "jp": "はいはい。{nl}別にそんなこと、どうでもいいわよ。",
-   "en": "",
+   "en": "Yeah, yeah.{nl}I don't care about that stuff.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon17/Floor04/DungeonTalk.dat/02:002f9",
    "jp": "くだらないことばかり言ってないで、{nl}先を急ぎましょう！",
-   "en": "",
+   "en": "Quit talking nonsense,{nl}and let's hurry on!",
    "max": 255,
    "op": "msg"
   }

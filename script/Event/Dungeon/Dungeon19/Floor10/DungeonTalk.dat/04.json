@@ -5,77 +5,77 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00047",
    "jp": "神はともかく、{nl}あのプロキオンだけは{nl}確実に破壊しなくてはな。",
-   "en": "",
+   "en": "God aside, we must make sure{nl}that Procyon, at least,{nl}is destroyed.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:0009b",
    "jp": "だが果たして、{nl}グレイの攻撃でも壊れなかった{nl}装甲が、俺たちに破れるか…。",
-   "en": "",
+   "en": "But can we really break armor{nl}that even Gray's attack{nl}couldn't destroy...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00111",
    "jp": "大丈夫。{nl}心配しないで。",
-   "en": "",
+   "en": "It's okay.{nl}Don't worry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00140",
    "jp": "グレイが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ボクたちに道を作ってくれた。",
-   "en": "",
+   "en": "Gray{esc:09}{esc:20}...{esc:09}{esc:02}{nl}cleared the way for us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00187",
    "jp": "無駄なことなんて何もない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ううん、全てを無駄にしないためにも{nl}ボクたちは、勝たなくちゃ！",
-   "en": "",
+   "en": "Nothing was wasted{esc:09}{esc:20}.{esc:09}{esc:02}{nl}No--so none of it goes to waste,{nl}we have to win!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00220",
    "jp": "（グレイ…）",
-   "en": "",
+   "en": "(Gray...)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00244",
    "jp": "神名は、さがっていて{esc:09}{esc:20}。{esc:09}{esc:02}{nl}たぶん、この戦いが最後になるはず…。",
-   "en": "",
+   "en": "Kana, stay back{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is probably the final battle...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:0029f",
    "jp": "きっと{esc:09}{esc:20}…{esc:09}{esc:02}{nl}これで、終わりにしてみせるから。",
-   "en": "",
+   "en": "I'll make sure{esc:09}{esc:20}...{esc:09}{esc:02}{nl}this is where it all ends.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:0030c",
    "jp": "そうよ。{nl}また、約束するわね！",
-   "en": "",
+   "en": "That's right.{nl}I'll make you another promise!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:00365",
    "jp": "デューク。{nl}どこか安全なところに！",
-   "en": "",
+   "en": "Duke.{nl}Somewhere safe, please!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/04:0039e",
    "jp": "神名を{esc:09}{esc:20}…{esc:09}{esc:02}守ってあげて！",
-   "en": "",
+   "en": "Kana{esc:09}{esc:20}...{esc:09}{esc:02}keep her safe!",
    "max": 255,
    "op": "msg"
   }

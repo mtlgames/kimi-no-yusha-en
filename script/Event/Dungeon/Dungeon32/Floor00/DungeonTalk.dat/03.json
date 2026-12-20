@@ -5,35 +5,35 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/03:00044",
    "jp": "そういえば、フィンレイさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その特殊なやくそうって{nl}どこに生えているのかしら？",
-   "en": "",
+   "en": "By the way, Finlay-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Where does that special herb{nl}grow, anyway?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/03:000c8",
    "jp": "ハイ。{nl}{esc:05}恵みの森{esc:01}の奥の方にあるはずデス。",
-   "en": "",
+   "en": "Yes.{nl}It should be deep inside the{nl}{esc:05}Bountiful Forest{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/03:000fe",
    "jp": "特徴は、ほかの花や草に比べると{nl}明るい色をしていマス。",
-   "en": "",
+   "en": "You will know it by its color.{nl}It is brighter than the other{nl}flowers and grasses.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/03:0013e",
    "jp": "近くまで行って調べていただければ、{nl}ワタシが確認しマスよ？",
-   "en": "",
+   "en": "If you go near and examine it,{nl}I shall verify it, yes?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon32/Floor00/DungeonTalk.dat/03:00182",
    "jp": "わかったわ。",
-   "en": "",
+   "en": "Got it.",
    "max": 255,
    "op": "msg"
   }
