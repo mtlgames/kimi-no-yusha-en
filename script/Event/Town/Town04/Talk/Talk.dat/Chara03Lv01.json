@@ -5,147 +5,147 @@
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00054",
    "jp": "あ、また会いましたネ。",
-   "en": "",
+   "en": "Ah, we meet again, yes.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00082",
    "jp": "ええ。よく会うわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今回もまた、もうどっかの街に{nl}行く直前だったりするの？",
-   "en": "",
+   "en": "Yeah. We sure keep meeting{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Are you about to head off{nl}to another town again this time?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:000ec",
    "jp": "ハイ{esc:09}{esc:20}！{esc:09}{esc:02}　ちょうど、{nl}売り切れたところなので、{nl}キリがいいと思いまして。",
-   "en": "",
+   "en": "Yes{esc:09}{esc:20}!{esc:09}{esc:02} I have just now{nl}sold out, so I think{nl}it is a good time to stop.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00171",
    "jp": "ふむ。道中、魔物も出るから{nl}気をつけろよ。",
-   "en": "",
+   "en": "Hm. There are monsters on the road,{nl}so be careful.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:001a8",
    "jp": "ご忠告ありがとうございます。{nl}では、これで失礼しまス。",
-   "en": "",
+   "en": "Thank you for the warning.{nl}Then I take my leave now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:001f5",
    "jp": "ああ。",
-   "en": "",
+   "en": "Right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00213",
    "jp": "あ、そうでしタ！{nl}これ{esc:09}{esc:20}…{esc:09}{esc:02}よかったらどうぞ。",
-   "en": "",
+   "en": "Ah, I almost forget!{nl}This{esc:09}{esc:20}...{esc:09}{esc:02}please, take it if you like.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:0025c",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:0026b",
    "jp": "先ほど、ドワーフたちから{nl}親愛の証にたくさん、{nl}いただいたんデス。",
-   "en": "",
+   "en": "Just now, the Dwarves give me{nl}very many, as a sign of{nl}friendship.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:002b6",
    "jp": "持ちきれないので、{nl}もらってください。",
-   "en": "",
+   "en": "I cannot carry them all,{nl}so please, you take.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:002f3",
    "jp": "しかし、親愛の証じゃ…。",
-   "en": "",
+   "en": "But as a token of friendship...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00323",
    "jp": "大丈夫デス。{nl}彼らとちゃんと話をしたら{nl}わかってくれましタ。",
-   "en": "",
+   "en": "It is fine.{nl}I talk with them properly,{nl}and they understand.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00375",
    "jp": "ふむ。ならばいいが…。",
-   "en": "",
+   "en": "Hm. If that is so...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00396",
    "jp": "どうぞ。",
-   "en": "",
+   "en": "Please.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:003b5",
    "jp": "{esc:03}上やくそう{esc:01}を{nl}３個手に入れた！",
-   "en": "",
+   "en": "Obtained{nl}{esc:03}Fine Herb{esc:01} x3!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:003fe",
    "jp": "ああ。すまないな。",
-   "en": "",
+   "en": "Ah. I am obliged.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00428",
    "jp": "いいえ。皆さんが{nl}ワタシにしてくれたことに比べたら、{nl}これくらい！",
-   "en": "",
+   "en": "No, no. Compared to what you all{nl}did for me, this is{nl}nothing!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:004a1",
    "jp": "そんな大したことしてないんだけどね。",
-   "en": "",
+   "en": "It wasn't that big a deal, though.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:004e0",
    "jp": "ワタシにとっては{nl}大したことだったのデス！",
-   "en": "",
+   "en": "For me, it was{nl}a very big deal!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00521",
    "jp": "あっ、時間ですので失礼しますネ。",
-   "en": "",
+   "en": "Ah, it is time, so I go now, yes.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00559",
    "jp": "またお会いできることを願ってマス！{nl}では！",
-   "en": "",
+   "en": "I hope I can meet you again!{nl}Goodbye!",
    "max": 255,
    "op": "msg"
   }

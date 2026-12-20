@@ -397,49 +397,49 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:01508",
    "jp": "やれやれ……。",
-   "en": "",
+   "en": "Good grief......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:0152e",
    "jp": "鉱山都市{esc:05}コーンパル{esc:01}{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ドワーフたちの住む鉱山に、{nl}勇者を祀る祠がある。",
-   "en": "",
+   "en": "The mining city of {esc:05}Cornpal{esc:01}{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The Dwarves' mine holds a shrine{nl}dedicated to the Hero.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:01589",
    "jp": "勇者伝説の残る場所ならば、{nl}可能性は高いはずだ。",
-   "en": "",
+   "en": "If the Hero legend lives on there,{nl}the odds should be good.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:015d0",
    "jp": "そうね。{nl}どうせ、手がかりはなにもないんだし{nl}行ってみましょうよ！",
-   "en": "",
+   "en": "Right.{nl}We don't have any leads anyway,{nl}so let's go check it out!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:01628",
    "jp": "ああ、その通りだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔王復活を防ぐためにも！{nl}さぁ勇者様、出発しましょう。",
-   "en": "",
+   "en": "Yes, exactly{esc:09}{esc:20}.{esc:09}{esc:02}{nl}To stop the Demon King's revival!{nl}Now, Hero, let us set out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:016b1",
    "jp": "うん。それじゃ、行こう！{nl}目的地は、鉱山都市{esc:05}コーンパル{esc:01}！！",
-   "en": "",
+   "en": "Okay. Then let's go!{nl}Next stop: the mining city {esc:05}Cornpal{esc:01}!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/01:01712",
    "jp": "グレイと別れた",
-   "en": "",
+   "en": "Parted ways{nl}with Gray.",
    "max": 255,
    "op": "caption"
   }

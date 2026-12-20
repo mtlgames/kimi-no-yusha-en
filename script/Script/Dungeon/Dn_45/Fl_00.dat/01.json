@@ -33,7 +33,7 @@
   {
    "id": "Script/Dungeon/Dn_45/Fl_00.dat/01:000c2",
    "jp": "探索を開始する階層を{nl}選択してください。",
-   "en": "Choose the floor to begin{nl}exploring from.",
+   "en": "Choose the floor where you{nl}want to start exploring.",
    "max": 255,
    "op": "msg"
   }

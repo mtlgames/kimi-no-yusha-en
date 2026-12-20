@@ -40,98 +40,98 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:00137",
    "jp": "あなたのこと",
-   "en": "",
+   "en": "About you",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:0015e",
    "jp": "そうだねぇ{esc:09}{esc:20}。{esc:09}{esc:02}この町はねぇ、{nl}新鮮な食材が集まる、{nl}とてもいい町さ。",
-   "en": "",
+   "en": "Let's see{esc:09}{esc:20}.{esc:09}{esc:02} This town, well,{nl}it's where all the fresh food{nl}comes in. A lovely town.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:001be",
    "jp": "とれたての魚や貝を{nl}毎日味わうことができるんだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いいよねぇ、本当。",
-   "en": "",
+   "en": "You can taste fish and shellfish{nl}fresh from the sea every day{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ain't that just grand, really.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:00215",
    "jp": "あ、もちろん、その辺の宿や{nl}メシ屋でも、食べれるから、{nl}機会があれば行ってみるといいよ。",
-   "en": "",
+   "en": "Oh, and of course, you can eat it{nl}at the inns and diners 'round here,{nl}so stop by if you get the chance.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:0028a",
    "jp": "そうだねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}星海{esc:01}が近いってことくらいかねぇ。",
-   "en": "",
+   "en": "Let's see..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The {esc:05}Star Sea{esc:01} is close by, I s'pose.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:002dd",
    "jp": "空が晴れているときの{esc:05}星海{esc:01}は{nl}とてもキレイなんだよ。",
-   "en": "",
+   "en": "On a clear day, the {esc:05}Star Sea{esc:01}{nl}is just beautiful, you know.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:00331",
    "jp": "あたしかい{esc:09}{esc:20}？{esc:09}{esc:02}　そうだねぇ…。",
-   "en": "",
+   "en": "Me{esc:09}{esc:20}?{esc:09}{esc:02} Let's see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:0036d",
    "jp": "とくにないかねぇ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}たまにこうして観光客の相手を{nl}するくらいだね。",
-   "en": "",
+   "en": "Nothin' special, I s'pose{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Just chattin' with tourists{nl}like this now and then.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:003d1",
    "jp": "さて、こんな感じかねぇ。",
-   "en": "",
+   "en": "Well, that's about it, I s'pose.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:00404",
    "jp": "ええ。わかったわ。",
-   "en": "",
+   "en": "Okay. Got it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:0042e",
    "jp": "そうかい。{nl}ほかに聞きたいことはあるかい？",
-   "en": "",
+   "en": "All right, then.{nl}Anything else you'd like to ask?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:00463",
    "jp": "ある",
-   "en": "",
+   "en": "Yes",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:00469",
    "jp": "特にない",
-   "en": "",
+   "en": "Not really",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara03No00:0047f",
    "jp": "また、なにか聞きたいことがあったら、{nl}遠慮なく、聞きに来るんだよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それじゃあね。",
-   "en": "",
+   "en": "If there's ever anything else,{nl}don't be shy, just come ask, hear{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Bye now.",
    "max": 255,
    "op": "msg"
   }
