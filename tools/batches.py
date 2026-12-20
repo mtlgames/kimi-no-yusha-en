@@ -24,6 +24,7 @@ Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>En
 (or bNNN.out.json, one {"id": "English"} object in the same order).
 """
 import csv
+import fnmatch
 import hashlib
 import json
 import re
@@ -41,12 +42,12 @@ JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
-TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
-FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
-VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
+TOKEN = re.compile(r"\{[^}\n]*\}")  # {esc:XX} (1B XX: colour, typing delay + its {esc:nn} arg, em-dash) and {nl}
+FREE = {"{nl}"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
+VARIABLE = r"%0?\d*d"  # a number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
-NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
+HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "君": "-kun", "様": "-sama"}  # D1: kept
+NEWLINE = "{nl}"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
 LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
@@ -85,6 +86,7 @@ def docs():
                 e["_row"] = row  # merge writes the English back here
                 entries.append(e)
         loaded.append((path, doc, entries))
+    _annotate(loaded)
     files = Counter(i for _, i in {(p.stem, e["id"]) for p, _, es in loaded for e in es})  # files each id is in
     for path, doc, entries in loaded:
         for e in entries:
@@ -98,8 +100,39 @@ def dialect(path):
     return dict(delimiter="\t", quoting=csv.QUOTE_NONE, quotechar=None) if path.suffix == ".tsv" else dict(delimiter=",")
 
 
+ANNOTATED = ("box", "speaker")  # added on load (_annotate), never written back
+
+
+def _annotate(loaded):
+    """Box group (tools/export_boxes.py classify, the phase-5 width gate) and speaker (work/tl/speakers.tsv from
+    tools/speakers.py: English CharaName when translated, else JP) on every entry."""
+    sys.path.insert(1, str(ROOT / "tools"))
+    import export_boxes
+    centered = export_boxes.centered_script_ids()
+    spk = {}
+    sp = TL / "speakers.tsv"
+    if sp.exists():
+        chara = {}
+        for _, doc, entries in loaded:
+            if isinstance(doc, dict) and doc.get("format") == "charaname":
+                chara = {int(e["id"].rsplit(":", 1)[1]): (e.get("en") or e["jp"]) for e in entries}
+        for line in sp.read_text(encoding="utf-8").splitlines():
+            fid, who, _ = line.split("\t")
+            if int(who) > 0:
+                spk[fid] = chara.get(int(who), "")
+    for _, doc, entries in loaded:
+        if not isinstance(doc, dict) or "format" not in doc:
+            continue
+        for e in entries:
+            e["box"] = export_boxes.classify(doc, e, centered)
+            if e["id"] in spk:
+                e["speaker"] = spk[e["id"]]
+
+
 def write_doc(path, doc):
     if path.suffix == ".json":
+        if isinstance(doc, dict):
+            doc = dict(doc, entries=[{k: v for k, v in e.items() if k not in ANNOTATED} for e in doc[ENTRIES]])
         path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         return
     with open(path, "w", encoding="utf-8", newline="") as f:
@@ -127,25 +160,68 @@ def entry_key(entry):
     return known[1] if known and known[0] is entry else entry["id"]
 
 
+# group -> (cells per line, lines per box): docs/boxes.tsv (measured in phase 5; 1 cell = one 6 px ASCII char).
+# Multi-line description boxes whose JP already uses more lines keep the JP's line count as their limit.
+BOXES = {
+    "script_msg": (36, 3), "script_center": (36, 3), "script_choice": (36, 1), "script_caption": (20, 2),
+    "chara_name": (24, 1), "item_name": (18, 1), "item_desc": (32, 2), "magic_skill_name": (18, 1),
+    "magic_skill_desc": (32, 2), "battle_help": (17, 1), "combo_name": (18, 1), "enemy_name": (18, 1),
+    "enemy_atk": (19, 1), "place_name": (20, 1), "place_desc": (20, 10), "dungeon_desc": (20, 10),
+    "data_message": (36, 3), "quest_title": (24, 1), "quest_detail": (22, 6), "quest_summary": (36, 3),
+    "epilogue_name": (22, 1), "epilogue_desc": (18, 9), "help_title": (22, 1), "help_body": (36, 3),
+    "chapter_num": (12, 1), "story_title": (24, 1), "arm9_symbol": (2, 1), "arm9_auto": (6, 1),
+    "arm9_short": (10, 1), "arm9_party_name": (10, 1), "arm9_label": (24, 2), "arm9_popup": (38, 3),
+}
+CENTER_BYTES = 220  # centred narration: TextWindow::Center adds 1B 0C 1B x 1B y per line into a 256 B buffer
+
+
 def limit_label(entry):
-    return f"{entry['max']}" if entry.get("max") else ""
+    cells, rows = box_limit(entry)
+    return f"{cells}x{rows}" if cells else ""
+
+
+def box_limit(entry):
+    cells, rows = BOXES.get(entry.get("box"), (0, 0))
+    return cells, max(rows, len(lines(entry["jp"]))) if cells else 0
 
 
 def lines(en):
-    """The English as the box shows it, one string per line."""
-    return TOKEN.sub("", en.replace(NEWLINE, "\n")).split("\n")
+    """The English as the box shows it, one string per line (export_boxes.drawn_text: em-dash codes 2 cells, %d two
+    digits, %s an 18-cell name)."""
+    sys.path.insert(1, str(ROOT / "tools"))
+    import export_boxes
+    return export_boxes.drawn_text(en, is_en=True).split("\\n")
 
 
 def width(line, entry):
-    """One line's width: replace with pixel widths from the measured font for VWF text (per entry["box"])."""
-    return len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
+    """One line's width in 6 px cells (the font's ASCII is monospace)."""
+    return len(line)
+
+
+def byte_len(en):
+    sys.path.insert(1, str(ROOT / "tools"))
+    import game_text
+    try:
+        return len(game_text.encode_en(en))
+    except Exception:
+        return None  # unencodable: reported by the encodable check
 
 
 def width_problems(entry, en):
-    """Over the box's real limit; add lines per page here when boxes have a page limit."""
-    if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
-        return [f"over the {entry['max']} limit"]
-    return []
+    """Over the box's cells per line or lines per box, or over the field's byte budget."""
+    out = []
+    cells, rows = box_limit(entry)
+    shown = lines(en)
+    if cells and (wide := [line for line in shown if width(line, entry) > cells]):
+        out.append(f"over the {cells}-cell line limit ({max(len(x) for x in wide)}): {wide[0]!r}")
+    if rows and len(shown) > rows:
+        out.append(f"{len(shown)} lines, box holds {rows}")
+    budget = entry.get("max") or 0
+    if entry.get("box") == "script_center":
+        budget = min(budget or CENTER_BYTES, CENTER_BYTES)
+    if budget and (n := byte_len(en)) is not None and n > budget:
+        out.append(f"{n} bytes, field holds {budget}")
+    return out
 
 
 def story(synopsis):
@@ -163,7 +239,7 @@ def story(synopsis):
     return out
 
 
-TABLES = []  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable
+TABLES = ["tbl/en.tbl"]  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable
 _glyphs = None
 
 
@@ -314,15 +390,18 @@ def existing():
     return sorted(TL.glob("b[0-9][0-9][0-9].tsv"))
 
 
-def split(size):
-    """Numbers on from the last batch and leaves out ids already batched, so a repeat run can't duplicate work."""
+def split(size, only=None):
+    """Numbers on from the last batch and leaves out ids already batched, so a repeat run can't duplicate work.
+    only: globs under script/ (--only "System/**,arm9.json"): batch just those files (wave 0 term tables)."""
     index()  # reject ambiguous ids before writing any batches
     TL.mkdir(parents=True, exist_ok=True)
     (ROOT / "build").mkdir(exist_ok=True)
     taken = {r[0] for p in existing() for r in read_tsv(p)}
     n = max((int(p.stem[1:]) for p in existing()), default=0)
     groups = {}
-    for _, _, entries in docs():
+    for path, _, entries in docs():
+        if only and not any(fnmatch.fnmatch(path.relative_to(SCRIPT).as_posix(), g) for g in only):
+            continue
         for e in entries:
             if needs_english(e) and entry_key(e) not in taken:
                 groups.setdefault(group_of(e), []).append(e)
@@ -509,7 +588,8 @@ def fit(text, box=None, key=None):
     for line in lines(text):
         print(f"{width(line, entry):5}  {line}")
     bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
-    print(f"limit {entry.get('max') or 'none'}: " + ("; ".join(bad) or "OK"))
+    print(f"limit {limit_label(entry) or 'none'} cells x lines, {entry.get('max') or 'no'} bytes: "
+          + ("; ".join(bad) or "OK"))
     return 1 if bad else 0
 
 
@@ -555,7 +635,8 @@ def main(argv):
         sys.exit(__doc__)
     cmd, args = argv[0], list(argv[1:])
     if cmd == "split":
-        return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500)
+        return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500,
+                     args[args.index("--only") + 1].split(",") if "--only" in args else None)
     if cmd == "terms":
         return terms()
     if cmd == "fit":
