@@ -1,0 +1,251 @@
+group	source	japanese
+battle-ui	_Data/Battle/Effect/BattleSkillEffect_249.NCBR	獣拳蘭舞琥蝶
+battle-ui	_Data/Battle/Sprite/BattleSystemSprite.NCBR	ワンダ ティオ タンゴ グレイ ドランコ アロマ フィジェ リュネ シルク ハイム かいじょ こうげき セイギ どうぐ ぼうぎょ もどる たたかう じゅんばん リスト オート にげる
+battle-ui	_Data/BattleResult/Bg/BattleResultBgM.NCGR	獲得 経験値 報酬額 報酬物
+chapter-cards	_Data/Chapter/ChapterMainObj.NCGR	第 話 最終
+chapter-cards	_Data/Chapter/ChapterTitleObj_00.NCBR	星の勇者
+chapter-cards	_Data/Chapter/ChapterTitleObj_01.NCBR	旅立ち！ 風港ディンクと飛空船
+chapter-cards	_Data/Chapter/ChapterTitleObj_02.NCBR	アルシスの錬金術師
+chapter-cards	_Data/Chapter/ChapterTitleObj_03.NCBR	白の剣士
+chapter-cards	_Data/Chapter/ChapterTitleObj_04.NCBR	鉱山都市のネコとドワーフ
+chapter-cards	_Data/Chapter/ChapterTitleObj_05.NCBR	星海の干渉者
+chapter-cards	_Data/Chapter/ChapterTitleObj_06.NCBR	トレジャーチェイサー
+chapter-cards	_Data/Chapter/ChapterTitleObj_07.NCBR	守りぬけ！ 黒い樹海の騎士砦
+chapter-cards	_Data/Chapter/ChapterTitleObj_08.NCBR	星の海の人魚姫
+chapter-cards	_Data/Chapter/ChapterTitleObj_09.NCBR	突入！海上神殿
+chapter-cards	_Data/Chapter/ChapterTitleObj_10.NCBR	風の村の雪使い
+chapter-cards	_Data/Chapter/ChapterTitleObj_11.NCBR	青き空を求めて
+chapter-cards	_Data/Chapter/ChapterTitleObj_12.NCBR	レイングレイ大攻防戦
+chapter-cards	_Data/Chapter/ChapterTitleObj_13.NCBR	熱戦！ ボスティック火山
+chapter-cards	_Data/Chapter/ChapterTitleObj_14.NCBR	砕かれたセイギ
+chapter-cards	_Data/Chapter/ChapterTitleObj_15.NCBR	ワンダリングワンダ
+chapter-cards	_Data/Chapter/ChapterTitleObj_16.NCBR	悠久を生きる者たち
+chapter-cards	_Data/Chapter/ChapterTitleObj_17.NCBR	よみがえれ！ ボクのセイケン
+chapter-cards	_Data/Chapter/ChapterTitleObj_18.NCBR	死の大地 ～亡者たちの罠～
+chapter-cards	_Data/Chapter/ChapterTitleObj_19.NCBR	クライマックス！ 宿命の大決戦
+chapter-cards	_Data/Chapter/ChapterTitleObj_20.NCBR	大団円？ ～星たちにさよならを～
+chapter-cards	_Data/Chapter/ChapterTitleObj_21.NCBR	勇者 vs ユーシャ！？
+chapter-cards	_Data/Chapter/ChapterTitleObj_22.NCBR	ワンダの戦い
+chapter-cards	_Data/Chapter/ChapterTitleObj_23.NCBR	キミの勇者
+chapter-cards	_Data/Chapter/ChapterTitleObj_24.NCBR	それから
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgM.NCGR	入手アイテム
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_00_02.NCGR	星の勇者
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_01_00.NCGR	旅立ち！ 風港ディンクと飛空船
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_01_01.NCGR	旅立ち！ 風港ディンクと飛空船
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_02_00.NCGR	アルシスの錬銀術師
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_02_01.NCGR	アルシスの錬銀術師
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_03_00.NCGR	白の剣士
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_03_01.NCGR	白の剣士
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_04_00.NCGR	鉱山都市のネコとドワーフ
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_04_01.NCGR	鉱山都市のネコとドワーフ
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_05_00.NCGR	星海の干渉者
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_05_01.NCGR	星海の干渉者
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_06_00.NCGR	トレジャーチェイサー
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_06_01.NCGR	トレジャーチェイサー
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_07_00.NCGR	守りぬけ！ 黒い樹海の騎士砦
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_07_01.NCGR	守りぬけ！ 黒い樹海の騎士砦
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_08_00.NCGR	星の海の人魚姫
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_09_00.NCGR	突入！海上神殿
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_09_01.NCGR	突入！海上神殿
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_10_00.NCGR	風の村の雪使い
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_10_01.NCGR	風の村の雪使い
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_11_02.NCGR	青き空を求めて
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_12_00.NCGR	レイングレイ大攻防戦
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_12_01.NCGR	レイングレイ大攻防戦
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_13_00.NCGR	熱戦！ ボスティック火山
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_13_02.NCGR	熱戦！ ボスティック火山
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_14_01.NCGR	砕かれたセイギ
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_15_00.NCGR	ワンダリングワンダ
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_16_01.NCGR	悠久を生きる者たち
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_17_01.NCGR	よみがえれ！ボクのセイケン
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_18_00.NCGR	死の大地 ～亡者たちの罠～
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_18_01.NCGR	死の大地 ～亡者たちの罠～
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_19_01.NCGR	クライマックス！ 宿命の大決戦
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_19_02.NCGR	クライマックス！ 宿命の大決戦
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_20_00.NCGR	大団円？ ～星たちにさよならを～
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_21_01.NCGR	勇者VSユーシャ!?
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_22_00.NCGR	ワンダの戦い
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_22_01.NCGR	ワンダの戦い
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_23_04.NCGR	キミの勇者
+chapter-end	_Data/ChapterEnd/Bg/ChapterEndBgS_24_00.NCGR	キミの勇者
+credits	_Data/StaffRoll/Staff/StaffRoll_16.NCGR	ワンダ / ティオ / タンゴ
+credits	_Data/StaffRoll/Staff/StaffRoll_17.NCGR	グレイ / アロマ&セラ / シルク
+credits	_Data/StaffRoll/Staff/StaffRoll_18.NCGR	フィジェ / リュネート / ハイム
+epilogue	_Data/EpilogueList/Obj/CharaName.NCGR	タンゴ / ドランコ&奥さん / アロマ / ゼラ / ドム / シルク / フィジェ / リュネード / ハイム / ブラックバード隊
+field	_Data/Field/UpScreen/Direct/DirectObj_00.NCGR	キミの勇者
+field	_Data/Field/UpScreen/Obj/FieldSymbol.NCGR	ワンダ、ティオ、タンゴ、グレイ、ドランゴ、アロマ、フィジェ、リュネート、シルク、ハイム
+intro-text	_Data/SpecialScene/Sprite/SpecialScene_11_00.NCBR	天地に星抱く中空の地平 ミディアリアス。 数多の神話を擁する大地 ――かの地に刻まれし 最後の勇者の冒険を 今、ここに記そう……！
+intro-text	_Data/SpecialScene/Sprite/SpecialScene_11_02.NCBR	――かの地に刻まれし 最後の勇者の冒険を 今、ここに記そう (sliced/fragmented white text tiles)
+logo	_Data/SpecialScene/Sprite/SpecialScene_11_22.NCBR	キミの勇者 / キ (title logo)
+logo	_Data/StaffRoll/Sprite/Image_00.NCBR	キミの勇者
+logo	_Data/Title/Obj/TitleObjS_Logo.NCBR	キミの勇者 / キ
+logo	_Data/Title/Obj/TitleObjS_Logo.NCGR	キミの勇者 / キ
+logo	_Data/World/Detail/DetailImage/DirectObj_00.NCGR	キミの勇者
+menu	_Data/Backup/Sprite/BackupBgDown.NCBR	セーブ ロード
+menu	_Data/HeroDiaryMenu/HeroDiaryTEX.NCBR	ストーリーピース、依頼一覧、コンボリスト、ヘルプ
+menu	_Data/Menu/Bg/SysMenuBgStr.NCGR	ちから / ちえ / まもり / こころ / すばやさ / きようさ / うん / HP SP EXP NEXT (status labels; own NSCR renders blank, found by raw sweep)
+menu	_Data/Menu/Obj/WindowObject.NCGR	能力、星書、星技、装備、成長
+menu	_Data/Menu/Sprite/SysMenuPartsObject.NCBR	アイテム、星技、セッティング、ステータス、セーブ/ロード、勇者日記、パーティー、セーブ、ロード
+menu	_Data/Menu/Sprite/SysMenuSprite.NCBR	ワンダ、ティオ、タンゴ、グレイ、ドランゴ、アロマ、フィジェ、リュネート、シルク、ハイム、売却、購入、星書、道具、星技、装備、依頼
+menu	_Data/QuestList/QuestDoorObj.NCGR	報酬
+menu	_Data/QuestList/QuestMainTex.NCBR	中、完、失、未
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_00.NCGR	武具の店
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_01.NCGR	道具の店
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_02.NCGR	星書の店
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_03.NCGR	ギルド
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_04.NCGR	宿屋
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_05.NCGR	アルトディンク号 内部
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_06.NCGR	リバーヒル
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_07.NCGR	試しの遺跡
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_08.NCGR	街外れの遺跡
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_09.NCGR	恵みの森
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_10.NCGR	ディンク
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_11.NCGR	街外れの洞窟
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_12.NCGR	アルシス
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_13.NCGR	紅鏡の砂漠
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_14.NCGR	幻の塔
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_15.NCGR	コーンパル
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_16.NCGR	星の坑道
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_17.NCGR	ヴィンジー村
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_18.NCGR	街道
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_19.NCGR	山
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_20.NCGR	謎の迷宮
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_21.NCGR	バシャーン
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_22.NCGR	人魚族の村
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_23.NCGR	星海の海岸
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_24.NCGR	潮騒の洞窟
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_25.NCGR	人魚族の神殿
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_26.NCGR	ファルコン
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_27.NCGR	静穏の平原
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_28.NCGR	レイングレイ
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_29.NCGR	ボスティック火山
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_30.NCGR	ファミル
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_31.NCGR	ティアンディリー
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_32.NCGR	荒廃の遺跡
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_33.NCGR	暗紫の森
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_34.NCGR	慟哭の塔
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_35.NCGR	漆黒の森
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_36.NCGR	安らぎの草原
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_37.NCGR	クリスタルシティー
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_38.NCGR	煌きの森
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_39.NCGR	神の塔
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_40.NCGR	風使いの村 フローディア
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_41.NCGR	風の遺跡
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_42.NCGR	妖精の森
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_43.NCGR	エルフの集落
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_44.NCGR	魔境
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_45.NCGR	先代勇者の庵
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_46.NCGR	ウォルフの裂け穴
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_47.NCGR	死の大地
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_48.NCGR	魔界の門
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_49.NCGR	凍てついた洞窟
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_50.NCGR	空
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_51.NCGR	時の遺跡
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_52.NCGR	コーンパルへの道
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_53.NCGR	漆黒の森への道
+place-plates	_Data/Event/SubNameObj/EventSubOBJ_54.NCGR	妖精の森への道
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_00_00.NCBR	「忠告しておくわ！あの遺跡に行こうなんて思わないことねぇ？」従者として得意げに語るティオの言葉を、少年は穏やかに眺めていた。～リバーヒル～ワンダさんとの出会い。賢明な忠告、勇者さまへの初めての貢献。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_00_01.NCBR	「あ、あなた、その腕！ケガしてるじゃない！」ティオは思わずその人物の腕を取ると、素早くハンカチを巻きつけた。～街外れの遺跡～ワンダさんとの出会い。勇者さまへの最初の貢献と記念すべきソルシイエとしての第一歩。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_00_02.NCBR	「大丈夫？ケガは…ない？」巨大な鍵を横目にティオは差し出された手を取り立ち上がるのだった。～街外れの遺跡～ワンダさんと一緒に勝ち取った初めての勝利！やっと出会えた、わたしの星の勇者さま。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_01_00.NCBR	「ふんふん、なるほど？キミは本当に絵が上手なんだねぇ」ほのぼのとした雰囲気の中、港町の運命をわけるかもしれない作戦会議が行われていた。～風港ディンク～魔物のことを知るという町の子供から情報収集。ワンダさんの行動には驚かされてばかり。この旅、本当に大丈夫？
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_01_01.NCBR	「ふふふっ…なにを隠そうこの人こそ、世界を救う勇者さまなのよ！」自慢気なティオの紹介にワンダが一番困っているようだった。～風港ディンク～誰も信じてくれない…。ワンダさんには困ったものね。イゲンのない勇者を持つと、ソルシイエが苦労するわ。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_02_00.NCBR	「だからって、人のピンチを見捨てられるわけないじゃない！」そう叫ぶティオの体はタンゴをかばうために走り出していた。～紅鏡の砂漠～ずっと街を守ってきたタンゴさんのピンチ。イヤミなソルシイエ候補だけど、放ってはおけなかった。勇気ある自分に大感激！
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_02_01.NCBR	「あの人を助けるんだ」他の魔物を警戒しているティオの静止を聞かず、ワンダは風のように走り出した。～紅鏡の砂漠～慎重なわたしと、なにも考えない勇者さま。でも…タンゴさんが無事だったことに、ちょっとだけ安心。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_03_00.NCBR	剣閃が宙を薙ぐ――ティオに襲いかかる魔物は、状況を自覚することなく消滅した。～荒廃の遺跡～わたしを襲う魔物を倒してくれたグレイさん。実はいい人と思ったけどやっぱり口が悪い。気に入らないけど、少しだけ感謝。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_03_01.NCBR	引き返そうとするワンダたちの視界に、魔物たちに囲まれるグレイの姿が飛び込んできた。～荒廃の遺跡～勝手に歩き回って、勝手に魔物に囲まれてる身勝手なヤツだけど…こいつって、ちょっと強いかも…。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_04_00.NCBR	「（間に合えっ…！）」タンゴの銃から放たれたいく筋もの銀閃が、巨大な岩石を次々に粉砕していく…。～星の坑道～意外な才能に驚き。今回だけは、タンゴさんの早撃ちと冷静な対応に感謝。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_04_01.NCBR	「んむっんん………！！」ドランコの気合とともに通路をふさぐ岩盤が上へと押し上げられていく。～星の坑道～わたしよりも背の低いドワーフ族なのにすごく力持ちでビックリ。でも、魔法なら、わたしのほうが一枚上手みたいね。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_05_00.NCBR	「ねぇ？お宝の話…。お・し・え・て？」スリ寄りながらのアロマの問いかけに、タンゴは石像のように硬直した。～ティアンデイリー～アロマさんたちも、旅に同行。目当てはお宝？アロマさんと話しただけで、タンゴさんが緊張。ソルシイエなのに、だらしないわね…。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_05_01.NCBR	「……そ、そんなことっ……ないと思う…」ワンダの意外な感想にセラの頬が見る見る赤く染まっていった。～ティアンデイリー～わたしたちの旅に、同行することになったアロマさんたち。ワンダさんと話したセラさんが、急に赤くなってた。理由はよくわからない。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_06_00.NCBR	「あぶないっ！？」ティオの叫びより早く迎撃される魔物の影。素早い獣人の本領が発揮されたのだ。～暗紫の森～なにが起きたのか、よくわからなかった。普段はノンビリしてる二人だけど、本当は結構すごいのかも！？
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_06_01.NCBR	「ティオちゃん！？」突如、襲いかかる魔物。臆病なはずのティオが、身をていしてワンダをかばった。～暗紫の森～わたしだけが気づいてたから…わたしだけが守れたから…。でも、本当の理由はよくわからない。あんなことは、二度としたくないわ。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_07_00.NCBR	「安心して？ティオちゃん」事態がわからず、戸惑うティオの眼下に、今まで居たはずの森が広がっていた。～漆黒の森の砦～ティオ・リッドモンド最大の危機。星獣の召喚。ワンダさんが本当に勇者なのだと、改めて実感した瞬間。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_07_01.NCBR	「砦にいる人たちを助けるんだ！」先陣を切る勇者に続いて一行は駆け出して行く。～漆黒の森の砦～総力戦。みんなで突撃。必死だったから、覚えているのは…ワンダさんの星獣が魔物たちを一気に倒したことだけ。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_08_00.NCBR	「おぬしたちのチカラ、どこまで通じるかの？」ワンダを海中に引き込んだ人魚族の無慈悲な言葉が海中に響きわたる。～港町バシャーン～シルクさんのとった突然の行動。事情はわかったけど、試されるほうの身にもなって欲しい。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_08_01.NCBR	人魚族の族長を救出した一行は、そのまま魔物たちを引きつける決断をした。～潮騒の洞窟～族長さんの救出任務。勇者一行らしい仕事。ジメジメした洞窟はイヤだけど、王様みたいな人を助ける役目にちょっとだけ満足。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_08_02.NCBR	「口ほどにもない…去ねよっ！！」シルクの斬撃が群がる魔物を次々に打ち払ってゆく。～人魚族の村～人魚の村に救援に。でも、シルクさんは人魚族の戦士長。メチャクチャ強いし…助けに来る必要なんて、なかったみたい。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_09_00.NCBR	魔物たちの断末魔。急ぎ駆けつけた部屋にはティオたちが見知った剣士が佇んでいた。「フン…遅かったな」～人魚族の神殿～グレイさんとの再会。魔物を倒してくれたのは嬉しいけど…なんだか怪しい感じ。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_09_01.NCBR	集中するティオの体が光に包まれる。「ゴウンッ――」と同時に闇を吐き出す転炉の動きにわずかな変化があらわれた。～人魚族の神殿～神殿の奥、黒霧を作る魔法装置。タンゴさんの手伝いもあったけど、わたし一人で止めることに成功！軽い軽い！
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_10_00.NCBR	「なにかの気配を感じたのじゃが…」シルクの呟きに、物陰から様子を伺う人物が身を固くする――風の村のフィジェだ。～風の遺跡～遺跡の入り口探し。シルクさんが、なにかの気配を感じたみたい。気のせいだって言ってたけど……気づいてたわね。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_10_01.NCBR	「うーん…窓も入り口もなんにもないね？」「ううん、上よ！もっと上を探すのよ」ワンダとティオはさらに上空を目指す。～風の遺跡～風の遺跡の探索。空を飛べるワンダさんとわたしで入り口探し。一体どうやって入るのかしら？
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_11_00.NCBR	「そんな連中、わたしが言い負かしてあげる」フィジェの境遇に同情したティオが、おもわず憤慨の声を上げる。～風の遺跡～村の掟を破ったフィジェさんが罰を受けなくちゃならないみたい。でも、わたしたちに協力してくれたフィジェさんを、そう簡単に見捨てられるもんですか！
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_11_01.NCBR	「最悪でも、アタシたちと一緒に旅にでればいいじゃない？」共犯意識のなせるわざだろうか…？アロマの意外な解決法に一同の頬がゆるんだ。～風の遺跡～アロマさんの無責任な提案。でもフィジェさんは一緒に冒険をした仲間なんだし、わたしは賛成してもいいかな…。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_11_02.NCBR	青白い月の光をまといながら踊るワンダ。それを追従する妖精たちの放つ輝きがまるで星のようだ。限りなく幻想的な光景にティオは、言葉を忘れて立ち尽くしていた。～妖精の森～夜遅く姿を消したワンダさんを捜して、見かけた光景。そう、まるで別の星の出来事のような…。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_12_00.NCBR	「雪よ！風よ！ボクの心に応えてください！！」フィジェの心の詠唱と同時に辺りの炎を吹雪が飲み込んでいった。～レイングレイ～フィジェさんの力。砦全体を包み込むほどの吹雪の魔法。いつもは穏やかな人なのに…とんでもない魔力。負けられないわ。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_12_01.NCBR	「あはは。ティオちゃん似合ってるよ」突然視界を奪われた耳に届く声に、ティオは兜を逆さまに被せた犯人を確信した。～レイングレイ～なんの因果か、一兵士として砦の警備に。そんな中、支給された装備品で遊ぶワンダさんたち。ほんと…緊迫感のかけらもないわね。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_13_00.NCBR	ワンダとグレイ。二人の力が光となってほとばしる。… 〜ボスティック大火山〜 ワンダさんと一緒に出口を作ったグレイさん。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_13_01.NCBR	激しい光と爆音。焼けつくような大気を震わせて、グレイの渾身の一撃が火口の天井を砕き去る。 〜ボスティック大火山〜 脱出のための道を作ってくれたグレイさん。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_13_02.NCBR	「ふう、危なかったね」たった今までいた場所はすでに炎に包まれ、見る影もない。… 〜ボスティック大火山〜 ギリギリの脱出。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_14_00.NCBR	「戦っちゃダメなんだ」悲痛な叫びと共に星鍵を振るうワンダたち。… 〜レイングレイ〜 砦の兵士たちの暴動。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_14_01.NCBR	ワンダに抱かれたまま明滅をくり返す星鍵。… 〜レイングレイ〜 壊れないはずの勇者さまの星鍵が壊れた。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_14_02.NCBR	激しい光と爆音。焼けつくような大気を震わせて、グレイの渾身の一撃が火口の天井を砕き去る。 〜ボスティック大火山〜 脱出のための道を作ってくれたグレイさん。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_15_00.NCBR	――魔族ハイム。今、この空に彼女の猛攻を阻める者は一人としていない。… 〜大樹海〜 ハイムさんの攻撃。墜落する飛空船。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_15_01.NCBR	「一つ…予言をしてあげましょう」ゆっくりと淡々と告げる不思議な迫力に、一行の心は次第に飲み込まれていった。 〜ファルコン〜 うさん臭い占い師。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_16_00.NCBR	狩る者と狩られる者。その力の差は歴然としていた。… 〜魔境アークラフト〜 大きな魔物同士の戦い。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_16_01.NCBR	「――っ!!」リュネートの気合一閃。放たれた矢が光の線となり、辺りの景色を描き変えてゆく。 〜大樹海〜 樹海に張られていた強力な結界を解除してくれたリュネートさん。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_17_00.NCBR	『星々の追憶』先代勇者の口から語られる戦いの記憶。… 〜勇者の庵〜 ついに明らかになった勇者の戦い。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_17_01.NCBR	「ワンダさんの力――星鍵を返します。さぁ、受け取って」… 〜勇者の庵〜 星鍵の復活！…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_18_00.NCBR	爆音が響き、四天王たちが一瞬で灰と化した。…「グレイ!?」 〜死の大地〜 何度でも生き返ってくる四天王。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_18_01.NCBR	「オレ一人で充分だ。…下がっていろ！」そう言い放ち、魔物の前に立ちふさがる少年。… 〜死の大地〜 次々に襲ってくる魔物。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_19_00.NCBR	「これが、我が大地……これが、我が世界……」…――魔王復活。 〜魔界の門〜 復活してしまった魔王。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_19_01.NCBR	通じ合うワンダとグレイの武器に渾身の力が注ぎ込まれていく。… 〜魔界の門〜 魔王討伐の瞬間。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_19_02.NCBR	「グレイは…こういうの嫌いかな？」「フッ…お前らしい」… 〜魔界の門〜 魔王討伐。勇者さまの完全勝利。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_20_00.NCBR	「勇者様バンザーイ！」一行が街に足を踏み入れた瞬間、街を上げてのパレードが始められた。… 〜ティアンディリー〜 魔王を倒した勇者さま。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_20_01.NCBR	「キィィィイイー――」晴れ渡る空を引き裂いて飛び去る光。… 〜街道〜 旅の終わり。故郷への帰り道。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_21_00.NCBR	「フッ…だったらオレを止めてみろ！」勇者であるワンダを前にグレイは一歩も譲ろうとはしない。… 〜神の塔〜 ワンダさんとグレイさんの対決。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_21_01.NCBR	悠然と構えられたグレイの武器が、神々しく…そして禍々しく輝き出す。…―勇者の力を示す光― 〜神の塔〜 ワンダさんの星鍵を打ち砕いたグレイさん。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_21_02.NCBR	「ビシッ――キィィィィィィィイン!」甲高い音を立ててワンダの星鍵が真っ二つに叩き折られた。 〜神の塔〜 折られた星鍵。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_21_03.NCBR	「グルルルルルゥゥ…」低い唸り声をあげ続けるシュテルン。… 〜神の塔〜 ワンダさんが倒れ、星獣アステルまで倒されてしまった。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_22_00.NCBR	「本当…わたしがついてないとダメなんだから」ボロボロになりながらワンダの元に辿りついたティオは回復呪文の詠唱をはじめた。 〜神の塔〜 今出来ること。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_22_01.NCBR	「打倒、勇者ーっ!!」叫びながらグレイに突撃するハイム。… 〜神の塔〜 ワンダさんでも勝てない相手。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_23_00.NCBR	「グレイのためにも！」胸中でそう呟くとワンダは風のように走り出す。… 〜神の塔〜 神様との戦い。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_23_01.NCBR	ティオはナイフを取り出し、自慢の金髪を切り解いてゆく。「ふぅ…すっきりした！…」 〜神の塔〜 小さい頃から、ずっと誇らしかった物。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_23_02.NCBR	自重に耐えかねた塔がついに崩壊を始めた。… 〜神の塔〜 自分自身とワンダさんを救ったわたしの魔法。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_23_03.NCBR	星鍵にまたがったまま、ゆっくりと地上に降りる勇者たち。… 〜神の塔〜 塔からの脱出。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_23_04.NCBR	「それじゃ、みんな。行ってくるね」変わらない様子で戦いの地へと旅立つワンダ。… 〜神の塔〜 いつ終わるともしれない激しい戦いへの旅立ち。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_24_00.NCBR	醜悪な魔物の咆哮が夕暮れの森に響き渡る。… 〜村外れの森〜 あれから7年。魔物退治に向かった村で起きた出来事。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_24_01.NCBR	背負う夕日に邪魔されて魔物を倒した人物の顔は未だ見えはしない。… 〜村外れの森〜 夕暮れと共におとずれたなつかしい影。…
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_24_02.NCBR	「ティオちゃん！」すっかり様変わりしたティオの名前を、あの頃のままに呼ぶワンダ。… 〜村外れの森〜 再会…待ち焦がれた日。
+story-diary	_Data/StoryPiece/Diary/StoryPieceDiary_24_03.NCBR	「ずっと会いたかった」「ずっと待っていた」言いたいことは、いくらでもあったはずなのに、それが言葉にならない――… 冒険をありがとう。思い出をありがとう。…
+title-menu	_Data/Title/Obj/TitleObjM.NCBR	はじめから / つづきから / ギャラリー / エピローグ
+title-menu	_Data/Title/Obj/TitleObjM.NCGR	はじめから / つづきから / ギャラリー / エピローグ
+town	_Data/Town/Bg/TownBgWindowS_Guild.NCGR	依頼内容 / 報酬
+town	_Data/Town/Obj/TownObjCommon.NCBR	ギルド / 人と話す / 買い物 / 外に出る / 星書の店 / 道具の店 / 武具の店 / 店を出る / 買う / 売る / 休息 / 依頼 / 個 / 値段 / 個数
+town	_Data/Town/Obj/TownObjCommon.NCGR	ギルド / 人と話す / 買い物 / 外に出る / 星書の店 / 道具の店 / 武具の店 / 店を出る / 買う / 売る / 休息 / 依頼 / 個 / 値段 / 個数
+town	_Data/Town/Obj/TownObjM_Talk.NCBR	誰と会話しますか？
+tutorial-screens	_Data/Event/SubBg/EventSubBG_01.NCGR	ステータス / ティオ / ちから ちえ まもり こころ すばやさ きようさ うん
+tutorial-screens	_Data/Event/SubBg/EventSubBG_02.NCGR	能力 / ティオ / ちから ちえ まもり こころ すばやさ きようさ うん
+tutorial-screens	_Data/Event/SubBg/EventSubBG_03.NCGR	状態異常 / 毒 麻痺 暗闇 封印 睡眠
+tutorial-screens	_Data/Event/SubBg/EventSubBG_04.NCGR	リジェネーター
+tutorial-screens	_Data/Event/SubBg/EventSubBG_05.NCGR	回復のみ / セーブ＆帰還 / 全機能
+tutorial-screens	_Data/Event/SubBg/EventSubBG_06.NCGR	星書 / ティオ / 星術・炎矢 / フレアアロー / 単体小ダメージ
+tutorial-screens	_Data/Event/SubBg/EventSubBG_07.NCGR	星術属性 / ティオ / ちから ちえ まもり こころ すばやさ きようさ うん
+tutorial-screens	_Data/Event/SubBg/EventSubBG_08.NCGR	能力 / ティオ / 火 氷 雷 風 全属性
+tutorial-screens	_Data/Event/SubBg/EventSubBG_09.NCGR	ギルド / 休息 依頼 店を出る / ギルドからの依頼を紹介してやるよ。仕事が欲しけりゃ、オレにまかせな。
+tutorial-screens	_Data/Event/SubBg/EventSubBG_10.NCGR	依頼 / ご注文は？ / 若返りのクスリ / 無期限
+tutorial-screens	_Data/Event/SubBg/EventSubBG_11.NCGR	依頼 / ご注文は？ / 若返りのクスリ / 無期限
+tutorial-screens	_Data/Event/SubBg/EventSubBG_12.NCGR	ご注文は？ / 依頼内容 / 人手が足りないお店のお手伝い。店員さんの代わりに、リバーヒルの街人たちから注文を取ってきてほしい。 / 報酬 / やくそう 3個 / 聖者の十字架 1個
+tutorial-screens	_Data/Event/SubBg/EventSubBG_13.NCGR	依頼一覧 / 依頼一覧 ヘルプ
+tutorial-screens	_Data/Event/SubBg/EventSubBG_14.NCGR	ご注文は？ / 未
+tutorial-screens	_Data/Event/SubBg/EventSubBG_15.NCGR	ご注文は？ / 人手が足りないお店のお手伝い。店員さんの代わりに、リバーヒルの街人たちから注文を取ってきてほしい。 / 報酬 / やくそう 3個 / 聖者の十字架 1個
+tutorial-screens	_Data/Event/SubBg/EventSubBG_16.NCGR	パーティー / パーティーを選択してください
+tutorial-screens	_Data/Event/SubBg/EventSubBG_17.NCGR	パーティーを選択してください
+tutorial-screens	_Data/Event/SubBg/EventSubBG_18.NCGR	コンボシステム
+tutorial-screens	_Data/Event/SubBg/EventSubBG_19.NCGR	ティオ / ワンダ (battle status name plates)
+tutorial-screens	_Data/Event/SubBg/EventSubBG_20.NCGR	ティオ / ワンダ (battle status name plates)
+tutorial-screens	_Data/Event/SubBg/EventSubBG_21.NCGR	ティオ / ワンダ (battle status name plates)
+tutorial-screens	_Data/Event/SubBg/EventSubBG_22.NCGR	行動順番 / じゅんばん / ティオ ワンダ
+tutorial-screens	_Data/Event/SubBg/EventSubBG_23.NCGR	じゅんばん / ティオ ワンダ
+tutorial-screens	_Data/Event/SubBg/EventSubBG_24.NCGR	じゅんばん / ティオ ワンダ
+tutorial-screens	_Data/Event/SubBg/EventSubBG_25.NCGR	上級星技 / たたかう / ティオ ワンダ
+tutorial-screens	_Data/Event/SubBg/EventSubBG_26.NCGR	炎属性 / ティオ ワンダ
+tutorial-screens	_Data/Event/SubBg/EventSubBG_27.NCGR	炎属性 / ティオ ワンダ
+tutorial-screens	_Data/Event/SubBg/EventSubBG_28.NCGR	フレアアロー改 / 上級星技発動!! / ティオ ワンダ
+tutorial-screens	_Data/Event/SubBg/EventSubBG_29.NCGR	ストーリーピース
+tutorial-screens	_Data/Event/SubBg/EventSubBG_30.NCGR	勇者を待つ / 1回街に戻る / ティオ / いいかげん、飽きてきたわー…。ブツブツ…。
+tutorial-screens	_Data/Event/SubBg/EventSubBG_31.NCGR	星の記憶 / 【成長】【補正】 / ちから ちえ まもり こころ すばやさ きようさ うん
+tutorial-screens	_Data/Event/SubBg/EventSubBG_32.NCGR	道具 / 【成長】【補正】 / ちから ちえ まもり こころ すばやさ きようさ うん
+tutorial-screens	_Data/Event/SubBg/EventSubBG_33.NCGR	覚醒星技 / リスト / ティオ / ワンダ
+tutorial-screens	_Data/Event/SubBg/EventSubBG_34.NCGR	リスト / 猛毒の覚醒星技 / 睡魔の覚醒星技 / 封印の覚醒星技 / 暗霧の覚醒星技 / 麻痺の覚醒星技 / 覚醒星技06 / 覚醒星技07 / ティオ / ワンダ
+tutorial-screens	_Data/Event/SubBg/EventSubBG_35.NCGR	リスト / ポイズン / ティオ / ワンダ
+tutorial-screens	_Data/Event/SubBg/EventSubBG_36.NCGR	転送魔方陣

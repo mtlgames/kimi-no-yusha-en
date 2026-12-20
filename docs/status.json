@@ -11,8 +11,8 @@
     {
       "phase": 1,
       "name": "Research and recon",
-      "check": null,
-      "passes": false
+      "check": "python -X utf8 tools/phase1_check.py",
+      "passes": true
     },
     {
       "phase": 2,
