@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:00044",
    "jp": "さーて、{nl}さっさと倒してこんな暗くて{nl}怖いところから出ましょう。",
-   "en": "Okay,{nl}let's beat it quick and get out of{nl}this dark, scary place.",
+   "en": "All right,{nl}let's take it down and get out{nl}of this dark, scary place!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/03:000b0",
    "jp": "そうだね。{nl}怖いはともかく、早く倒したほうが{nl}みんなのためになるね。",
-   "en": "Yeah.{nl}Scary or not, beating it fast{nl}is best for everyone.",
+   "en": "Yeah.{nl}Scary or not, the sooner we beat it,{nl}the better for everyone.",
    "max": 255,
    "op": "msg"
   },

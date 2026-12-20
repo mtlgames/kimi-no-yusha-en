@@ -5,196 +5,196 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00042",
    "jp": "どうやら、今の相手が{nl}洞窟の魔物たちの指揮官のようだな。",
-   "en": "",
+   "en": "It seems that one was the{nl}commander of the cave's monsters.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00091",
    "jp": "ふむ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}数にもよるが、これなら残りの魔物も{nl}倒しきれるかもしれない！",
-   "en": "",
+   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Depending on numbers, we may yet{nl}wipe out the remaining monsters!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:0010b",
    "jp": "でも、村の様子が心配だわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}シルクさんを助けに向かったほうが{nl}いいんじゃない！？",
-   "en": "",
+   "en": "But I'm worried about the village{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Shouldn't we go help Silk-san{nl}instead!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00179",
    "jp": "いや、ここで戦って{nl}魔物を引きつけることができれば{nl}彼女の助けにもなるはずだ。",
-   "en": "",
+   "en": "No. If we fight here and draw{nl}the monsters to us, that should{nl}help her as well.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:001dd",
    "jp": "待ってよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}今は族長さんだって一緒なんだし、{nl}あまりムリはできないわよ。",
-   "en": "",
+   "en": "Hold on{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We've got the Chief with us now,{nl}so we can't push it too hard.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00243",
    "jp": "う～ん。とは言ったものの、{nl}どっちも正しい気がするのよね。",
-   "en": "",
+   "en": "Hmmm. That said,{nl}I feel like you're both right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00294",
    "jp": "ううん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}迷ってるヒマなんてないの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ワンダさん。どうしよう。",
-   "en": "",
+   "en": "No{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We don't have time to dither{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Wanda-san. What do we do?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:002ec",
    "jp": "魔物をすべて倒す",
-   "en": "",
+   "en": "Defeat all the monsters",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:002fe",
    "jp": "シルクのもとへ向かう",
-   "en": "",
+   "en": "Go to Silk",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00345",
    "jp": "決めたよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここで、できるだけ魔物を倒そう！{nl}シルクとの約束だからね。",
-   "en": "",
+   "en": "I've decided{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We'll take down all we can here!{nl}That's our promise to Silk.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:003ca",
    "jp": "来た道を戻れば、{nl}すぐ敵に当たるはずです。",
-   "en": "",
+   "en": "If we go back the way we came,{nl}we should run into them soon.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:0040b",
    "jp": "うん。村に引き返されないように{nl}一気に敵を倒すんだ！",
-   "en": "",
+   "en": "Right. Let's beat them fast so{nl}they can't head back to the village!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:0048f",
    "jp": "やっぱり、放っておけないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクたちも、村に向かおう！",
-   "en": "",
+   "en": "I can't just leave them{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's head to the village too!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00504",
    "jp": "ですが、このまま洞窟を引き返せば{nl}結局、魔物と戦うことになるでしょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}村への救援も間に合うかどうか…。",
-   "en": "",
+   "en": "But if we go back through the cave,{nl}we shall have to fight them anyway{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Help might not reach the village...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:005a8",
    "jp": "そうだわ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっき言ってた、もう一つの出口。{nl}それを探すのよ！！",
-   "en": "",
+   "en": "That's it!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The other exit we heard about.{nl}Let's find it!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00626",
    "jp": "お待ちなさい。{nl}それなら、ワシが案内しよう。",
-   "en": "",
+   "en": "Hold on, now.{nl}In that case, I'll lead the way.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:0068a",
    "jp": "知っているのですか？{nl}もう一つの出口を。",
-   "en": "",
+   "en": "You know of it?{nl}The other exit?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:006bc",
    "jp": "ここは元々、ワシらの土地の洞窟だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}魔物たちより詳しいのは当然だろう？",
-   "en": "",
+   "en": "This cave has always been our land{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Naturally I know it better than{nl}the monsters, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00742",
    "jp": "そうだね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}よし、案内されてみよう。",
-   "en": "",
+   "en": "That's true{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Okay, let's try being guided.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:007a6",
    "jp": "また、変な言い方して…。",
-   "en": "",
+   "en": "There you go, talking funny again...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:007d6",
    "jp": "シルクのことも気になるし、{nl}あまり、のんびりしてられないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}早く脱出しよう。",
-   "en": "",
+   "en": "I'm worried about Silk too,{nl}so we can't take it easy{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's get out of here fast.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:0086e",
    "jp": "さぁ、ここが出口です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}行きましょう。ここからならば{nl}村までは、目と鼻の先です。",
-   "en": "",
+   "en": "Here we are, this is the exit{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come. From here, the village{nl}is just a stone's throw away.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00908",
    "jp": "これで最後！！",
-   "en": "",
+   "en": "This is the last one!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:0094f",
    "jp": "てやぁぁぁああああ！",
-   "en": "",
+   "en": "Hyaaaaaaaaaah!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00983",
    "jp": "すごい。魔物を次々と…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}シルクさん{esc:09}{esc:0C}…{esc:09}{esc:02}さすがだわ…。",
-   "en": "",
+   "en": "Wow. One monster after another{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Silk-san{esc:09}{esc:0C}...{esc:09}{esc:02}is something else...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:009d1",
    "jp": "あらら{esc:09}{esc:20}。{esc:09}{esc:02}急いで戻って来たけど、{nl}余計な心配だったみたいね？",
-   "en": "",
+   "en": "Oh my{esc:09}{esc:20}.{esc:09}{esc:02} We rushed back here, but{nl}looks like we worried for nothing?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00a1d",
    "jp": "まぁ、当然でしょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ああ見えても、彼女はこの村の{nl}戦士長なのですから。",
-   "en": "",
+   "en": "Well, naturally{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Appearances aside, she is this{nl}village's Warrior Chief, after all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/02:00a76",
    "jp": "ふむ。戦士長か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大したものだ。",
-   "en": "",
+   "en": "Hmm. Warrior Chief{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Impressive.",
    "max": 255,
    "op": "msg"
   }

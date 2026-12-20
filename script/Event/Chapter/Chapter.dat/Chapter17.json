@@ -922,7 +922,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:032d4",
    "jp": "いや…あれは、その……{esc:09}{esc:20}…{esc:09}{esc:02}{nl}夕食のエモノだ！",
-   "en": "No... That was, er...{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I was hunting our dinner!",
+   "en": "No... That was, er...{esc:09}{esc:20}...{esc:09}{esc:02}{nl}our dinner!",
    "max": 255,
    "op": "msg"
   },
@@ -936,7 +936,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:033b8",
    "jp": "うん…それじゃ、今度はボクたちが{nl}がんばる番だね。",
-   "en": "Yeah... Then now it's our turn{nl}to do our best.",
+   "en": "Yeah... Now it's our turn{nl}to do our best.",
    "max": 255,
    "op": "msg"
   },
@@ -950,7 +950,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:0346d",
    "jp": "そのための力{esc:09}{esc:20}、{esc:09}{esc:02}{nl}あなたの星鍵を…返すわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}はい、ワンダさん…受け取って。",
-   "en": "The power you'll need for that{esc:09}{esc:20},{esc:09}{esc:02}{nl}your Star Key... I'm returning it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Here, Wanda-san... take it.",
+   "en": "It's time I gave you back{esc:09}{esc:20}...{esc:09}{esc:02}{nl}the power you need, your Star Key{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Here, Wanda-san... take it.",
    "max": 255,
    "op": "msg"
   },
@@ -1013,7 +1013,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:037d9",
    "jp": "神名たちには頼れない",
-   "en": "We can't rely on Kana and Duke",
+   "en": "We can't ask more of Kana and Duke",
    "max": 255,
    "op": "choice"
   },
@@ -1048,7 +1048,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:03959",
    "jp": "{esc:05}魔界の門{esc:01}の封印、大洞窟の結界{esc:09}{esc:20}…{esc:09}{esc:02}{nl}我らはここに留まり、星の力をもって{nl}それらを抑え続ける役目がある。",
-   "en": "The {esc:05}Demon Gate{esc:01} seal, the cave's{nl}barrier{esc:09}{esc:20}...{esc:09}{esc:02} Our duty is to remain and{nl}contain them with the stars' power.",
+   "en": "The {esc:05}Demon Gate{esc:01}'s seal, the great{nl}cave's barrier{esc:09}{esc:20}...{esc:09}{esc:02} We must stay here{nl}and sustain both with star power.",
    "max": 255,
    "op": "msg"
   },
@@ -1146,7 +1146,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:03eac",
    "jp": "（これ以上、{nl}　神名さんたちには頼れないわ）",
-   "en": "(We can't rely on Kana-san{nl}and Duke any more than this.)",
+   "en": "(We can't ask any more of{nl}Kana-san and Duke.)",
    "max": 255,
    "op": "msg"
   },
@@ -1181,7 +1181,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:04039",
    "jp": "待つんだ、ティオ。{nl}その一方的な物言い、まるで約束に{nl}なっていないぞ…。",
-   "en": "Hold on, Tio.{nl}Declaring it one-sidedly like that{nl}hardly makes it a promise...",
+   "en": "Hold on, Tio.{nl}You can hardly call it a promise{nl}if only one party has a say...",
    "max": 255,
    "op": "msg"
   },
@@ -1223,7 +1223,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:042a9",
    "jp": "約束か{esc:09}{esc:20}…{esc:09}{esc:02}では、おまえたちには、{nl}ますます生きて帰って来て{nl}もらわなくてはならないな。",
-   "en": "A promise{esc:09}{esc:20}...{esc:09}{esc:02} Then we must{nl}make doubly sure that you all{nl}come back alive.",
+   "en": "A promise{esc:09}{esc:20}...{esc:09}{esc:02} Then you have{nl}all the more reason to return{nl}alive, every one of you.",
    "max": 255,
    "op": "msg"
   },
@@ -1244,7 +1244,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:043ad",
    "jp": "感謝する{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたたちの善意、{nl}大切に使わせてもらおう。",
-   "en": "You have my thanks{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We shall make good use{nl}of your kindness.",
+   "en": "You have my thanks{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We shall put your generous gift{nl}to good use.",
    "max": 255,
    "op": "msg"
   },
@@ -1258,7 +1258,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:04448",
    "jp": "おまえたちは、よい旅、よい経験を{nl}してきたようだな。",
-   "en": "It seems you have had a good{nl}journey, and good experiences.",
+   "en": "It seems your journey has been{nl}a good one, rich in experience.",
    "max": 255,
    "op": "msg"
   },
@@ -1356,7 +1356,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:049d7",
    "jp": "あなたがこのまま{esc:05}勇者{esc:01}として、{nl}旅を続けていく中で、とても辛く{nl}苦しいことが待っていると思う…。",
-   "en": "If you continue your journey as{nl}the {esc:05}Hero{esc:01}, I believe painful, bitter{nl}things will be waiting for you...",
+   "en": "If you go on as the {esc:05}Hero{esc:01}, I fear{nl}there's a great deal of pain{nl}and hardship ahead of you...",
    "max": 255,
    "op": "msg"
   },

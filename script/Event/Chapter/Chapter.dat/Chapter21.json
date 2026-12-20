@@ -40,7 +40,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter21:002b7",
    "jp": "タ、タンゴさんほどの{nl}勇者マニアの方なら、{nl}何度も来ていると思っていました。",
-   "en": "I-I figured such a huge Hero fanatic{nl}as you, Tango-san, would've come{nl}here lots of times.",
+   "en": "T-Tango-san, I thought a Hero{nl}fanatic like you would've been{nl}here dozens of times.",
    "max": 255,
    "op": "msg"
   },
@@ -89,7 +89,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter21:0054d",
    "jp": "わかりました{esc:09}{esc:20}。{esc:09}{esc:02}従者である{nl}タンゴさんにとっては、それだけ{nl}神聖な場所ということですね？",
-   "en": "I understand{esc:09}{esc:20}.{esc:09}{esc:02} So for a servant{nl}like you, Tango-san, it's that{nl}sacred a place?",
+   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02} So, Tango-san, is this{nl}place especially sacred to you{nl}because you're a servant?",
    "max": 255,
    "op": "msg"
   },
@@ -313,7 +313,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter21:0115a",
    "jp": "むぅ{esc:09}{esc:20}…{esc:09}{esc:02}ガンバレ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ベージュコウモリたちは、{nl}ハイム様を手伝わないんでげすか？",
-   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02} \"Go\"{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Ain't you Beige Bats gonna{nl}help Heim-sama, sir?",
+   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02} \"Go\"{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Ain't you Beige Bats gonna{nl}give Heim-sama a hand?",
    "max": 255,
    "op": "msg"
   },
@@ -362,7 +362,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter21:0144a",
    "jp": "せいぜいガンバルがいいキー！",
-   "en": "Try your best, for what{nl}it's worth, kee!",
+   "en": "Well, good luck!{nl}You'll need it, kee!",
    "max": 255,
    "op": "msg"
   },

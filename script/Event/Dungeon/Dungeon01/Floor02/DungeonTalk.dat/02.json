@@ -5,7 +5,7 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00047",
    "jp": "ふぅ、やっと倒せたわ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}でも変よね、どうして魔物が{nl}船の部品なんて盗んだのかしら？",
-   "en": "Phew, we finally beat it...{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But it's weird. Why would monsters{nl}steal parts of a ship?",
+   "en": "Phew, we finally beat it{esc:09}{esc:20}...{esc:09}{esc:02}{nl}But why would a monster steal{nl}a ship part? That's just weird.",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00217",
    "jp": "ええ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それじゃまずは、この船の部品ってのを{nl}船長さんに届けてあげないと。",
-   "en": "Right{esc:09}{esc:20}!{esc:09}{esc:02}{nl}But first, we need to deliver these{nl}ship parts to the captain.",
+   "en": "Right{esc:09}{esc:20}!{esc:09}{esc:02}{nl}But first, we need to get this{nl}ship part back to the captain.",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00473",
    "jp": "ワンダさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさかとは思うけど…あなた{esc:09}{esc:20}、{esc:09}{esc:02}{nl}形重くらいは知ってるわよね？",
-   "en": "Wanda-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I can't believe I'm asking, but you{esc:09}{esc:20},{esc:09}{esc:02}{nl}you do know about Formweight, right?",
+   "en": "Wanda-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I hate to ask, but{esc:09}{esc:20}...{esc:09}{esc:02}{nl}you do know what Formweight is?",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:005a3",
    "jp": "いい{esc:09}{esc:20}？{esc:09}{esc:02}　形重っていうのはね、{nl}魔力がかかった道具{nl}（アーティファクト）の性質なの。",
-   "en": "Listen{esc:09}{esc:20}?{esc:09}{esc:02} Formweight is a property{nl}of tools imbued with magic{nl}(artifacts).",
+   "en": "Ready{esc:09}{esc:20}?{esc:09}{esc:02} Formweight is a trait{nl}of enchanted tools. We call those{nl}artifacts.",
    "max": 255,
    "op": "msg"
   },
@@ -138,14 +138,14 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:006be",
    "jp": "魔力がかかった道具{esc:09}{esc:20}、{esc:09}{esc:02}{nl}例えばこのホウキは{esc:05}重さ{esc:01}じゃなくて{nl}{esc:05}形{esc:01}で判断してるの。",
-   "en": "A tool imbued with magic{esc:09}{esc:20},{esc:09}{esc:02}{nl}like this broom, judges by {esc:05}shape{esc:01}{nl}instead of {esc:05}weight{esc:01}.",
+   "en": "An enchanted tool{esc:09}{esc:20},{esc:09}{esc:02}{nl}like this broom, judges by {esc:05}shape{esc:01}{nl}instead of {esc:05}weight{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/02:00721",
    "jp": "これが、形が重さになる単位、{esc:05}形重{esc:01}よ。",
-   "en": "Shape counted as weight--that unit{nl}is {esc:05}Formweight{esc:01}.",
+   "en": "The unit we use to weigh a shape{nl}is called {esc:05}Formweight{esc:01}.",
    "max": 255,
    "op": "msg"
   },

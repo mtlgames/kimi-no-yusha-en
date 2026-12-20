@@ -12,7 +12,7 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/02:00093",
    "jp": "あ、ああ…{esc:09}{esc:20}。{esc:09}{esc:02}感謝する…。",
-   "en": "Y-yes{esc:09}{esc:20}...{esc:09}{esc:02} My thanks...",
+   "en": "I-I'm fine{esc:09}{esc:20}...{esc:09}{esc:02} My thanks...",
    "max": 255,
    "op": "msg"
   },
@@ -131,7 +131,7 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor05/DungeonTalk.dat/02:00517",
    "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}キミのような強い子が、{nl}それほど言うのなら、何か深い理由が{nl}あるんだろう。",
-   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02} If a strong kid like you{nl}insists that much, there must be{nl}some deep reason.",
+   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02} If a lad as strong as you{nl}is so set on it, you must have{nl}a good reason.",
    "max": 255,
    "op": "msg"
   },

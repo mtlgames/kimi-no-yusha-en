@@ -12,7 +12,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter20:0008d",
    "jp": "だが、突如現れた{nl}ネメシスロードの手によって、{nl}無情にも魔王は復活してしまった。",
-   "en": "But Nemesis Lord suddenly{nl}appeared, and by his hand, the Demon{nl}King was mercilessly revived.",
+   "en": "Then, in a cruel twist of fate,{nl}Nemesis Lord appeared out of nowhere{nl}and revived the Demon King.",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter20:00aea",
    "jp": "どうして！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}みんなで帰れば、英雄扱いでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}お祝いよ？　パレードなのよ？",
-   "en": "Why not!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We'll all go back as heroes, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}There'll be a celebration! A parade!",
+   "en": "Why go alone!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We'd all get a heroes' welcome{esc:09}{esc:20}!{esc:09}{esc:02}{nl}There'd be a party! A parade!",
    "max": 255,
    "op": "msg"
   },
@@ -257,14 +257,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter20:00e16",
    "jp": "ここで止めないなんて、タンゴさん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなた、それでも仲間なの？",
-   "en": "You won't even stop him, Tango-san{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And you call yourself a comrade?",
+   "en": "You won't stop him, Tango-san{esc:09}{esc:20}!{esc:09}{esc:02}{nl}And you call yourself his friend?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter20:00e73",
    "jp": "当然だ{esc:09}{esc:20}。{esc:09}{esc:02}そして、馴れ合うだけではなく{nl}相手の意見を冷静に受けとめるのも、{nl}仲間の務めだと考えている。",
-   "en": "Of course{esc:09}{esc:20}.{esc:09}{esc:02} And I believe a comrade's{nl}duty is not merely to get along, but{nl}to calmly accept another's opinion.",
+   "en": "Of course{esc:09}{esc:20}.{esc:09}{esc:02} A friend's duty goes{nl}beyond getting along. We must also{nl}respect each other's wishes.",
    "max": 255,
    "op": "msg"
   },
@@ -369,7 +369,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter20:013b8",
    "jp": "キミのようなヒマ人とは、{nl}ものが違うと言うわけだな。",
-   "en": "She is in a different league{nl}from an idler like you, I mean.",
+   "en": "In short, she is in another league{nl}entirely from an idler like you.",
    "max": 255,
    "op": "msg"
   },
@@ -698,14 +698,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter20:024ca",
    "jp": "仲間でしょ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}リュネートさんだって、魔王を倒すのに{nl}協力してくれたんだし。",
-   "en": "She's one of us{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Lunate-san helped us beat{nl}the Demon King too.",
+   "en": "We're all friends{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Lunate-san helped us beat{nl}the Demon King too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter20:02532",
    "jp": "魔王を倒した勇者一行の凱旋なんて{nl}なかなか経験できないわよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}…リュネートさんも気になるでしょ？",
-   "en": "A triumphant return of the Hero who{nl}beat the Demon King? That's rare{esc:09}{esc:20}!{esc:09}{esc:02}{nl}...Aren't you curious, Lunate-san?",
+   "en": "How often do we get a Hero's welcome{nl}for beating the Demon King{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...Aren't you tempted, Lunate-san?",
    "max": 255,
    "op": "msg"
   },
@@ -880,14 +880,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter20:02eff",
    "jp": "理由はわからねぇが、{nl}火山の先に逃げた魔王軍が、また一気に{nl}後退し始めたって話だ。",
-   "en": "Dunno why, but the Demon King's army{nl}that ran off past the volcano is{nl}suddenly retreating again, word is.",
+   "en": "Heard the Demon King's army fled{nl}past the volcano and now they're in{nl}full retreat again. Beats me why.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter20:02f5a",
    "jp": "数も相当減っていて、兵の間じゃ戦争が{nl}終わるって噂も出るくらいだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…本当にそうなりゃいいんだがな。",
-   "en": "Way fewer of 'em, too. The troops{nl}are saying the war might be over{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Sure would be nice if it were.",
+   "en": "Way fewer of 'em, too. The troops{nl}say the war might be ending{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Sure hope they're right.",
    "max": 255,
    "op": "msg"
   },
@@ -1111,7 +1111,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter20:03c58",
    "jp": "ワンダさん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうしてあなたがわたしの行動を{nl}勝手に決めているのかしら？",
-   "en": "Wanda-san..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Why exactly are you deciding{nl}what I do on your own, hmm?",
+   "en": "Wanda-san..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Since when do you get to decide{nl}what I do, hmm?",
    "max": 255,
    "op": "msg"
   },

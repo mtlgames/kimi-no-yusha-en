@@ -12,77 +12,77 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:000a0",
    "jp": "急に立ち止まったりして、{nl}どうしたのよ？",
-   "en": "",
+   "en": "Why'd you stop all of a sudden?{nl}What's wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:000d2",
    "jp": "静かにして{esc:09}{esc:20}。{esc:09}{esc:02}{nl}人の気配がする。",
-   "en": "",
+   "en": "Quiet{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I sense someone.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:00112",
    "jp": "こっち！",
-   "en": "",
+   "en": "This way!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:0019a",
    "jp": "こっち…って{esc:09}{esc:20}、{esc:09}{esc:02}{nl}そこは行き止まりじゃない？",
-   "en": "",
+   "en": "\"This way\"{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Isn't that a dead end?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:00204",
    "jp": "待って。{nl}これは隠し扉ね{esc:09}{esc:20}…{esc:09}{esc:02}うんうん。{nl}カギ穴見～つけた。",
-   "en": "",
+   "en": "Wait.{nl}This is a hidden door{esc:09}{esc:20}...{esc:09}{esc:02}mm-hmm.{nl}Fouuund the keyhole.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:0025a",
    "jp": "うまく隠してたつもりみたいだけど、{nl}ちょろいわね！",
-   "en": "",
+   "en": "They thought they hid it well,{nl}but that was a piece of cake!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:002a3",
    "jp": "へぇー、器用なものね。",
-   "en": "",
+   "en": "Wow, you're pretty handy.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:00324",
    "jp": "おや…{esc:09}{esc:20}？{esc:09}{esc:02}　こんなところに{nl}お客さんとは、珍しいな。",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} Visitors in a place{nl}like this? How unusual.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:0038b",
    "jp": "も、もしかして{nl}あなたがシルクさんの言ってた{nl}重要人物……？",
-   "en": "",
+   "en": "C-could you be{nl}the important person{nl}Silk-san mentioned......?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:003d0",
    "jp": "ほぅ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}シルクの名が出るということは、{nl}ただの客ではなさそうだ。",
-   "en": "",
+   "en": "Hoh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You speak Silk's name, so you're{nl}no ordinary guests, I take it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:00421",
    "jp": "…助けかね？",
-   "en": "",
+   "en": "...A rescue, is it?",
    "max": 255,
    "op": "msg"
   },
@@ -96,42 +96,42 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:0048c",
    "jp": "おぉ、そなた。{nl}ドワーフ族の…。",
-   "en": "",
+   "en": "Oh, you there.{nl}You're of the Dwarf folk...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:004e4",
    "jp": "族長様、お久しぶりですわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ですが、今は魔物が来ないうちに早く！{nl}お話は、後回しですわ～。",
-   "en": "",
+   "en": "Long time no see, Chief{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But hurry, before the monsters come!{nl}We'll chat later, dear!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:0057a",
    "jp": "村の方にも、助けが向かっています。{nl}あなたも脱出を。",
-   "en": "",
+   "en": "Help is headed to the village too.{nl}You must escape as well.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:005e3",
    "jp": "ボクたちについてきて！",
-   "en": "",
+   "en": "Follow us!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:00664",
    "jp": "きゃっ……。{nl}ワ、ワンダさん。魔物よ！",
-   "en": "",
+   "en": "Eek......{nl}W-Wanda-san. Monsters!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/01:006b4",
    "jp": "もう追いついて来たんだね。{nl}このぉっ！！",
-   "en": "",
+   "en": "They caught up already.{nl}Hyaaah!!",
    "max": 255,
    "op": "msg"
   }

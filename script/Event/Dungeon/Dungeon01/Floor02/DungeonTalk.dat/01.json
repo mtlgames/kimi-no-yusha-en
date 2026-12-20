@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:00381",
    "jp": "うん。それと船の部品っぽいのが{nl}見えたよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あれが船長さんの探し物かも。",
-   "en": "Yeah. And you saw something that{nl}looked like ship parts, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Maybe that's what the captain lost.",
+   "en": "Yeah. That looked like a part{nl}from the ship, didn't it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Maybe the captain's looking for it.",
    "max": 255,
    "op": "msg"
   },
@@ -82,14 +82,14 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:0041e",
    "jp": "よーし、それじゃ魔物の隙をついて{nl}一気に倒しましょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そして、船の部品を取り返すのよ！",
-   "en": "Okay, then let's catch the monsters{nl}off guard and wipe them out fast{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Then we'll take back the ship parts!",
+   "en": "Okay, let's catch the monsters{nl}off guard and wipe them out fast{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Then we'll get the ship part back!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon01/Floor02/DungeonTalk.dat/01:004c4",
    "jp": "部品、部品……船の部品{esc:09}{esc:20}。{esc:09}{esc:02}{nl}本当に魔物が盗んだのかしら？",
-   "en": "Parts, parts...ship parts{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Did monsters really steal them?",
+   "en": "The part, the part...the ship part{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Did monsters really steal it?",
    "max": 255,
    "op": "msg"
   },

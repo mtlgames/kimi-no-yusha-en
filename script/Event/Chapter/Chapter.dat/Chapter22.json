@@ -89,7 +89,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:004bb",
    "jp": "神の世界にのみ存在すると言われる{nl}永久不滅の絶対金属だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}地上の武器では破壊不可能のはずだ。",
-   "en": "An everlasting, absolute metal said{nl}to exist only in the world of God{esc:09}{esc:20}.{esc:09}{esc:02}{nl}No earthly weapon could destroy it.",
+   "en": "The finest metal, imperishable and{nl}found only in God's realm, they say{esc:09}{esc:20}.{esc:09}{esc:02}{nl}No earthly weapon could destroy it.",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:008bc",
    "jp": "そう、巨大なカギ{esc:09}{esc:20}…{esc:09}{esc:02}星鍵だ！",
-   "en": "Yes, a giant key{esc:09}{esc:20}...{esc:09}{esc:02} a Star Key!",
+   "en": "Yes, a giant key{esc:09}{esc:20}...{esc:09}{esc:02} the Star Key!",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:00e83",
    "jp": "そうだな。{nl}ありきたりな従者の使命を{nl}話すことになるが…",
-   "en": "Very well. I can only speak of the{nl}servant's ordinary duty, but...",
+   "en": "Very well. What I am about to say{nl}about a servant's duty may sound{nl}obvious, but...",
    "max": 255,
    "op": "msg"
   },
@@ -271,7 +271,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:00f63",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}でも{esc:09}{esc:20}…{esc:09}{esc:02}それは世界の敵。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}But{esc:09}{esc:20}...{esc:09}{esc:02}{nl}that's the world's enemy.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}But{esc:09}{esc:20}...{esc:09}{esc:02}{nl}that makes you the world's enemy.",
    "max": 255,
    "op": "msg"
   },
@@ -355,7 +355,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:012fb",
    "jp": "勇者さまだからがんばれる。",
-   "en": "He tries hard because he's the Hero.",
+   "en": "He can go on because he's the Hero.",
    "max": 255,
    "op": "msg"
   },
@@ -467,7 +467,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:01851",
    "jp": "ワンダがいれば、なんとかなる{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いつだって、そんな気にさせてくれる。{nl}本当に不思議な子だわ…。",
-   "en": "With Wanda around, things work out{esc:09}{esc:20}.{esc:09}{esc:02}{nl}He always makes you feel that way.{nl}He really is one strange kid...",
+   "en": "With Wanda around, things work out{esc:09}{esc:20}.{esc:09}{esc:02}{nl}He always makes you feel that way.{nl}There's something about that kid...",
    "max": 255,
    "op": "msg"
   },
@@ -537,7 +537,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:01d1a",
    "jp": "やれやれ…{esc:09}{esc:20}。{esc:09}{esc:02}人の話を聞かない{nl}ところだけは、まったく成長{nl}しないようだな、キミは。",
-   "en": "Good grief..{esc:09}{esc:20}.{esc:09}{esc:02} You certainly haven't{nl}grown one bit when it comes to{nl}not listening to people, have you?",
+   "en": "Good grief..{esc:09}{esc:20}.{esc:09}{esc:02} In one respect,{nl}you haven't changed a bit.{nl}You still don't listen.",
    "max": 255,
    "op": "msg"
   },
@@ -572,7 +572,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:01ee3",
    "jp": "そうでなくっちゃウソなんです{esc:09}{esc:20}！{esc:09}{esc:02}{nl}タンゴさんなら、そう言ってくれるって{nl}あたし、信じてました。感激です！",
-   "en": "That's the only way it could be{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I knew you'd say that, Tango-san.{nl}I'm sooo moved!",
+   "en": "I just knew it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I knew you'd say that, Tango-san!{nl}Oh, I could cry!",
    "max": 255,
    "op": "msg"
   },
@@ -600,7 +600,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:020c2",
    "jp": "ううん{esc:09}{esc:20}…{esc:09}{esc:02}そんなことより、{nl}どうしてこの子だけ動けるの？",
-   "en": "No{esc:09}{esc:20}...{esc:09}{esc:02} never mind that.{nl}Why is only this one able to move?",
+   "en": "No{esc:09}{esc:20}...{esc:09}{esc:02} never mind that.{nl}How come only Maa can move?",
    "max": 255,
    "op": "msg"
   },
@@ -635,7 +635,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:0222e",
    "jp": "わたしたちを動けるようにして{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダさんを助けたいの！{nl}お願い、わたしたちに力を貸して！！",
-   "en": "Make us able to move again{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I want to save Wanda-san!{nl}Please, lend us your strength!!",
+   "en": "Help us move again{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I want to save Wanda-san!{nl}Please, lend us your strength!!",
    "max": 255,
    "op": "msg"
   },
@@ -649,7 +649,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:022d4",
    "jp": "（本当に通じてるのかしら…？）",
-   "en": "(Is it really understanding me...?)",
+   "en": "(Am I really getting through...?)",
    "max": 255,
    "op": "msg"
   },
@@ -663,7 +663,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:02350",
    "jp": "ちょっと…マー！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どこに行くのよ、{nl}そっちは出口じゃない！",
-   "en": "Hey... Maa!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Where are you going?{nl}That's not the exit!",
+   "en": "Hey... Maa!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Where are you going?{nl}That's the way out!",
    "max": 255,
    "op": "msg"
   },
@@ -705,7 +705,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:0253b",
    "jp": "一体どこから入ってきた！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}くっ、こんな時に……。",
-   "en": "Where did you come from!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Ngh, at a time like this......",
+   "en": "How on earth did you get in!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Ngh... Why now, of all times?",
    "max": 255,
    "op": "msg"
   },
@@ -789,7 +789,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:02997",
    "jp": "…も{esc:09}{esc:20}、{esc:09}{esc:02}もしお知り合いなら{nl}その魔族さんに、助けてもらったり{nl}するわけには……？",
-   "en": "...M{esc:09}{esc:20}-{esc:09}{esc:02}maybe if she's a friend of{nl}yours, the demon lady could{nl}help us out......?",
+   "en": "...M{esc:09}{esc:20}-{esc:09}{esc:02}maybe if you know her,{nl}you could ask that demon lady{nl}to help us......?",
    "max": 255,
    "op": "msg"
   },
@@ -824,7 +824,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:02b86",
    "jp": "今は違うわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしは、グレイさんの{esc:0F}{esc:10}{nl}勇者の仲間じゃないわ！",
-   "en": "Not anymore{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm not on Gray-san's{esc:0F}{esc:10}{nl}the Hero's side!",
+   "en": "Not anymore{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm not with Gray-san{esc:0F}{esc:10}{nl}not with the Hero!",
    "max": 255,
    "op": "msg"
   },
@@ -915,7 +915,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:0300d",
    "jp": "あの勇者野郎の術を解くには、{nl}これの力が必要なんだから！",
-   "en": "To undo that Hero jerk's spell,{nl}I need the power of this thing!",
+   "en": "I need this thing's power to break{nl}that rotten Hero's spell!",
    "max": 255,
    "op": "msg"
   },

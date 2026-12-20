@@ -5,7 +5,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:00040",
    "jp": "今まで倒したはずの四天王が現れ、{nl}ワンダたちは不審に思いながらも、{nl}倒していった。",
-   "en": "The Four Heavenly Kings, long since{nl}beaten, appeared again. Puzzled,{nl}Wanda and the others defeated them.",
+   "en": "The Four Heavenly Kings, supposedly{nl}defeated, appeared again. Puzzled,{nl}Wanda and the others beat them anew.",
    "max": 255,
    "op": "msg"
   },
@@ -19,7 +19,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:000f6",
    "jp": "だが、グレイが現れ、{nl}一行の窮地を救うのだった。",
-   "en": "But then Gray appeared{nl}and saved the party from the brink.",
+   "en": "But then Gray appeared{nl}and came to their rescue.",
    "max": 255,
    "op": "msg"
   },
@@ -124,7 +124,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:0060e",
    "jp": "ちょっと待って！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}もしそうなら、その力を使えば{nl}わたしたちも{esc:0F}{esc:10}",
-   "en": "Wait a minute!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}If so, then by using that power,{nl}we could also{esc:0F}{esc:10}",
+   "en": "Wait a minute!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Then if we used that power,{nl}maybe we could{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter19:008af",
    "jp": "その程度のこと…気づけ。",
-   "en": "Something so simple...{nl}Notice it yourself.",
+   "en": "It was obvious...{nl}Try paying attention.",
    "max": 255,
    "op": "msg"
   },

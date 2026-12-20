@@ -5,14 +5,14 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:0004c",
    "jp": "ク{esc:09}{esc:20}…{esc:09}{esc:02}クソ…。",
-   "en": "",
+   "en": "Ngh{esc:09}{esc:20}...{esc:09}{esc:02}Curses...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00090",
    "jp": "これでもう大丈夫だね。",
-   "en": "",
+   "en": "Everything's okay now.",
    "max": 255,
    "op": "msg"
   },
@@ -26,14 +26,14 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00140",
    "jp": "あ、おい{esc:09}{esc:20}。{esc:09}{esc:02}ドランコ！",
-   "en": "",
+   "en": "Ah, hey{esc:09}{esc:20}.{esc:09}{esc:02} Dranco!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:0019d",
    "jp": "あなた～！",
-   "en": "",
+   "en": "Deeear!",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:001db",
    "jp": "もう会えないかと思いましたわ～。",
-   "en": "",
+   "en": "I feared I'd never see you again!",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00230",
    "jp": "助けてくれてありがとうですわ～。{nl}あなた{esc:09}{esc:20}…{esc:09}{esc:02}とてもステキでしたわ。",
-   "en": "",
+   "en": "Thank you for saving me, dear.{nl}You were{esc:09}{esc:20}...{esc:09}{esc:02}simply wonderful.",
    "max": 255,
    "op": "msg"
   },
@@ -75,112 +75,112 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:002b6",
    "jp": "ふふふ～。",
-   "en": "",
+   "en": "Ufufufu.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:002fc",
    "jp": "ケガはない？",
-   "en": "",
+   "en": "Are you hurt?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00320",
    "jp": "はい、大丈夫ですわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ワンダ様も皆さまも{nl}ありがとうございます～。",
-   "en": "",
+   "en": "No, I'm quite all right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thank you ever so much,{nl}Wanda-sama, and everyone.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00380",
    "jp": "無事でよかったね！",
-   "en": "",
+   "en": "I'm glad you're safe!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:003aa",
    "jp": "ご迷惑おかけして{nl}申し訳ありませんわ～…。",
-   "en": "",
+   "en": "I'm terribly sorry for{nl}all the trouble I've caused...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:0040f",
    "jp": "もう、急にいなくなるから{nl}驚いちゃったじゃない。",
-   "en": "",
+   "en": "Geez, you vanished so suddenly,{nl}you gave us a scare.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00456",
    "jp": "す、すいません…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わ、わたくし、{nl}つい{esc:09}{esc:20}…{esc:09}{esc:02}あの香りに誘われてしまい…。",
-   "en": "",
+   "en": "I-I'm so sorry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I-I simply{esc:09}{esc:20}...{esc:09}{esc:02}couldn't resist{nl}following that fragrance...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:004e6",
    "jp": "あの香り…？",
-   "en": "",
+   "en": "That fragrance...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:004fd",
    "jp": "わたくし、我慢できずについ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}魔物のワナだとつゆ知らず…。",
-   "en": "",
+   "en": "I just couldn't help myself{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Unaware it was a monster's trap...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00556",
    "jp": "わたくし、もう二度とこのようなことが{nl}起きないように気をつけますわ～。",
-   "en": "",
+   "en": "I shall be careful so that nothing{nl}like this ever happens again, dear.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:005d7",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:005f9",
    "jp": "さぁ、早くここから出ましょう～。",
-   "en": "",
+   "en": "Now, let us hurry out of here!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:00652",
    "jp": "そ、そうね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（一体、なんの香りなのかしら？）",
-   "en": "",
+   "en": "R-right{esc:09}{esc:20}...{esc:09}{esc:02}{nl}(What kind of fragrance, I wonder?)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:006bf",
    "jp": "あ、ああ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}助けた人たちを街まで{nl}送り届けないとな…。",
-   "en": "",
+   "en": "R-right{esc:09}{esc:20}...{esc:09}{esc:02}{nl}We must escort the people we{nl}rescued back to town...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:0073f",
    "jp": "ドランコ、奥さんが無事でよかったね！",
-   "en": "",
+   "en": "Glad the Missus is safe, Dranco!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor07/DungeonTalk.dat/02:0076e",
    "jp": "（コクリ）",
-   "en": "",
+   "en": "*nod*",
    "max": 255,
    "op": "msg"
   }

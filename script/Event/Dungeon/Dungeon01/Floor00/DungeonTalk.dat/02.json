@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00179",
    "jp": "そうねぇ{esc:09}{esc:20}。{esc:09}{esc:02}って、あら…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あの後ろ姿…どこかで見たような…{esc:09}{esc:20}。{nl}{esc:09}{esc:02}…気のせいよね。",
-   "en": "I guess{esc:09}{esc:20}.{esc:09}{esc:02} Wait, huh...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That back looks so familiar{esc:09}{esc:20}...{nl}{esc:09}{esc:02}...must be my imagination.",
+   "en": "I guess{esc:09}{esc:20}.{esc:09}{esc:02} Wait, huh...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That looks like someone I know{esc:09}{esc:20}...{nl}{esc:09}{esc:02}...Nah, I'm seeing things.",
    "max": 255,
    "op": "msg"
   },
@@ -89,7 +89,7 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/02:00495",
    "jp": "あら、マー、どうし{esc:0F}{esc:0E}{esc:10}！？",
-   "en": "Huh, Maa, what's the mat{esc:0F}{esc:0E}{esc:10}!?",
+   "en": "Huh? Maa, what's wro{esc:0F}{esc:0E}{esc:10}!?",
    "max": 255,
    "op": "msg"
   }

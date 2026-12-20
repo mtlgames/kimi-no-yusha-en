@@ -75,7 +75,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:00615",
    "jp": "全ては、勇者さまの旅がつなぎ、{nl}そのソルシィエたちが育てあげた絆。",
-   "en": "All of these are bonds forged by the{nl}Hero's journey, and nurtured by{nl}the Sorcieres who came after.",
+   "en": "All these bonds were forged on{nl}the Hero's journey and nurtured by{nl}his Sorciere and her companions.",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:00903",
    "jp": "（…あのころ{esc:09}{esc:20}、{esc:09}{esc:02}どうしても{nl}　欲しかった力の半分くらいは{esc:09}{esc:20}、{esc:09}{esc:02}{nl}　手に入れられたのかな…）",
-   "en": "(...Back then{esc:09}{esc:20},{esc:09}{esc:02} there was power{nl} I wanted so badly. Have I gained{nl} even half of it{esc:09}{esc:20},{esc:09}{esc:02} I wonder...)",
+   "en": "(...Back then{esc:09}{esc:20}...{esc:09}{esc:02}{nl} I wanted that power so badly{esc:09}{esc:20}.{esc:09}{esc:02}{nl} Do I have even half of it now...?)",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:00b1b",
    "jp": "もー、ティオちゃんは{nl}短気だから失敗するんだよ。",
-   "en": "Geez, Tio-chan, you fail{nl}because you're so impatient.",
+   "en": "Aw, Tio-chan, it goes wrong{nl}because you rush things.",
    "max": 255,
    "op": "msg"
   },
@@ -222,14 +222,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:00f0e",
    "jp": "すごいわ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こんな難度が高い物が作れるなんて！！{nl}さすが勇者さま！",
-   "en": "This is amazing{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I made something this difficult!!{nl}As expected of the Hero!",
+   "en": "This is amazing{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We made something this tricky!!{nl}That's my Hero!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:00f9a",
    "jp": "ううん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクはなんにもしてないよ。{nl}ティオちゃんを落ち着かせただけ。",
-   "en": "Nuh-uh{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I didn't do anything.{nl}I just helped Tio-chan calm down.",
+   "en": "Nuh-uh{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I didn't do anything.{nl}I just helped you relax, Tio-chan.",
    "max": 255,
    "op": "msg"
   },
@@ -250,7 +250,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:010a8",
    "jp": "一人でできても{esc:09}{esc:20}…{esc:09}{esc:02}一人でできても{esc:09}{esc:20}…{esc:09}{esc:02}{nl}私にはあなたが{esc:09}{esc:09}……。",
-   "en": "Even if I can do it alone{esc:09}{esc:20}...{esc:09}{esc:02}{nl}even if I can do it alone{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I still need you{esc:09}{esc:09}...",
+   "en": "Even if I can do it on my own{esc:09}{esc:20}...{esc:09}{esc:02}{nl}even if I can{esc:09}{esc:20}...{esc:09}{esc:02}{nl}without you, I{esc:09}{esc:09}...",
    "max": 255,
    "op": "msg"
   },
@@ -341,14 +341,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:01530",
    "jp": "とにかく{esc:09}{esc:20}…{esc:09}{esc:02}だ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}もっとも長く勇者様に接した{nl}キミがつけた記録ならば、",
-   "en": "At any rate{esc:09}{esc:20}...{esc:09}{esc:02}look{esc:09}{esc:20}!{esc:09}{esc:02}{nl}A record kept by you, who was by{nl}the Hero's side the longest,",
+   "en": "At any rate{esc:09}{esc:20}...{esc:09}{esc:02}my point is this{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You spent the most time with{nl}the Hero. Surely your account",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:0159a",
    "jp": "誰が読んでも価値があると思うが…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…少なくとも{esc:09}{esc:20}、{esc:09}{esc:02}俺は興味がある。{nl}あえて、そう言わせてもらおう。",
-   "en": "would be worth anyone's time...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...I, at least{esc:09}{esc:20},{esc:09}{esc:02} am interested.{nl}Allow me to say that much.",
+   "en": "would be of value to anyone...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...I, for one{esc:09}{esc:20},{esc:09}{esc:02} wish to read it.{nl}There. I have said it.",
    "max": 255,
    "op": "msg"
   },
@@ -376,7 +376,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:01704",
    "jp": "救国の英雄自ら{nl}世界中を旅しての魔物退治{esc:09}{esc:20}。{esc:09}{esc:02}{nl}休まるヒマもないと聞いていたが？",
-   "en": "The hero who saved the land, herself{nl}roaming the world slaying monsters{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'd heard you never get any rest?",
+   "en": "Our very own national hero,{nl}off slaying monsters the world over{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I hear you scarcely get any rest?",
    "max": 255,
    "op": "msg"
   },
@@ -453,7 +453,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:01a61",
    "jp": "あの種族は、成竜への成長の過程で{nl}幼い肉体を捨て、生まれ変わるらしい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさに驚くべき生態と言える。",
-   "en": "When that race grows into adulthood,{nl}it apparently sheds its infant body{nl}and is reborn{esc:09}{esc:20}.{esc:09}{esc:02} Astonishing, truly.",
+   "en": "An Ancient Dragon apparently sheds{nl}its young body and is reborn as{nl}it matures{esc:09}{esc:20}.{esc:09}{esc:02} Quite remarkable.",
    "max": 255,
    "op": "msg"
   },
@@ -509,14 +509,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:01d46",
    "jp": "たまには、{nl}顔を見せに帰ってやったらどうだ？",
-   "en": "Why not go home{nl}and show your face once in a while?",
+   "en": "Why not go home{nl}and pay Maa a visit now and then?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:01d89",
    "jp": "あっちで友達もたくさんできたみたい{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに{esc:0F}{esc:10}その気になれば、お互い{nl}いつだって会いに行けるから。",
-   "en": "Maa's made plenty of friends there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Besides{esc:0F}{esc:10}if we want to, we can{nl}go see each other anytime.",
+   "en": "Maa's made plenty of friends there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Besides{esc:0F}{esc:10}we can see each other{nl}whenever we want to.",
    "max": 255,
    "op": "msg"
   },
@@ -698,14 +698,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:025db",
    "jp": "でも{esc:09}{esc:20}…{esc:09}{esc:02}わたしもティオ様みたいに{nl}早く、なんでもできるようになりたい。",
-   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}I wanna be like you, Tio-sama,{nl}and soon be able to do anything.",
+   "en": "But{esc:09}{esc:20}...{esc:09}{esc:02}I wanna hurry up and learn{nl}to do everything like you, Tio-sama!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:0263e",
    "jp": "私だっておんなじ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ずっとそうして{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}ううん！{nl}今だって、転んでばかりよ？",
-   "en": "It's the same for me{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I always have{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}no!{nl}Even now I fall all the time, see?",
+   "en": "I'm just like you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I used to trip and fall{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}wait!{nl}I still do it all the time!",
    "max": 255,
    "op": "msg"
   },
@@ -1006,7 +1006,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:0322e",
    "jp": "…{esc:09}{esc:20}…{esc:09}{esc:02}ンダ{esc:09}{esc:20}…{esc:09}{esc:0C}さ…ん{esc:09}{esc:02}。",
-   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}nda{esc:09}{esc:20}...{esc:09}{esc:0C}sa...n{esc:09}{esc:02}.",
+   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}nda{esc:09}{esc:20}...{esc:09}{esc:0C}-sa...n{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },

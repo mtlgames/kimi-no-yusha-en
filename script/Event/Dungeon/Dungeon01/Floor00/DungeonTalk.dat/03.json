@@ -26,7 +26,7 @@
   {
    "id": "Event/Dungeon/Dungeon01/Floor00/DungeonTalk.dat/03:00133",
    "jp": "皆{esc:09}{esc:20}！{esc:09}{esc:02}　ある程度、魔物も片付いた！{nl}これより、チームでの行動に移す！",
-   "en": "Everyone{esc:09}{esc:20}!{esc:09}{esc:02} We've cleared out a fair{nl}number of monsters! We now move on{nl}to team operations!",
+   "en": "Everyone{esc:09}{esc:20}!{esc:09}{esc:02} We've thinned out{nl}the monsters' ranks!{nl}From here on, work in teams!",
    "max": 255,
    "op": "msg"
   },

@@ -5,77 +5,77 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00044",
    "jp": "み、皆さんご無事ですか？",
-   "en": "",
+   "en": "I-is everyone all right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00087",
    "jp": "平気だよ。{nl}フィジェもケガはない？",
-   "en": "",
+   "en": "We're fine.{nl}Are you hurt, Fije?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:000e1",
    "jp": "でも、おかしいわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ガーディアンを倒したのに、{nl}カギなんて見当たらないわよ？",
-   "en": "",
+   "en": "But this is weird{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We beat the guardian, but I don't{nl}see any key anywhere.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00143",
    "jp": "そ、それは…。",
-   "en": "",
+   "en": "W-well, that's...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00169",
    "jp": "まさか、ここまで来て{nl}実はカギはありませんでしたー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なんてオチじゃないでしょうね？",
-   "en": "",
+   "en": "Don't tell me we came all this way{nl}just for \"Surprise, there's no key{esc:09}{esc:20}!\"{esc:09}{esc:02}{nl}as the punchline?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:001ce",
    "jp": "あります{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちゃんとカギはありますから{nl}落ち着いてください。",
-   "en": "",
+   "en": "There is{esc:09}{esc:20}.{esc:09}{esc:02}{nl}There really is a key, so{nl}please calm down.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:0021b",
    "jp": "ただ、目に見える物ではないんです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}カギとして使うためには{nl}儀式が必要になりますし…。",
-   "en": "",
+   "en": "It's just not something you can see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And to use it as a key,{nl}a ritual is needed...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:0028f",
    "jp": "ぎ、儀式{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まぁ、いいけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}さっさと済ませて、帰りましょう！",
-   "en": "",
+   "en": "A-a ritual{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Well, fine{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Just get it done so we can go back!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:002e6",
    "jp": "はい。急いで準備をすれば、{nl}明日の朝には完了すると思います。",
-   "en": "",
+   "en": "Okay. If I hurry with the prep,{nl}it'll be done by tomorrow morning.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:0032c",
    "jp": "皆さんは、{nl}ゆっくり休んでください。",
-   "en": "",
+   "en": "Everyone, please{nl}get some good rest.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/03:00367",
    "jp": "なっ！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}休むって、宿屋もなにもないでしょ！{nl}まさか、野宿しろってこと！？",
-   "en": "",
+   "en": "Wha!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Rest? There's no inn or anything!{nl}Don't tell me we're camping out!?",
    "max": 255,
    "op": "msg"
   },

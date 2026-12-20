@@ -12,7 +12,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:0009d",
    "jp": "だが、照準を変えたはずのプロキオンの{nl}照準は変わっておらず、{nl}未だ稼動していた。",
-   "en": "But Procyon's aim, which should{nl}have been changed, had not shifted,{nl}and it was still running.",
+   "en": "They thought they had changed{nl}Procyon's target. But it was still{nl}active and aimed at the same spot.",
    "max": 255,
    "op": "msg"
   },
@@ -110,7 +110,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:00572",
    "jp": "命がけで止めるなんて言ったって{esc:09}{esc:20}…{esc:09}{esc:02}{nl}死んじゃったら{esc:09}{esc:20}…{esc:09}{esc:02}意味がないじゃない。",
-   "en": "He talked about risking his life{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but if he dies{esc:09}{esc:20}...{esc:09}{esc:02}what's the point?",
+   "en": "He said he'd risk his life{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but what good is it{esc:09}{esc:20}...{esc:09}{esc:02}if he's dead?",
    "max": 255,
    "op": "msg"
   },
@@ -138,14 +138,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:006a9",
    "jp": "さっきね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あの子、この世界を守りたいって、{nl}言ってくれたの。",
-   "en": "Just now{esc:09}{esc:20}...{esc:09}{esc:02}{nl}that boy told me he wanted{nl}to protect this world.",
+   "en": "Just now{esc:09}{esc:20}...{esc:09}{esc:02}{nl}he told me he wanted{nl}to protect this world.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:00707",
    "jp": "こんなふうになっちゃったけど、{nl}最後に、この世界を{nl}好きになってくれた。",
-   "en": "It all ended up like this, but{nl}in the end, he came to{nl}love this world.",
+   "en": "Even after all that happened,{nl}he came to love this world{nl}in the end.",
    "max": 255,
    "op": "msg"
   },
@@ -208,7 +208,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:009e0",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}悪いお姉さんよね。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}What a bad big sister I am.",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}I'm a bad big sister, aren't I?",
    "max": 255,
    "op": "msg"
   },
@@ -222,7 +222,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:00a62",
    "jp": "ただボクたちは、もう少しだけでいい{esc:09}{esc:20}、{esc:09}{esc:02}{nl}二人に幸せになって欲しかった。",
-   "en": "If only for a little while longer{esc:09}{esc:20},{esc:09}{esc:02}{nl}we just wanted you two to be happy.",
+   "en": "All we wanted was for you two{esc:09}{esc:20}...{esc:09}{esc:02}{nl}to be just a little happier.",
    "max": 255,
    "op": "msg"
   },
@@ -236,7 +236,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:00af5",
    "jp": "それじゃ{esc:09}{esc:20}、{esc:09}{esc:02}その悪いお姉さんが{nl}少しだけ幸せになるために、{nl}一つだけお願いがあるの……。",
-   "en": "Then{esc:09}{esc:20},{esc:09}{esc:02} so that bad big sister can{nl}be just a little bit happy,{nl}I have one favor to ask of you...",
+   "en": "Then{esc:09}{esc:20},{esc:09}{esc:02} could you do this bad sister{nl}one small favor? It would make me{nl}just a little happier...",
    "max": 255,
    "op": "msg"
   },
@@ -390,7 +390,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:0138e",
    "jp": "勇者さんだけじゃなくて、{nl}神様さんまで、見れちゃうなんてっ！",
-   "en": "Not just Hero-san--I even get to{nl}see God-san in person!",
+   "en": "Not just Mister Hero--I even get{nl}to see Mister God in person!",
    "max": 255,
    "op": "msg"
   },
@@ -481,7 +481,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:0185e",
    "jp": "それにしても{esc:09}{esc:20}…{esc:09}{esc:02}プロキオンを停止させる{nl}だけでなく、オリハルコンの装甲を{nl}ここまで傷つけるとはな。",
-   "en": "Well{esc:09}{esc:20}...{esc:09}{esc:02}not only stopping Procyon,{nl}but damaging its Orichalcum armor{nl}this badly...",
+   "en": "Well{esc:09}{esc:20}...{esc:09}{esc:02}he stopped Procyon{nl}and did this much damage{nl}to its Orichalcum armor, too...",
    "max": 255,
    "op": "msg"
   },
@@ -495,7 +495,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:0194e",
    "jp": "プロキオン…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}グレイが破壊したはずだぞ。{nl}なぜ、まだ動く！？",
-   "en": "Procyon...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Gray should have destroyed it.{nl}Why is it still moving!?",
+   "en": "Procyon...{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I thought Gray had destroyed it.{nl}How is it still moving!?",
    "max": 255,
    "op": "msg"
   },
@@ -551,14 +551,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:01c2c",
    "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}魔王もろとも消し去ってやる{nl}つもりであったが、準備を整えるには{nl}時間が足りなかった。",
-   "en": "Indeed{esc:09}{esc:20}...{esc:09}{esc:02}I meant to erase it all{nl}with the Demon King, but there was{nl}not enough time to prepare.",
+   "en": "Indeed{esc:09}{esc:20}...{esc:09}{esc:02}I meant to erase it all,{nl}Demon King included, but I lacked{nl}the time to prepare.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:01c97",
    "jp": "さらに勇者の裏切り…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこで、第二の勇者候補であった{nl}従者ワンダ{esc:0F}{esc:0E}{esc:10}",
-   "en": "Then came the Hero's betrayal{esc:09}{esc:20}...{esc:09}{esc:02}{nl}So, the second Hero candidate,{nl}the servant Wanda{esc:0F}{esc:0E}{esc:10}",
+   "en": "Then came the Hero's betrayal{esc:09}{esc:20}...{esc:09}{esc:02}{nl}So I turned to you, servant Wanda,{nl}the second Hero candidate{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -579,7 +579,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:01d7b",
    "jp": "魔王だけではなく、この私の脅威となる{nl}薄汚い裏切り者の勇者まで、{nl}始末してくれたのだから！",
-   "en": "For you dealt with not only the{nl}Demon King, but even that filthy{nl}traitor Hero who threatened me!",
+   "en": "For you disposed of the Demon King{nl}and even that vile, treacherous{nl}Hero who threatened me!",
    "max": 255,
    "op": "msg"
   },
@@ -663,7 +663,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:021ec",
    "jp": "そんなに恐ろしい、強い力を使って、{nl}{esc:05}魔界の門{esc:01}だけを、{nl}都合よく消せるわけないよ！",
-   "en": "Using such a scary, powerful force,{nl}there's no way you can conveniently{nl}erase just the {esc:05}Demon Gate{esc:01}!",
+   "en": "That thing's way too powerful!{nl}There's no way you could wipe out{nl}just the {esc:05}Demon Gate{esc:01}!",
    "max": 255,
    "op": "msg"
   },
@@ -698,7 +698,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:023ca",
    "jp": "人が{esc:09}{esc:20}…{esc:09}{esc:02}生き物が{nl}たくさん死ぬかもしれないのよ？",
-   "en": "So many people{esc:09}{esc:20}...{esc:09}{esc:02}so many creatures{nl}might die, you know?",
+   "en": "People{esc:09}{esc:20}...{esc:09}{esc:02}so many living things{nl}could die! Don't you get it?",
    "max": 255,
    "op": "msg"
   },
@@ -768,7 +768,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:02726",
    "jp": "神名やみんな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それと{esc:09}{esc:20}…{esc:09}{esc:02}最後の最後で{nl}好きになってくれたこの世界。",
-   "en": "You, Kana, and everyone else{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And{esc:09}{esc:20}...{esc:09}{esc:02}this world he came to love{nl}at the very, very end.",
+   "en": "You and everyone else, Kana{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And{esc:09}{esc:20}...{esc:09}{esc:02}the world Gray came to love{nl}at the very last moment.",
    "max": 255,
    "op": "msg"
   },
@@ -796,14 +796,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:02852",
    "jp": "その星鍵は{esc:09}{esc:20}…{esc:09}{esc:02}あの子の……。",
-   "en": "That Star Key{esc:09}{esc:20}...{esc:09}{esc:02}was that boy's...",
+   "en": "That Star Key{esc:09}{esc:20}...{esc:09}{esc:02}it's my brother's...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:0288c",
    "jp": "こんなときだから、{nl}胸を張って生きたいんだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…{esc:09}{esc:20}…{esc:09}{esc:02}グレイのためにも！！",
-   "en": "Because it's a time like this,{nl}I want to live with my head high{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...{esc:09}{esc:20}...{esc:09}{esc:02}For Gray's sake, too!!",
+   "en": "Now more than ever,{nl}I want to hold my head high{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...{esc:09}{esc:20}...{esc:09}{esc:02}For Gray's sake, too!!",
    "max": 255,
    "op": "msg"
   },
@@ -831,7 +831,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:02a7d",
    "jp": "うふふふ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ですが、そのような肩書きよりも{nl}大切なことだと思われたのでしょう？",
-   "en": "Ufufufu{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But surely you felt this mattered{nl}more than any title, didn't you?",
+   "en": "Hee hee{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But surely you felt this mattered{nl}more than any title, didn't you?",
    "max": 255,
    "op": "msg"
   },
@@ -901,7 +901,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:02e98",
    "jp": "このまま滅ぼされても{nl}仕方のない所業なのだぞ？",
-   "en": "For such an act, you could be{nl}destroyed here and now, you know.",
+   "en": "I would be well within my rights{nl}to strike you down here and now.",
    "max": 255,
    "op": "msg"
   },
@@ -922,7 +922,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:02f74",
    "jp": "自分の中の世界だけで、{nl}人の心さえ量ろうだなんて…。",
-   "en": "To weigh even people's hearts{nl}by the world inside your own head...",
+   "en": "You'd judge the hearts of others{nl}by your own narrow view of things...",
    "max": 255,
    "op": "msg"
   },

@@ -5,56 +5,56 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:00053",
    "jp": "水のニオイが強くなってきた。{nl}そろそろ、泉が近いはずだよ？",
-   "en": "",
+   "en": "The water smell is getting stronger.{nl}The spring must be close by now.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:000b7",
    "jp": "そうね。{nl}水面が揺れる音も感じるし、{nl}間違いなさそうね。",
-   "en": "",
+   "en": "Yeah.{nl}I can hear water rippling too,{nl}so that must be it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:00123",
    "jp": "あなたたち、そんなのよくわかるわね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まぁ、いいわ。{nl}早く進みましょう？",
-   "en": "",
+   "en": "How can you two even tell that{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Well, whatever.{nl}Let's hurry on, shall we?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:001b5",
    "jp": "ま、待ってください{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ以上進むと、ガーディアンとの{nl}戦いになります。",
-   "en": "",
+   "en": "P-please wait{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If we go any further, we'll have{nl}to fight the guardian.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:0021b",
    "jp": "皆さん、準備はいいですか？",
-   "en": "",
+   "en": "Is everyone ready?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:00241",
    "jp": "いいわ",
-   "en": "",
+   "en": "We're ready",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:00249",
    "jp": "まだ",
-   "en": "",
+   "en": "Not yet",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor05/DungeonTalk.dat/01:0028e",
    "jp": "では行きましょう。",
-   "en": "",
+   "en": "Then let's go.",
    "max": 255,
    "op": "msg"
   }

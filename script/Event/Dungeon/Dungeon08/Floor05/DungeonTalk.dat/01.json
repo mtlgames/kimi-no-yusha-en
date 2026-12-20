@@ -5,42 +5,42 @@
   {
    "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/01:00040",
    "jp": "はぁー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それにしても、見つからないわねー。",
-   "en": "",
+   "en": "*sigh*{esc:09}{esc:20}...{esc:09}{esc:02}{nl}We just can't find it, can we?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/01:00080",
    "jp": "一体どこに届ければいいのよー…？",
-   "en": "",
+   "en": "Where on earth do we deliver it...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/01:000b8",
    "jp": "それらしいものなんて{nl}どこにもないじゃないのよ～。",
-   "en": "",
+   "en": "There's nothing like that{nl}anywhere arouuund!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/01:00117",
    "jp": "ふむ…。",
-   "en": "",
+   "en": "Hmm...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/01:0015b",
    "jp": "ねぇ、ティオちゃん。{nl}もしかして、あれじゃない？",
-   "en": "",
+   "en": "Hey, Tio-chan.{nl}Could it be that, over there?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon08/Floor05/DungeonTalk.dat/01:001a2",
    "jp": "あれ…？",
-   "en": "",
+   "en": "Over there...?",
    "max": 255,
    "op": "msg"
   }

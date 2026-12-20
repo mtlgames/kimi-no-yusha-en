@@ -5,56 +5,56 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:00063",
    "jp": "よーし、あと一息だ。{nl}このまま行くよ！",
-   "en": "",
+   "en": "Okay, almost there.{nl}Let's keep going!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:000a0",
    "jp": "ちょ、ちょっと待って。{nl}少しくらい休ませてよ～！",
-   "en": "",
+   "en": "W-wait a sec.{nl}Let me rest a little, pleeease!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:00108",
    "jp": "文句があるなら、魔物に言え！{nl}ティオ、今は集中あるのみだ！！",
-   "en": "",
+   "en": "Take it up with the monsters!{nl}Tio, focus on the fight now!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:0015e",
    "jp": "あーもー！　わかったわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}好きなだけかかってきなさい。{nl}いくらでも、相手になってやるわ！",
-   "en": "",
+   "en": "Argh! Fine{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Come at me as much as you like.{nl}I'll take on every last one of you!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:00215",
    "jp": "ふぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これで終わりかな？",
-   "en": "",
+   "en": "Phew{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Is that the last of them?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:00243",
    "jp": "やっと終わったわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まぁ、思ったよりは楽に片付いたけど。",
-   "en": "",
+   "en": "Finally done{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Well, it was easier than I expected.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:0028d",
    "jp": "指揮官がいなければ、こんな物だろう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もっとも、本隊と呼べるのは、{nl}神殿の魔物なのだろうがな。",
-   "en": "",
+   "en": "Leaderless, this is all they are{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Though the true main force is{nl}likely the temple's monsters.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor02/DungeonTalk.dat/03:002fc",
    "jp": "勝ちは勝ちでしょ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さ、族長さんを連れて、人魚族の村に{nl}向かいましょう！",
-   "en": "",
+   "en": "A win's a win{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Now, let's take the Chief to the{nl}Merfolk village!",
    "max": 255,
    "op": "msg"
   }

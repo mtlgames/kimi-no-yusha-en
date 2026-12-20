@@ -143,6 +143,7 @@ prologue's セイケン is the holy sword, and later scenes (Dungeon21) joke on 
 | 魔将軍 | Demon General | | | |
 | 魔王様 | Demon King | | a title: no -sama ("Lord Demon King" from minions is fine) | |
 | 神様 | God | | a title: no -sama | |
+| 神様さん | God | | Lunate's comic double honorific: "Mister God" | |
 | 星の従者 | Star Servant | | 従者 alone: servant | Squire |
 | 星技 | Star Skill | | 覚醒星技 Awakened Star Skill (combo names may use "Astral X") | Star Art |
 | 星書 | Star Tome | | | |

@@ -5,21 +5,21 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/01:00042",
    "jp": "ここです。{nl}この森の奥に泉があります。",
-   "en": "",
+   "en": "This is it.{nl}Deep in this forest is a spring.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/01:0007f",
    "jp": "目的地はその泉ですが、森に棲む魔物と{nl}戦闘になる可能性もあります{esc:09}{esc:20}。{esc:09}{esc:02}{nl}気をつけてください。",
-   "en": "",
+   "en": "That spring is our goal, but we may{nl}have to fight monsters that live{nl}in the forest{esc:09}{esc:20}.{esc:09}{esc:02} Please be careful.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/01:00108",
    "jp": "わかってるって。{nl}それじゃ、出発しよう！",
-   "en": "",
+   "en": "Don't worry, I know.{nl}Okay, let's get going!",
    "max": 255,
    "op": "msg"
   }

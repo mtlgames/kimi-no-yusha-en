@@ -110,7 +110,7 @@
   {
    "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/02:00537",
    "jp": "そんなことよりじい、{nl}もう一つ、すっごいニュースが{nl}あるの。",
-   "en": "More importantly, Gramps,{nl}I've got another super{nl}big piece of news.",
+   "en": "Anyway, Gramps,{nl}I've got more news,{nl}and it's huge!",
    "max": 255,
    "op": "msg"
   },
@@ -131,21 +131,21 @@
   {
    "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/02:00644",
    "jp": "ふむ…{esc:09}{esc:20}…{esc:09}{esc:02}言い伝えによれば{nl}勇者様は{esc:05}セイケン{esc:01}を使い{nl}魔王を封印したということですが…。",
-   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02}according to legend,{nl}the Hero used the {esc:05}Holy Sword{esc:01}{nl}to seal away the Demon King...",
+   "en": "Hmm{esc:09}{esc:20}...{esc:09}{esc:02} According to legend,{nl}the Hero used the {esc:05}holy sword{esc:01}{nl}to seal away the Demon King...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/02:006ad",
    "jp": "ひょっとして…{esc:09}{esc:20}…{esc:09}{esc:02}その剣士というのは、{nl}{esc:05}巨大なセイケン{esc:01}を{nl}持っておりませんでしたかな？",
-   "en": "Perhaps{esc:09}{esc:20}...{esc:09}{esc:02}this swordsman of yours{nl}was carrying a {esc:05}giant Holy Sword{esc:01},{nl}was he not?",
+   "en": "Tell me{esc:09}{esc:20}...{esc:09}{esc:02} Did this swordsman{nl}happen to be carrying{nl}a {esc:05}giant holy sword{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/02:00723",
    "jp": "セイケン{esc:09}{esc:20}…{esc:09}{esc:02}大きな{esc:05}聖剣{esc:01}？{nl}ええ、そうだわ！{nl}きっと、あの剣士さまが！！",
-   "en": "Holy Sword{esc:09}{esc:20}...{esc:09}{esc:02}a big {esc:05}holy sword{esc:01}?{nl}Yes, that's it!{nl}That swordsman must be...!!",
+   "en": "A holy sword{esc:09}{esc:20}...{esc:09}{esc:02} A big {esc:05}holy sword{esc:01}?{nl}Yes, that's it!{nl}That swordsman must be...!!",
    "max": 255,
    "op": "msg"
   },
@@ -320,7 +320,7 @@
   {
    "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/02:00db9",
    "jp": "あら？{nl}よく見るとかわいいじゃない。",
-   "en": "Oh?{nl}Look closer and you're pretty cute.",
+   "en": "Oh?{nl}You're actually cute up close!",
    "max": 255,
    "op": "msg"
   },

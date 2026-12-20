@@ -5,49 +5,49 @@
   {
    "id": "Event/Dungeon/Dungeon08/Floor04/DungeonTalk.dat/01:00049",
    "jp": "それにしても、{nl}この花束を届けるだけだなんて…。",
-   "en": "",
+   "en": "Still, all we have to do is{nl}deliver this bouquet...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon08/Floor04/DungeonTalk.dat/01:00083",
    "jp": "こういう依頼ばかりなら{nl}楽でいいのになー…。",
-   "en": "",
+   "en": "If every job were like this,{nl}life'd be so easy...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon08/Floor04/DungeonTalk.dat/01:000c6",
    "jp": "だらしのないことを言うんじゃない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これだからキミは従者としての自覚が{nl}足りないというんだ。",
-   "en": "",
+   "en": "Don't say such lazy things{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is why I say you lack{nl}a servant's sense of duty.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon08/Floor04/DungeonTalk.dat/01:00140",
    "jp": "悪かったわね！",
-   "en": "",
+   "en": "Well, excuuuse me!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon08/Floor04/DungeonTalk.dat/01:0018a",
    "jp": "ティオちゃん、タンゴ。{nl}ケンカはダメだよ？",
-   "en": "",
+   "en": "Tio-chan, Tango.{nl}No fighting, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon08/Floor04/DungeonTalk.dat/01:001cb",
    "jp": "そのお花{esc:09}{esc:20}…{esc:09}{esc:02}待っている人が{nl}いると思うから、早く進もう？",
-   "en": "",
+   "en": "Those flowers{esc:09}{esc:20}...{esc:09}{esc:02}I think someone's{nl}waiting, so let's hurry, okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon08/Floor04/DungeonTalk.dat/01:00220",
    "jp": "わ、わかったわ。",
-   "en": "",
+   "en": "O-okay, fine.",
    "max": 255,
    "op": "msg"
   }

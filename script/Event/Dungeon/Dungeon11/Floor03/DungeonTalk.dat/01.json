@@ -5,84 +5,84 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0003c",
    "jp": "あー、疲れたわぁ。{nl}もぅ、かなり登ったんじゃない{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ねー…休憩しましょーよー。",
-   "en": "",
+   "en": "Ugh, I'm so tiiired.{nl}We must've climbed a lot by now{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Heyyy...let's take a breeeak.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:000be",
    "jp": "…ったく、だらしねーなー。",
-   "en": "",
+   "en": "...Jeez, what a slacker.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:000f0",
    "jp": "チンタラチンタラ歩いてねーで、{nl}気合入れて、{nl}さっさと登っちまいな！",
-   "en": "",
+   "en": "Quit draggin' your feet, pal!{nl}Put some guts into it an'{nl}get climbin' already!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0014a",
    "jp": "うるさいわねー{esc:09}{esc:20}。{esc:09}{esc:02}{nl}自分で歩かない人形なんかに{nl}そんなこと言われる覚えはないわよ。",
-   "en": "",
+   "en": "Oh, shut up{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I don't need to hear that from a{nl}doll who can't even walk by itself.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:001b8",
    "jp": "なにを！{esc:09}{esc:20}？{esc:09}{esc:02}　見ろよ、この足さばき！{nl}オレのカレイなステップワーク！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}このまま走って登れるぜ、イェイ！！",
-   "en": "",
+   "en": "What!{esc:09}{esc:20}?{esc:09}{esc:02} Check out these moves!{nl}My dazzlin' footwork!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I could run all the way up, yeah!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00288",
    "jp": "むっ！　人形のクセにナマイキよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}見てなさい。{nl}わたしだって、負けないんだから！！",
-   "en": "",
+   "en": "Hmph! Cheeky, for a doll{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just watch.{nl}I'm not gonna lose to you!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:002f8",
    "jp": "てりゃぁぁぁぁぁああああああ！",
-   "en": "",
+   "en": "Hyaaaaaaaaaaaaaaaaah!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00352",
    "jp": "まさか、走って登ろうとはな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ティオのやつ、{nl}途中でバテなければいいが…。",
-   "en": "",
+   "en": "Running up the tower, of all things{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I only hope Tio doesn't{nl}collapse halfway...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:003ad",
    "jp": "キー！{esc:09}{esc:20}！{esc:09}{esc:02}　あの人形ー！！{nl}どこまで行ったのよーーーーー！",
-   "en": "",
+   "en": "Grrr!{esc:09}{esc:20}!{esc:09}{esc:02} That dooolll!!{nl}Where did it gooooo!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0041d",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}バカみたい{esc:09}{esc:20}。{nl}{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}ううん。完全なバカね。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}How dumb{esc:09}{esc:20}.{nl}{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}No. Totally dumb.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0047e",
    "jp": "同じ従者として、情けない限りだ。",
-   "en": "",
+   "en": "As a fellow servant, I'm ashamed.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:004d7",
    "jp": "ティオちゃん…。",
-   "en": "",
+   "en": "Tio-chan...",
    "max": 255,
    "op": "msg"
   },
@@ -96,91 +96,91 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00552",
    "jp": "あれ？{nl}フィジェ、どうかしたの。",
-   "en": "",
+   "en": "Huh?{nl}Fije, is something wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00589",
    "jp": "い、いえ。{nl}なんでもありません。",
-   "en": "",
+   "en": "N-no.{nl}It's nothing.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:005c0",
    "jp": "そう？{nl}それならいいけど。",
-   "en": "",
+   "en": "Really?{nl}Well, okay then.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:005f1",
    "jp": "ただ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}この遺跡に来るのも久しぶりだなって、{nl}そう思ったら、なんだか懐かしくて。",
-   "en": "",
+   "en": "It's just{esc:09}{esc:20}...{esc:09}{esc:02}{nl}it's been so long since I came here,{nl}it made me feel kind of nostalgic.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0065f",
    "jp": "す、すいません。{nl}こんな話、退屈ですよね…。",
-   "en": "",
+   "en": "S-sorry.{nl}This must be boring for you...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:006a2",
    "jp": "そんなことないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そっか、ここはフィジェにとって{nl}すごく大切な場所なんだね。",
-   "en": "",
+   "en": "Not at all{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I see. So this place is really{nl}important to you, Fije.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0070e",
    "jp": "うん。{nl}ボクも、そういうのって{nl}ステキだと思う。",
-   "en": "",
+   "en": "Yeah.{nl}I think that kind of thing{nl}is really nice.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00754",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00772",
    "jp": "だって、大切に思うものがあるから{nl}がんばれたり、強くなれるときって{nl}あるでしょ？",
-   "en": "",
+   "en": "'Cause sometimes, having something{nl}you care about helps you try harder{nl}and get stronger, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:007d8",
    "jp": "ワンダさん。",
-   "en": "",
+   "en": "Wanda-san.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00820",
    "jp": "勇者様、そろそろ行きましょう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}少し急がなくては、{nl}ほかの者とはぐれてしまいます。",
-   "en": "",
+   "en": "Hero, we should be going{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If we don't hurry a little,{nl}we'll lose the others.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:00890",
    "jp": "うん。それじゃフィジェも急ごう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}遅れると、またティオちゃんが{nl}ウルサイからね。",
-   "en": "",
+   "en": "Okay. Let's hurry too, Fije{esc:09}{esc:20}!{esc:09}{esc:02}{nl}If we fall behind, Tio-chan{nl}will get all naggy again.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor03/DungeonTalk.dat/01:0091f",
    "jp": "はい。",
-   "en": "",
+   "en": "Okay.",
    "max": 255,
    "op": "msg"
   }

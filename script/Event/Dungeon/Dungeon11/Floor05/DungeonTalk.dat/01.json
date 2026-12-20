@@ -5,98 +5,98 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0004c",
    "jp": "ここです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}皆さん、見てください。{nl}あれが、{esc:05}風の結晶{esc:01}です。",
-   "en": "",
+   "en": "This is it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Everyone, look.{nl}That is the {esc:05}Wind Crystal{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:000d1",
    "jp": "ようやく、到着ね。{nl}これで、あの黒雲が消せるのね？",
-   "en": "",
+   "en": "We're finally here.{nl}So now we can get rid of that cloud?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0010d",
    "jp": "しかし、この結晶に、{nl}それほどの力があるとはのぅ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}にわかには信じられぬ話じゃ。",
-   "en": "",
+   "en": "Yet that this crystal should hold{nl}such power, hmm{esc:09}{esc:20}.{esc:09}{esc:02}{nl}'Tis hard to believe so readily.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0019e",
    "jp": "この遺跡は元々、風の精霊たちの力を{nl}集めるためのものなんです。",
-   "en": "",
+   "en": "These ruins were originally built{nl}to gather the wind spirits' power.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:001e6",
    "jp": "その力を一ヶ所に集めて、{nl}閉じ込めることでできたのが{nl}この{esc:05}風の結晶{esc:01}です。",
-   "en": "",
+   "en": "That power, gathered in one place{nl}and sealed away, became{nl}this {esc:05}Wind Crystal{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0023b",
    "jp": "たとえどんな雲でも、{nl}簡単に消しさる力を持っています。",
-   "en": "",
+   "en": "It has the power to easily{nl}blow away any cloud at all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:002a9",
    "jp": "だが、そんなものを使って{nl}本当に大丈夫なのか？",
-   "en": "",
+   "en": "But is it truly safe{nl}to use such a thing?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:002ee",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:002ff",
    "jp": "強い力だということはわかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、その力を黒雲だけに向ける{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんなことが出来るものなのか？",
-   "en": "",
+   "en": "I understand that it's powerful{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But aiming it only at the cloud{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Can such a thing even be done?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00378",
    "jp": "それなら心配には及びません。{nl}僕が{esc:09}{esc:20}…{esc:09}{esc:02}風を導きます。",
-   "en": "",
+   "en": "You needn't worry about that.{nl}I'll{esc:09}{esc:20}...{esc:09}{esc:02}guide the wind.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:003c9",
    "jp": "僕だって、風使いの血を引く者{esc:09}{esc:20}。{esc:09}{esc:02}{nl}いえ、風使いの村{esc:05}フローディア{esc:01}の{nl}一員ですから。",
-   "en": "",
+   "en": "I have Windcaller blood too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}No, I'm one of the people of{nl}{esc:05}Flordia{esc:01}, the Windcaller village.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00439",
    "jp": "わかった。{nl}フィジェ、あとはキミに任せる。",
-   "en": "",
+   "en": "Very well.{nl}Fije, we leave the rest to you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0049e",
    "jp": "がんばってね！",
-   "en": "",
+   "en": "Good luck!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:004c4",
    "jp": "はい。{nl}では、始めます。",
-   "en": "",
+   "en": "Okay.{nl}Here I go.",
    "max": 255,
    "op": "msg"
   },
@@ -110,490 +110,490 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0054e",
    "jp": "ちょ、ちょっと、揺れてるわよっ！",
-   "en": "",
+   "en": "H-hey, it's shaking!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00580",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}くっ。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Ngh.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0059d",
    "jp": "フィジェ！？",
-   "en": "",
+   "en": "Fije!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:005c6",
    "jp": "えぇい！",
-   "en": "",
+   "en": "Hyaaah!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:006a7",
    "jp": "みんな、見て{esc:09}{esc:20}！{esc:09}{esc:02}{nl}黒雲がどんどん消えていくわ。",
-   "en": "",
+   "en": "Everyone, look{esc:09}{esc:20}!{esc:09}{esc:02}{nl}The black cloud is fading away!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00705",
    "jp": "これが風使いの力。{nl}すごいな…。",
-   "en": "",
+   "en": "So this is a Windcaller's power.{nl}Incredible...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0075a",
    "jp": "まぁまぁ、やりましたわね～。{nl}お手柄ですわ～。",
-   "en": "",
+   "en": "My, my, you did it~.{nl}What a splendid job, dear~.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:007bd",
    "jp": "成功して、よかった…。",
-   "en": "",
+   "en": "I'm so glad it worked...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0084a",
    "jp": "ちょ、ちょっと、{nl}フィジェさん、大丈夫！？",
-   "en": "",
+   "en": "H-hey,{nl}Fije-san, are you okay!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:008c9",
    "jp": "あ…{esc:09}{esc:20}…{esc:09}{esc:02}は、はい、大丈夫です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}すみません、ご迷惑かけてしまって。",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}...{esc:09}{esc:02}y-yes, I'm fine{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm sorry to cause you trouble.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0094e",
    "jp": "気にしないで。{nl}フィジェは、がんばって{nl}雲を消してくれたでしょ。",
-   "en": "",
+   "en": "Don't worry about it.{nl}You worked hard and got rid{nl}of the cloud for us, Fije.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:009c5",
    "jp": "そうよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}少し休んだら、わたしたちが{nl}村まで送ってあげるわ。",
-   "en": "",
+   "en": "That's right{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Once you've rested a bit,{nl}we'll walk you back to the village.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00a1f",
    "jp": "本当にすみません。",
-   "en": "",
+   "en": "I'm really sorry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00a89",
    "jp": "フィジェ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}キミに聞きたいことがある。",
-   "en": "",
+   "en": "Fije..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}There's something I must ask you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00ad4",
    "jp": "は、はい。{nl}ボクに答えられることでしたら…。",
-   "en": "",
+   "en": "Y-yes.{nl}If it's something I can answer...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00b1b",
    "jp": "こんなことをして、{nl}キミの立場は平気なのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}村に帰ることができるのか？",
-   "en": "",
+   "en": "After doing this,{nl}will your standing be all right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Can you even return to the village?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00bb0",
    "jp": "それって、どういうことよ。",
-   "en": "",
+   "en": "What's that supposed to mean?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00be2",
    "jp": "ずっと考えていた…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}閉ざされた{esc:05}風の遺跡{esc:01}{esc:09}{esc:20}。{esc:09}{esc:02}{nl}カギを守る強力なガーディアン。",
-   "en": "",
+   "en": "I've been thinking..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The sealed {esc:05}Wind Ruins{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}A powerful guardian for the key.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00c56",
    "jp": "この遺跡は、風使いたちにとって、{nl}重要な場所ではないのか？",
-   "en": "",
+   "en": "Aren't these ruins a place of{nl}great importance to the Windcallers?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00c9a",
    "jp": "それこそ、一介の風使いであるキミが{nl}立ち入れないほどに…。",
-   "en": "",
+   "en": "So important that an ordinary{nl}Windcaller like you may not enter...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00ceb",
    "jp": "え{esc:09}{esc:20}？{esc:09}{esc:02}　なによ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}さっきから、なんの話なのよ！",
-   "en": "",
+   "en": "Huh{esc:09}{esc:20}?{esc:09}{esc:02} What{esc:09}{esc:20}.{esc:09}{esc:02}{nl}What are you two going on about?!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00d3e",
    "jp": "黙っていろ、ティオ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これはフィジェにとって{nl}重要なことなんだ。",
-   "en": "",
+   "en": "Be quiet, Tio{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This matters a great deal{nl}to Fije.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00d9c",
    "jp": "重要…？",
-   "en": "",
+   "en": "Matters...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00dbc",
    "jp": "わかったなら、黙っていろ。",
-   "en": "",
+   "en": "If you understand, then be quiet.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00dee",
    "jp": "フィジェ、どうなんだ？{nl}俺の推測が正しければ{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "Well, Fije?{nl}If my guess is correct{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00e63",
    "jp": "はい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}タンゴさんの言う通りです。",
-   "en": "",
+   "en": "Yes..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's just as Tango-san says.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00ea6",
    "jp": "{esc:05}風の結晶{esc:01}の力を解放することは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}いえ、遺跡に入ること自体、{nl}村の掟では禁じられています。",
-   "en": "",
+   "en": "Unleashing the {esc:05}Wind Crystal{esc:01}{esc:09}{esc:20}...{esc:09}{esc:02}{nl}no, even entering the ruins at all{nl}is forbidden by our village's law.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00f41",
    "jp": "だったら、どうして…？",
-   "en": "",
+   "en": "Then why...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00f6f",
    "jp": "最初にお話ししたとおりです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたたちの話を聞いて、{nl}僕もお役に立ちたいと思ったんです。",
-   "en": "",
+   "en": "It's just as I told you at first{esc:09}{esc:20}.{esc:09}{esc:02}{nl}When I heard about you all,{nl}I wanted to be of help too.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:00fe7",
    "jp": "村の掟を破って、{nl}勝手にこんなことをするのは、{nl}間違ってるかもしれません。",
-   "en": "",
+   "en": "Breaking the village's law and{nl}doing this on my own might{nl}be wrong.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0103a",
    "jp": "でも、後悔はしていません！",
-   "en": "",
+   "en": "But I have no regrets!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01090",
    "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}だが掟を破った以上、{nl}キミはそれ相応の罰を{nl}受けることになるだろう。",
-   "en": "",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02} But having broken the law,{nl}you'll likely receive{nl}a fitting punishment.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:010ef",
    "jp": "構いません。{nl}それくらいの覚悟はしていましたから。",
-   "en": "",
+   "en": "That's all right.{nl}I was prepared for that much.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01164",
    "jp": "そんなのダメだよ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ねぇ、タンゴ。{nl}なんとかならないの？",
-   "en": "",
+   "en": "That's not okay{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Hey, Tango.{nl}Isn't there something we can do?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:011ab",
    "jp": "村の人たちに説明する",
-   "en": "",
+   "en": "Explain to the villagers",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:011c1",
    "jp": "ほかの方法を考える",
-   "en": "",
+   "en": "Think of another way",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01222",
    "jp": "だったら、わたしたちが{nl}村の人たちに説明しましょうよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}話せば、きっとわかってくれるわよ。",
-   "en": "",
+   "en": "Then let's explain it{nl}to the villagers ourselves{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If we talk to them, they'll get it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0128d",
    "jp": "いえ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それでも、掟は掟です。",
-   "en": "",
+   "en": "No..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Even so, the law is the law.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:012bf",
    "jp": "聞き入れてもらえるとは、{nl}思えません。",
-   "en": "",
+   "en": "I don't think they'll{nl}listen.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0131d",
    "jp": "だろうな。{nl}その程度で聞き入れてもらえるなら、{nl}俺たちの依頼を断る理由がない。",
-   "en": "",
+   "en": "I expect not. If talk were enough{nl}to sway them, they'd have had no{nl}reason to turn down our request.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:013b0",
    "jp": "うっるさいわねー{esc:09}{esc:20}！{esc:09}{esc:02}{nl}タンゴさん。それをなんとかするのが{nl}あなたの役目じゃない！",
-   "en": "",
+   "en": "Oh, be quiet{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Tango-san, handling that sort of{nl}thing is your job, isn't it!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0141c",
    "jp": "いつものヘリクツで、{nl}聞き入れてもらえるまで{nl}しつこく説明するのよ！",
-   "en": "",
+   "en": "Use your usual hair-splitting{nl}and keep on explaining{nl}until they give in!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01476",
    "jp": "ヘリ…{esc:09}{esc:20}…{esc:09}{esc:02}その言い方は気に入らんが{esc:09}{esc:20}、{esc:09}{esc:02}{nl}いいだろう{esc:09}{esc:20}。{esc:09}{esc:02}協力してくれたことへの{nl}礼を尽くすことに異存はない。",
-   "en": "",
+   "en": "Hair-split{esc:09}{esc:20}...{esc:09}{esc:02}I dislike the phrasing{esc:09}{esc:20},{esc:09}{esc:02}{nl}but very well{esc:09}{esc:20}.{esc:09}{esc:02} I've no objection to{nl}repaying Fije's help in full.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0152c",
    "jp": "そうだよ。ボクたちのせいで、{nl}フィジェが悪者扱いされちゃうのは{nl}嫌だもん。",
-   "en": "",
+   "en": "Yeah. I don't want Fije{nl}treated like a bad guy{nl}because of us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0158c",
    "jp": "ほら、フィジェさんも元気出して。{nl}あんな村人連中、わたしたちが{nl}絶対に言い負かしてあげるから！",
-   "en": "",
+   "en": "Come on, cheer up, Fije-san.{nl}We'll talk those villagers into{nl}the ground, I promise!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01621",
    "jp": "皆さん…。",
-   "en": "",
+   "en": "Everyone...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0166b",
    "jp": "さぁ、村に帰ろう。{nl}キミが悪くないって、証明するために！",
-   "en": "",
+   "en": "Come on, let's head back to the{nl}village and prove you did no wrong!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:016ad",
    "jp": "はい…！",
-   "en": "",
+   "en": "Okay...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:016fd",
    "jp": "う～ん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}説明するくらいでわかってくれるとは{nl}到底思えないのよね…。",
-   "en": "",
+   "en": "Hmmm{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I really don't think just explaining{nl}will get them to understand...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0175f",
    "jp": "ねぇ、誰かいいアイデアはないの？",
-   "en": "",
+   "en": "Hey, doesn't anybody have any ideas?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:017ce",
    "jp": "難しい話だな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やはり、大人しく{nl}罰を受けるしかないか…。",
-   "en": "",
+   "en": "A difficult matter{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Perhaps there's no choice but to{nl}accept the punishment quietly...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01826",
    "jp": "タンゴ{esc:09}{esc:20}…{esc:09}{esc:02}ひどすぎるよ。",
-   "en": "",
+   "en": "Tango{esc:09}{esc:20}...{esc:09}{esc:02}that's way too cruel.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01880",
    "jp": "タンゴさんには、血も涙もないの！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そうならないように、{nl}話し合ってるんじゃない？",
-   "en": "",
+   "en": "Tango-san, don't you have a heart!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}We're talking this over so that{nl}doesn't happen, aren't we?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:018f0",
    "jp": "まて、ちゃんと話を聞け{esc:09}{esc:20}！{esc:09}{esc:02}{nl}罰を受けるのは、フィジェじゃない。{nl}俺たちが受けるという意味だ。",
-   "en": "",
+   "en": "Wait, hear me out{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I don't mean Fije takes the blame.{nl}I mean we take it ourselves.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:0198c",
    "jp": "アタシたちが？",
-   "en": "",
+   "en": "Us?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:019b2",
    "jp": "フィジェ一人で罰を受けるのは、{nl}さすがに酷だ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それに、俺たちにも責任はある。",
-   "en": "",
+   "en": "Making Fije take the punishment{nl}alone would be too cruel{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Besides, we share the blame.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01a1e",
    "jp": "うう…っ{esc:09}{esc:20}。{esc:09}{esc:02}タンゴってひどいわ。{nl}か弱い女の子だっているのに…。",
-   "en": "",
+   "en": "Uuu..{esc:09}{esc:20}.{esc:09}{esc:02} Tango, you meanie.{nl}There are delicate girls here too...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01aa9",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}さっきから最低。",
-   "en": "",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Just the worst.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01b01",
    "jp": "まぁ、冗談はそれくらいにして、{nl}う～ん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっぱりそういう手しかないかしら。",
-   "en": "",
+   "en": "Well, jokes aside,{nl}hmmm{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I guess that really is the only way.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01b87",
    "jp": "そ、そんな{esc:09}{esc:20}…{esc:09}{esc:02}{nl}皆さんは、関係ないのに{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "B-but{esc:09}{esc:20}...{esc:09}{esc:02}{nl}you all aren't even involved{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01be3",
    "jp": "そんなことないよ。フィジェは、{nl}ボクたちが助けようとした人たちの{nl}ために、掟を破ったんでしょ？",
-   "en": "",
+   "en": "Sure it does. You broke the law{nl}for the people we were trying{nl}to help, didn't you, Fije?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01c75",
    "jp": "そうそう{esc:09}{esc:20}！{esc:09}{esc:02}　それに、ここで、{nl}はい、さよならー{esc:09}{esc:20}！{esc:09}{esc:02}　なぁんて{nl}さすがに後味悪すぎだもの！",
-   "en": "",
+   "en": "Right, right{esc:09}{esc:20}!{esc:09}{esc:02} Besides, if we just{nl}went \"Okay, bye-bye{esc:09}{esc:20}!{esc:09}{esc:02}\" here,{nl}it'd leave a really bad taste!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01d12",
    "jp": "最悪、村を追い出されたら、{nl}アタシたちと一緒に来るって{nl}いうのもアリかもね。",
-   "en": "",
+   "en": "Worst case, if you get kicked{nl}out of the village, you could{nl}always come along with us.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01d74",
    "jp": "皆さん{esc:09}{esc:20}…{esc:09}{esc:02}と……？",
-   "en": "",
+   "en": "With{esc:09}{esc:20}...{esc:09}{esc:02}all of you......?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01dcc",
    "jp": "そっちの小さい勇者様さえよければ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}だけどね？",
-   "en": "",
+   "en": "If our little Hero over there{nl}doesn't mind{esc:09}{esc:20}...{esc:09}{esc:02}that is?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01e0c",
    "jp": "ボクは構わないけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}でも本当は、{nl}そうならないほうがいいよね？",
-   "en": "",
+   "en": "I don't mind{esc:09}{esc:20}...{esc:09}{esc:02}{nl}But really, it'd be better{nl}if it didn't come to that, right?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01e5d",
    "jp": "あ、あの{esc:09}{esc:20}…{esc:09}{esc:02}もし、{nl}村を追われるようなことになったら{nl}その……。",
-   "en": "",
+   "en": "U-um{esc:09}{esc:20}...{esc:09}{esc:02}if I do end up{nl}being driven out of the village,{nl}then......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01eac",
    "jp": "フィジェがそれでいいなら{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だって、ボクたちはもう仲間じゃない！",
-   "en": "",
+   "en": "If that's okay with you, Fije{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I mean, we're already friends!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01efe",
    "jp": "はい！",
-   "en": "",
+   "en": "Okay!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01f0f",
    "jp": "さぁ、フィジェ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}村へ帰ろう。",
-   "en": "",
+   "en": "Come on, Fije{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's go back to the village.",
    "max": 255,
    "op": "msg"
   }

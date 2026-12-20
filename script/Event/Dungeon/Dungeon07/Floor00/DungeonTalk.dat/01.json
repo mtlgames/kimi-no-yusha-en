@@ -5,91 +5,91 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:00042",
    "jp": "こ、ここが{esc:05}漆黒の森{esc:01}ね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにかブキミな怪物でも{nl}出そうな雰囲気だわ…。",
-   "en": "",
+   "en": "S-so this is the {esc:05}Pitch-Black Forest{esc:01}{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Feels like some creepy monster{nl}could pop out any second...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:000bd",
    "jp": "ティオちゃん、どうしたの？{nl}大丈夫？",
-   "en": "",
+   "en": "Tio-chan, what's wrong?{nl}Are you okay?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:000fb",
    "jp": "へ、平気よ、これくらいっ！",
-   "en": "",
+   "en": "I-I'm fine! This is nothing!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:0012d",
    "jp": "ふぅん{esc:09}{esc:09}………。",
-   "en": "",
+   "en": "Hmmm{esc:09}{esc:09}......",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:00185",
    "jp": "はいっ！",
-   "en": "",
+   "en": "Here!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:001a7",
    "jp": "な、なんなのよ、その手は？",
-   "en": "",
+   "en": "Wh-what's with the hand?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:001db",
    "jp": "誰かと手をつないだら、{nl}元気が出るかなって思ったんだ。",
-   "en": "",
+   "en": "I thought holding hands with{nl}someone might cheer you up.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:0022a",
    "jp": "ワンダさん…。",
-   "en": "",
+   "en": "Wanda-san...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:00250",
    "jp": "ふふっ{esc:09}{esc:20}。{esc:09}{esc:02}おせっかいなワンダさん。{nl}でも、もう大丈夫。暗くて嫌な森だけど{nl}わたし一人きりじゃないもの。",
-   "en": "",
+   "en": "Hehe{esc:09}{esc:20}.{esc:09}{esc:02} You busybody, Wanda-san.{nl}But I'm fine now. It's a dark, nasty{nl}forest, but I'm not all alone.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:002f6",
    "jp": "マ{esc:09}{esc:20}！{esc:09}{esc:02}　マママママ{esc:09}{esc:20}！{esc:09}{esc:02}　マ！！",
-   "en": "",
+   "en": "Ma{esc:09}{esc:20}!{esc:09}{esc:02} Mamamamama{esc:09}{esc:20}!{esc:09}{esc:02} Ma!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:0032b",
    "jp": "ね？",
-   "en": "",
+   "en": "See?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:0036b",
    "jp": "そっか{esc:09}{esc:20}…{esc:09}{esc:02}そうだね！",
-   "en": "",
+   "en": "I see{esc:09}{esc:20}...{esc:09}{esc:02}You're right!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon07/Floor00/DungeonTalk.dat/01:0039f",
    "jp": "ええ。なんだか、余計なことで{nl}足止めさせちゃったみたいだわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、あらためて出発よ！",
-   "en": "",
+   "en": "Yes. Looks like I held us up{nl}over something silly{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Well then, let's set off again!",
    "max": 255,
    "op": "msg"
   }
