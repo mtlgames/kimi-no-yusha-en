@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara02No00:0004c",
    "jp": "よう、おまえら{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もし、オレたちの力が必要になったら{nl}いつでも言えよ？",
-   "en": "",
+   "en": "Hey, you lot{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If you ever need our help,{nl}just say the word, got it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara02No00:000a3",
    "jp": "ここには、おまえたちの頼みを{nl}断るような不義理なやつは{nl}いねぇからな。",
-   "en": "",
+   "en": "Ain't nobody here ungrateful{nl}enough to turn down a favor{nl}you ask.",
    "max": 255,
    "op": "msg"
   }

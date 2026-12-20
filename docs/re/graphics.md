@@ -42,3 +42,12 @@ TownObjCommon): **edit both**. No compression on any graphics file.
 | credits | staff roll | StaffRoll/Staff/StaffRoll_16..18.NCGR | BG | cast names (ワンダ, ティオ, …) | the rest of the roll is English already (D2: credits English) |
 
 Not text: battle effects other than _249, enemy sprites, portraits, field/dungeon textures, world-map art.
+
+## intro-text: SpecialScene_11_02.NCBR
+Scene 11 is the opening shown after the title idles (~frame 2900 of a cold boot): page 1 and page 2 text over the blue light pillar,
+then the staff credits (11_04..08, already English). `SpecialScene_11_00.NCBR` holds both text pages (cells 0 and 1, tiles 0..383);
+the emulator shows page 2 from 11_00 cell 1 (the English build displays it), not from 11_02. `_11_02.NCBR` is a 64-wide linear
+bitmap of 768 rows (2 x the 11_00 size) whose page 2 text sits at tile offset 128 (tops) in a different slicing (line 3's top rows are in
+units 0..127, bottoms in 256..), while its NCER cell 0 (tiles 0,32,64,96,128,..) addresses it as 11_00 cell 0: no NCER/NCLR pairing,
+1D/2D mapping or tile offset decodes it cleanly (+128 gives lines 1-2 but breaks line 3). It is treated as an unused leftover; the redraw
+(same English page 2 as 11_00 c1, in the cell-0 layout) keeps the file consistent should an NCER render ever be shown.

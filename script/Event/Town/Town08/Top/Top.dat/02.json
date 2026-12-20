@@ -1146,35 +1146,35 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/02:03ab5",
    "jp": "仲間のために危険もかえりみねーとは、{nl}ますます、惚れなおしちまいそうだぜ！",
-   "en": "",
+   "en": "Riskin' your neck for your pals?{nl}Man, I'm fallin' for ya all over{nl}again!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Top/Top.dat/02:03b16",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}どうも。",
-   "en": "",
+   "en": "{esc:09}{esc:09}...{esc:09}{esc:20}.{esc:09}{esc:02}Thanks.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Top/Top.dat/02:03b48",
    "jp": "…ええと{esc:09}{esc:20}、{esc:09}{esc:02}とにかく抜ける人はなし！{nl}全員作戦に参加ってことね。",
-   "en": "",
+   "en": "...Well{esc:09}{esc:20},{esc:09}{esc:02} anyway, nobody's out!{nl}Everyone's in on the plan, then.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Top/Top.dat/02:03ba5",
    "jp": "それじゃ、急いで準備しましょう{esc:09}{esc:20}！{esc:09}{esc:02}{nl}モタモタしてたら、また魔王軍が{nl}攻めてくるわ！",
-   "en": "",
+   "en": "So let's hurry and get ready{esc:09}{esc:20}!{esc:09}{esc:02}{nl}If we dawdle, the Demon King's army{nl}will attack again!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town08/Top/Top.dat/02:03c34",
    "jp": "うん{esc:09}{esc:20}！{esc:09}{esc:02}{nl}みんな…ありがとう！！",
-   "en": "",
+   "en": "Yeah{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Everyone... thank you!!",
    "max": 255,
    "op": "msg"
   }

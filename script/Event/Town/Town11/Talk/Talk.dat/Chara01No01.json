@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara01No01:00038",
    "jp": "今日もいい天気だねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}こんな日は買い物と{nl}洗濯物を干すのに限るよ。",
-   "en": "",
+   "en": "Lovely weather again today{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Days like this are made for{nl}shopping and hanging laundry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara01No01:0009a",
    "jp": "さーて、ダンナが帰ってくる前に{nl}全部、家事終わらせておかなきゃ。",
-   "en": "",
+   "en": "Right, I'd better finish all the{nl}chores before my hubby gets home.",
    "max": 255,
    "op": "msg"
   }

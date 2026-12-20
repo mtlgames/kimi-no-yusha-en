@@ -5,14 +5,14 @@
   {
    "id": "Script/Dungeon/Dn_01/Fl_02.dat/04:0004e",
    "jp": "依頼受注により{nl}新しいマップがオープンしました。",
-   "en": "",
+   "en": "Accepting the quest has opened{nl}up a new map.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_01/Fl_02.dat/04:0008f",
    "jp": "新しいマップがオープンしました。",
-   "en": "",
+   "en": "A new map has opened up.",
    "max": 255,
    "op": "msg"
   }

@@ -5,231 +5,231 @@
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0004f",
    "jp": "勇者様に従者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}なにか知りたいことがありましたら、{nl}遠慮なく、お聞きください。",
-   "en": "",
+   "en": "Hero, Servants{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If there's anything you wish to{nl}know, please don't hesitate to ask.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:000bd",
    "jp": "そうねぇ…。",
-   "en": "",
+   "en": "Let's see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:000d7",
    "jp": "この城のこと",
-   "en": "",
+   "en": "About this castle",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:000e5",
    "jp": "この辺りのこと",
-   "en": "",
+   "en": "About this area",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:000f5",
    "jp": "あなたのこと",
-   "en": "",
+   "en": "About you",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0011c",
    "jp": "ここは、我々騎士たちで{nl}構成されております。",
-   "en": "",
+   "en": "This place is made up{nl}of us knights.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00152",
    "jp": "ここでは、騎士としての{nl}礼節を重んじています。",
-   "en": "",
+   "en": "Here, we place great value{nl}on a knight's courtesy.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00197",
    "jp": "ですので、礼節はキチンと{nl}お願いしますね。",
-   "en": "",
+   "en": "So please mind your{nl}manners properly.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:001d8",
    "jp": "それと、ここではやはり、{nl}大騎士フェイス様が圧倒的な{nl}支持を得ていますね。",
-   "en": "",
+   "en": "Also, here Grand Knight Face-sama{nl}enjoys overwhelming support,{nl}as you'd expect.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0022b",
    "jp": "枠にとらわれた考えをしない{nl}自由なお方…。",
-   "en": "",
+   "en": "A free spirit who never{nl}thinks inside the box...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0026c",
    "jp": "私の憧れです。",
-   "en": "",
+   "en": "I look up to him.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00292",
    "jp": "ここだけの話ですが、{nl}逆にフェイス様のことを{nl}悪く言う人たちもいます。",
-   "en": "",
+   "en": "Just between us, there are{nl}also people who speak ill{nl}of Face-sama.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:002e1",
    "jp": "大騎士でありながら、{nl}取る行動は型外れ。",
-   "en": "",
+   "en": "He's a Grand Knight, yet his{nl}conduct is unconventional.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00313",
    "jp": "礼節、伝統を重んじるここでは、{nl}フェイス様の行動を{nl}理解できない人もいます…。",
-   "en": "",
+   "en": "Here, where courtesy and tradition{nl}are prized, some people can't{nl}understand what Face-sama does...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00377",
    "jp": "ですが、いざとなれば、{nl}皆、協力して戦いますので、{nl}悪い人たちではありません。",
-   "en": "",
+   "en": "But when it counts, everyone{nl}fights together, so they're{nl}not bad people.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:003e2",
    "jp": "この辺りは特になにもありません。{nl}あるとすれば{esc:09}{esc:20}…{esc:09}{esc:02}そうですね…。",
-   "en": "",
+   "en": "There's nothing much around here.{nl}If anything{esc:09}{esc:20}...{esc:09}{esc:02} let me see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00432",
    "jp": "{esc:05}ボスティック火山{esc:01}と、{esc:05}レイングレイ{esc:01}が{nl}近いことくらいでしょうか。",
-   "en": "",
+   "en": "Just that {esc:05}Bostic Volcano{esc:01} and{nl}{esc:05}Raingray{esc:01} are nearby, I suppose.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00482",
    "jp": "ああ、あと、しばらく行けば、{nl}星海を見ることができます。",
-   "en": "",
+   "en": "Oh, and if you travel a while,{nl}you can see the Star Sea.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:004d1",
    "jp": "空気の澄んだ夜に、{nl}星海に行くと、遠くに{esc:05}バシャーン{esc:01}の{nl}町の灯りが見えることがあります。",
-   "en": "",
+   "en": "On a clear night at the Star Sea,{nl}you can sometimes see the lights{nl}of {esc:05}Bashaan{esc:01} far off.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00541",
    "jp": "ただ、危険なので、{nl}あまりオススメはできません。",
-   "en": "",
+   "en": "It's dangerous, though, so{nl}I can't really recommend it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00588",
    "jp": "景色だけを楽しむのならば、{nl}平原などもよいかもしれません。",
-   "en": "",
+   "en": "If you only want to enjoy the{nl}scenery, the plains may be nice.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:005e0",
    "jp": "そう{esc:09}{esc:20}…{esc:09}{esc:02}ですね。",
-   "en": "",
+   "en": "Let me{esc:09}{esc:20}...{esc:09}{esc:02} see.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0060e",
    "jp": "私はフェイス様に憧れて、{nl}ここに入ったんです。",
-   "en": "",
+   "en": "I joined because I looked{nl}up to Face-sama.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00646",
    "jp": "以前、フェイス様に{nl}助けていただいたことがあって、",
-   "en": "",
+   "en": "Face-sama once{nl}saved me, you see,",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0068f",
    "jp": "それで、フェイス様のお力になれれば、{nl}と思って、日々精進しています。",
-   "en": "",
+   "en": "so I train hard every day, hoping{nl}to be of use to Face-sama.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:006df",
    "jp": "ざっとですが、以上になります。",
-   "en": "",
+   "en": "That's the gist of it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00715",
    "jp": "ご満足いただけましたか？",
-   "en": "",
+   "en": "Was that satisfactory?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0073b",
    "jp": "ええ。感謝するわ。",
-   "en": "",
+   "en": "Yes. Thank you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00758",
    "jp": "ほかに聞きたいことはございますか？",
-   "en": "",
+   "en": "Is there anything else you'd{nl}like to ask?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00786",
    "jp": "ある",
-   "en": "",
+   "en": "Yes",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:0078c",
    "jp": "特にない",
-   "en": "",
+   "en": "Not really",
    "max": 255,
    "op": "choice"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:007a5",
    "jp": "また、なにか気になる点や、{nl}知りたいことなどがありましたら、{nl}遠慮なくお声がけください。",
-   "en": "",
+   "en": "If anything else concerns you{nl}or you wish to know more,{nl}please don't hesitate to ask.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara03No00:00806",
    "jp": "では、失礼します。",
-   "en": "",
+   "en": "Now, if you'll excuse me.",
    "max": 255,
    "op": "msg"
   }

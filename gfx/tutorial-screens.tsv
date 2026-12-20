@@ -209,3 +209,7 @@ EventSubBG_34.NCGR@s3	Astral Dark Mist	rect=16,72,118,13 find=1 size=11 align=l 
 EventSubBG_34.NCGR@s4	Astral Paralysis	rect=16,86,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,86,118,13
 EventSubBG_34.NCGR@s5	Awakened Star Skill 06	rect=16,100,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,100,118,13
 EventSubBG_34.NCGR@s6	Awakened Star Skill 07	rect=16,114,118,13 find=1 size=11 align=l ink=#f6f6f6 box=17,114,118,13
+EventSubBG_36.NCGR@frame		rect=4,0,162,9 fill=lin
+EventSubBG_36.NCGR@wall		rect=10,9,105,31 fill=copy:0,34
+EventSubBG_36.NCGR@wall2		rect=115,9,51,31 fill=copy:-60,34
+EventSubBG_36.NCGR@title	Teleport Circle	rect=10,9,2,2 style=title fill=copy:0,34 box=10,3,150,34 size=20 dx=2

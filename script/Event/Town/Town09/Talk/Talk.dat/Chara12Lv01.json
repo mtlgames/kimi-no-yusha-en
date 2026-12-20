@@ -5,42 +5,42 @@
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara12Lv01:0004b",
    "jp": "ねぇねぇ、この前ね、{nl}{esc:05}魔境{esc:01}に行ってみたんだけど、{nl}すごくいいところ見つけたの！",
-   "en": "",
+   "en": "Hey, hey, the other day I went{nl}to the {esc:05}Magic Wilds{esc:01}, and I found{nl}a really nice spot!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara12Lv01:000a6",
    "jp": "お花のある十字路でね、{nl}東、北{esc:09}{esc:20}…{esc:09}{esc:02}行って{esc:0F}{esc:0E}{esc:10}",
-   "en": "",
+   "en": "At the crossroads with flowers,{nl}go east, north{esc:09}{esc:20}...{esc:09}{esc:02} and then{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara12Lv01:000f1",
    "jp": "あと、なんだったっけ、{nl}忘れちゃった。",
-   "en": "",
+   "en": "And then, what was it...{nl}I forgot.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara12Lv01:0012e",
    "jp": "そうやって行くとね、{nl}いつもと違うところに{nl}出られるんだよ。",
-   "en": "",
+   "en": "If you go that way,{nl}you come out somewhere{nl}different than usual!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara12Lv01:00180",
    "jp": "そこがね、とっても静かで{nl}動物もたくさんいて、{nl}いいところなんだ！",
-   "en": "",
+   "en": "It's really quiet there,{nl}and there's lots of animals.{nl}It's a nice place!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara12Lv01:001cb",
    "jp": "おねえちゃんたちも{nl}行きたくなったら行ってみてね{esc:09}{esc:20}！{esc:09}{esc:02}{nl}じゃあね！",
-   "en": "",
+   "en": "If you wanna go too, Big Sis,{nl}go check it out{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Bye!",
    "max": 255,
    "op": "msg"
   }

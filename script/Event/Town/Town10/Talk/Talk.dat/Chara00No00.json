@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No00:0004c",
    "jp": "勇者様、我が騎士たちが{nl}ご迷惑をおかけしてしまったようで{nl}申し訳ございません。",
-   "en": "",
+   "en": "Hero, I deeply apologize for the{nl}trouble my knights seem to have{nl}caused you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No00:000a3",
    "jp": "あの者たちには{nl}強く言っておきますので…。",
-   "en": "",
+   "en": "I shall have stern words{nl}with them...",
    "max": 255,
    "op": "msg"
   }

@@ -5,70 +5,70 @@
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:0005e",
    "jp": "勇者様、従者様。{nl}皆さまのおかげで戦況は優勢です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}安心してお進みください。",
-   "en": "",
+   "en": "Hero, Servants. Thanks to you all,{nl}the battle is in our favor{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Please go on with ease of mind.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:000c8",
    "jp": "あ、皆さま、よければ{nl}これをお持ちください。",
-   "en": "",
+   "en": "Ah, everyone, if you like,{nl}please take this.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:0010b",
    "jp": "あら{esc:09}{esc:20}？{esc:09}{esc:02}　なにかしら？",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} What is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:0013f",
    "jp": "{esc:03}極上やくそう{esc:01}です。",
-   "en": "",
+   "en": "It's a {esc:03}Supreme Herb{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:0016d",
    "jp": "数は少ないのですが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}勇者様たちのお役に立てるかと思い、{nl}ご用意いたしました。",
-   "en": "",
+   "en": "We haven't many{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but I prepared them in hopes they{nl}might be of use to the Hero's party.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:001cc",
    "jp": "大切に使わせてもらうわ。",
-   "en": "",
+   "en": "We'll use them wisely.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:001fb",
    "jp": "{esc:03}極上やくそう{esc:01}を{nl}２個手に入れた！",
-   "en": "",
+   "en": "Got 2{nl}{esc:03}Supreme Herb{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:00243",
    "jp": "では、皆さまに星の神様の{nl}ご加護がありますように…。",
-   "en": "",
+   "en": "Then may the god of the stars{nl}watch over you all...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:002d6",
    "jp": "勇者様、従者様。{nl}皆さまのおかげで戦況は優勢です{esc:09}{esc:20}。{esc:09}{esc:02}{nl}安心してお進みください。",
-   "en": "",
+   "en": "Hero, Servants. Thanks to you all,{nl}the battle is in our favor{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Please go on with ease of mind.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town10/Talk/Talk.dat/Chara00No01:00333",
    "jp": "なにかあっても、{nl}我ら騎士の誇りにかけて{nl}この地を守ります。",
-   "en": "",
+   "en": "Whatever happens, we shall{nl}defend this land on our{nl}honor as knights.",
    "max": 255,
    "op": "msg"
   }

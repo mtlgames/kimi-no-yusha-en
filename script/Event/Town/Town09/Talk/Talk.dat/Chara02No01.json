@@ -5,98 +5,98 @@
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:0005a",
    "jp": "リュネートちゃんや、{nl}これを持っておいき。",
-   "en": "",
+   "en": "Lunate-chan, dear,{nl}take this with you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:0009b",
    "jp": "は、え{esc:09}{esc:20}…{esc:09}{esc:02}あ、その…！！",
-   "en": "",
+   "en": "Uh, wh{esc:09}{esc:20}...{esc:09}{esc:02} Oh, um...!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:000d1",
    "jp": "慌てなくていいから{nl}ゆっくりしゃべろうねぇ。",
-   "en": "",
+   "en": "No need to rush, dear.{nl}Take your time speaking.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:00107",
    "jp": "は、はいっ！！",
-   "en": "",
+   "en": "Y-yes!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:0012d",
    "jp": "あ、ああああああのっ！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いいんですかっ！？",
-   "en": "",
+   "en": "U-u-u-u-um!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}A-are you sure!?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:00178",
    "jp": "ああ、いいとも{esc:09}{esc:20}。{esc:09}{esc:02}{nl}使ってこそ価値のあるものだし、{nl}それにその辺で採れるしねぇ。",
-   "en": "",
+   "en": "Oh, of course{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Things like this are worth more{nl}used. Besides, they grow nearby.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:001e3",
    "jp": "{esc:03}極上やくそう{esc:01}を{nl}２個手に入れた！",
-   "en": "",
+   "en": "Got 2{nl}{esc:03}Supreme Herb{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:0022e",
    "jp": "あ、ああありがとうございまっすっ！！",
-   "en": "",
+   "en": "Th-th-thank you very muchhh!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:0025d",
    "jp": "いや、いいんだよ。{nl}じゃあ、しっかりがんばるんだよ。",
-   "en": "",
+   "en": "Oh, think nothing of it.{nl}Now then, you do your best.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:0029b",
    "jp": "は、ははははいっ！",
-   "en": "",
+   "en": "Y-y-y-yes!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:0030f",
    "jp": "リュネートちゃん、{nl}なんだかうれしそうだねぇ。{nl}旅楽しいかい？",
-   "en": "",
+   "en": "Lunate-chan, dear, you look{nl}awfully happy somehow.{nl}Enjoying your journey?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:00356",
    "jp": "は、はいっ{esc:09}{esc:20}！{esc:09}{esc:02}　とても！{nl}勇者様と一緒に旅だなんて{nl}光栄ですっ！！",
-   "en": "",
+   "en": "Y-yes{esc:09}{esc:20}!{esc:09}{esc:02} Very much!{nl}Traveling with the Hero...{nl}it's such an honor!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:003b4",
    "jp": "そうかいそうかい。{nl}それなら、がんばるんだよ。",
-   "en": "",
+   "en": "Is that so, is that so.{nl}Then you keep at it.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara02No01:003ec",
    "jp": "はいっ！",
-   "en": "",
+   "en": "I will!",
    "max": 255,
    "op": "msg"
   }

@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:000bf",
    "jp": "あら…{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あの子、ウロウロして{nl}どうしたのかしら？",
-   "en": "",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That kid's wandering around.{nl}I wonder what's wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:0012e",
    "jp": "あ！！",
-   "en": "",
+   "en": "Oh!!",
    "max": 255,
    "op": "msg"
   },
@@ -26,105 +26,105 @@
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:00199",
    "jp": "どこに行ってたの？{nl}心配したんだよ？",
-   "en": "",
+   "en": "Where did you go?{nl}I was worried, you know!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:001d4",
    "jp": "これ…。",
-   "en": "",
+   "en": "This...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:001f4",
    "jp": "お花…。",
-   "en": "",
+   "en": "A flower...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:00214",
    "jp": "やる。",
-   "en": "",
+   "en": "For you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:00225",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:00247",
    "jp": "プ、プレゼント{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちいちゃいし、一つしか{nl}ないけど……{esc:09}{esc:20}…{esc:09}{esc:02}やる。",
-   "en": "",
+   "en": "A-a present{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It's tiny, and there's only{nl}one, but......{esc:09}{esc:20}.{esc:09}{esc:02}it's yours.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:002ab",
    "jp": "ううん。{nl}うれしい…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}その気持ちが、うれしいの！",
-   "en": "",
+   "en": "No, no.{nl}I'm so happy...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's the thought that counts!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:0032a",
    "jp": "そういうことだったのね。",
-   "en": "",
+   "en": "So that's what it was.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:0035a",
    "jp": "ふふ…{esc:09}{esc:20}。{esc:09}{esc:02}いいわね。{nl}若くって。",
-   "en": "",
+   "en": "Hee hee...{esc:09}{esc:20}.{esc:09}{esc:02} How sweet.{nl}Ah, to be young.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:00397",
    "jp": "わたしにも、ああいう王子様、{nl}現れたりしないかしらー？",
-   "en": "",
+   "en": "I wonder if a prince like that{nl}will ever show up for me~?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:00408",
    "jp": "王子様というよりも、{nl}下僕になりそうだね。",
-   "en": "",
+   "en": "More like a servant than{nl}a prince, I bet.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:00449",
    "jp": "ワンダさんっ！",
-   "en": "",
+   "en": "Wanda-san!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:0046f",
    "jp": "あはは。さ、ティオちゃん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ギルドに行こう。{nl}このままじゃ、邪魔になるからね。",
-   "en": "",
+   "en": "Ahaha. Come on, Tio-chan{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Let's go to the Guild.{nl}We'll just be in their way here.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:0050a",
    "jp": "本当にうれしい…！",
-   "en": "",
+   "en": "I'm really so happy...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:0055b",
    "jp": "（あ{esc:09}{esc:20}…{esc:09}{esc:02}お姉さんたち{esc:09}{esc:20}…{esc:09}{esc:02}いない…）",
-   "en": "",
+   "en": "(Oh{esc:09}{esc:20}...{esc:09}{esc:02} those ladies{esc:09}{esc:20}...{esc:09}{esc:02} are gone...)",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Town/Town09/Top/Top.dat/03:005d3",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}ありがとう。",
-   "en": "",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Thank you.",
    "max": 255,
    "op": "msg"
   }

@@ -5,14 +5,14 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara01No00:00038",
    "jp": "魔王が倒されたって聞いたけど{esc:09}{esc:20}…{esc:09}{esc:02}{nl}本当なのかねぇ…？",
-   "en": "",
+   "en": "I heard the Demon King was{nl}defeated{esc:09}{esc:20}...{esc:09}{esc:02} but I wonder{nl}if it's true...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara01No00:0007c",
    "jp": "{esc:05}神の塔{esc:01}の様子がおかしいし{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ウソじゃないのかねぇ…？",
-   "en": "",
+   "en": "The {esc:05}Tower of God{esc:01} is acting odd{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Isn't it just a rumor, I wonder...?",
    "max": 255,
    "op": "msg"
   }

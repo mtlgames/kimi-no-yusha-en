@@ -5,49 +5,49 @@
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:0005a",
    "jp": "リュネート、{nl}{esc:05}魔境{esc:01}は恐ろしいところじゃ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これを持って行きなさい。",
-   "en": "",
+   "en": "Lunate, the {esc:05}Magic Wilds{esc:01}{nl}are a fearsome place...{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Take this with you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:000c0",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:000de",
    "jp": "遠慮はいらん。{nl}しっかりと勇者様たちを{nl}案内するのじゃぞ。",
-   "en": "",
+   "en": "No need to be shy, child.{nl}Guide the Hero and the others{nl}well, you hear?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:0012e",
    "jp": "は、はいっ…！",
-   "en": "",
+   "en": "Y-yes...!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:00153",
    "jp": "{esc:03}上まじかる草{esc:01}を{nl}２個手に入れた！",
-   "en": "",
+   "en": "Got 2{nl}{esc:03}Fine Magic Herb{esc:01}!",
    "max": 255,
    "op": "caption"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:001d1",
    "jp": "リュネート、気をつけるのじゃぞ。{nl}お主と言えど、{esc:05}魔境{esc:01}はちとキツイ。",
-   "en": "",
+   "en": "Be careful, Lunate.{nl}Even for you, the {esc:05}Magic Wilds{esc:01}{nl}are a bit much, eh?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara00No00:00221",
    "jp": "なにかあれば、{nl}勇者様たちとともに{nl}乗り切るんじゃぞ。",
-   "en": "",
+   "en": "If anything happens, pull through{nl}it together with the Hero{nl}and the others, you hear?",
    "max": 255,
    "op": "msg"
   }

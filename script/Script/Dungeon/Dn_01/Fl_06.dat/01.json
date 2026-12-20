@@ -5,21 +5,21 @@
   {
    "id": "Script/Dungeon/Dn_01/Fl_06.dat/01:00033",
    "jp": "あら、この不思議な鍵で{nl}扉が開きそうね。",
-   "en": "",
+   "en": "Oh! I bet this Wonder Key{nl}could open the door.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_01/Fl_06.dat/01:00070",
    "jp": "鍵穴もピッタリだわ！{nl}それじゃ、開けてみましょう！",
-   "en": "",
+   "en": "It fits the keyhole perfectly!{nl}All right, let's open it up!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_01/Fl_06.dat/01:000c8",
    "jp": "扉は硬く閉ざされている。{nl}なにかの鍵で開くようだ。",
-   "en": "",
+   "en": "The door is firmly shut.{nl}It seems some sort of key opens it.",
    "max": 255,
    "op": "msg"
   }

@@ -5,42 +5,42 @@
   {
    "id": "Event/Town/Town09/Top/Top.dat/02:0004f",
    "jp": "はぁ{esc:09}{esc:20}…{esc:09}{esc:02}やっと…戻ってこれた…。",
-   "en": "",
+   "en": "*phew*{esc:09}{esc:20}...{esc:09}{esc:02} I finally...{nl}made it back...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/02:00080",
    "jp": "あ、あの…。",
-   "en": "",
+   "en": "U-um...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/02:000a4",
    "jp": "な、なんだい？",
-   "en": "",
+   "en": "Wh-what is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/02:000bd",
    "jp": "さ、さっきの言葉{esc:09}{esc:20}…{esc:09}{esc:02}{nl}忘れないでくださいね。",
-   "en": "",
+   "en": "P-please don't forget{nl}what I said earlier{esc:09}{esc:20}...{esc:09}{esc:02}",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/02:00106",
    "jp": "人と自然や動物は{nl}お互いに寄り添いながら{nl}生きているって。",
-   "en": "",
+   "en": "That people, nature and animals{nl}all live by leaning on{nl}one another.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Top/Top.dat/02:00156",
    "jp": "あ、ああ…。{nl}キミの言う通りだ。",
-   "en": "",
+   "en": "Y-yeah...{nl}You're right.",
    "max": 255,
    "op": "msg"
   }

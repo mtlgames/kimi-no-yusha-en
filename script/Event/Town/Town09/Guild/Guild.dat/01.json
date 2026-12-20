@@ -5,91 +5,91 @@
   {
    "id": "Event/Town/Town09/Guild/Guild.dat/01:0004f",
    "jp": "よう、おかえり。なぁ、おまえら{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ちょっと聞きたいんだけどよ…。",
-   "en": "",
+   "en": "Hey, welcome back. Say, you lot{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Mind if I ask you somethin'...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Guild/Guild.dat/01:000ae",
    "jp": "なぁに？",
-   "en": "",
+   "en": "What is it?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Guild/Guild.dat/01:000ce",
    "jp": "おまえら平原に行ったじゃねぇか？{nl}そこで、少年を見なかったか？",
-   "en": "",
+   "en": "You went out to the plains, right?{nl}See a young boy out there?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Guild/Guild.dat/01:00123",
    "jp": "少年{esc:09}{esc:20}？{esc:09}{esc:02}　見てないわよ。",
-   "en": "",
+   "en": "A boy{esc:09}{esc:20}?{esc:09}{esc:02} No, we didn't.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Guild/Guild.dat/01:00159",
    "jp": "そうか…。",
-   "en": "",
+   "en": "I see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Guild/Guild.dat/01:0019f",
    "jp": "ねぇ、どうしたの？",
-   "en": "",
+   "en": "Hey, what's wrong?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Guild/Guild.dat/01:001c9",
    "jp": "その少年がな、平原に行ったっきり{nl}帰って来ねぇんだよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}で、心配になった親が捜してるんだ。",
-   "en": "",
+   "en": "That boy went to the plains and{nl}never came back{esc:09}{esc:20}.{esc:09}{esc:02}{nl}His worried folks are searchin'.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Guild/Guild.dat/01:00270",
    "jp": "は、はぅっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そ、それはたたた大変ですっ！！",
-   "en": "",
+   "en": "H-hauu{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Th-th-that's t-t-terrible!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Guild/Guild.dat/01:002ae",
    "jp": "早く見つけないと。",
-   "en": "",
+   "en": "We have to find him fast.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Guild/Guild.dat/01:002f9",
    "jp": "うむ。魔物も出るし、あぶないからの。",
-   "en": "",
+   "en": "Aye. Monsters roam there;{nl}'tis perilous.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Guild/Guild.dat/01:00353",
    "jp": "勇者様、急ぎましょう。",
-   "en": "",
+   "en": "Hero, let us hurry.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Guild/Guild.dat/01:0039f",
    "jp": "うん。ティオちゃん、行こう。",
-   "en": "",
+   "en": "Yeah. Tio-chan, let's go.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Guild/Guild.dat/01:003f2",
    "jp": "おまえら{esc:09}{esc:20}…{esc:09}{esc:02}申し訳ねぇが頼んだぜ。",
-   "en": "",
+   "en": "You lot{esc:09}{esc:20}...{esc:09}{esc:02} sorry, but{nl}I'm countin' on ya.",
    "max": 255,
    "op": "msg"
   }

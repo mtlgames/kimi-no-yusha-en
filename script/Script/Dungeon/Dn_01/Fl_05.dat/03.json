@@ -5,7 +5,7 @@
   {
    "id": "Script/Dungeon/Dn_01/Fl_05.dat/03:0005c",
    "jp": "まだ、指定された魔物を{nl}倒していないわ。",
-   "en": "",
+   "en": "I haven't beaten the monsters{nl}we were asked to yet.",
    "max": 255,
    "op": "msg"
   }

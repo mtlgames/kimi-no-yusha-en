@@ -5,77 +5,77 @@
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara10No00:0004b",
    "jp": "おねえちゃんたち、{nl}{esc:05}魔境{esc:01}に行くの？",
-   "en": "",
+   "en": "Big Sis, are you all going{nl}to the {esc:05}Magic Wilds{esc:01}?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara10No00:00088",
    "jp": "ええ、そうよ。",
-   "en": "",
+   "en": "Yes, that's right.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara10No00:000a1",
    "jp": "あそこ{esc:09}{esc:20}…{esc:09}{esc:02}とても迷いやすいから{nl}気をつけてね。",
-   "en": "",
+   "en": "That place{esc:09}{esc:20}...{esc:09}{esc:02} it's really easy to{nl}get lost, so be careful.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara10No00:000df",
    "jp": "ええ、そうするわ。{nl}ねぇ、道とか、わかるかしら？",
-   "en": "",
+   "en": "Sure, I will.{nl}Say, do you know the way?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara10No00:00126",
    "jp": "うん。",
-   "en": "",
+   "en": "Uh-huh.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara10No00:00144",
    "jp": "えっと{esc:09}{esc:20}…{esc:09}{esc:02}最初ね、{nl}二つ道があるんだけど、{nl}左の道行ってから右に行くと、",
-   "en": "",
+   "en": "Ummm{esc:09}{esc:20}...{esc:09}{esc:02} at the start,{nl}there's two paths. If you take{nl}the left one and then go right,",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara10No00:0019b",
    "jp": "全く違う道に出ることができるんだよ。",
-   "en": "",
+   "en": "you come out on a whole other path.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara10No00:001ca",
    "jp": "そこから先は？",
-   "en": "",
+   "en": "And after that?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara10No00:001f0",
    "jp": "ごめんね。{nl}ぼく、そこから先、{nl}行ったことがないんだ。",
-   "en": "",
+   "en": "Sorry.{nl}I've never been past{nl}that part.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara10No00:0023c",
    "jp": "そう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わかったわ。{nl}それじゃ、失礼するわね。",
-   "en": "",
+   "en": "I see{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Got it.{nl}Well, we'll be going, then.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town09/Talk/Talk.dat/Chara10No00:0028a",
    "jp": "バイバーイ！",
-   "en": "",
+   "en": "Bye-byeee!",
    "max": 255,
    "op": "msg"
   }

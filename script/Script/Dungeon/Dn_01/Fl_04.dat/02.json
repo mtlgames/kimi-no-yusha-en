@@ -5,14 +5,14 @@
   {
    "id": "Script/Dungeon/Dn_01/Fl_04.dat/02:0002a",
    "jp": "かがり火に明かりを灯した。",
-   "en": "",
+   "en": "You lit the brazier.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Script/Dungeon/Dn_01/Fl_04.dat/02:000e0",
    "jp": "かがり火がある。",
-   "en": "",
+   "en": "There is a brazier.",
    "max": 255,
    "op": "msg"
   }

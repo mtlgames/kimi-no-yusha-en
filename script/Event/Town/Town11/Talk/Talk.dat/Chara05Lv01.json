@@ -5,84 +5,84 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:0005d",
    "jp": "すまないが、あの{esc:05}神の塔{esc:01}について{nl}少々話を聞かせていただきたい。",
-   "en": "",
+   "en": "Pardon me, but I would like to hear{nl}a little about the {esc:05}Tower of God{esc:01}.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:000a9",
    "jp": "ああ、あなたも巡礼の方ですね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}塔の中には立ち入れませんが、{nl}外から眺めるだけでも充分です。",
-   "en": "",
+   "en": "Ah, you are a pilgrim too{esc:09}{esc:20}.{esc:09}{esc:02}{nl}None may enter the tower, but just{nl}gazing on it from outside is enough.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00123",
    "jp": "神の威厳を存分に{nl}感じ取っていかれるといいでしょう。",
-   "en": "",
+   "en": "Take in God's majesty{nl}to your heart's content.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:0016e",
    "jp": "ええ、そのつもりです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そういえば、旅の途中に塔から放たれた{nl}光を見たのですが…。",
-   "en": "",
+   "en": "Yes, I intend to{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Which reminds me, on our journey we{nl}saw a light fired from the tower...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:001de",
    "jp": "そのことですか。{nl}東の大地を焼いたなどと言われますが{esc:09}{esc:20}…{esc:09}{esc:02}{nl}それは、神を信じない人たちの悪言。",
-   "en": "",
+   "en": "That. Some say it burned the{nl}eastern lands{esc:09}{esc:20}...{esc:09}{esc:02} but that is slander{nl}from those who don't believe in God.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00256",
    "jp": "もし本当だとしても{esc:09}{esc:20}…{esc:09}{esc:02}それは{nl}魔物だけが棲む土地を焼き払う善行。",
-   "en": "",
+   "en": "And even if true{esc:09}{esc:20}...{esc:09}{esc:02} to burn{nl}land where only monsters dwell{nl}is a good deed.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:002a6",
    "jp": "神の威光を損なうものではありません。",
-   "en": "",
+   "en": "It does nothing to tarnish{nl}God's glory.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:002e2",
    "jp": "そのことについて…神はなんと{esc:09}{esc:20}？{esc:09}{esc:02}{nl}塔に存在しているのならば、なにか{nl}伝えて来られたのではないですか？",
-   "en": "",
+   "en": "And what does God say of it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}If He dwells in the tower, has He{nl}not sent some word?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00362",
    "jp": "先ほどもお話しましたが、塔の中には{nl}神に選ばれた者しか入ることは{nl}できないのです。",
-   "en": "",
+   "en": "As I said, only those chosen{nl}by God may enter the tower.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:003ca",
    "jp": "それに、全ては神のお考えによるもの{esc:09}{esc:20}。{esc:09}{esc:02}{nl}万が一、それが裁きであるならば、{nl}私たちはそれを受け入れるだけ…。",
-   "en": "",
+   "en": "Besides, all is as God wills{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Should it be a judgment, then{nl}we need only accept it...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00450",
    "jp": "そうですか…。",
-   "en": "",
+   "en": "I see...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00476",
    "jp": "そういえば{esc:09}{esc:20}…{esc:09}{esc:02}しばらく前、塔の中に{nl}入っていった方がいましたね{esc:09}{esc:20}。{esc:09}{esc:02}{nl}きっと神に選ばれたのでしょう。",
-   "en": "",
+   "en": "Now that I think of it{esc:09}{esc:20}...{esc:09}{esc:02} a while{nl}ago, someone went inside the tower{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Surely they were chosen by God.",
    "max": 255,
    "op": "msg"
   },
