@@ -12,7 +12,7 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:000af",
    "jp": "え、ええ…。",
-   "en": "Y-yes...",
+   "en": "N-no, we're not...",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00620",
    "jp": "あたしはそういうのは嫌なんだよ。",
-   "en": "And I just can't stand that.",
+   "en": "I'd hate to see 'em looked down on.",
    "max": 255,
    "op": "msg"
   },
@@ -194,7 +194,7 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara03No00:00719",
    "jp": "そうかい、そうかい。{nl}それはよかったよ。",
-   "en": "Is that so, is that so.{nl}Glad to hear it.",
+   "en": "Is that right, now?{nl}Glad to hear it.",
    "max": 255,
    "op": "msg"
   },

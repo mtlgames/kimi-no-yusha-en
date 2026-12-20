@@ -40,7 +40,7 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:001fb",
    "jp": "でも、ワンダさんたちが{nl}力強く僕たちを導いてくれたから{nl}今があるんですよ。",
-   "en": "But we're here now because you{nl}and the others led us so strongly,{nl}Wanda-san.",
+   "en": "But we only made it this far{nl}because you and the others guided{nl}us so well, Wanda-san.",
    "max": 255,
    "op": "msg"
   },
@@ -110,7 +110,7 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:00537",
    "jp": "これからも、がんばってくれよな！",
-   "en": "Keep up the good work from here on!",
+   "en": "Keep it up, you guys!",
    "max": 255,
    "op": "msg"
   },

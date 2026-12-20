@@ -180,7 +180,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/03:00a4c",
    "jp": "こうなったら、残された手段は{nl}たった一つだキー…。",
-   "en": "If it comes to this, there's only{nl}one option left, kee...",
+   "en": "Well, there's only one thing{nl}left to do, kee...",
    "max": 255,
    "op": "msg"
   },
@@ -208,7 +208,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/03:00b7d",
    "jp": "…まったく、{nl}相変わらず逃げ足の速いやつらだ。",
-   "en": "...Honestly.{nl}Quick on their feet as ever.",
+   "en": "...Honestly.{nl}As quick to run away as ever.",
    "max": 255,
    "op": "msg"
   },
@@ -243,7 +243,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/03:00d9f",
    "jp": "確かに、ほかの魔族たちとは違い、{nl}殺気のようなものは、まるで{nl}感じませんでしたが…。",
-   "en": "True, unlike the other demons,{nl}I sensed nothing like bloodlust{nl}from them at all, but...",
+   "en": "True, unlike with the other demons,{nl}I sensed nothing like bloodlust{nl}from them at all, but...",
    "max": 255,
    "op": "msg"
   },
@@ -355,7 +355,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/03:01384",
    "jp": "そういや、軍からの礼も上のせされてる{nl}なんてことも言ってたな。",
-   "en": "Come to think of it, he did say the{nl}army's thanks was added on top.",
+   "en": "Oh yeah, he did say the army threw{nl}in a little extra as a thank-you.",
    "max": 255,
    "op": "msg"
   },
@@ -376,14 +376,14 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/03:01519",
    "jp": "じゃあ、フェイスに負けないように{nl}ボクたちも旅を続けようよ！",
-   "en": "Then let's keep traveling too,{nl}so we don't lose to Face!",
+   "en": "Then let's keep traveling too!{nl}We can't fall behind Face!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/03:0156c",
    "jp": "そうですね{esc:09}{esc:20}。{esc:09}{esc:02}こうなれば、{nl}全ての街をまわるくらいの{nl}気持ちで探すしかないでしょう。",
-   "en": "Indeed{esc:09}{esc:20}.{esc:09}{esc:02} At this point, we must{nl}search as though we mean to{nl}visit every town there is.",
+   "en": "Indeed{esc:09}{esc:20}.{esc:09}{esc:02} We must be prepared{nl}to visit every town there is{nl}if that is what it takes.",
    "max": 255,
    "op": "msg"
   },

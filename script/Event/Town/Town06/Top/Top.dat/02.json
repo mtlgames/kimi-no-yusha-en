@@ -96,7 +96,7 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:00403",
    "jp": "風には、いくつもの種類がある{esc:09}{esc:20}。{esc:09}{esc:02}{nl}大陸を渡る物もあれば{nl}囲われた岩山をそよぐだけの物も。",
-   "en": "There are many kinds of wind{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Some cross the mainland, some only{nl}stir among enclosing crags.",
+   "en": "There are many kinds of wind{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Some sweep across the mainland.{nl}Others stir only between the peaks.",
    "max": 255,
    "op": "msg"
   },
@@ -152,14 +152,14 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:00692",
    "jp": "ふぉふぉ{esc:09}{esc:20}…{esc:09}{esc:02}フィジェよ。{nl}お主の今回の一件、全て不問とする。",
-   "en": "Ho ho{esc:09}{esc:20}...{esc:09}{esc:02} Fije.{nl}This whole affair is forgiven.",
+   "en": "Ho ho{esc:09}{esc:20}...{esc:09}{esc:02} Fije.{nl}I shall let the whole matter rest.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:0071a",
    "jp": "不問？{nl}それって、許すってことよね！",
-   "en": "Forgiven?{nl}So that means he's letting it go!",
+   "en": "Let it rest?{nl}So that means he forgives Fije!",
    "max": 255,
    "op": "msg"
   },
@@ -187,14 +187,14 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:008be",
    "jp": "はぁ～。色々苦労したけど、{nl}まるくおさまって、本当によかったわ。",
-   "en": "*sigh* What a lot of trouble, but{nl}I'm so glad it all worked out.",
+   "en": "*sigh* What a pain that was!{nl}I'm so glad it all worked out.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:00928",
    "jp": "ああ。{nl}あとは彼、フィジェ自身の問題だ。",
-   "en": "Yes.{nl}The rest is up to him, Fije himself.",
+   "en": "Yes.{nl}Fije must settle the rest himself.",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:00c4f",
    "jp": "その村長さまと話をして決めました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}僕にもまだ、お手伝いできることが{nl}あると思うんです。",
-   "en": "I talked it over with the chief{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I think there's still something{nl}I can do to help.",
+   "en": "I made up my mind after talking{nl}with the chief{esc:09}{esc:20}.{esc:09}{esc:02} I think there's{nl}still something I can do to help.",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:00d37",
    "jp": "本心を確かめる",
-   "en": "Check Fije's true feelings",
+   "en": "Make sure Fije means it",
    "max": 255,
    "op": "choice"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:00ec2",
    "jp": "はい！{nl}こちらこそ、よろしくお願いします。",
-   "en": "Okay!{nl}I'm the one who should thank you.",
+   "en": "Okay!{nl}I'm so glad to be joining you all!",
    "max": 255,
    "op": "msg"
   },
@@ -404,7 +404,7 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:012a8",
    "jp": "今行かないと、きっと後悔する。{nl}そう思うから{esc:09}{esc:20}…{esc:09}{esc:02}だから、お願いします。",
-   "en": "If I don't go now, I'll regret it.{nl}That's why{esc:09}{esc:20}...{esc:09}{esc:02} that's why, please.",
+   "en": "If I don't go now, I'll regret it.{nl}So{esc:09}{esc:20}...{esc:09}{esc:02} please, let me come with you.",
    "max": 255,
    "op": "msg"
   },
@@ -418,7 +418,7 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:0138f",
    "jp": "フィジェが自分で決めたことなら、{nl}なにも言うことなんてないよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ボクは、賛成だな。",
-   "en": "If Fije decided this for real,{nl}there's nothing for me to say{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm all for it.",
+   "en": "If this was Fije's own choice,{nl}who am I to say anything{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I'm all for it.",
    "max": 255,
    "op": "msg"
   },
@@ -439,7 +439,7 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:01521",
    "jp": "はい、{esc:02}ありがとうございます{esc:01}{esc:09}{esc:20}！{esc:09}{esc:02}{nl}こちらこそ、よろしくお願いします！",
-   "en": "Yes, {esc:02}thank you so much{esc:01}{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'm the one who should thank you!",
+   "en": "Yes, {esc:02}thank you so much{esc:01}{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'm so glad to be joining you!",
    "max": 255,
    "op": "msg"
   },
@@ -572,14 +572,14 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:01bac",
    "jp": "うむ{esc:09}{esc:20}。{esc:09}{esc:02}風と水を操る能力{esc:0F}{esc:0E}{esc:10}{nl}わしらは、雪使いと呼んでおるがの。",
-   "en": "Indeed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The power over wind and water{esc:0F}{esc:0E}{esc:10}{nl}we call such a one a snow wielder.",
+   "en": "Aye{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Those who wield wind and water{esc:0F}{esc:0E}{esc:10}{nl}we call snow wielders, my boy.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:01bfe",
    "jp": "才能を生かしてやりたいと思っても、{nl}ワシらにとっては、娘同然{esc:09}{esc:20}。{esc:09}{esc:02}{nl}旅をさせるには、どうにも心配でな。",
-   "en": "We'd like the talent put to use, but{nl}to us, she's like our own daughter{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Letting her travel worries us so.",
+   "en": "We'd love to see her gift blossom,{nl}but she's like a daughter to us{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We fret so over letting her go.",
    "max": 255,
    "op": "msg"
   },
@@ -614,7 +614,7 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:01d8b",
    "jp": "いや、しかし{esc:09}{esc:20}…{esc:09}{esc:02}{nl}泉で儀式の水浴びを見たときも{nl}特に女の子だとは{esc:09}{esc:09}………。",
-   "en": "No, but{esc:09}{esc:20}...{esc:09}{esc:02}{nl}even when I saw the ritual bath{nl}at the spring, nothing seemed{esc:09}{esc:09}......",
+   "en": "No, but{esc:09}{esc:20}...{esc:09}{esc:02} even when I saw her bathe{nl}at the spring for the ritual,{nl}I never thought she was a girl{esc:09}{esc:09}......",
    "max": 255,
    "op": "msg"
   },
@@ -698,14 +698,14 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:02194",
    "jp": "フィジェよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お主がその心を忘れぬ限り、風たちも{nl}きっと、力を貸してくれるじゃろう。",
-   "en": "Fije..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So long as you keep that heart, the{nl}winds will surely lend you strength.",
+   "en": "Fije..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Stay true to that heart of yours,{nl}and the winds will surely aid you.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town06/Top/Top.dat/02:021fb",
    "jp": "…それにしても{esc:09}{esc:20}、{esc:09}{esc:02}まるで、{nl}嵐のような者たちじゃったのぅ。",
-   "en": "...My, oh my{esc:09}{esc:20},{esc:09}{esc:02} what a{nl}whirlwind of a bunch they were.",
+   "en": "...Still{esc:09}{esc:20},{esc:09}{esc:02} they were like{nl}a whirlwind, that lot, eh?",
    "max": 255,
    "op": "msg"
   }

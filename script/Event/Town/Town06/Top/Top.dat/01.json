@@ -61,7 +61,7 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00310",
    "jp": "あ、あの、ここは山奥{esc:09}{esc:20}…{esc:09}{esc:02}じゃなくて、{nl}ええと、イナカな村だから、{nl}知らないと思うけど{esc:09}{esc:20}…{esc:09}{esc:02}雲が大変なの！",
-   "en": "Oh, um, since this is the boonies{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I mean, a rural village, you might{nl}not know, but{esc:09}{esc:20}...{esc:09}{esc:02} the cloud is bad!",
+   "en": "Uh, way up in the mountains{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I mean, the sticks, you might not{nl}know{esc:09}{esc:20}...{esc:09}{esc:02} That cloud's big trouble!",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Town/Town06/Top/Top.dat/01:00e19",
    "jp": "確かに、手がかりはあるかもしれないが{nl}あまり遺跡を荒らすようなマネは{esc:0F}{esc:0E}{esc:10}",
-   "en": "There may well be a clue there,{nl}but we shouldn't go ransacking{nl}ruins too much{esc:0F}{esc:0E}{esc:10}",
+   "en": "There may well be a clue there,{nl}but to go ransacking the ruins{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },

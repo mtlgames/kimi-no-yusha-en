@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/02:00059",
    "jp": "まだかなぁ。{nl}あの人たち、ちょっと遅いね？",
-   "en": "Are they done yet?{nl}They're kind of slow, huh?",
+   "en": "Still no sign of them...{nl}They're a little late, huh?",
    "max": 255,
    "op": "msg"
   },
@@ -26,7 +26,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/02:0018d",
    "jp": "星の記憶に比べれば、{nl}あの程度の賞金、安いものだ。",
-   "en": "Compared to a Star Memory,{nl}a reward like that is cheap.",
+   "en": "Compared to a Star Memory,{nl}that reward is a small price to pay.",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/02:00414",
    "jp": "それならもう、預けちゃったわよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そのまま持ち歩いたりしたら、{nl}あぶないでしょ。",
-   "en": "Oh, I already deposited it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Carrying it around like that{nl}would be dangerous, wouldn't it?",
+   "en": "Oh, that? I already deposited it{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Carrying it around like that{nl}would be dangerous, wouldn't it?",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/02:00626",
    "jp": "{esc:09}{esc:08}次代の勇者よ…{esc:09}{esc:20}。{esc:09}{esc:08}{nl}頼む…どうか、この世……平和を…{esc:09}{esc:20}。{esc:09}{esc:08}{nl}オレ…ここま……みたい…だ…。",
-   "en": "{esc:09}{esc:08}Hero of the next age..{esc:09}{esc:20}.{esc:09}{esc:08}{nl}Please...this wor......peace..{esc:09}{esc:20}.{esc:09}{esc:08}{nl}Guess this...is as f......as I go...",
+   "en": "{esc:09}{esc:08}Hero of the next age..{esc:09}{esc:20}.{esc:09}{esc:08}{nl}Please...bring this world...peace..{esc:09}{esc:20}.{esc:09}{esc:08}{nl}Guess this...is as f......as I go...",
    "max": 255,
    "op": "msg"
   },
@@ -138,7 +138,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/02:00876",
    "jp": "それに聞き違いじゃなければ{nl}勇者{esc:09}{esc:20}…{esc:09}{esc:02}って言ったわよね？",
-   "en": "And unless I misheard, you said{nl}\"Hero{esc:09}{esc:20}...{esc:09}{esc:02}\" didn't you?",
+   "en": "And unless I misheard, it said{nl}\"Hero{esc:09}{esc:20}...{esc:09}{esc:02}\" didn't it?",
    "max": 255,
    "op": "msg"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/02:01277",
    "jp": "ワンダでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あの娘がティオで、そこの人はタンゴ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ドワーフが、ドランコとその奥さん。",
-   "en": "Wanda, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That girl's Tio, and he's Tango{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The Dwarves are Dranco and his wife.",
+   "en": "Wanda, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That girl's Tio, and he's Tango{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Dranco and the Missus are Dwarves.",
    "max": 255,
    "op": "msg"
   },
@@ -404,7 +404,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/02:01674",
    "jp": "うふふふっ。{nl}ちょっとした情報交換よ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…ねぇ？",
-   "en": "Hee hee hee!{nl}Just a little info exchange{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Right?",
+   "en": "Hee hee hee!{nl}Just swapping a little information{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Right?",
    "max": 255,
    "op": "msg"
   },
@@ -425,7 +425,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/02:01757",
    "jp": "わたしはティオよ。{nl}よろしくね、セラさん？",
-   "en": "I'm Tio.{nl}Nice to meet you, Sera-san.",
+   "en": "I'm Tio.{nl}Nice to meet you... Sera-san?",
    "max": 255,
    "op": "msg"
   },
@@ -460,7 +460,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/02:018c3",
    "jp": "まったくだぜ{esc:09}{esc:20}！{esc:09}{esc:02}　ちゃんと名前を{nl}呼んだ上で、よろしくって言うのが{nl}スジだよなー{esc:09}{esc:20}…{esc:09}{esc:02}ったく！",
-   "en": "Darn tootin'{esc:09}{esc:20}!{esc:09}{esc:02} Ya gotta use my{nl}name and say \"nice to meet ya.\"{nl}That's how it works{esc:09}{esc:20}...{esc:09}{esc:02}sheesh!",
+   "en": "Darn right{esc:09}{esc:20}!{esc:09}{esc:02} Ya gotta use my{nl}name and say \"nice to meet ya.\"{nl}That's how it works{esc:09}{esc:20}...{esc:09}{esc:02}sheesh!",
    "max": 255,
    "op": "msg"
   },
@@ -537,7 +537,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/02:01c36",
    "jp": "よせよ！　照れるじゃねぇか{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ほめたところで、なにも出やしねぇぜ？{nl}そう{esc:09}{esc:20}…{esc:09}{esc:02}オレは孤独なロンリーウルフ。",
-   "en": "Knock it off! Ya're makin' me blush{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Flattery won't get ya nothin', pal.{nl}Yep{esc:09}{esc:20}...{esc:09}{esc:02}I'm a lonesome lone wolf.",
+   "en": "Cut it out! You're makin' me blush{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Flattery won't get ya nothin', pal.{nl}Yep{esc:09}{esc:20}...{esc:09}{esc:02}I'm a lonesome lone wolf.",
    "max": 255,
    "op": "msg"
   },

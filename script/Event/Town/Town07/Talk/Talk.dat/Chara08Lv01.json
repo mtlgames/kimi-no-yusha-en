@@ -96,14 +96,14 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:004a1",
    "jp": "（こいつ…なぜ、星鍵のことを！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}　あの時の話は、砦の中でも{nl}　一部の兵士しか知らないはずだぞ）",
-   "en": "(How does she know of the Star Key!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Only a handful of soldiers in the{nl}fortress should know of that talk.)",
+   "en": "(How does she know of the Star Key!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Only a few soldiers at the fortress{nl}should know what we discussed.)",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:00512",
    "jp": "ふふふ{esc:09}{esc:20}…{esc:09}{esc:02}見えてきました{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたたちが辿るべき道、{nl}辿るべき運命が。",
-   "en": "Hee hee{esc:09}{esc:20}...{esc:09}{esc:02} I can see it now{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The path you must follow,{nl}the fate you must follow.",
+   "en": "Hee hee{esc:09}{esc:20}...{esc:09}{esc:02} I can see it now{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The path you must walk,{nl}the destiny you must fulfill.",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:005c1",
    "jp": "あなたたちが目指す場所は{esc:09}{esc:20}、{esc:09}{esc:02}{nl}大きな森をはるか越え、古からの命脈を{nl}つなぐ種の住まう地をも越え…",
-   "en": "The place you seek{esc:09}{esc:20},{esc:09}{esc:02} lies far past{nl}the great forest, past even the land{nl}of the race of ancient bloodlines...",
+   "en": "The place you seek{esc:09}{esc:20},{esc:09}{esc:02} lies far{nl}beyond the great forest, beyond even{nl}the home of an ancient people...",
    "max": 255,
    "op": "msg"
   },
@@ -222,7 +222,7 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:00a29",
    "jp": "星鍵の話だけではなく、{nl}魔王の居場所の情報も欲しい。",
-   "en": "not just the Star Key, I want word{nl}of the Demon King's whereabouts too.",
+   "en": "tell us not only of the Star Key,{nl}but of the Demon King's whereabouts.",
    "max": 255,
    "op": "msg"
   },
@@ -362,14 +362,14 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:011b0",
    "jp": "あ、あのね、タンゴさん。{nl}わたしたち結局、{nl}どこに行けばいいのかしら？",
-   "en": "S-so, Tango-san.{nl}In the end, where{nl}should we be going?",
+   "en": "S-so, Tango-san...{nl}Where should we go{nl}now, anyway?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:01230",
    "jp": "やれやれ{esc:09}{esc:20}…{esc:09}{esc:02}{nl}先ほどの占い師の言葉を信じるなら{nl}大樹海{esc:09}{esc:20}…{esc:09}{esc:02}{esc:05}エルフの集落{esc:01}よりはるか奥。",
-   "en": "Good grief{esc:09}{esc:20}...{esc:09}{esc:02} If we trust her,{nl}it lies in the great forest{esc:09}{esc:20}...{esc:09}{esc:02} far{nl}beyond the {esc:05}Elf Village{esc:01}.",
+   "en": "Good grief{esc:09}{esc:20}...{esc:09}{esc:02} If we trust her,{nl}we must go past the great forest{esc:09}{esc:20}...{esc:09}{esc:02}{nl}far beyond the {esc:05}Elf Village{esc:01}.",
    "max": 255,
    "op": "msg"
   },
@@ -404,7 +404,7 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:01435",
    "jp": "だが、星鍵の話といい、{nl}先代従者を持ち出したことといい、{nl}笑い飛ばすには重すぎる情報だ。",
-   "en": "But between the Star Key and her{nl}raising the previous Servants, it's{nl}too weighty to laugh off.",
+   "en": "But she spoke of the Star Key and{nl}the previous Hero's servants.{nl}That is too weighty to laugh off.",
    "max": 255,
    "op": "msg"
   },
@@ -558,7 +558,7 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:01d4b",
    "jp": "んなこと、聞くまでもねぇ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}とことんつきあってやるから、{nl}大船に乗った気でいろって！",
-   "en": "No need to even ask{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll stick with ya all the way, so{nl}just sit back, you're in good hands!",
+   "en": "No need to ask{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm with ya all the way, so relax!{nl}It's smooth sailin' from here!",
    "max": 255,
    "op": "msg"
   },
@@ -593,7 +593,7 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:01f67",
    "jp": "きゃあっ！{nl}いくらなんでも揺れすぎよー！",
-   "en": "Eeek!{nl}This is way too much shaking!",
+   "en": "Eeek!{nl}This is way more than a bit bumpy!",
    "max": 255,
    "op": "msg"
   },
@@ -628,14 +628,14 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:02195",
    "jp": "くそ…全速だ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}エンジンが焼ききれたって構わねぇ…{nl}振り切れ！！",
-   "en": "Damn... Full speed{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Even if it burns out the engine...{nl}Shake it off!!",
+   "en": "Damn... Full speed{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Burn out the engine if ya have to...{nl}Outrun 'em!!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:021e6",
    "jp": "ムリです！！{nl}浮翼がやられて、速度が出ません！",
-   "en": "We can't!!{nl}The float-wing's hit! No speed!",
+   "en": "Impossible!!{nl}The float-wing's been hit!{nl}We can't build up speed!",
    "max": 255,
    "op": "msg"
   },
@@ -670,7 +670,7 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:023c4",
    "jp": "それに、この姿ならワタシ一人で充分{esc:09}{esc:20}。{esc:09}{esc:02}{nl}勇者だろうと、{nl}互角以上に戦ってみせるわ！",
-   "en": "And in this form, I'm enough alone{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hero or not, I'll fight you{nl}evenly and then some!",
+   "en": "And in this form, I need no help{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Hero or not, I'll prove I'm more{nl}than a match for you!",
    "max": 255,
    "op": "msg"
   },
@@ -747,7 +747,7 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:027c6",
    "jp": "やはり船ごと墜とす気か！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まずい…そいつを逃がすな！",
-   "en": "She'll sink the whole ship!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Blast... Don't let her escape!",
+   "en": "So she'll bring the ship down!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Blast... Don't let her escape!",
    "max": 255,
    "op": "msg"
   },
@@ -803,7 +803,7 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:02a85",
    "jp": "待ってください{esc:09}{esc:20}！{esc:09}{esc:02}{nl}僕が{esc:09}{esc:20}…{esc:09}{esc:02}僕がなんとか船を支えてみます。",
-   "en": "Wait{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'll{esc:09}{esc:20}...{esc:09}{esc:02} I'll try to hold the ship!",
+   "en": "Wait{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'll{esc:09}{esc:20}...{esc:09}{esc:02} I'll try to keep us aloft!",
    "max": 255,
    "op": "msg"
   },
@@ -859,7 +859,7 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:02ca6",
    "jp": "ワシらは、風と共に{nl}いつもおまえを見守っていた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これから、村のみんなの風を送る…。",
-   "en": "We have always watched over you,{nl}together with the wind{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We now send you all our winds...",
+   "en": "We and the wind have always{nl}watched over you{esc:09}{esc:20}.{esc:09}{esc:02} Now the whole{nl}village sends you its winds...",
    "max": 255,
    "op": "msg"
   },
@@ -901,7 +901,7 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:02f25",
    "jp": "くそっ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}やはり、ここまでなのか…。",
-   "en": "Damn..{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Is this the end after all...?",
+   "en": "Damn...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Is this the end after all...?",
    "max": 255,
    "op": "msg"
   },
@@ -971,7 +971,7 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:0322f",
    "jp": "（ホント{esc:09}{esc:20}…{esc:09}{esc:02}バカね{esc:09}{esc:20}。{esc:09}{esc:02}ワタシって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　最後の最後で…こんなドジ……）",
-   "en": "(Really{esc:09}{esc:20}...{esc:09}{esc:02} Stupid{esc:09}{esc:20}.{esc:09}{esc:02} That's me..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Blowing it at the very end...)",
+   "en": "(I'm{esc:09}{esc:20}...{esc:09}{esc:02} such a fool{esc:09}{esc:20}.{esc:09}{esc:02} Honestly..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Such a blunder, at the very end...)",
    "max": 255,
    "op": "msg"
   }

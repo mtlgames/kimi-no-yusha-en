@@ -82,7 +82,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:004e1",
    "jp": "ねぇ、キミ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ボクたち町に着いたばかりなんだ。{nl}ちょっと、教えてくれないかな？",
-   "en": "Hey, you{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We just got to town.{nl}Could you tell us a little?",
+   "en": "Um, excuse me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}We just got to town. Could you{nl}tell us what's going on?",
    "max": 255,
    "op": "msg"
   },
@@ -229,14 +229,14 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00d5c",
    "jp": "だが、魔物と手を組んだことは{nl}事実のようだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}放ってはおけない。",
-   "en": "But it seems true that they have{nl}joined hands with the monsters{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We cannot let that stand.",
+   "en": "Yet it appears they have indeed{nl}allied with the monsters{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We cannot let that stand.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:00dd8",
    "jp": "でも、それは町の人の話でしょ？{nl}人魚の人の話も、ちゃんと聞きたいな。",
-   "en": "But that's what the townspeople say,{nl}right? I want to hear what the{nl}mermaid folks have to say, too.",
+   "en": "But that's just the townspeople's{nl}side, right? I'd like to hear{nl}the Merfolk's side, too.",
    "max": 255,
    "op": "msg"
   },
@@ -348,14 +348,14 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01390",
    "jp": "ウソだとは言った覚えなどないのだが{esc:09}{esc:20}？{esc:09}{esc:02}{nl}情報も含めて、事実関係は正確に{nl}お願いしたいものだ。",
-   "en": "I do not recall calling it a lie{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I would merely ask that the facts,{nl}information included, be precise.",
+   "en": "I do not recall calling you a liar{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I simply ask that you be precise{nl}with the facts, my words included.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01437",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}言うわね。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Well said.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Bold.",
    "max": 255,
    "op": "msg"
   },
@@ -488,7 +488,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01b13",
    "jp": "…ええと{esc:09}{esc:20}、{esc:09}{esc:02}ドランコさんと奥さんは{nl}ついてきてくれるとしても{esc:09}{esc:20}…{esc:09}{esc:02}{nl}アロマさんたちは、どうするの？",
-   "en": "...Um{esc:09}{esc:20},{esc:09}{esc:02} Dranco-san and his wife{nl}will come along, I'm sure{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but what about you guys, Aroma-san?",
+   "en": "...Um{esc:09}{esc:20},{esc:09}{esc:02} Dranco-san and the Missus{nl}will come along, I'm sure{esc:09}{esc:20}...{esc:09}{esc:02}{nl}but what about you guys, Aroma-san?",
    "max": 255,
    "op": "msg"
   },
@@ -509,7 +509,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:01c5a",
    "jp": "そのもうけ話、乗っ{esc:0F}{esc:10}{nl}ううん{esc:09}{esc:20}。{esc:09}{esc:02}アタシたちも協力させて{nl}もらうわ！",
-   "en": "That get-rich deal? I'm i{esc:0F}{esc:10}{nl}Er, I mean{esc:09}{esc:20}.{esc:09}{esc:02} We'd like to help{nl}out, too!",
+   "en": "Ooh, easy money! Count me i{esc:0F}{esc:10}{nl}Er, I mean{esc:09}{esc:20}.{esc:09}{esc:02} We'd love to lend{nl}a hand, too!",
    "max": 255,
    "op": "msg"
   },
@@ -579,7 +579,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02038",
    "jp": "そうかもしれないけど、{nl}人魚の人たちは、仕方なく{nl}協力しているんでしょ？",
-   "en": "Maybe, but{nl}the mermaid folks are only helping{nl}because they have no choice, right?",
+   "en": "Maybe, but the Merfolk{nl}are only helping because they{nl}have no choice, right?",
    "max": 255,
    "op": "msg"
   },
@@ -600,7 +600,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0217a",
    "jp": "う、うん…{esc:09}{esc:20}。{esc:09}{esc:02}でも、神殿に行くのを{nl}妨害して来る人魚の人たちは、{nl}どうすればいいの？",
-   "en": "O-okay..{esc:09}{esc:20}.{esc:09}{esc:02} But what do we do about{nl}the mermaid folks who'll try to{nl}stop us from reaching the temple?",
+   "en": "O-okay..{esc:09}{esc:20}.{esc:09}{esc:02} But what about{nl}the Merfolk who'll try to stop us{nl}from reaching the temple?",
    "max": 255,
    "op": "msg"
   },
@@ -677,7 +677,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:025ce",
    "jp": "ふむ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そなたたちの好意に感謝する。{nl}改めて、礼を言わせてもらおう！",
-   "en": "Hmm{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I am grateful for your kindness.{nl}Allow me to thank you once more!",
+   "en": "Hmm{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I am grateful for your kindness.{nl}Allow me to thank you properly!",
    "max": 255,
    "op": "msg"
   },
@@ -747,7 +747,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02944",
    "jp": "む…{esc:09}{esc:20}？{esc:09}{esc:02}　忘れておったわ。{nl}そなたたちは水の中では{nl}息ができぬのであったな。",
-   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} I had forgotten.{nl}You cannot breathe{nl}underwater, can you.",
+   "en": "Hm{esc:09}{esc:20}?{esc:09}{esc:02} I had forgotten.{nl}You cannot breathe{nl}underwater, can you?",
    "max": 255,
    "op": "msg"
   },
@@ -824,7 +824,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02cea",
    "jp": "結果は言うまでもない。{nl}みごと合格じゃ！",
-   "en": "Needless to say, the result:{nl}you passed with flying colors!",
+   "en": "The verdict is plain enough.{nl}You passed with flying colors!",
    "max": 255,
    "op": "msg"
   },
@@ -838,7 +838,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02da7",
    "jp": "む、相変わらず呼び捨てのままか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…まぁよい。",
-   "en": "Hm, still just plain \"Silk,\" is it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...Very well.",
+   "en": "Hm. Still calling me just 'Silk'{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...Very well.",
    "max": 255,
    "op": "msg"
   },
@@ -866,21 +866,21 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02f32",
    "jp": "同時に助けねば、危険にさらされる{nl}可能性が高いのでな。",
-   "en": "Unless both are saved at once, they{nl}are very likely to be put in danger.",
+   "en": "Unless we save both at once,{nl}they are very likely to come{nl}to harm.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:02fa3",
    "jp": "事情はわかった{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だが、うかつに洞窟を攻めては{nl}人質が危険なのではないか？",
-   "en": "I understand the situation..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But if we rashly storm the cave,{nl}won't the hostage be in danger?",
+   "en": "I understand the situation{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But if we rashly storm the cave,{nl}won't the hostage be in danger?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:0300b",
    "jp": "わらわが向かえば、そうじゃろうな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そこに、お主たちを選んだ理由が{nl}ある。",
-   "en": "Were I to go, it surely would be..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And therein lies the reason{nl}I chose you.",
+   "en": "Were I to go, yes{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And therein lies the reason{nl}I chose you.",
    "max": 255,
    "op": "msg"
   },
@@ -908,7 +908,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:03156",
    "jp": "実力ある、そなたたちならば{nl}安心して任せられる。",
-   "en": "Capable as you are, I can entrust{nl}this to you without worry.",
+   "en": "With your skill, I can entrust{nl}this task to you without fear.",
    "max": 255,
    "op": "msg"
   },
@@ -922,7 +922,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:031d5",
    "jp": "そういうことなら、せいぜい派手に{nl}暴れさせてもらうとしよう。",
-   "en": "In that case, we shall cause{nl}as flashy a ruckus as we can.",
+   "en": "In that case, we shall make{nl}as much noise as we can.",
    "max": 255,
    "op": "msg"
   },
@@ -936,14 +936,14 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:03280",
    "jp": "心配は無用じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これ以上、迷惑をかけるわけには{nl}いかぬしな。",
-   "en": "Thou needst not worry..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I cannot burden you any{nl}further, after all.",
+   "en": "You need not worry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I cannot burden you any{nl}further, after all.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:032dc",
    "jp": "よろしく頼まれてくれ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}全ては、お主たちの活躍に{nl}かかっておるのじゃからな。",
-   "en": "I am counting on you..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Everything hinges upon{nl}your success, after all.",
+   "en": "I am counting on you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Everything hinges upon{nl}your success, after all.",
    "max": 255,
    "op": "msg"
   },
@@ -957,28 +957,28 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:033af",
    "jp": "ねぇ、シルクさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}もしも、人質を盾にされた場合、{nl}どうすればいいの？　作戦は失敗…？",
-   "en": "Hey, Silk-san..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If they use the hostage as a shield,{nl}what then? Does the plan fail...?",
+   "en": "Hey, Silk-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}If they use the hostage as a shield,{nl}what then? Does the plan fail...?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:03423",
    "jp": "いや、構うことはない。{nl}洞窟に囚われておるのは、一人じゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一族の命運と引きかえにはできぬ。",
-   "en": "Nay, pay it no mind.{nl}Only one is held in that cave..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Our clan's fate must come first.",
+   "en": "Nay, pay it no mind.{nl}Only one is held in that cave{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Our clan's fate must come first.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:034c1",
    "jp": "たった一人{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それだけ重要人物だということだな…。",
-   "en": "Just one..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Someone of great importance, then...",
+   "en": "Just one{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Someone of great importance, then...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara04Lv01:03512",
    "jp": "そんなところじゃ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わらわは、先に村に行く。{nl}お主たちの活躍、期待しておるぞ？",
-   "en": "Something like that..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I shall go on ahead to the village.{nl}I expect great things of you, hmm?",
+   "en": "Something like that{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I shall go on ahead to the village.{nl}I expect great things of you, hmm?",
    "max": 255,
    "op": "msg"
   },

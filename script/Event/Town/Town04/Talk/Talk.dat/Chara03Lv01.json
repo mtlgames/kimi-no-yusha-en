@@ -47,7 +47,7 @@
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00213",
    "jp": "あ、そうでしタ！{nl}これ{esc:09}{esc:20}…{esc:09}{esc:02}よかったらどうぞ。",
-   "en": "Ah, I almost forget!{nl}This{esc:09}{esc:20}...{esc:09}{esc:02}please, take it if you like.",
+   "en": "Ah, I almost forgot!{nl}This{esc:09}{esc:20}...{esc:09}{esc:02}please, take it if you like.",
    "max": 255,
    "op": "msg"
   },
@@ -61,14 +61,14 @@
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:0026b",
    "jp": "先ほど、ドワーフたちから{nl}親愛の証にたくさん、{nl}いただいたんデス。",
-   "en": "Just now, the Dwarves give me{nl}very many, as a sign of{nl}friendship.",
+   "en": "The Dwarves just gave me{nl}ever so many of these as a{nl}token of friendship.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:002b6",
    "jp": "持ちきれないので、{nl}もらってください。",
-   "en": "I cannot carry them all,{nl}so please, you take.",
+   "en": "I cannot carry them all,{nl}so please, do take some!",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara03Lv01:00323",
    "jp": "大丈夫デス。{nl}彼らとちゃんと話をしたら{nl}わかってくれましタ。",
-   "en": "It is fine.{nl}I talk with them properly,{nl}and they understand.",
+   "en": "It is quite all right.{nl}I talked it over with them,{nl}and they understood.",
    "max": 255,
    "op": "msg"
   },

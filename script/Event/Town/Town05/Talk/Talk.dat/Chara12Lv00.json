@@ -19,7 +19,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:0012f",
    "jp": "これからもオフクーロ屋を{nl}お願いします。",
-   "en": "Please keep ordering from{nl}Mumsy's from now on.",
+   "en": "Please keep ordering{nl}from Mumsy's!",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:00238",
    "jp": "ちょ、ちょっとやめなさいよ。{nl}お姉さん、怒っちゃうわよ？",
-   "en": "H-hey, cut that out.{nl}You'll make big sis angry, y'know?",
+   "en": "H-hey, cut that out.{nl}This lady's gonna get mad, y'know?",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:003b0",
    "jp": "この、トーヘンボクのコンコンチキが{esc:09}{esc:20}！{esc:09}{esc:02}{nl}オレたちの血で薄汚れた道を{nl}おまえにも辿らせてやろうかっ？",
-   "en": "Why, you blockheaded numbskull{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Want me to drag ya down the same{nl}blood-soaked road we've walked!?",
+   "en": "Ya blockheaded numbskull{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Want me to drag ya down the road{nl}we stained with our own blood!?",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara12Lv00:00699",
    "jp": "ふふっ…。{nl}助かったわ、勇者さん。",
-   "en": "Hee hee...{nl}Thanks for the save, Mr. Hero.",
+   "en": "Hee hee...{nl}Thanks for the save, Hero.",
    "max": 255,
    "op": "msg"
   },

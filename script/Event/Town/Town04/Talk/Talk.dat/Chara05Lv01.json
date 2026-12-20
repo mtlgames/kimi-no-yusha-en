@@ -19,7 +19,7 @@
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:0008c",
    "jp": "ボク、師匠に認められて{nl}やっと一人前になれました！",
-   "en": "My master acknowledged me,{nl}and I'm finally full-fledged!",
+   "en": "My master says I've made the grade!{nl}I'm finally a smith in my own right!",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara05Lv01:0018a",
    "jp": "あの{esc:09}{esc:20}…{esc:09}{esc:02}それで、あの時のお礼…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}成長した自分を見て欲しくて、{nl}これを作ったんです。",
-   "en": "Um{esc:09}{esc:20}...{esc:09}{esc:02}so, as thanks for back then..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I wanted you to see how I've grown,{nl}so I made this.",
+   "en": "Um{esc:09}{esc:20}...{esc:09}{esc:02}to thank you for your help..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I made this so you could see{nl}how far I've come.",
    "max": 255,
    "op": "msg"
   },

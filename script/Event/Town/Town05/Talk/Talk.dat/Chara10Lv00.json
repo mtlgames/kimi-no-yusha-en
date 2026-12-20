@@ -82,7 +82,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:003cb",
    "jp": "本当にありがとう{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ペットのふりまでしてくれて…。{nl}久しぶりに思い出に浸れたわい。",
-   "en": "Thank you, truly{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Even pretendin' to be my pet...{nl}Haven't reminisced so in ages, heh.",
+   "en": "Thank you, truly{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You even played along, bless you...{nl}Took me right back, it did.",
    "max": 255,
    "op": "msg"
   },
@@ -96,14 +96,14 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:004e2",
    "jp": "…ペット扱いされたのに…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}奥さんって、人間{esc:09}{esc:20}…{esc:09}{esc:02}ドワーフが{nl}できているのね。",
-   "en": "...She got treated like a pet..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The Missus is a mature person{esc:09}{esc:20}...{esc:09}{esc:02}{nl}er, dwarf, isn't she?",
+   "en": "...She got treated like a pet..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The Missus is one classy human{esc:09}{esc:20}...{esc:09}{esc:02}{nl}er, Dwarf!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:00552",
    "jp": "うーん、ドワーフじゃなくてネコ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}何が本当だか、{nl}よくわからなくなってきたわ。",
-   "en": "Hmm, not a dwarf, but a cat{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I'm starting to lose track{nl}of what's true.",
+   "en": "Hmm, so she's a cat, not a Dwarf{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Ugh, I can't even tell{nl}what's what anymore.",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Town/Town05/Talk/Talk.dat/Chara10Lv00:005d7",
    "jp": "ネコかドワーフかなんて{nl}関係ないよ。",
-   "en": "Whether she's a cat or a dwarf{nl}doesn't matter.",
+   "en": "It doesn't matter if she's{nl}a cat or a Dwarf.",
    "max": 255,
    "op": "msg"
   },

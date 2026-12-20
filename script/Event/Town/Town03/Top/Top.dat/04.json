@@ -54,7 +54,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:002c6",
    "jp": "あ～、うるさいわね～{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だって…あれから３日よ？　３日{esc:09}{esc:20}！{esc:09}{esc:02}{nl}みんな、相変わらずお祭り気分だし。",
-   "en": "Ugh, quit nagging{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I mean...it's been 3 days? 3 days{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Everyone's still in party mode.",
+   "en": "Ugh, quit nagging{esc:09}{esc:20}.{esc:09}{esc:02} I mean...{nl}it's been three days! Three days{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Everyone's still in party mode.",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:00a29",
    "jp": "そうと決まれば、それまでの時間、{nl}思いっきり無駄に過ごすわよ！",
-   "en": "Since that's settled, until then{nl}we'll waste our time to the fullest!",
+   "en": "All right! Until then, let's{nl}waste every last second we've got!",
    "max": 255,
    "op": "msg"
   },
@@ -278,7 +278,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:00dd6",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}最後のは{esc:09}{esc:20}…{esc:09}{esc:02}余計。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}The last one{esc:09}{esc:20}...{esc:09}{esc:02}was extra.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Scratch{esc:09}{esc:20}...{esc:09}{esc:02}that last one.",
    "max": 255,
    "op": "msg"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:00f64",
    "jp": "どうせ強い魔物と戦うことに{nl}なるだろうって、思っていたし{nl}これくらいは{esc:09}{esc:20}…{esc:09}{esc:02}ね？",
-   "en": "I figured we'd end up fighting{nl}strong monsters anyway, so doing{nl}this much was{esc:09}{esc:20}...{esc:09}{esc:02}a given, right?",
+   "en": "I figured we'd end up fighting{nl}strong monsters anyway, so of{nl}course I kept track{esc:09}{esc:20}...{esc:09}{esc:02}right?",
    "max": 255,
    "op": "msg"
   },
@@ -376,7 +376,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:0135c",
    "jp": "戻らない{esc:09}{esc:20}？{esc:09}{esc:02}{nl}ならばフィジェ、キミは村に戻らず{nl}何をするつもりなんだ。",
-   "en": "Not going back{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Then, Fije, if not to your village,{nl}what do you intend to do?",
+   "en": "Not going back{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Then what do you intend to do{nl}instead, Fije?",
    "max": 255,
    "op": "msg"
   },
@@ -509,7 +509,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:0198d",
    "jp": "タンゴさんこそ、その一言多いクセは{nl}いつまでたっても治らないみたいね？",
-   "en": "Tango-san, you've never managed{nl}to cure that habit of always saying{nl}one word too many, have you?",
+   "en": "Tango-san, you never will break{nl}that habit of getting in one{nl}more dig, will you?",
    "max": 255,
    "op": "msg"
   },
@@ -537,7 +537,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:01abc",
    "jp": "いいえ。{nl}タンゴさんのほうこそ、言いがかりよ！",
-   "en": "No way.{nl}The baseless one is you, Tango-san!",
+   "en": "No way. You're the one making{nl}baseless accusations, Tango-san!",
    "max": 255,
    "op": "msg"
   },
@@ -572,7 +572,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:01c43",
    "jp": "まったくだぜ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一緒に魔王と戦った仲間としても、{nl}恥ずかしくなってくるぜ。",
-   "en": "Darn right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}As a pal who fought the Demon King{nl}with ya, I'm embarrassed here.",
+   "en": "Darn right{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I fought the Demon King with ya,{nl}and even I'm embarrassed here!",
    "max": 255,
    "op": "msg"
   },
@@ -600,7 +600,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:01dfe",
    "jp": "お{esc:09}{esc:20}？{esc:09}{esc:02}　そこの太めのねーちゃん。{nl}あんたは、なかなか話せるじゃねーか{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その太っ腹な考え、嫌いじゃねーぜ。",
-   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} Hey there, chubby gal.{nl}You're all right, ya know{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Gotta love that ample generosity.",
+   "en": "Oh{esc:09}{esc:20}?{esc:09}{esc:02} Hey there, big gal.{nl}You're all right, ya know{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Big heart to match, too. I like it!",
    "max": 255,
    "op": "msg"
   },
@@ -796,7 +796,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:02893",
    "jp": "ええと、光が来たのは反対ですから{nl}北西の{esc:09}{esc:20}…{esc:09}{esc:02}{esc:05}フローディア{esc:01}の{nl}近くなのでしょうか？",
-   "en": "Well, the light came from the other{nl}way, so northwest{esc:09}{esc:20}...{esc:09}{esc:02}near {esc:05}Flordia{esc:01},{nl}would it be, I wonder?",
+   "en": "Well, the light came from the{nl}opposite way, so northwest{esc:09}{esc:20}...{esc:09}{esc:02}{nl}near {esc:05}Flordia{esc:01}, perhaps?",
    "max": 255,
    "op": "msg"
   },
@@ -915,7 +915,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:02e67",
    "jp": "今さら、あきれられたって{nl}全然くやしくないわよ？",
-   "en": "Be as exasperated as you like.{nl}It doesn't bother me one bit.",
+   "en": "Go ahead and roll your eyes.{nl}I'm way past caring by now!",
    "max": 255,
    "op": "msg"
   },
@@ -978,7 +978,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:0319e",
    "jp": "だから、手始めに{nl}この街で情報を集めようってわけね？",
-   "en": "So the plan is to start by{nl}gathering info in this town?",
+   "en": "So the plan is to start by{nl}asking around in this town?",
    "max": 255,
    "op": "msg"
   },
@@ -999,7 +999,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:03271",
    "jp": "アロマさんたちなら、{nl}神の塔のお宝～{esc:09}{esc:20}！{esc:09}{esc:02}　なんて{nl}大喜びするかと思ってたのに。",
-   "en": "Aroma-san, I figured you'd be all,{nl}\"Ooh, Tower of God treasure{esc:09}{esc:20}!{esc:09}{esc:02}\" and{nl}jumping for joy.",
+   "en": "Aroma-san, I thought you'd all go,{nl}\"Ooh, treasure in the Tower of God{esc:09}{esc:20}!{esc:09}{esc:02}\"{nl}and jump for joy.",
    "max": 255,
    "op": "msg"
   },
@@ -1027,14 +1027,14 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:033dd",
    "jp": "ここは人種を問わず、{nl}神への信仰が強い者たちが{nl}集まる街です。",
-   "en": "This town gathers people of every{nl}race who share a strong faith{nl}in God.",
+   "en": "People of every race gather here,{nl}united by their deep faith{nl}in God.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:03431",
    "jp": "塔の宝を狙っているなどと{nl}知られたが最後、街中の人間を{nl}敵に回すことになるでしょう。",
-   "en": "The moment they learn we are after{nl}the tower's treasure, we will have{nl}the whole town against us.",
+   "en": "If word got out that we were after{nl}the tower's treasure, the entire{nl}town would turn against us.",
    "max": 255,
    "op": "msg"
   },
@@ -1048,7 +1048,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:0350d",
    "jp": "そういうことだ。{nl}くれぐれも、情報集めは慎重に{esc:0F}{esc:10}",
-   "en": "Exactly.{nl}Gather info with all due care{esc:0F}{esc:10}",
+   "en": "Precisely.{nl}Be discreet in your inquiries{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -1111,7 +1111,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:0382d",
    "jp": "急いだほうがよさそうだわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まずは、なにが起きているのか、{nl}さっさと情報を集めるわよ！",
-   "en": "We'd better hurry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}First, let's gather info, and fast,{nl}about what's going on!",
+   "en": "We'd better hurry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}First, ask around and find out{nl}what's going on. And make it quick!",
    "max": 255,
    "op": "msg"
   },

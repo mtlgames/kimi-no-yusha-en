@@ -12,7 +12,7 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:00082",
    "jp": "僕、人に色々教えるのが趣味でさ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}答えられるものなら、{nl}なんでも答えてあげるよ。",
-   "en": "Teaching people stuff is a hobby{nl}of mine{esc:09}{esc:20}.{esc:09}{esc:02} If I can answer it,{nl}I'll answer anything.",
+   "en": "I love teaching people things{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ask me anything! If I know the{nl}answer, I'll tell you.",
    "max": 255,
    "op": "msg"
   },
@@ -61,7 +61,7 @@
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara02No00:001f8",
    "jp": "ただ、問題なのが、{nl}この街自体が、自給自足できるほど、{nl}農産や畜産に特化してないんだ。",
-   "en": "The problem is, the town itself{nl}doesn't have enough farming or{nl}livestock to feed itself.",
+   "en": "The trouble is, we don't grow{nl}enough crops or raise enough{nl}livestock to feed ourselves.",
    "max": 255,
    "op": "msg"
   },

@@ -12,7 +12,7 @@
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:000a1",
    "jp": "お互いの交流のために{esc:09}{esc:20}…{esc:09}{esc:02}{nl}…なにを知りたいですか？",
-   "en": "For the sake of mutual exchange{esc:09}{esc:20}...{esc:09}{esc:02}{nl}...what would you like to know?",
+   "en": "To help us understand each other{esc:09}{esc:20}...{esc:09}{esc:02}{nl}...what would you like to know?",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:0016d",
    "jp": "稀に人間や他種族も訪れたりしますが、{nl}やはり、ドワーフの比率が高いですね。",
-   "en": "Other races visit on rare occasions,{nl}but Dwarves make up most of us.",
+   "en": "Humans and other races do visit{nl}on rare occasions, but most of us{nl}here are Dwarves.",
    "max": 255,
    "op": "msg"
   },
@@ -152,7 +152,7 @@
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:005e0",
    "jp": "これも族長と奥様が{nl}我々を導いてくださっているから{nl}だと思います。",
-   "en": "I believe that is because the{nl}Chief and Madam guide us{nl}so well.",
+   "en": "I believe it is thanks to the{nl}Chief and the Missus, who guide{nl}us so well.",
    "max": 255,
    "op": "msg"
   },
@@ -166,7 +166,7 @@
   {
    "id": "Event/Town/Town04/Talk/Talk.dat/Chara04No00:006ab",
    "jp": "あなたも、{nl}よくがんばってらっしゃったもの{esc:09}{esc:20}。{esc:09}{esc:02}{nl}その影響もありますわ。",
-   "en": "You've been working very{nl}hard yourself{esc:09}{esc:20}.{esc:09}{esc:02}{nl}That has its effect too, dear.",
+   "en": "You've worked so very{nl}hard yourself{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You deserve some credit too, dear!",
    "max": 255,
    "op": "msg"
   },
