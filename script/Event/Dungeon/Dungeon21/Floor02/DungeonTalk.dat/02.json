@@ -82,7 +82,7 @@
   {
    "id": "Event/Dungeon/Dungeon21/Floor02/DungeonTalk.dat/02:00300",
    "jp": "セ、セイケン！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}（てっきり、{esc:05}聖剣{esc:01}のことかと…）",
-   "en": "S-Star Key!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}(Who'd call a {esc:05}holy sword{esc:01}{nl}a KEY!?)",
+   "en": "S-Star Key!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}(A KEY!? I was expecting a{nl}{esc:05}holy sword{esc:01}!)",
    "max": 255,
    "op": "msg"
   },

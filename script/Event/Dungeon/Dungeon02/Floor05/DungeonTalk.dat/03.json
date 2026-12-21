@@ -194,7 +194,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/03:00a88",
    "jp": "…わかったわよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}わたしは、あの時の想いを信じてる。{nl}もう、人の目ばかり気にしないわ！",
-   "en": "...Fine, I get it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I still trust what I felt back then.{nl}I'll stop worrying what they think!",
+   "en": "...Fine, I get it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I still trust what I felt back then.{nl}I'm done worrying what people think!",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/03:00f54",
    "jp": "あら、大陸でも知られてるなんて、{nl}もしかして、わたしって結構有名人？",
-   "en": "They know me on the continent, too?{nl}Am I actually kind of famous?",
+   "en": "They know me on the mainland, too?{nl}Am I actually kind of famous?",
    "max": 255,
    "op": "msg"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor05/DungeonTalk.dat/03:01034",
    "jp": "そーそー。{nl}思ったよりマトモでしょ？",
-   "en": "Yeah, yeah.{nl}Not as bad as you heard, right?",
+   "en": "Yep, yep! She's more{nl}normal than you thought, right?",
    "max": 255,
    "op": "msg"
   },

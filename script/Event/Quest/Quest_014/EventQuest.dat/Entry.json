@@ -152,7 +152,7 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:007dd",
    "jp": "ええ。{nl}それでなかなか見舞いに行けず…。",
-   "en": "Yes. Which is why I've hardly{nl}been able to visit the sickbed...",
+   "en": "Yes. So I've hardly had a chance{nl}to visit them since they fell ill...",
    "max": 255,
    "op": "msg"
   },
@@ -565,7 +565,7 @@
   {
    "id": "Event/Quest/Quest_014/EventQuest.dat/Entry:01afb",
    "jp": "そうねー{esc:09}{esc:20}。{esc:09}{esc:02}近くで見ると無言で{nl}ちょっと不気味だけど、遠くから見ると{nl}仲のいい親子みたいねー。",
-   "en": "Yeahh{esc:09}{esc:20}.{esc:09}{esc:02} Up close, that silence{nl}is kinda creepy. But from here,{nl}they look like one happy family.",
+   "en": "Yeahh{esc:09}{esc:20}.{esc:09}{esc:02} Up close, that silence{nl}is kinda creepy. But from here,{nl}they look just like father and son.",
    "max": 255,
    "op": "msg"
   },

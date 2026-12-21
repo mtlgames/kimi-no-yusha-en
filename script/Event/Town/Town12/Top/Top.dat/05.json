@@ -215,14 +215,14 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:00a3d",
    "jp": "勇者様の言う通りです。{nl}俺たちで本物の犯人を捜しましょう。",
-   "en": "The Hero is right.{nl}We should find the real culprit.",
+   "en": "The Hero is right.{nl}We should find the real culprits.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:00a8e",
    "jp": "おそらく、本物の犯人が捕まらない限り{nl}釈放はされないと思います。",
-   "en": "I doubt they will be released{nl}unless the real culprit is caught.",
+   "en": "I doubt they will be released{nl}unless the real culprits are caught.",
    "max": 255,
    "op": "msg"
   },
@@ -355,7 +355,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:010b7",
    "jp": "その泥棒の特徴を教えてくれるか？",
-   "en": "Can you describe this thief?",
+   "en": "Can you describe the thieves?",
    "max": 255,
    "op": "msg"
   },
@@ -397,7 +397,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:01289",
    "jp": "うん。{nl}ゴツかったって…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}やっぱり、あの二人とは違うね。",
-   "en": "Yeah.{nl}\"Burly,\" huh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So it's not those two after all.",
+   "en": "Yeah.{nl}\"Burly,\" huh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Just like I thought, it isn't them.",
    "max": 255,
    "op": "msg"
   },
@@ -495,7 +495,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:01777",
    "jp": "もう{esc:09}{esc:20}！{esc:09}{esc:02}　なんでみんな{nl}泥棒は捕まったってしか{nl}言わないのよ！！！",
-   "en": "Honestly{esc:09}{esc:20}!{esc:09}{esc:02} All anyone says is{nl}that the thief's been caught!!!",
+   "en": "Honestly{esc:09}{esc:20}!{esc:09}{esc:02} All anyone says is{nl}that the thieves were caught!!!",
    "max": 255,
    "op": "msg"
   },
@@ -565,7 +565,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:01ab6",
    "jp": "そうねぇ。でも、もう少し待てば{nl}みんなが犯人を見つけてくれるわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}コイツも、そのほうが困るわよ。",
-   "en": "True. But if we wait a bit longer,{nl}the others will find the culprit{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And that'll make it worse for him.",
+   "en": "True. But if we wait a bit longer,{nl}the others will find the culprits{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And that'll make it worse for him.",
    "max": 255,
    "op": "msg"
   },
@@ -593,7 +593,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:01c60",
    "jp": "これだけ証言があれば大丈夫よ！{nl}早く犯人を見つけましょう！",
-   "en": "With this many witnesses, we're set!{nl}Let's find the culprit, quick!",
+   "en": "With this many witnesses, we're set!{nl}Let's find the culprits, quick!",
    "max": 255,
    "op": "msg"
   },
@@ -712,7 +712,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:0227b",
    "jp": "俺に考えがある。{nl}黙って見ていろ。",
-   "en": "I have an idea.{nl}Just keep quiet and watch.",
+   "en": "I have a plan.{nl}Just watch quietly.",
    "max": 255,
    "op": "msg"
   },
@@ -1146,14 +1146,14 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:0380b",
    "jp": "ああ{esc:09}{esc:20}…{esc:09}{esc:02}思い出したわ。{nl}あの、ダンジョンのトラップに勝手に{nl}かかって自滅した連中ね！",
-   "en": "Ah{esc:09}{esc:20}...{esc:09}{esc:02}now I remember.{nl}Those guys who walked right into a{nl}dungeon trap and did themselves in!",
+   "en": "Ah{esc:09}{esc:20}...{esc:09}{esc:02}now I remember.{nl}You walked right into that dungeon{nl}trap all by yourselves!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Town/Town12/Top/Top.dat/05:0387b",
    "jp": "くっそ～っ！！{nl}おまえらに仕返しするために、{nl}女装までしたっていうのに…。",
-   "en": "Curses!!{nl}I even dressed up as a girl to get{nl}my revenge on you...",
+   "en": "Daaamn it!!{nl}I even dressed up as a girl to get{nl}my revenge on you...",
    "max": 255,
    "op": "msg"
   },

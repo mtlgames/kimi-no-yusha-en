@@ -138,7 +138,7 @@
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:00607",
    "jp": "まったく…なんなんだ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}私は呆れたよ！　マスターといい、{nl}小便臭いガキどもといい…！",
-   "en": "Honestly... what is going on{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I'm appalled! First the Master,{nl}and now these snot-nosed brats...!",
+   "en": "Honestly... what is going on{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I'm appalled! The Master and these{nl}snot-nosed brats alike...!",
    "max": 255,
    "op": "msg"
   },
@@ -383,7 +383,7 @@
   {
    "id": "Event/Quest/Quest_033/EventQuest.dat/Clear:0118c",
    "jp": "もう、全然気にしてないわ。{nl}すっきりしたしね。",
-   "en": "Oh, I'm over it now.{nl}It felt good to let off steam.",
+   "en": "Oh, I'm over it now.{nl}I feel a lot better, too.",
    "max": 255,
    "op": "msg"
   },

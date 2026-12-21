@@ -152,14 +152,14 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00838",
    "jp": "{esc:09}{esc:09}…{esc:09}{esc:20}…{esc:09}{esc:02}そこに落ちてた古い銀貨{esc:09}{esc:20}。{esc:09}{esc:02}{nl}たくさんあるから…{nl}代わりに渡せばいい。",
-   "en": "{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}Old silver coins, lying here{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Lots of them...{nl}so give those instead.",
+   "en": "{esc:09}{esc:09}...{esc:09}{esc:20}...{esc:09}{esc:02}Old silver coins, lying here{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Lots of them...{nl}so give them one instead.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:008a8",
    "jp": "代わりって…。{nl}こんな古ぼけた銀貨を{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なにか、騙してるみたいで嫌な感じ。",
-   "en": "Instead...?{nl}These ratty old silver coins{esc:09}{esc:20}?{esc:09}{esc:02}{nl}It feels like we're cheating them.",
+   "en": "Instead...?{nl}One of these ratty old silver coins{esc:09}{esc:20}?{esc:09}{esc:02}{nl}It feels like we're cheating them.",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Dungeon/Dungeon09/Floor05/DungeonTalk.dat/01:00a87",
    "jp": "そうね！{nl}それじゃ、それを持って{nl}{esc:05}バシャーン{esc:01}に帰りましょう。",
-   "en": "You're right!{nl}Okay, let's take these and{nl}head back to {esc:05}Bashaan{esc:01}.",
+   "en": "You're right!{nl}Okay, let's take this one and{nl}head back to {esc:05}Bashaan{esc:01}.",
    "max": 255,
    "op": "msg"
   },

@@ -292,7 +292,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor08/DungeonTalk.dat/01:00cf3",
    "jp": "ふふ。{nl}セラ、お帰りなさいトム{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これで一件落着かしら？",
-   "en": "Hehe. Sera?{nl}How about a 'Welcome back, Tom'{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Case closed, wouldn't you say?",
+   "en": "Hehe. Well, Sera?{nl}Welcome back, Tom{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Case closed, wouldn't you say?",
    "max": 255,
    "op": "msg"
   },

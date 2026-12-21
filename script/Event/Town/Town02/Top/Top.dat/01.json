@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:005b5",
    "jp": "（ワクワク、ワクワク）",
-   "en": "(*excited fidget*)",
+   "en": "(*quivers with excitement*)",
    "max": 255,
    "op": "msg"
   },
@@ -187,7 +187,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:00943",
    "jp": "と{esc:09}{esc:0C}・に・か・{esc:09}{esc:02}く{esc:09}{esc:20}、{esc:09}{esc:02}昔から魔族と勇者は、{nl}戦う宿命って決まってるの！",
-   "en": "A{esc:09}{esc:0C}-ny-{esc:09}{esc:02}way{esc:09}{esc:20},{esc:09}{esc:02} demons and heroes{nl}have always been fated to fight!",
+   "en": "A{esc:09}{esc:0C}-ny-{esc:09}{esc:02}way{esc:09}{esc:20},{esc:09}{esc:02} demons and the Hero{nl}have always been fated to fight!",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:00a05",
    "jp": "魔王様の復活に邪魔な勇者を{nl}倒すのは当然なのっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}とにかく、勝負よ！！！",
-   "en": "The Hero blocks the Demon King's{nl}revival, so beating you is a must{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Anyway, let's fight!!!",
+   "en": "A Hero blocking the Demon King's{nl}revival? Of course I'll beat you{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Anyway, let's fight!!!",
    "max": 255,
    "op": "msg"
   },
@@ -250,7 +250,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:00cab",
    "jp": "そんなことより、{nl}今は先を急ぐんでしょ？",
-   "en": "More importantly,{nl}we're in a hurry, right?",
+   "en": "Never mind that.{nl}We're in a hurry, right?",
    "max": 255,
    "op": "msg"
   },
@@ -271,7 +271,7 @@
   {
    "id": "Event/Town/Town02/Top/Top.dat/01:00e0d",
    "jp": "相変わらずノンキなんだから…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それよりワンダさん。さっきの魔族の子{nl}ホントに逃がしちゃってよかったの？",
-   "en": "Carefree as ever..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}More importantly, Wanda-san, was it{nl}really okay to let that demon go?",
+   "en": "Carefree as ever..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But Wanda-san, was it really okay{nl}to let that demon girl go?",
    "max": 255,
    "op": "msg"
   },

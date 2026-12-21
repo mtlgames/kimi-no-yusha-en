@@ -20,7 +20,7 @@ place_desc	stored	20	tests/fixtures/boxes/place_desc.png	AreaName/TownName .desc
 dungeon_desc	self	20	tests/fixtures/boxes/dungeon_desc.png	DungeonName.dat .desc; same 20-cell non-wrapping box as place_desc (marked self only because JP 031 omits {nl}; EN must wrap <=20)
 data_message	stored	36	tests/fixtures/boxes/data_message.png	DataMessage.dat shop/guild message box (36 cells x 3 lines; popup confirmation entries <=28 cells)
 quest_title	none	24	tests/fixtures/boxes/quest_title.png	DataQuest.dat .title in header & quest list column before LIMIT stars
-quest_detail	stored	22	tests/fixtures/boxes/quest_detail.png	DataQuest.dat .detail in quest board & quest list; ~136 px inner, 6 lines max
+quest_detail	stored	22	tests/fixtures/boxes/quest_detail.png	DataQuest.dat .detail in quest board & quest list; ~136 px inner, 5 lines max (the 6th clips: tests/fixtures/boxes/quest_detail.png shows L1-L5; playtest found 35 six-line entries cut off)
 quest_summary	self	36	tests/fixtures/boxes/quest_summary.png	DataQuest.dat .summary (+0x12A); unreferenced in arm9 (dev summary; JP up to 82 cells); wrap EN <=36
 epilogue_name	none	22	tests/fixtures/boxes/epilogue_name.png	EpilogueList.dat .name centered in list row; ~140 px inner
 epilogue_desc	stored	18	tests/fixtures/boxes/epilogue_desc.png	EpilogueList.dat .desc narrow left bio box; ~112 px inner, 9 lines max (20 cells overflowed border)

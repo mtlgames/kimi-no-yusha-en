@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/02:0011d",
    "jp": "マ？",
-   "en": "Ma?",
+   "en": "Maa?",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Dungeon/Dungeon00/Floor00/DungeonTalk.dat/02:0057c",
    "jp": "{esc:05}試しの遺跡{esc:01}で、{nl}すごい剣の達人を見ちゃったのよ！{nl}魔物なんて一瞬でやっつけちゃって！",
-   "en": "At the {esc:05}Trial Ruins{esc:01},{nl}I saw an amazing master swordsman!{nl}He beat the monsters in a flash!",
+   "en": "At the {esc:05}Trial Ruins{esc:01},{nl}I saw an amazing master swordsman!{nl}He beat a monster in a flash!",
    "max": 255,
    "op": "msg"
   },

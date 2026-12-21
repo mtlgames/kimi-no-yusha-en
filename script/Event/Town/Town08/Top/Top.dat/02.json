@@ -1069,7 +1069,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/02:03643",
    "jp": "マ{esc:09}{esc:20}！{esc:09}{esc:02}　ママ{esc:09}{esc:20}！{esc:09}{esc:02}　マー！！",
-   "en": "Maa{esc:09}{esc:20}!{esc:09}{esc:02} Mamaa{esc:09}{esc:20}!{esc:09}{esc:02} Maaa!!",
+   "en": "Maa{esc:09}{esc:20}!{esc:09}{esc:02} Maa Maa{esc:09}{esc:20}!{esc:09}{esc:02} Maaa!!",
    "max": 255,
    "op": "msg"
   },
@@ -1111,7 +1111,7 @@
   {
    "id": "Event/Town/Town08/Top/Top.dat/02:038e9",
    "jp": "うん。色々問題ある発言だけど、{nl}アロマさんらしいわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一応、正論っぽいし…。",
-   "en": "Yeah. That's a pretty problematic{nl}thing to say, but very Aroma-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And it kinda makes sense, too...",
+   "en": "Yeah. So much wrong with that, but{nl}that's Aroma-san for you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And she's kinda got a point...",
    "max": 255,
    "op": "msg"
   },

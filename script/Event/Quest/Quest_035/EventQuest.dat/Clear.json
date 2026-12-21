@@ -19,7 +19,7 @@
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Clear:00093",
    "jp": "おまえら、すごいな。{nl}あの悪徳錬銀術師を出頭させるなんて。",
-   "en": "You folks are amazin'. That crooked{nl}Silver Alchemist turned himself in!",
+   "en": "You folks are amazin'.{nl}Gettin' those crooked Silver{nl}Alchemists to turn themselves in!",
    "max": 255,
    "op": "msg"
   },
@@ -33,7 +33,7 @@
   {
    "id": "Event/Quest/Quest_035/EventQuest.dat/Clear:00106",
    "jp": "おまえら、どんな説得をしたんだ？",
-   "en": "How'd you talk him into it?",
+   "en": "How'd you talk 'em into it?",
    "max": 255,
    "op": "msg"
   },

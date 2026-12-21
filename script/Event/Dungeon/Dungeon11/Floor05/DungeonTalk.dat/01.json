@@ -327,7 +327,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor05/DungeonTalk.dat/01:01090",
    "jp": "そうか…{esc:09}{esc:20}。{esc:09}{esc:02}だが掟を破った以上、{nl}キミはそれ相応の罰を{nl}受けることになるだろう。",
-   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02} But having broken the law,{nl}you'll likely receive{nl}a fitting punishment.",
+   "en": "I see..{esc:09}{esc:20}.{esc:09}{esc:02} But having broken the law,{nl}you'll likely have to face{nl}punishment for it.",
    "max": 255,
    "op": "msg"
   },

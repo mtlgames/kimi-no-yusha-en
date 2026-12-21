@@ -12,7 +12,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:0007a",
    "jp": "違う{esc:09}{esc:20}…{esc:09}{esc:02}プロキオンさえ無事ならば{esc:09}{esc:20}…{esc:09}{esc:02}{nl}そうだ、負けたのはプロキオンだ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}神である、この私の敗北ではない！！",
-   "en": "No{esc:09}{esc:20}...{esc:09}{esc:02}as long as Procyon is intact{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Yes, it was Procyon that lost..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The defeat is not mine--I am God!!",
+   "en": "No{esc:09}{esc:20}...{esc:09}{esc:02}if only Procyon were intact{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Yes, it was Procyon that lost..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The defeat is not mine--I am God!!",
    "max": 255,
    "op": "msg"
   },
@@ -1029,7 +1029,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:03094",
    "jp": "マァ？{nl}マァマァ！",
-   "en": "Maa?{nl}Maa, maa!",
+   "en": "Maa?{nl}Maa-maa!",
    "max": 255,
    "op": "msg"
   },
@@ -1337,7 +1337,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:0400b",
    "jp": "ママママ、マーーーーッ！！！！",
-   "en": "Ma-ma-ma-maaaaaa!!!!",
+   "en": "Maa-maa-maa-maa, Maaaaaa!!!!",
    "max": 255,
    "op": "msg"
   },
@@ -1652,7 +1652,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:04eed",
    "jp": "…では、最後にもう一つ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これは、お願いになりますが…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}従者{esc:0F}{esc:10}いえ、現勇者ワンダ殿？",
-   "en": "...Then, one last thing{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is more of a request..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Servant{esc:0F}{esc:10}no, new Hero Wanda-dono?",
+   "en": "...Then, one last thing{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I have a request..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Servant{esc:0F}{esc:10}no, Hero Wanda-dono?",
    "max": 255,
    "op": "msg"
   },
@@ -1883,7 +1883,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:058fc",
    "jp": "それじゃ{esc:09}{esc:20}、{esc:09}{esc:02}みんな{esc:09}{esc:20}…{esc:09}{esc:02}{nl}行ってくるよ。",
-   "en": "Well then{esc:09}{esc:20},{esc:09}{esc:02} everyone{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'll be back.",
+   "en": "Well then{esc:09}{esc:20},{esc:09}{esc:02} everyone{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I'm off.",
    "max": 255,
    "op": "msg"
   },

@@ -5,7 +5,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:00040",
    "jp": "無事、ワンダを救出した{nl}ティオたちの前に、神名が現れ、{nl}グレイは世界の破壊をやめた。",
-   "en": "Tio and the others rescued Wanda.{nl}Kana appeared before them, and{nl}Gray stopped destroying the world.",
+   "en": "Tio and the others rescued Wanda.{nl}When Kana appeared, Gray gave up{nl}his plan to destroy the world.",
    "max": 255,
    "op": "msg"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:00ed3",
    "jp": "その通りだ{esc:09}{esc:20}。{esc:09}{esc:02}おまえたちは{nl}逆賊を倒し、世界を救った者として、{nl}人々に胸を張るがよかろう。",
-   "en": "Quite so{esc:09}{esc:20}.{esc:09}{esc:02} As those who slew the{nl}traitor and saved the world, you may{nl}hold your heads high before all.",
+   "en": "Quite so{esc:09}{esc:20}.{esc:09}{esc:02} As those who defeated the{nl}traitor and saved the world, you may{nl}hold your heads high before all.",
    "max": 255,
    "op": "msg",
    "center": true
@@ -393,7 +393,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:0138e",
    "jp": "勇者さんだけじゃなくて、{nl}神様さんまで、見れちゃうなんてっ！",
-   "en": "Not just Mister Hero--I even get{nl}to see Mister God in person!",
+   "en": "Not just the Hero--I even get{nl}to see Mister God in person!",
    "max": 255,
    "op": "msg"
   },
@@ -932,7 +932,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:02fb2",
    "jp": "…{esc:09}{esc:20}…{esc:09}{esc:02}かわいそうな人。",
-   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}What a pitiful man.",
+   "en": "...{esc:09}{esc:20}...{esc:09}{esc:02}You poor man.",
    "max": 255,
    "op": "msg"
   },

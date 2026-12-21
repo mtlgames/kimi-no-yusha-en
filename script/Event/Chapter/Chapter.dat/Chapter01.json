@@ -278,7 +278,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter01:00ef5",
    "jp": "ワンダさんは、ほら{esc:09}{esc:20}！{esc:09}{esc:02}{nl}勇者の武具の一つ、{nl}{esc:05}ウイングブーツ{esc:01}があるじゃない！",
-   "en": "And you, Wanda-san, look{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You've got the Hero's sacred armor,{nl}the {esc:05}Wing Boots{esc:01}!",
+   "en": "And you, Wanda-san, look{esc:09}{esc:20}!{esc:09}{esc:02}{nl}You've got a piece of the Hero's{nl}sacred armor, the {esc:05}Wing Boots{esc:01}!",
    "max": 255,
    "op": "msg"
   },
@@ -411,7 +411,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter01:01543",
    "jp": "ソルシィエだぁ{esc:09}{esc:20}？{esc:09}{esc:02}　さっきもそんなこと{nl}言ってたが{esc:09}{esc:20}…{esc:09}{esc:02}それじゃなんだ。{nl}このちっこいほうは勇者だってか？",
-   "en": "A Sorciere{esc:09}{esc:20}?{esc:09}{esc:02} You were sayin'{nl}somethin' like that earlier{esc:09}{esc:20}...{esc:09}{esc:02}{nl}What, is the little guy the Hero?",
+   "en": "A Sorciere{esc:09}{esc:20}?{esc:09}{esc:02} You were goin' on{nl}about the Hero earlier, too{esc:09}{esc:20}...{esc:09}{esc:02}{nl}What, is the little guy the Hero?",
    "max": 255,
    "op": "msg"
   },

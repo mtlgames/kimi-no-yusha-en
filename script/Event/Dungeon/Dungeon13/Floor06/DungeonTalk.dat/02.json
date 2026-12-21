@@ -313,7 +313,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:011b5",
    "jp": "あたりまえでしょ。{nl}ワンダさんは勇者さまなんだし…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}一緒に旅をしてきた仲間じゃない！",
-   "en": "Of course I am!{nl}You're the Hero, Wanda-san..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And we're friends, aren't we!?",
+   "en": "Of course! You're the Hero,{nl}Wanda-san..{esc:09}{esc:20}.{esc:09}{esc:02} And we're friends!{nl}We've come all this way together!",
    "max": 255,
    "op": "msg"
   },
@@ -502,7 +502,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/02:01b7f",
    "jp": "姉さ{esc:09}{esc:20}…{esc:09}{esc:02}ん？",
-   "en": "Si{esc:09}{esc:20}...{esc:09}{esc:02}s?",
+   "en": "S{esc:09}{esc:20}...{esc:09}{esc:02}Sis?",
    "max": 255,
    "op": "msg"
   },

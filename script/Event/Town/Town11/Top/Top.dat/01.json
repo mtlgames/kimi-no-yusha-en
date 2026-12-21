@@ -19,7 +19,7 @@
   {
    "id": "Event/Town/Town11/Top/Top.dat/01:000cd",
    "jp": "だったら、このまま向かっちゃえば{nl}いいじゃない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}どうして、こんなところに寄るの？",
-   "en": "Then why not just head{nl}straight there{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Why stop off at a place like this?",
+   "en": "Then why not just head{nl}straight there{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Why stop off at a place like this?",
    "max": 255,
    "op": "msg"
   },

@@ -194,7 +194,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:00809",
    "jp": "うん。{nl}ちょっと、今の話が気になったんだ。",
-   "en": "Yeah.{nl}That talk just now bugs me a bit.",
+   "en": "Yeah.{nl}What they said worries me a bit.",
    "max": 255,
    "op": "msg"
   },
@@ -439,7 +439,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:015ca",
    "jp": "はーっはーっはーっはーっ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あー、しんどいわ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}疲れたあ。",
-   "en": "Huff...huff...huff...huff..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ugh, that was rough{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm beat.",
+   "en": "*huff*...*huff*...*huff*...*huff*..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ugh, that was rough{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm beat.",
    "max": 255,
    "op": "msg"
   },
@@ -726,7 +726,7 @@
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara10Lv00:0275d",
    "jp": "ボクなら大丈夫{esc:09}{esc:20}！{esc:09}{esc:02}{nl}それより、走れるよね？{nl}キミはこのまま逃げて。",
-   "en": "I'm okay{esc:09}{esc:20}!{esc:09}{esc:02}{nl}More importantly, can you run?{nl}Get away from here.",
+   "en": "I'm okay{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Never mind me. Can you run?{nl}Get away from here.",
    "max": 255,
    "op": "msg"
   },

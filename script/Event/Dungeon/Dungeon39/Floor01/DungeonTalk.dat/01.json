@@ -166,7 +166,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor01/DungeonTalk.dat/01:00810",
    "jp": "しゃべってんのは、{nl}あのちっこいのなんだけどね…。",
-   "en": "Though it's that teeny thing{nl}doing the talking...",
+   "en": "Though it's that little one{nl}doing the talking...",
    "max": 255,
    "op": "msg"
   },
@@ -180,14 +180,14 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor01/DungeonTalk.dat/01:008ae",
    "jp": "もう許さないでし{esc:09}{esc:20}！{esc:09}{esc:02}{nl}いくでし{esc:09}{esc:20}！{esc:09}{esc:02}　泣いて驚くでし！",
-   "en": "I won't forgive you, yeth{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Here I come{esc:09}{esc:20}!{esc:09}{esc:02} You'll cry from thhock!",
+   "en": "I won't forgive you, yeth{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Here I come{esc:09}{esc:20}!{esc:09}{esc:02} Tho scary you'll cry!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor01/DungeonTalk.dat/01:00952",
    "jp": "どうでしか{esc:09}{esc:20}！{esc:09}{esc:02}{nl}驚いたでしか！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ダゴンキング様でしよ！",
-   "en": "How about that{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Surprithed, aren't you!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's Dagon King-sama, yeth!",
+   "en": "How about that{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Thurprised, aren't you!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's Dagon King-sama, yeth!",
    "max": 255,
    "op": "msg"
   },

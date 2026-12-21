@@ -1139,7 +1139,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:040c7",
    "jp": "誰だ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}…{esc:09}{esc:20}…{esc:09}{esc:02}この…声{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさかっ…！？",
-   "en": "Who is there{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...{esc:09}{esc:20}...{esc:09}{esc:02}That...voice{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It can't be...!?",
+   "en": "Who is there{esc:09}{esc:20}?{esc:09}{esc:02}{nl}...{esc:09}{esc:20}...{esc:09}{esc:02}That...voice{esc:09}{esc:20}.{esc:09}{esc:02}{nl}It cannot be...!?",
    "max": 255,
    "op": "msg"
   },
@@ -1174,7 +1174,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:04255",
    "jp": "姉さん{esc:09}{esc:20}…{esc:09}{esc:02}姉さ…ん……{esc:09}{esc:20}。{esc:09}{esc:02}{nl}…生きていて{esc:09}{esc:20}…{esc:09}{esc:02}くっ…………。",
-   "en": "Sis{esc:09}{esc:20}...{esc:09}{esc:02}Si...s..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...You're alive{esc:09}{esc:20}...{esc:09}{esc:02}ngh............",
+   "en": "Sis{esc:09}{esc:20}...{esc:09}{esc:02}Si...s..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}...You are alive{esc:09}{esc:20}...{esc:09}{esc:02}ngh............",
    "max": 255,
    "op": "msg"
   },
@@ -1195,7 +1195,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:0435b",
    "jp": "生きていたなら、どうして{esc:09}{esc:20}…{esc:09}{esc:02}{nl}どうして、帰って来なかったんだ！",
-   "en": "If you were alive, why{esc:09}{esc:20}...{esc:09}{esc:02}{nl}why didn't you come back!",
+   "en": "If you were alive, why{esc:09}{esc:20}...{esc:09}{esc:02}{nl}why did you never come home!",
    "max": 255,
    "op": "msg"
   },
@@ -1258,7 +1258,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:046bd",
    "jp": "そんなこと{esc:09}{esc:20}…{esc:09}{esc:02}{nl}オレには{esc:09}{esc:20}…{esc:09}{esc:02}オ…レには……。",
-   "en": "That has nothing{esc:09}{esc:20}...{esc:09}{esc:02}{nl}to do with me{esc:09}{esc:20}...{esc:09}{esc:02}with...me......",
+   "en": "That has nothing{esc:09}{esc:20}...{esc:09}{esc:02}{nl}nothing to do with{esc:09}{esc:20}...{esc:09}{esc:02}with......",
    "max": 255,
    "op": "msg"
   },
@@ -1377,7 +1377,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:04b17",
    "jp": "神の世界には届かないだろうけど…。",
-   "en": "It probably won't reach God's{nl}world, though...",
+   "en": "It probably will not reach{nl}God's world, though...",
    "max": 255,
    "op": "msg"
   },
@@ -1720,7 +1720,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:05b7f",
    "jp": "（それでは、恐らくムリだな…）",
-   "en": "(That probably won't work...)",
+   "en": "(That will probably fail...)",
    "max": 255,
    "op": "msg"
   },
@@ -1755,7 +1755,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:05cec",
    "jp": "自分のしたことには、責任を取れ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}男の子なら{esc:09}{esc:20}…{esc:09}{esc:02}か{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ずっと前に、姉さんが教えてくれた。",
-   "en": "Take responsibility for what you do{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Like a man{esc:09}{esc:20}...{esc:09}{esc:02}or so it went{esc:09}{esc:20}.{esc:09}{esc:02}{nl}My sister taught me that long ago.",
+   "en": "Take responsibility for what you do{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Like a man{esc:09}{esc:20}...{esc:09}{esc:02}she would say{esc:09}{esc:20}.{esc:09}{esc:02}{nl}My sister taught me that long ago.",
    "max": 255,
    "op": "msg"
   },
@@ -1818,7 +1818,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/03:05f31",
    "jp": "グレイだって、いつも最後には{nl}必ず助けてくれたよね{esc:09}{esc:20}？{esc:09}{esc:02}{nl}そんなの、お互い様だよ！",
-   "en": "You always helped us out{nl}in the end too, right, Gray{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Same goes for you!",
+   "en": "You always helped us out{nl}in the end too, right, Gray{esc:09}{esc:20}?{esc:09}{esc:02}{nl}So we're even!",
    "max": 255,
    "op": "msg"
   },

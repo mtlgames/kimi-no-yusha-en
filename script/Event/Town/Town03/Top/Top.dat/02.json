@@ -152,7 +152,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/02:00984",
    "jp": "オイオイオイオイオイ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}大げさなウソも、まぎらわしいウソも{nl}大メイワクだ。大概にしろっての！",
-   "en": "Whoa whoa whoa whoa whoa{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Tall tales and fishy fibs are a{nl}real pain. Cut it out already, pal!",
+   "en": "Whoa whoa whoa whoa whoa{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Big fat lies, sneaky little lies...{nl}I'm sick of 'em! Knock it off, pal!",
    "max": 255,
    "op": "msg"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/02:01277",
    "jp": "ワンダでしょ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}あの娘がティオで、そこの人はタンゴ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ドワーフが、ドランコとその奥さん。",
-   "en": "Wanda, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That girl's Tio, and he's Tango{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Dranco and the Missus are Dwarves.",
+   "en": "Wanda, right{esc:09}{esc:20}?{esc:09}{esc:02}{nl}That girl's Tio, and he's Tango{esc:09}{esc:20}.{esc:09}{esc:02}{nl}The Dwarves? Dranco and the Missus.",
    "max": 255,
    "op": "msg"
   },
@@ -593,7 +593,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/02:01f67",
    "jp": "それだけではありません。{nl}魔物たちより先に集めれば、{nl}逆に力を借りることも出来ます。",
-   "en": "That is not all.{nl}If we beat the monsters to them,{nl}we can borrow their power instead.",
+   "en": "That is not all.{nl}If we beat the monsters to them,{nl}we can use the Star Memories' power.",
    "max": 255,
    "op": "msg"
   },

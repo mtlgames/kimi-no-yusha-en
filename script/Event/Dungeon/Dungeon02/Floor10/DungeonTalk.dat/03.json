@@ -54,14 +54,14 @@
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:00253",
    "jp": "きゃあ！",
-   "en": "Kyaaah!",
+   "en": "Eeeek!",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon02/Floor10/DungeonTalk.dat/03:002e2",
    "jp": "きゃあ{esc:09}{esc:20}！{esc:09}{esc:02}　もーーー！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}なんでこんな目にあわなきゃ{nl}ならないのよー！！",
-   "en": "Kyaaah{esc:09}{esc:20}!{esc:09}{esc:02} Ughhhh!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Why do I have to put up{nl}with this?!!",
+   "en": "Eeeek{esc:09}{esc:20}!{esc:09}{esc:02} Ughhhh!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Why do I have to put up{nl}with this?!!",
    "max": 255,
    "op": "msg"
   },

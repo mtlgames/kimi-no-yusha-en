@@ -33,7 +33,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:0020b",
    "jp": "あの雲{esc:09}{esc:20}…{esc:09}{esc:02}{nl}まだ湧き出しているわね。",
-   "en": "That cloud{esc:09}{esc:20}...{esc:09}{esc:02}{nl}It's still pouring out.",
+   "en": "That cloud{esc:09}{esc:20}...{esc:09}{esc:02}{nl}It's still billowing out.",
    "max": 255,
    "op": "msg"
   },
@@ -173,7 +173,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00955",
    "jp": "そうね。{nl}頭ではわかっていても、気持ちが{nl}抑えきれないときがあるわ。",
-   "en": "True.{nl}Even if your head gets it, sometimes{nl}your heart just can't hold back.",
+   "en": "True.{nl}Even if your head gets it, sometimes{nl}your feelings get the better of you.",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter09:00d17",
    "jp": "お主たちには迷惑をかけた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}おって、族長も謝罪にくるはずじゃ。{nl}無論、責めを逃がれるつもりはない。",
-   "en": "We have caused you much trouble{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Our chief shall come to apologize{nl}soon. Nor shall we shirk the blame.",
+   "en": "We have caused you much trouble{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Our Chief shall come to apologize{nl}soon. Nor shall we shirk the blame.",
    "max": 255,
    "op": "msg"
   },

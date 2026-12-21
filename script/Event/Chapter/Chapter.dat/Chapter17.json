@@ -264,7 +264,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:00def",
    "jp": "ええ、安心して{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ちゃんと直せると思うわ。",
-   "en": "Yes, don't worry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'm sure I can fix it properly.",
+   "en": "Yes, don't worry{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I think we can fix it properly.",
    "max": 255,
    "op": "msg"
   },
@@ -768,7 +768,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:028fa",
    "jp": "私たちの旅では気づかなかったけど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}あなたの言う通り、私よりずっと昔の{nl}勇者たち{esc:09}{esc:20}…{esc:09}{esc:02}その命のカケラだと思う。",
-   "en": "We never noticed on our journey{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I think you're right{esc:09}{esc:20}...{esc:09}{esc:02} The Orbs are{nl}shards of ancient Heroes' lives.",
+   "en": "On our journey, we never noticed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But as you said, Heroes of old{esc:09}{esc:20}...{esc:09}{esc:02}{nl}The Orbs are shards of their lives.",
    "max": 255,
    "op": "msg"
   },
@@ -817,7 +817,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:02ca0",
    "jp": "続けよう…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}侵攻に使われた門に魔王を追い込み、{nl}それを封じたのが我らだ。",
-   "en": "I shall continue..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We drove the Demon King back into{nl}the gate he used and sealed it.",
+   "en": "I shall continue..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We drove the Demon King back into{nl}the Gate he used and sealed it.",
    "max": 255,
    "op": "msg"
   },
@@ -880,7 +880,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:0306a",
    "jp": "門の封印が弱まった今は、{nl}結界を張らせてもらっているがな。",
-   "en": "Now that the gate's seal is weak,{nl}we have raised a barrier, mind you.",
+   "en": "Now that the Gate's seal is weak,{nl}we have raised a barrier, mind you.",
    "max": 255,
    "op": "msg"
   },
@@ -957,7 +957,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:034ce",
    "jp": "うん…大丈夫{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ちゃんと直ってるよ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}また、ありがとうだね{esc:09}{esc:20}。{esc:09}{esc:02}神名。",
-   "en": "Yeah... It works{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's all fixed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I have to thank you again{esc:09}{esc:20},{esc:09}{esc:02} Kana.",
+   "en": "Yeah... It works{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's all fixed{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thanks again{esc:09}{esc:20},{esc:09}{esc:02} Kana!",
    "max": 255,
    "op": "msg"
   },
@@ -1146,7 +1146,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:03eac",
    "jp": "（これ以上、{nl}　神名さんたちには頼れないわ）",
-   "en": "(We can't ask any more of{nl}Kana-san and Duke.)",
+   "en": "(We can't ask any more of{nl}Kana-san and Duke-san.)",
    "max": 255,
    "op": "msg"
   },
@@ -1202,7 +1202,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:04175",
    "jp": "ティオちゃんの気持ち{esc:09}{esc:20}…{esc:09}{esc:02}{nl}ボクもわかる気がする。",
-   "en": "How you feel, Tio-chan{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I think I get it too.",
+   "en": "Tio-chan{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I think I know how you feel, too.",
    "max": 255,
    "op": "msg"
   },
@@ -1300,7 +1300,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:04699",
    "jp": "ごめんなさい。それも…わからないの{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ただ、門の近くに{nl}強い力が集まっているのを感じるわ。",
-   "en": "I'm sorry. That, too... I can't say{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But I can sense a great power{nl}gathering near the gate.",
+   "en": "I'm sorry. That, too... I can't say{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But I can sense a great power{nl}gathering near the Gate.",
    "max": 255,
    "op": "msg"
   },
@@ -1314,14 +1314,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:0478a",
    "jp": "門が開かれれば、魔王だけではない、{nl}その奥にいる者たちも、この世界に{nl}押しよせることになるだろう。",
-   "en": "If the gate opens, not only the{nl}Demon King, but those beyond it{nl}will surge into this world.",
+   "en": "If the Gate opens, not only the{nl}Demon King, but those beyond it{nl}will surge into this world.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter17:04802",
    "jp": "門の奥{esc:09}{esc:20}？{esc:09}{esc:02}{nl}それって、もしかして…。",
-   "en": "Beyond the gate{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You don't mean...",
+   "en": "Beyond the Gate{esc:09}{esc:20}?{esc:09}{esc:02}{nl}You don't mean...",
    "max": 255,
    "op": "msg"
   },

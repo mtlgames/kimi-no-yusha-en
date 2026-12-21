@@ -1,6 +1,6 @@
-# <Game title> English translation
+# Kimi no Yusha English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
+Unofficial English fan translation of **Kimi no Yusha** (キミの勇者; Nintendo DS, SNK Playmore, 2008): the source text and tools
 that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
@@ -13,13 +13,12 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue and story (25 chapters, side stories, dungeon talk, epilogue) | Translated |
+| Menus, items, skills, enemies, quests, help, system messages | Translated |
+| Chapter cards, place plates, tutorial screens, hero diary pages, menu and battle graphics, credits | Translated (redrawn) |
+| Title / game logo (キミの勇者) | Left as the original logo (no official English logo; it already carries "KIMINO YUSHA") |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: none known, see [Issues](../../issues).
 
 ## What's here
 
@@ -40,11 +39,11 @@ Known issues: <none known / see [Issues](../../issues)>.
 Needs Python 3.12+ and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/<repo>
-cd <repo>
-# copy your dump to: rom/<file>
-#   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
+git clone https://github.com/minhnhattonthat/kimi-no-yusha-en
+cd kimi-no-yusha-en
+# copy your dump to: rom/Kimi no Yusha (Japan).nds
+#   (134,217,728 bytes, SHA-1 5b1a7867fa5be72446f69fff52f9463ee63b42cd; the build refuses any other dump, see rom.sha1)
+python -X utf8 build.py                                # -> build/kimi_en.nds
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
@@ -56,8 +55,8 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 ## Licence
 
-Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
-the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
+Tools and English translation: MIT. The original Japanese text in `script/` is SNK Playmore's and is included only so
+the translation can be checked against it. Kimi no Yusha is (c) SNK Playmore; this project is not affiliated with them.
 Do not share patched ROMs.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.

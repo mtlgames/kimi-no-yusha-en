@@ -166,7 +166,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:009a9",
    "jp": "グレイさんは、一体なんのために{nl}{esc:05}神の塔{esc:01}なんかに行ったのかしら{esc:09}{esc:20}？{esc:09}{esc:02}{nl}まさか…あの光に関係が！？",
-   "en": "What on earth did Gray-san go to{nl}the {esc:05}Tower of God{esc:01} for{esc:09}{esc:20}?{esc:09}{esc:02}{nl}No way... is it about that light!?",
+   "en": "What on earth did Gray-san go to{nl}the {esc:05}Tower of God{esc:01} for{esc:09}{esc:20}?{esc:09}{esc:02}{nl}No way... is he tied to that light!?",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:00cbb",
    "jp": "神に選ばれた者ねぇ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ということは、その扉にかけられたのは{nl}当然、魔法的なカギになるのよね。",
-   "en": "Chosen by God, huh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So the lock on that door must be{nl}a magical one, naturally.",
+   "en": "Chosen by God, huh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Then that door's lock is bound{nl}to be a magic one, right?",
    "max": 255,
    "op": "msg"
   },
@@ -306,7 +306,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:01216",
    "jp": "誰も入ったことのない塔なら{nl}このまま街にいたって、{nl}なんの解決にもならないでしょ？",
-   "en": "If no one's ever been in the tower,{nl}then just staying in town{nl}won't solve anything, right?",
+   "en": "If nobody here's been inside,{nl}then just staying in town{nl}won't solve anything, right?",
    "max": 255,
    "op": "msg"
   },
@@ -320,7 +320,7 @@
   {
    "id": "Event/Town/Town11/Talk/Talk.dat/Chara05Lv01:012cc",
    "jp": "決まれば、すぐに出発よ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}そう{esc:09}{esc:20}！{esc:09}{esc:02}　いつも通りにね！！",
-   "en": "So it's settled. Let's get moving{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That's right{esc:09}{esc:20}!{esc:09}{esc:02} Same as always!!",
+   "en": "Then let's get moving right now{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That's right{esc:09}{esc:20}!{esc:09}{esc:02} Same as always!!",
    "max": 255,
    "op": "msg"
   }

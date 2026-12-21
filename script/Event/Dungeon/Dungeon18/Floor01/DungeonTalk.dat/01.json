@@ -418,7 +418,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:014da",
    "jp": "残されたのは、枯れ果てた大地のみ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ミディアリアスが影を落とす大地に…{nl}…命が芽生えることはなかった。",
-   "en": "Only a wasteland remained..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}In the shadow of Midiarias...{nl}...no life ever took root.",
+   "en": "Only withered earth remained..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}In the shadow of Midiarias...{nl}...no life ever took root.",
    "max": 255,
    "op": "msg"
   },
@@ -488,7 +488,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:0184f",
    "jp": "わからないよ{esc:09}{esc:64}。{esc:09}{esc:02}{nl}そして、よくわかったよ。",
-   "en": "I don't understand{esc:09}{esc:64}.{esc:09}{esc:02}{nl}But now I understand perfectly.",
+   "en": "I don't understand{esc:09}{esc:64}.{esc:09}{esc:02}{nl}But I do understand one thing.",
    "max": 255,
    "op": "msg"
   },
@@ -544,7 +544,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01a9f",
    "jp": "フッ{esc:09}{esc:20}…{esc:09}{esc:02}まったくだ。",
-   "en": "Hmph{esc:09}{esc:20}...{esc:09}{esc:02}quite right.",
+   "en": "Hmph{esc:09}{esc:20}...{esc:09}{esc:02}that he is.",
    "max": 255,
    "op": "msg"
   },
@@ -586,7 +586,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/01:01c73",
    "jp": "それに{esc:09}{esc:20}…{esc:09}{esc:02}気持ちだって負けません{esc:09}{esc:20}。{esc:09}{esc:02}{nl}僕たちには、負けられない理由が{nl}あるから！",
-   "en": "And{esc:09}{esc:20}...{esc:09}{esc:02} our resolve matches yours{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Because we have a reason{nl}we can't afford to lose!",
+   "en": "And{esc:09}{esc:20}...{esc:09}{esc:02} our resolve matches yours{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Because we have a reason{nl}why we must not lose!",
    "max": 255,
    "op": "msg"
   },

@@ -19,7 +19,7 @@
   {
    "id": "Event/Dungeon/Dungeon03/Floor05/DungeonTalk.dat/01:000e3",
    "jp": "奥まで来ても魔物はいない。{nl}はい。それじゃ依頼はおしまい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}さっさと、街に戻り{esc:0F}{esc:0E}{esc:10}",
-   "en": "We reached the end. No monsters.{nl}Okay! That means the job's done{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Let's head straight back to{esc:0F}{esc:0E}{esc:10}",
+   "en": "We reached the end, and no monster.{nl}Okay! That means the job's done{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Let's head straight back to{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },

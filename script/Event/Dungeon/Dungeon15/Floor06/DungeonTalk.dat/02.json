@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00261",
    "jp": "は、はい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}昔の従者さんに会えるなんて、レア体験{nl}見過ごす手はありません。",
-   "en": "Y-yes{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Meeting a servant from the old days?{nl}That's a rare treat not to miss!",
+   "en": "Y-yes{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Meeting a servant from the old days?{nl}Such a rare chance--I can't miss it!",
    "max": 255,
    "op": "msg"
   },
@@ -299,7 +299,7 @@
   {
    "id": "Event/Dungeon/Dungeon15/Floor06/DungeonTalk.dat/02:00e92",
    "jp": "我のことであろうな。",
-   "en": "Myself, I would imagine.",
+   "en": "None other than myself.",
    "max": 255,
    "op": "msg"
   },

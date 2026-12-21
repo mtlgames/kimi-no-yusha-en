@@ -117,7 +117,7 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:00691",
    "jp": "ふぅ{esc:09}{esc:20}…{esc:09}{esc:02}そのことなんだが、{nl}あれからオレは{nl}砦の責任を取って謹慎中でな。",
-   "en": "*sigh*{esc:09}{esc:20}...{esc:09}{esc:02} About that. Since then,{nl}I took responsibility for the fort{nl}and I've been on suspension.",
+   "en": "*sigh*{esc:09}{esc:20}...{esc:09}{esc:02} About that.{nl}I took the blame for what happened{nl}at the fort. Got suspended for it.",
    "max": 255,
    "op": "msg"
   },
@@ -159,7 +159,7 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:00973",
    "jp": "星の加護か…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}まさに神にもすがりたい状況だな。",
-   "en": "The stars' protection..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Right now, we would gladly beg{nl}even God for help.",
+   "en": "The stars' protection..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}At this point, we are desperate{nl}enough to pray to God for help.",
    "max": 255,
    "op": "msg"
   },
@@ -432,7 +432,7 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:0179f",
    "jp": "まぁ、アンタがそこまで言うなら{nl}ここで戦ってあげる。",
-   "en": "Well, if you insist that badly,{nl}I'll let you fight me here.",
+   "en": "Well, if you insist,{nl}I'll let you fight me here.",
    "max": 255,
    "op": "msg"
   },
@@ -474,7 +474,7 @@
   {
    "id": "Event/Town/Town10/Top/Top.dat/01:01a12",
    "jp": "元気出して{esc:09}{esc:20}！{esc:09}{esc:02}　今はムリでも、次は{nl}勝てるようにがんばればいいじゃない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それじゃ、またね！",
-   "en": "Cheer up{esc:09}{esc:20}!{esc:09}{esc:02} You may not win now, but{nl}keep at it and you'll win next time{esc:09}{esc:20}.{esc:09}{esc:02}{nl}See you!",
+   "en": "Cheer up{esc:09}{esc:20}!{esc:09}{esc:02} You may not win now, but{nl}keep at it so you can win next time{esc:09}{esc:20}.{esc:09}{esc:02}{nl}See you!",
    "max": 255,
    "op": "msg"
   },

@@ -229,14 +229,14 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:00a00",
    "jp": "ダメかな{esc:09}{esc:20}…{esc:09}{esc:02}{nl}グレイは、こういうの嫌い？",
-   "en": "Is that no good{esc:09}{esc:20}...{esc:09}{esc:02}{nl}Gray, do you hate stuff like this?",
+   "en": "You don't want to{esc:09}{esc:20}...?{esc:09}{esc:02}{nl}Gray, do you hate stuff like this?",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:00a85",
    "jp": "フッ…気にするな{esc:09}{esc:20}。{esc:09}{esc:02}{nl}たまにはこういうのも、悪くない。",
-   "en": "Heh...never mind{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Once in a while, this is not so bad.",
+   "en": "Heh...I do not mind{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Once in a while, this is not so bad.",
    "max": 255,
    "op": "msg"
   },
@@ -425,7 +425,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:0134a",
    "jp": "やっぱりワンダは{nl}本物の勇者だったみたいね{esc:09}{esc:20}…{esc:09}{esc:02}うふふっ。{nl}お姉さんが褒めてあげちゃう。",
-   "en": "Looks like Wanda really was{nl}the genuine Hero after all{esc:09}{esc:20}...{esc:09}{esc:02} Ufufu.{nl}Your big sis is proud of you!",
+   "en": "Looks like Wanda really was the{nl}genuine Hero after all{esc:09}{esc:20}...{esc:09}{esc:02} Hee hee.{nl}Your big sis is proud of you!",
    "max": 255,
    "op": "msg"
   },
@@ -439,7 +439,7 @@
   {
    "id": "Event/Dungeon/Dungeon18/Floor01/DungeonTalk.dat/03:01484",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}そ{esc:09}{esc:20}。{nl}{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}勇者だから勝ってあたりまえ。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Hm{esc:09}{esc:20}.{nl}{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}He won. He's the Hero.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Hm{esc:09}{esc:20}.{nl}{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}The Hero wins. Obviously.",
    "max": 255,
    "op": "msg"
   },

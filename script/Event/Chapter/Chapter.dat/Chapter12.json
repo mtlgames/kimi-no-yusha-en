@@ -341,7 +341,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter12:0135b",
    "jp": "先ほどは連れが失礼をした{esc:09}{esc:20}。{esc:09}{esc:02}{nl}俺たちは、ギルドの依頼を受けて{nl}傭兵として派遣された者だ。",
-   "en": "My apologies for my companion's{nl}rudeness earlier{esc:09}{esc:20}.{esc:09}{esc:02} We are mercenaries{nl}sent here on a Guild contract.",
+   "en": "My apologies for my companions'{nl}rudeness earlier{esc:09}{esc:20}.{esc:09}{esc:02} We are mercenaries{nl}sent here on a Guild contract.",
    "max": 255,
    "op": "msg"
   },

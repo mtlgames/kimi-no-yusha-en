@@ -593,7 +593,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:01d6a",
    "jp": "それに、魔王のところに行ったのは{nl}本当なんですから{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ここは大目に見て{esc:0F}{esc:10}",
-   "en": "Besides, he really did go to face{nl}the Demon King{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So let's cut him some slack{esc:0F}{esc:10}",
+   "en": "Besides, he really did come with{nl}us to the Demon King{esc:09}{esc:20}.{esc:09}{esc:02}{nl}So let's cut him some slack{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -915,7 +915,7 @@
   {
    "id": "Event/Town/Town03/Top/Top.dat/04:02e67",
    "jp": "今さら、あきれられたって{nl}全然くやしくないわよ？",
-   "en": "Go ahead and roll your eyes.{nl}I'm way past caring by now!",
+   "en": "Fed up with me? Go right ahead.{nl}I'm way past caring by now!",
    "max": 255,
    "op": "msg"
   },

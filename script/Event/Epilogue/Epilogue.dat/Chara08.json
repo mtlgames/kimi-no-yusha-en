@@ -110,7 +110,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara08:0043c",
    "jp": "チョコケだよ、知らねーのか{esc:09}{esc:20}？{esc:09}{esc:02}{nl}コーヒーとチョコレートケーキって{nl}頼んでんだろうがよ！",
-   "en": "Choco-K! Ya never heard of it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I'm orderin' a coffee and{nl}a chocolate cake, ain't I!",
+   "en": "Choco-K! Ya never heard of it{esc:09}{esc:20}?{esc:09}{esc:02}{nl}I'm orderin' coffee and a slice{nl}of chocolate cake, ain't I!",
    "max": 255,
    "op": "msg"
   },
@@ -390,7 +390,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara08:01051",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}いやいや、忘れておくれ。{nl}これでは、グチになってしまうな。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}No, no, forget I said that.{nl}Listen to me, griping away.",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}No, no, forget I said that.{nl}It'd only turn into grumbling.",
    "max": 255,
    "op": "msg"
   },

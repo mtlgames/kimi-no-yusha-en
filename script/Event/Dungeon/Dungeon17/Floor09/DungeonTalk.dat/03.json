@@ -103,7 +103,7 @@
   {
    "id": "Event/Dungeon/Dungeon17/Floor09/DungeonTalk.dat/03:00492",
    "jp": "この力…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そして、我らは屈辱さえも受け入れた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}全てはおまえたちを倒すため…。",
-   "en": "This power..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}We have borne even this disgrace{esc:09}{esc:20}.{esc:09}{esc:02}{nl}All to defeat you...",
+   "en": "We accepted this power{esc:09}{esc:20}...{esc:09}{esc:02}{nl}and even the disgrace it brought{esc:09}{esc:20}.{esc:09}{esc:02}{nl}All to defeat you...",
    "max": 255,
    "op": "msg"
   },

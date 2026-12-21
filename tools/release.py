@@ -14,25 +14,27 @@ ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, "-X", "utf8"]
 
 # ---- CONFIG: this game's files and commands (paths from the repo root) ----
-GAME = "Game_EN"              # release/Game_EN_v1.0.bps, release/Game_EN_v1.0.zip
-ORIGINAL = "rom/game.sfc"     # the clean dump; rom.sha1 pins it. Several discs: a list of each disc's .bin
-BUILT = "build/game_en.sfc"   # the playable patched image; stays in build/ for the user (a list, in ORIGINAL's order)
-ZIP_README = "README.md"      # the README that goes in the zip (filled in, like the repo's); {VERSION}, {BASE},
+GAME = "Kimi_no_Yusha_EN"     # release/Kimi_no_Yusha_EN_v1.0.xdelta, release/Kimi_no_Yusha_EN_v1.0.zip
+ORIGINAL = "rom/Kimi no Yusha (Japan).nds"  # the clean dump; rom.sha1 pins it
+BUILT = "build/kimi_en.nds"   # the playable patched image; stays in build/ for the user (a list, in ORIGINAL's order)
+ZIP_README = "docs/release_readme.md"  # the README that goes in the zip (filled in, like the repo's); {VERSION}, {BASE},
                               # {PATCHED} in it become the version and the original's and the build's size, CRC32, SHA-1
 XDELTA = "xdelta3"            # for discs, NDS and images over 16 MiB: path from the repo root, or on PATH;
                               # "xdelta3" also finds fetch_emu.py's tools/xdelta3/xdelta3-<version>.exe
-MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py); raise it only for content the
+MAX_CARRY_MB = 42  # D19: 40.2 MB of the carried bytes are 0xFF alignment fill (xdelta RUNs) from the repacked NitroFS; 1.6 MB is real
+           # what a patch may carry of its own (patchaudit.py); raise it only for content the
                               # translation made, with the owner's ruling in docs/decisions.md
 # Command lists run from the repo root; "{scripts}" becomes the skill's scripts/ folder. None = not filled in yet
 # (fails); [] = this game has no such step (skipped, and said so).
 STEPS = {
-    "build": None,      # PY + ["build.py"]
-    "tests": None,      # PY + ["tools/check.py"]
-    "smoke": None,      # PY + ["{scripts}/emu.py", BUILT, "--out", "work/qa/release-smoke", "--route", "tools/routes/boot.txt", "--smoke"]
-    "jp_left": None,    # PY + ["{scripts}/jp_left.py", BUILT, "--orig", ORIGINAL, "--tbl", "tbl/jp.tbl", "--known", "docs/jp_kept.txt"]
-    "textcover": None,  # PY + ["{scripts}/textcover.py", "work/qa/cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"]
-    "boxes": None,      # PY + ["{scripts}/boxes.py", "build/text.tsv", "docs/boxes.tsv"]
-    "debug_off": None,  # a command that exits 1 when the debug tool is compiled into BUILT
+    "build": PY + ["build.py"],
+    "tests": PY + ["tools/check.py", "--rom", BUILT],  # pytest, batches lint, boxes, gfx verify, rom_audit
+    "smoke": PY + ["{scripts}/emu.py", BUILT, "--out", "work/qa/release-smoke", "--route", "tools/routes/boot.txt", "--smoke"],
+    "jp_left": PY + ["tools/rom_audit.py", "--rom", BUILT],  # runs jp_left.py on arm9 and every text leaf (keep list: script/keep_jp.txt)
+    "textcover": PY + ["{scripts}/textcover.py", "work/qa/cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"],
+    "boxes": PY + ["{scripts}/boxes.py", "build/text.tsv", "docs/boxes.tsv"],
+    # The debug tool is emulator-side Lua (tools/debug/*.lua); the ROM carries no debug code. Fail if an arm9 patch says otherwise.
+    "debug_off": PY + ["-c", "import re,sys; t=open('patches/arm9.tsv',encoding='utf-8').read(); sys.exit(1 if re.search(r'debug|cheat|warp', t, re.I) else 0)"],
     "finalize": [],     # SNES: PY + ["{scripts}/bps.py", "snes-checksum", BUILT] (checksum in the release, not the build)
 }
 # ---- end of CONFIG ----
@@ -130,6 +132,7 @@ def make_patch(scripts, orig, built, out):
         # At the -9 default a patch can store blocks of redrawn tilemaps and tiles inline although the original holds
         # the same 512 bytes elsewhere, and patchaudit.py refuses it; this finds them (minutes, not seconds).
         cmd = [xdelta(), "-f", "-e", "-9", "-B", str(max(orig.stat().st_size, 1 << 20)), "-C", "8,1,4,65536,8192,1024,1024",
+               "-I", "0",  # no instruction-count cap: with it 2-4 unchanged 512-byte blocks were stored inline (D19)
                "-s", str(orig), str(built), str(out)]
     return subprocess.run(cmd, cwd=ROOT).returncode and "patch tool failed"
 
@@ -150,8 +153,9 @@ def reapply(scripts, orig, built, patch):
 
 def audit(scripts, orig, built, patch):
     """patchaudit.py: no original data in the patch, verbatim or moved and re-encrypted; no plain PSP EBOOT."""
-    cmd = PY + [f"{scripts}/patchaudit.py", str(ROOT / orig), str(patch), "--built", str(ROOT / built),
-                "--max-carry", str(MAX_CARRY_MB)] + (["--xdelta", xdelta()] if patch.suffix == ".xdelta" else [])
+    # tools/patchaudit_repo.py = patchaudit.py plus D19 (generic 0xFF/0x00 filler blocks are not original data)
+    cmd = PY + ["tools/patchaudit_repo.py", str(ROOT / orig), str(patch), "--built", str(ROOT / built),
+                "--max-carry", str(MAX_CARRY_MB), "--xdelta", xdelta()]
     return subprocess.run(cmd, cwd=ROOT).returncode and "the patch carries original data (patchaudit.py above)"
 
 
@@ -171,8 +175,8 @@ def make_zip(patches, zpath, version):
     with zipfile.ZipFile(zpath, "w", mode) as z:
         for patch in patches:
             z.write(patch, patch.name)
-        z.writestr(Path(ZIP_README).name, text)
-    print(f"{zpath.relative_to(ROOT).as_posix()}: {' + '.join(p.name for p in patches)} + {Path(ZIP_README).name}")
+        z.writestr("README.md", text)
+    print(f"{zpath.relative_to(ROOT).as_posix()}: {' + '.join(p.name for p in patches)} + README.md")
 
 
 def main(argv=None):

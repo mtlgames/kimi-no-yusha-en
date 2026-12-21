@@ -747,7 +747,7 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:01fa6",
    "jp": "いいえっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}保存用に鑑賞用、布教用です{esc:09}{esc:20}！{esc:09}{esc:02}{nl}だから６冊なんですよっ！",
-   "en": "No way{esc:09}{esc:20}!{esc:09}{esc:02} One to keep, one to read,{nl}and one to spread the faith{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That's why there are six!",
+   "en": "No way{esc:09}{esc:20}!{esc:09}{esc:02} One to keep, one to read,{nl}and one to spread the faith{esc:09}{esc:20}!{esc:09}{esc:02}{nl}That's three each, so six!",
    "max": 255,
    "op": "msg"
   },
@@ -761,7 +761,7 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02056",
    "jp": "リュネートはこだわり派なんだね。{nl}ティオちゃん！",
-   "en": "Lunate's a real stickler, huh,{nl}Tio-chan!",
+   "en": "Lunate knows just what she wants,{nl}huh, Tio-chan!",
    "max": 255,
    "op": "msg"
   },
@@ -852,7 +852,7 @@
   {
    "id": "Event/Quest/Quest_025/EventQuest.dat/Entry:02548",
    "jp": "{esc:09}{esc:01}そして、これは旅立ち編の外伝ですが{nl}本編は涙なくしては語れないほどの{nl}感動作で{esc:0F}{esc:0E}{esc:0E}{esc:10}",
-   "en": "{esc:09}{esc:01}And this is a side story to the{nl}Departure arc. The main story, well,{nl}I can't discuss it dry-eyed{esc:0F}{esc:0E}{esc:0E}{esc:10}",
+   "en": "{esc:09}{esc:01}This one's a side story to the{nl}Departure arc! The main story makes{nl}me cry just talking about it{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },

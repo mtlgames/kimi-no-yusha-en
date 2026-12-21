@@ -5,7 +5,7 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:0005a",
    "jp": "勇者様、従者様{esc:09}{esc:20}。{esc:09}{esc:02}{nl}フィジェのこと、{nl}ありがとうございます。",
-   "en": "Hero, honored Servant{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thank you for{nl}looking after Fije.",
+   "en": "Hero, honored servants{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thank you for{nl}looking after Fije.",
    "max": 255,
    "op": "msg"
   },
@@ -103,7 +103,7 @@
   {
    "id": "Event/Town/Town06/Talk/Talk.dat/Chara00No05:004fd",
    "jp": "勇者様、従者様、それにフィジェ。{nl}感謝している。",
-   "en": "Hero, Servants, and Fije too.{nl}I'm grateful to you all.",
+   "en": "Hero, honored servants, and Fije.{nl}I'm grateful to you all.",
    "max": 255,
    "op": "msg"
   },

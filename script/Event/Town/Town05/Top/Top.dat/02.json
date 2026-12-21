@@ -138,7 +138,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:0052b",
    "jp": "そなた、家はどこじゃ？",
-   "en": "And you, boy. Where is your home?",
+   "en": "You there, boy. Where is your home?",
    "max": 255,
    "op": "msg"
   },
@@ -544,7 +544,7 @@
   {
    "id": "Event/Town/Town05/Top/Top.dat/02:01691",
    "jp": "あの子{esc:09}{esc:20}…{esc:09}{esc:02}将来が楽しみね？",
-   "en": "That boy{esc:09}{esc:20}...{esc:09}{esc:02}has a bright future, hm?",
+   "en": "That boy{esc:09}{esc:20}...{esc:09}{esc:02} now there's{nl}a future to look forward to, hm?",
    "max": 255,
    "op": "msg"
   },

@@ -250,7 +250,7 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00b9f",
    "jp": "グレイ…{esc:09}{esc:20}！{esc:09}{esc:02}{nl}キミの…おかげだよ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}グレ…………イ？",
-   "en": "Gray...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's all... thanks to you..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Gra............y?",
+   "en": "Gray...{esc:09}{esc:20}!{esc:09}{esc:02}{nl}It's all... thanks to you..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Gray............?",
    "max": 255,
    "op": "msg"
   },
@@ -292,7 +292,7 @@
   {
    "id": "Event/Dungeon/Dungeon33/Floor06/DungeonTalk.dat/03:00d8e",
    "jp": "キミは{esc:09}{esc:20}…{esc:09}{esc:02}キミの強い想いは{esc:09}{esc:20}…{esc:09}{esc:02}{nl}今でもボクたちを…。",
-   "en": "You{esc:09}{esc:20}...{esc:09}{esc:02}your strong will{esc:09}{esc:20}...{esc:09}{esc:02}{nl}even now, it's protecting us...",
+   "en": "You{esc:09}{esc:20}...{esc:09}{esc:02}your strong heart{esc:09}{esc:20}...{esc:09}{esc:02}{nl}even now, it's protecting us...",
    "max": 255,
    "op": "msg"
   },

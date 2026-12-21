@@ -222,7 +222,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara01:00798",
    "jp": "そういえば、{nl}皆さまはお元気なのでしょうか…？",
-   "en": "Come to think of it,{nl}I wonder how everyone is doing...?",
+   "en": "Come to think of it,{nl}I wonder if everyone is well...?",
    "max": 255,
    "op": "msg"
   },
@@ -264,7 +264,7 @@
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara01:008b4",
    "jp": "カランカラン{esc:0F}{esc:0E}{esc:10}",
-   "en": "*jingle jingle*{esc:0F}{esc:0E}{esc:10}",
+   "en": "*Ding-a-ling*{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },

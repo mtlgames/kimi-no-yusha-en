@@ -45,7 +45,7 @@ boxes (names, choices, menu labels) take no `{nl}`.
 | place_name | 20x1 | location banner |
 | place_desc, dungeon_desc | 20x10 | narrow description box |
 | data_message | 36x3 | shop / guild message |
-| quest_title / quest_detail / quest_summary | 24x1 / 22x6 / 36x3 | quest board |
+| quest_title / quest_detail / quest_summary | 24x1 / 22x5 / 36x3 | quest board |
 | epilogue_name / epilogue_desc | 22x1 / 18x9 | epilogue list |
 | help_title / help_body | 22x1 / 36x3 | help list |
 | chapter_num / story_title | 12x1 / 24x1 | Story Piece list |

@@ -145,7 +145,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:006e3",
    "jp": "う、うるさいわね。{nl}なんであのとき、{nl}助けたりなんかしたのよ！！",
-   "en": "Oh, be quiet.{nl}Why did you go and{nl}save me back there!!",
+   "en": "B-be quiet!{nl}Why did you go and{nl}save me back there!!",
    "max": 255,
    "op": "msg"
   },
@@ -215,7 +215,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:009c6",
    "jp": "あ、あの{esc:09}{esc:20}…{esc:09}{esc:02}なんで、{nl}命を粗末にするんですか？",
-   "en": "U-um{esc:09}{esc:20}...{esc:09}{esc:02}why would you put{nl}your life in danger like that?",
+   "en": "U-um{esc:09}{esc:20}...{esc:09}{esc:02}why do you act{nl}like your life doesn't matter?",
    "max": 255,
    "op": "msg"
   },
@@ -313,7 +313,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:00d57",
    "jp": "それのどこが不満なんですか？{nl}大きな病院にいけばきっと体はよく{esc:0F}{esc:10}",
-   "en": "What's so bad about going?{nl}At a big hospital, you'd surely get{nl}better{esc:0F}{esc:10}",
+   "en": "What is it you don't like?{nl}A big hospital could surely{nl}help you get better{esc:0F}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -733,7 +733,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:01ce4",
    "jp": "ダメです…{esc:09}{esc:20}。{esc:09}{esc:02}それはダメです…。",
-   "en": "No..{esc:09}{esc:20}.{esc:09}{esc:02} That's not all right...",
+   "en": "No..{esc:09}{esc:20}.{esc:09}{esc:02} I can't let you do that...",
    "max": 255,
    "op": "msg"
   },
@@ -1006,7 +1006,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/03:028b3",
    "jp": "そんなの、どうでもいいの{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あなたの気持ちがうれしかった{esc:09}{esc:20}！{esc:09}{esc:02}{nl}あたし{esc:09}{esc:20}！{esc:09}{esc:02}　うれしかったの！！",
-   "en": "That doesn't matter{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'm just happy you cared{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I{esc:09}{esc:20}!{esc:09}{esc:02} I was so happy!!",
+   "en": "That doesn't matter{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I was so happy you cared{esc:09}{esc:20}!{esc:09}{esc:02}{nl}So{esc:09}{esc:20}...{esc:09}{esc:02}so happy!!",
    "max": 255,
    "op": "msg"
   },

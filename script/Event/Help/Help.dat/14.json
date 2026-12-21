@@ -26,14 +26,14 @@
   {
    "id": "Event/Help/Help.dat/14:00113",
    "jp": "発動ルートは、{nl}特殊なアイテムを使用することで{nl}一部がコンボリストに追加されます。",
-   "en": "Using certain special items adds{nl}some of these routes to the{nl}Combo List.",
+   "en": "Using certain special items adds{nl}some of these sequences to the{nl}Combo List.",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Help/Help.dat/14:0016e",
    "jp": "もちろん、自分で様々な技を試して、{nl}覚醒星技を発動させた場合にも、{nl}コンボリストに追加されます。",
-   "en": "Of course, triggering one yourself{nl}by experimenting with skills also{nl}adds it to the Combo List.",
+   "en": "Of course, triggering one yourself{nl}by experimenting with skills also{nl}adds its sequence to the Combo List.",
    "max": 255,
    "op": "msg"
   },

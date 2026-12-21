@@ -761,7 +761,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/02:01f42",
    "jp": "大丈夫{esc:09}{esc:20}？{esc:09}{esc:02}　ケガはない？",
-   "en": "Are you okay{esc:09}{esc:20}?{esc:09}{esc:02} Not hurt?",
+   "en": "Are you okay{esc:09}{esc:20}?{esc:09}{esc:02} You're not hurt?",
    "max": 255,
    "op": "msg"
   },
@@ -775,7 +775,7 @@
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/02:02012",
    "jp": "ティオちゃん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}がんばるんでしょ？",
-   "en": "Tio-chan..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You're gonna keep trying, right?",
+   "en": "Tio-chan..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}You said you'd do your best, right?",
    "max": 255,
    "op": "msg"
   },

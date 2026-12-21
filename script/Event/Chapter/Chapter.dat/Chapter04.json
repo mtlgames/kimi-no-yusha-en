@@ -5,7 +5,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter04:00040",
    "jp": "グレイとともに依頼をこなし、{nl}別れたワンダたち。",
-   "en": "Wanda and the others finished{nl}the job with Gray, then parted ways.",
+   "en": "Wanda and the others finished the{nl}job with Gray, then parted from him.",
    "max": 255,
    "op": "msg"
   },
@@ -82,7 +82,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter04:004a6",
    "jp": "魔王様の復活が近づいたんで、{nl}心を入れ替える気にでもなった？",
-   "en": "With His Majesty the Demon King's{nl}revival near, did you decide to{nl}turn over a new leaf?",
+   "en": "With the Demon King's revival{nl}so near, did you decide to{nl}turn over a new leaf?",
    "max": 255,
    "op": "msg"
   },
@@ -180,7 +180,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter04:0091e",
    "jp": "はーはー…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}うぅ、まだ着かないのー？",
-   "en": "Huff, puff..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ugh, aren't we there yeeet?",
+   "en": "*huff* *puff*..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Ugh, aren't we there yeeet?",
    "max": 255,
    "op": "msg"
   },

@@ -222,14 +222,14 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00abd",
    "jp": "えぇ～！{esc:09}{esc:20}？{esc:09}{esc:02}{nl}なんで起こしてくれなかったのよ！{nl}初めて聞く魔法の儀式だったのに…。",
-   "en": "Whaaat!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Why didn't you wake me up!? It was{nl}a magic ritual I'd never heard of!",
+   "en": "Whaaat!{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Why didn't you wake me up!?{nl}A magic ritual I'd never heard of...",
    "max": 255,
    "op": "msg"
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter11:00b4c",
    "jp": "あのね{esc:09}{esc:20}。{esc:09}{esc:02}みんなが寝てるうちに{nl}全部終わっちゃったみたいなんだ。{nl}だから、誰も見てないんだよ。",
-   "en": "See{esc:09}{esc:20}.{esc:09}{esc:02} It was all over and done{nl}while everybody was asleep.{nl}So nobody saw it at all.",
+   "en": "Well{esc:09}{esc:20}.{esc:09}{esc:02} I guess it all wrapped up{nl}while everyone was asleep.{nl}So nobody saw it.",
    "max": 255,
    "op": "msg"
   },

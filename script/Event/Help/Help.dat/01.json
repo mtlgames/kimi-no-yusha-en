@@ -54,7 +54,7 @@
   {
    "id": "Event/Help/Help.dat/01:00246",
    "jp": "目薬やアイクリアなどで{nl}治療して下さい。",
-   "en": "Cure it with Eye Drops, Eye Clear{nl}or similar items.",
+   "en": "Treat it with Eye Drops{nl}or Eye Clear.",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Help/Help.dat/01:002d1",
    "jp": "清めのおふだやシールブレイクなどで{nl}解除して下さい。",
-   "en": "Lift it with a Purifying Ward,{nl}Seal Break or similar items.",
+   "en": "Lift it with a Purifying Ward{nl}or Seal Break.",
    "max": 255,
    "op": "msg"
   },

@@ -26,7 +26,7 @@
   {
    "id": "Event/Help/Help.dat/09:00115",
    "jp": "前者は、すばやさのパラメータが{nl}高いほど先に行動し易くなり、",
-   "en": "In the former, the higher a{nl}character's Speed, the sooner{nl}they tend to act,",
+   "en": "With the standard method, the{nl}higher a character's Speed, the{nl}sooner they tend to act,",
    "max": 255,
    "op": "msg"
   },
@@ -40,7 +40,7 @@
   {
    "id": "Event/Help/Help.dat/09:001c0",
    "jp": "後者は、最初に行動順を指定した{nl}キャラクターが行動できるまで{nl}ほかのキャラクターは待機しますが、",
-   "en": "In the latter, the other characters{nl}wait until the first one in the set{nl}order is able to act, but",
+   "en": "With a set order, the others wait{nl}until the first one in the order{nl}is able to act, but",
    "max": 255,
    "op": "msg"
   },

@@ -327,7 +327,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:0133e",
    "jp": "そうか{esc:09}{esc:20}…{esc:09}{esc:02}キミの言う宝珠って{nl}この星の記憶のことだったんだね？",
-   "en": "I see{esc:09}{esc:20}...{esc:09}{esc:02}the Orbs you're after{nl}are these Star Memories, right?",
+   "en": "I see{esc:09}{esc:20}...{esc:09}{esc:02}the Orbs you're after{nl}are Star Memories like this, right?",
    "max": 255,
    "op": "msg"
   },
@@ -411,7 +411,7 @@
   {
    "id": "Event/Dungeon/Dungeon05/Floor05/DungeonTalk.dat/01:018d3",
    "jp": "{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}クズ{esc:09}{esc:20}。{nl}{esc:09}{esc:09}……{esc:09}{esc:20}…{esc:09}{esc:02}小っちゃいわ。",
-   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Scum{esc:09}{esc:20}.{nl}{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}So petty.",
+   "en": "{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}Scum{esc:09}{esc:20}.{nl}{esc:09}{esc:09}......{esc:09}{esc:20}...{esc:09}{esc:02}So small.",
    "max": 255,
    "op": "msg"
   },

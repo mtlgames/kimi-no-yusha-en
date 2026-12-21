@@ -138,7 +138,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/02:0089c",
    "jp": "うふふっ。冗談よ。{nl}ちゃんと覚えてるわ{esc:09}{esc:20}…{esc:09}{esc:02}色男さん。",
-   "en": "Hee hee. Just kidding.{nl}I remember you{esc:09}{esc:20}...{esc:09}{esc:02}Mr. Handsome.",
+   "en": "Hee hee. She's only kidding.{nl}We remember you{esc:09}{esc:20}...{esc:09}{esc:02}Mr. Handsome.",
    "max": 255,
    "op": "msg"
   },
@@ -236,7 +236,7 @@
   {
    "id": "Event/Dungeon/Dungeon07/Floor07/DungeonTalk.dat/02:00dec",
    "jp": "オレも最初は信じてなかったんだが、{nl}動かねぇ黒雲なんて{nl}聞いたこともねぇしな。",
-   "en": "I didn't buy it at first neither,{nl}but a black cloud that don't move?{nl}Never heard of such a thing.",
+   "en": "I didn't buy it at first either,{nl}but a black cloud that won't move?{nl}Never heard of such a thing.",
    "max": 255,
    "op": "msg"
   },

@@ -75,7 +75,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0041a",
    "jp": "くっ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}（このままじゃ、ティオちゃんたちが{esc:09}{esc:20}！{esc:09}{esc:02}{nl}　ボクは、一体どうすれば…）",
-   "en": "Ngh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}(At this rate, Tio-chan and the{nl}rest{esc:09}{esc:20}!{esc:09}{esc:02} What am I supposed to do...?)",
+   "en": "Ngh..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}(He'll hurt Tio-chan and the others{esc:09}{esc:20}!{esc:09}{esc:02}{nl}What am I supposed to do...?)",
    "max": 255,
    "op": "msg"
   },
@@ -257,7 +257,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:00c99",
    "jp": "ああ。だが、話すまでもない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}オレの答え{esc:09}{esc:20}…{esc:09}{esc:02}おまえには、{nl}もうわかっているだろう？",
-   "en": "Yeah. But words are unnecessary{esc:09}{esc:20}.{esc:09}{esc:02}{nl}My answer{esc:09}{esc:20}...{esc:09}{esc:02}you already{nl}know it, do you not?",
+   "en": "Yes. But there is no need to say it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}My answer{esc:09}{esc:20}...{esc:09}{esc:02}you already{nl}know it, surely.",
    "max": 255,
    "op": "msg"
   },
@@ -432,7 +432,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:0148a",
    "jp": "自分たちは都合のいい捨てゴマ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}姉の死も、身勝手な神のせいでは{nl}ないのかとな。",
-   "en": "Were they just disposable pawns{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Had God, in his selfishness,{nl}caused his sister's death, too?",
+   "en": "Were they just disposable pawns{esc:09}{esc:20}?{esc:09}{esc:02}{nl}Had a selfish God caused{nl}his sister's death, too?",
    "max": 255,
    "op": "msg"
   },
@@ -621,7 +621,7 @@
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/01:01ce5",
    "jp": "そうとも{esc:09}{esc:20}！{esc:09}{esc:02}{nl}死んでしまった姉さんは、{nl}もう、喜ぶことすらない…。",
-   "en": "Exactly{esc:09}{esc:20}!{esc:09}{esc:02}{nl}My sister is dead. She will{nl}never feel joy again...",
+   "en": "Exactly{esc:09}{esc:20}!{esc:09}{esc:02}{nl}My sister is dead. She will{nl}never be happy again...",
    "max": 255,
    "op": "msg"
   },

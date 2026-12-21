@@ -172,7 +172,7 @@ BOXES = {
     "chara_name": (24, 1), "item_name": (20, 1), "equip_desc": (32, 1), "item_desc": (32, 2),
     "magic_skill_name": (18, 1), "magic_skill_desc": (32, 2), "battle_help": (17, 1), "combo_name": (18, 1),
     "enemy_name": (18, 1), "enemy_atk": (19, 1), "place_name": (20, 1), "place_desc": (20, 10),
-    "dungeon_desc": (20, 10), "data_message": (36, 3), "quest_title": (24, 1), "quest_detail": (22, 6),
+    "dungeon_desc": (20, 10), "data_message": (36, 3), "quest_title": (24, 1), "quest_detail": (22, 5),
     "quest_summary": (36, 3), "epilogue_name": (22, 1), "epilogue_desc": (18, 9), "help_title": (22, 1),
     "help_body": (36, 3), "chapter_num": (12, 1), "story_title": (24, 1), "arm9_symbol": (2, 1),
     "arm9_auto": (6, 1), "arm9_short": (10, 1), "arm9_party_name": (10, 1), "arm9_label": (24, 2),

@@ -47,7 +47,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:002a2",
    "jp": "勇者様の星鍵を破壊した、あの力{esc:09}{esc:20}。{esc:09}{esc:02}{nl}未だに信じられない{esc:09}{esc:20}。{esc:09}{esc:02}{nl}ま、まさか…！？",
-   "en": "It shattered the Hero's Star Key{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I still cannot believe it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}C-could it be...!?",
+   "en": "His power broke the Hero's Star Key{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I still cannot believe it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}C-could it be...!?",
    "max": 255,
    "op": "msg"
   },
@@ -362,7 +362,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter22:01320",
    "jp": "勇者さまだからあたりまえ。",
-   "en": "It's natural, because he's the Hero.",
+   "en": "It's a given, because he's the Hero.",
    "max": 255,
    "op": "msg"
   },

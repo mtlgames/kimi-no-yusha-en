@@ -12,7 +12,7 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00074",
    "jp": "あら、今練習してるのかしら…？",
-   "en": "Oh my, is he practicing now...?",
+   "en": "Oh, is he practicing now...?",
    "max": 255,
    "op": "msg"
   },
@@ -68,7 +68,7 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00327",
    "jp": "あっちに行ってみようよ。",
-   "en": "Let's try over there.",
+   "en": "Let's go over there.",
    "max": 255,
    "op": "msg"
   },
@@ -201,7 +201,7 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:00893",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}あきらめが肝心。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Knowing when to quit is key.",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}Know when to quit.",
    "max": 255,
    "op": "msg"
   },
@@ -516,7 +516,7 @@
   {
    "id": "Event/Dungeon/Dungeon35/Floor00/DungeonTalk.dat/03:014ad",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}これだから{nl}従者として半人前なんだ。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}As a servant, she clearly{nl}still has much to learn.",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}And that is why she is{nl}still a novice servant.",
    "max": 255,
    "op": "msg"
   },

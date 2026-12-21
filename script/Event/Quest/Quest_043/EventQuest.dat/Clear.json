@@ -61,7 +61,7 @@
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:002d3",
    "jp": "ギルドのおじさんも喜んでたし、{nl}無事解決してよかったね。",
-   "en": "The Guild guy was happy too.{nl}I'm glad it all worked out.",
+   "en": "The man at the Guild was happy too.{nl}I'm glad it all worked out.",
    "max": 255,
    "op": "msg"
   },
@@ -96,7 +96,7 @@
   {
    "id": "Event/Quest/Quest_043/EventQuest.dat/Clear:004a9",
    "jp": "いや{esc:09}{esc:20}…{esc:09}{esc:02}大人しくなるといいではなく、{nl}正しくは、{esc:05}大人しくな{esc:09}{esc:20}る{esc:01}{esc:09}{esc:02}だな。",
-   "en": "No{esc:09}{esc:20}...{esc:09}{esc:02}not \"I hope he behaves.\"{nl}Properly put: {esc:05}he wil{esc:09}{esc:20}l{esc:01}{esc:09}{esc:02}.",
+   "en": "No{esc:09}{esc:20}...{esc:09}{esc:02}not \"I hope he behaves.\"{nl}To be precise, {esc:05}he {esc:09}{esc:20}will{esc:01}{esc:09}{esc:02}.",
    "max": 255,
    "op": "msg"
   },

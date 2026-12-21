@@ -12,7 +12,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter14:000a0",
    "jp": "だが、火山が噴火活動を始めた。{nl}一行は噴火する寸前に星獣に乗り、{nl}脱出し{esc:0F}{esc:0E}{esc:10}",
-   "en": "But then the volcano began to erupt.{nl}Just before it blew, the party fled{nl}on the Star Beast{esc:0F}{esc:0E}{esc:10}",
+   "en": "But then the volcano began to stir.{nl}Just before it erupted, they fled{nl}on the Star Beast{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
    "op": "msg"
   },
@@ -47,7 +47,7 @@
   {
    "id": "Event/Chapter/Chapter.dat/Chapter14:0028f",
    "jp": "それにしてもこの速さ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:05}レイングレイ{esc:01}への到着も{nl}時間の問題だな。",
-   "en": "Still, at this speed..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Reaching {esc:05}Raingray{esc:01} is only{nl}a matter of time.",
+   "en": "Still, at this speed..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}we'll reach {esc:05}Raingray{esc:01} in no time.",
    "max": 255,
    "op": "msg"
   },

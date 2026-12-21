@@ -467,7 +467,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:013f6",
    "jp": "任せなさい{esc:09}{esc:20}！{esc:09}{esc:02}{nl}絶対にその魔物、{nl}倒してきてあげるわ！",
-   "en": "Leave it to me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'll defeat that monster{nl}for sure, you'll see!",
+   "en": "Leave it to me{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'll defeat that monster{nl}for sure, just you wait!",
    "max": 255,
    "op": "msg"
   },
@@ -502,7 +502,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:01538",
    "jp": "（ワンダさんたちは村を守らなきゃ{nl}　いけないものね…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}　わたしだけで行こう）",
-   "en": "(Wanda-san and the others have to{nl}protect the village..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll go on my own.)",
+   "en": "(Wanda-san and the others have to{nl}protect the village..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll go without them.)",
    "max": 255,
    "op": "msg"
   },
@@ -726,7 +726,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:01f16",
    "jp": "もう、追いついてっ！！{nl}く…！{esc:09}{esc:20}！{esc:09}{esc:02}{nl}このままじゃ…！！",
-   "en": "They've caught up already!!{nl}Ngh...!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}At this rate...!!",
+   "en": "They're gaining on us already!!{nl}Ngh...!{esc:09}{esc:20}!{esc:09}{esc:02}{nl}At this rate...!!",
    "max": 255,
    "op": "msg"
   },
@@ -1069,7 +1069,7 @@
   {
    "id": "Event/Town/Town12/Top/Top.dat/04:02dea",
    "jp": "大切なのは強さじゃなくて、勇気{esc:09}{esc:20}。{esc:09}{esc:02}{nl}私のこの目には、お姉ちゃんが{nl}アン様に見えるわ！",
-   "en": "Courage matters more than strength{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And in my eyes, miss,{nl}you look like An-sama!",
+   "en": "Courage matters more than strength{esc:09}{esc:20}.{esc:09}{esc:02}{nl}And to these eyes of mine, miss,{nl}you are An-sama!",
    "max": 255,
    "op": "msg"
   }

@@ -12,7 +12,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/09:00082",
    "jp": "オレの手伝いは、ここまでだ{esc:09}{esc:20}。{esc:09}{esc:02}{nl}{esc:09}{esc:09}…………………………。{esc:09}{esc:02}{nl}限界だな。もう行くぞ。",
-   "en": "This is as far as I can help you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:09}{esc:09}..................{esc:09}{esc:02}{nl}I am at my limit. I am going.",
+   "en": "That is all I can do for you{esc:09}{esc:20}.{esc:09}{esc:02}{nl}{esc:09}{esc:09}..................{esc:09}{esc:02}{nl}I am at my limit. I must go.",
    "max": 255,
    "op": "msg"
   },

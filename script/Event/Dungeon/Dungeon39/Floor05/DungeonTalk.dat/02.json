@@ -159,7 +159,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:007a4",
    "jp": "ぼく{esc:09}{esc:20}…{esc:09}{esc:02}今までそんなこと{esc:09}{esc:20}…{esc:09}{esc:02}{nl}１回も言われたことなくて{esc:09}{esc:20}…{esc:09}{esc:02}{nl}だから、うれしいでし…！",
-   "en": "Nobody{esc:09}{esc:20}...{esc:09}{esc:02}has ever{esc:09}{esc:20}...{esc:09}{esc:02}{nl}thaid that to me, not once{esc:09}{esc:20}...{esc:09}{esc:02}{nl}tho I'm really happy, yeth...!",
+   "en": "Nobody{esc:09}{esc:20}...{esc:09}{esc:02}has ever{esc:09}{esc:20}...{esc:09}{esc:02}{nl}thaid that to me, not once{esc:09}{esc:20}...{esc:09}{esc:02}{nl}That'th why I'm tho happy, yeth...!",
    "max": 255,
    "op": "msg"
   },
@@ -404,7 +404,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01247",
    "jp": "才能{esc:09}{esc:20}…{esc:09}{esc:02}あるかも…。",
-   "en": "Has a knack{esc:09}{esc:20}...{esc:09}{esc:02}maybe...",
+   "en": "He's got a knack{esc:09}{esc:20}...{esc:09}{esc:02}maybe...",
    "max": 255,
    "op": "msg"
   },
@@ -646,7 +646,7 @@
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01df8",
    "jp": "………グレイが！",
-   "en": ".........Gray's alive!",
+   "en": ".........Gray is...!",
    "max": 255,
    "op": "msg"
   },

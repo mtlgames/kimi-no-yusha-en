@@ -96,7 +96,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:0030d",
    "jp": "くだらん…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}だから、お人好しだというんだ。",
-   "en": "Foolishness..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}This is why I call you softhearted.",
+   "en": "Foolishness..{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Softhearted fools, the lot of you.",
    "max": 255,
    "op": "msg"
   },
@@ -117,7 +117,7 @@
   {
    "id": "Event/Dungeon/Dungeon13/Floor06/DungeonTalk.dat/03:003c1",
    "jp": "ティオさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}そんなに暴れるとあぶないですよ。",
-   "en": "Tio-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Thrashing like that is dangerous.",
+   "en": "Tio-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}Please don't thrash around like{nl}that. It's dangerous.",
    "max": 255,
    "op": "msg"
   },

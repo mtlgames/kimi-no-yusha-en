@@ -96,7 +96,7 @@
   {
    "id": "Event/Dungeon/Dungeon32/Floor09/DungeonTalk.dat/01:0048c",
    "jp": "{esc:09}{esc:20}…{esc:09}{esc:02}逃げられる場所があるだけマシだ。",
-   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}They have somewhere to run.{nl}That is something.",
+   "en": "{esc:09}{esc:20}...{esc:09}{esc:02}At least they have{nl}somewhere to run.",
    "max": 255,
    "op": "msg"
   },

@@ -47,7 +47,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:00243",
    "jp": "でも、入り口は閉まってるよ{esc:09}{esc:20}？{esc:09}{esc:02}{nl}どんなに押しても開かないなんて{nl}まったくもって、フシギだね！",
-   "en": "But the entrance is shut{esc:09}{esc:20}?{esc:09}{esc:02}{nl}It won't open no matter how hard{nl}I push. It's a total mystery!",
+   "en": "But the entrance is shut{esc:09}{esc:20}?{esc:09}{esc:02}{nl}It won't open no matter how hard{nl}I push. It's totally weird!",
    "max": 255,
    "op": "msg"
   },
@@ -390,7 +390,7 @@
   {
    "id": "Event/Dungeon/Dungeon11/Floor00/DungeonTalk.dat/01:011e8",
    "jp": "ティオちゃん。{nl}脅かしちゃダメだよ。",
-   "en": "Tio-chan.{nl}Don't scare the poor kid.",
+   "en": "Tio-chan.{nl}No scaring people, okay?",
    "max": 255,
    "op": "msg"
   },
