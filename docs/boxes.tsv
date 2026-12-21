@@ -32,5 +32,6 @@ arm9_symbol	none	2	work/qa/boxes/arm9_symbol.png	arm9 1-char symbols/digits (+,-
 arm9_auto	none	6	work/qa/boxes/arm9_auto.png	arm9 battle auto-mode popup (Spread/Focus); ~36 px fixed narrow box
 arm9_short	none	10	work/qa/boxes/arm9_short.png	arm9 narrow buttons/badges (Yes/No, floor B11F..B91F, stat names, Cancel/None/Quit); <=10 cells
 arm9_party_name	none	10	work/qa/boxes/arm9_party_name.png	arm9 10 playable party names (0x020F4680..0x020F46D8); battle HUD & Status NAME box before LEVEL (~60 px)
-arm9_label	none	24	work/qa/boxes/arm9_label.png	arm9 menu/list labels, combo placeholders, equip headers (<=24 cells)
+arm9_label	none	24	work/qa/boxes/arm9_label.png	arm9 menu/list labels, combo placeholders (<=24 cells)
+arm9_gear	none	36	work/qa/boxes/arm9_gear.png	arm9 dynamic Gear / Who Can Equip popup (0x020CA438, width = strlen*6+16 after patches/arm9.tsv 0x020CA59C); measured live with 26-cell "Gear: Sleipnir Light Armor"
 arm9_popup	stored	38	work/qa/boxes/arm9_popup.png	arm9 dynamic PopupSize (strlen*6+16) & save/backup/chest prompts; up to 38 cells x 3 lines

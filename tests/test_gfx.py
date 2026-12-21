@@ -152,3 +152,21 @@ def test_indexed_sheet_with_all_black_palette_applies(pristine, tmp_path):
     again = tmp_path / "again"
     gfx.export("menu", tree=data, out=again)
     assert Image.open(again / "SysMenuBgStr.NCGR.png").getpixel((205, 5)) == new_idx
+
+
+def test_shared_tile_silent_drift_is_refused(pristine, tmp_path):
+    """TownObjCommon c8 and c27 share tiles: editing a shared pixel in c8 while leaving c27 unchanged must raise."""
+    import gfx
+    orig, out = tmp_path / "orig", tmp_path / "out"
+    gfx.export("town", tree=pristine, out=orig)
+    (out / "town").mkdir(parents=True)
+    for n in ("TownObjCommon.NCGR.c8", "TownObjCommon.NCGR.c27"):
+        shutil.copyfile(orig / f"{n}.png", out / "town" / f"{n}.png")
+    # Change a shared pixel in c8 only (leaving c27 untouched at its original value)
+    im = Image.open(out / "town" / "TownObjCommon.NCGR.c8.png")
+    cur = im.getpixel((47, 16))
+    im.putpixel((47, 16), 141 if cur != 141 else 140)
+    im.save(out / "town" / "TownObjCommon.NCGR.c8.png", optimize=False)
+    data = make_tree(pristine, "town", tmp_path / "tree")
+    with pytest.raises(gfx.GfxError, match="shared tile mismatch"):
+        gfx.apply(data, gfx_dir=out)

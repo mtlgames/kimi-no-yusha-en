@@ -4,7 +4,6 @@
 
 Unpacks the dump into work/build_fs (NitroFS files; pack containers expanded to directories),
 applies edits, then repacks packs and the ROM through tools/romfs.py / tools/ndsrom.py save(rom, orig).
-Phase 3 has no edits yet: the output is byte-identical to the dump.
 """
 import sys
 from pathlib import Path
@@ -22,26 +21,31 @@ OUT = ROOT / "build" / "kimi_en.nds"
 TREE = ROOT / "work" / "build_fs"
 
 
-def main():
+def build_rom(out_path: Path = OUT, tree_dir: Path = TREE):
+    """Build the patched ROM from current sources into out_path using tree_dir as the staging unpack."""
     check_rom.check()
     orig = ORIGINAL.read_bytes()
-    romfs.unpack(orig, TREE)
-    # Write English from script/**/*.json into the unpacked tree (0 edits in phase 4 -> identity).
-    n = extract_text.apply_edits(TREE)
-    # Small arm9 data patches (patches/arm9.tsv), each checked against its original bytes.
-    p = arm9patch.apply(TREE)
+    romfs.unpack(orig, tree_dir)
+    n = extract_text.apply_edits(tree_dir)
+    p = arm9patch.apply(tree_dir)
     if p:
         print(f"applied {p} arm9 data patches")
-    # Re-import redrawn graphics text (gfx/out/<group>/*.png); nothing happens while gfx/out/ is empty.
-    g = gfx.apply(TREE)
+    g = gfx.apply(tree_dir)
     if g:
         print(f"applied graphics edits to {g} files")
-    data = romfs.pack_tree(TREE, orig)
+    data = romfs.pack_tree(tree_dir, orig)
     if n:
         print(f"applied {n} translated text entries")
-    OUT.parent.mkdir(exist_ok=True)
-    OUT.write_bytes(data)
-    print(f"wrote {OUT.relative_to(ROOT)} ({len(data)} bytes)")
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_bytes(data)
+    rel = out_path.relative_to(ROOT) if out_path.is_relative_to(ROOT) else out_path
+    print(f"wrote {rel} ({len(data)} bytes)")
+    return out_path
+
+
+def main():
+    build_rom(OUT, TREE)
 
 
 if __name__ == "__main__":

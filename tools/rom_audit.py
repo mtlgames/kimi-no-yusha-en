@@ -1,4 +1,5 @@
-"""Phase 7 ROM-level audit: NitroFS leaf diff, arm9 romdiff with write log, stale-pointer check, and jp_left.
+"""Phase 7 ROM-level audit: outer ROM structure, NitroFS leaf diff, non-text/field verification, arm9 exact writes,
+stale-pointer check, and leftover-Japanese scan.
 
     python -X utf8 tools/rom_audit.py [--rom build/kimi_en.nds]
 
@@ -8,11 +9,20 @@ Unpacks both the clean dump (rom.sha1) and the built ROM into temp dirs so it ne
    text source, a docs/re/graphics_survey.tsv source, or a sibling .NSCR of a redrawn BG screen.
 3. Every redrawn graphics survey file (not in gfx/kept_jp.tsv) actually changed in the built ROM (catches silent
    re-import skips such as all-black NCLR palette collisions).
-4. arm9.bin passes tools/romdiff.py against an exact write log (in-place & vacated string slots, repointed pointer
-   words, moduleParams, arena_lo, and patches/arm9.tsv) plus the appended 3rd autoload block range.
-5. No 32-bit pointer word in built arm9.bin still targets a vacated original .rodata string address.
-6. Leftover Japanese: jp_left.py finds 0 runs in built arm9.bin (EBBF0-FAF60), and re-parsing every live script
-   and data table in the built ROM finds 0 untranslated Japanese kana/kanji or Japanese punctuation outside keep_jp.
+4. Every live text leaf (all scripts and data tables) is parsed in both original and built trees: every non-text
+   byte span (script opcodes/args, table headers, numeric tails, padding) must match after accounting for changed
+   string lengths, and every field by ID/record order must equal its expected English (or original if untranslated).
+5. arm9.bin passes tools/romdiff.py against exact writes covering EVERY changed byte — in-place & vacated string
+   slots, repointed pointers, moduleParams, arena_lo, patches/arm9.tsv, battle canvas, battle helpers, relocated
+   strings, alignment padding, and the 3-entry autoload table — with no wildcard allowed ranges and exact length.
+   Every repointed pointer is independently verified against its intended NUL-terminated string in the loaded 3rd
+   autoload block, and no 32-bit word still targets a vacated .rodata string address.
+6. Outer ROM check: header (0x000..0x4000, including 0x1000) differs only in permitted repack fields (arm9 size,
+   arm7/FNT/FAT/banner offsets, used ROM size, header CRC16), FNT & banner match original, trailing cart padding
+   is 0xFF, and repacking the verified tree reproduces the built ROM byte-for-byte (catching any mutation in pack
+   headers, FAT, inter-file padding, or outer ROM regions).
+7. Leftover Japanese: jp_left.py finds 0 runs in built arm9.bin (original text range AND relocated strings), and
+   re-parsing every live script and data table finds 0 untranslated JP kana/kanji/punctuation outside keep_jp.
 """
 import argparse
 import json
@@ -22,6 +32,8 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+
+from ndspy import _common
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
@@ -63,46 +75,146 @@ def load_keep_jp():
     return out
 
 
+def _orig_span(orig, off, size):
+    """Expected original bytes for romdiff.check() (0xFF-padded past len(orig))."""
+    return orig[off:off + size] + b"\xff" * max(0, off + size - max(off, len(orig)))
+
+
 def audit_arm9(orig_arm9, built_arm9):
-    """Verify built arm9.bin via romdiff.check() with exact writes + allowed autoload tail, and no stale ptrs."""
+    """Verify built arm9.bin with exact writes (including battle canvas, helpers, relocated strings, padding, and
+    loader table), exact length, pointer-to-string verification in the loaded 3rd autoload block, and no stale ptrs."""
     errs = []
     fields = extract_text.parse_arm9(orig_arm9)
     by_id = {f.id: f for f in fields}
     arm9_doc = json.loads((ROOT / "script" / "arm9.json").read_text(encoding="utf-8"))
     edits = {e["id"]: game_text.encode_en(e["en"]) for e in arm9_doc["entries"] if e.get("en")}
 
-    expected_after_text = extract_text._apply_arm9(orig_arm9, fields, edits)
     writes = []
     vacated_addrs = set()
+    inplace = []
+    append = []
     for fid, new in edits.items():
         f = by_id[fid]
-        orig_slice = orig_arm9[f.offset:f.offset + len(f.raw)]
         if len(new) <= len(f.raw):
             want = new + b"\0" * (len(f.raw) - len(new))
-            writes.append((f.offset, orig_slice, want, f"arm9_inplace:{fid}"))
+            writes.append((f.offset, _orig_span(orig_arm9, f.offset, len(f.raw)), want, f"arm9_inplace:{fid}"))
+            inplace.append((f, new))
         else:
+            append.append((f, new))
+
+    relocated_info = []  # (field, new_bytes, ram_addr, file_off)
+    expected_len = len(orig_arm9)
+    expected_blob_len = 0
+    expected_al_s = extract_text.ARM9_BASE + extract_text.ARM9_AUTOLOAD_OFF
+    expected_al_e = extract_text.ARM9_BASE + extract_text.ARM9_AUTOLOAD_END
+    expected_arena_lo = extract_text.ARM9_BSS_END
+
+    if append:
+        cursor = extract_text.ARM9_AUTOLOAD_OFF
+        # 1. Widened battle text canvas (zero-initialised)
+        canvas_sz = extract_text.ARM9_BATTLE_CANVAS_SIZE
+        writes.append((cursor, _orig_span(orig_arm9, cursor, canvas_sz), b"\0" * canvas_sz, "arm9_battle_canvas"))
+        cursor += canvas_sz
+        # 2. Battle canvas address-helper trampolines
+        tramp = extract_text.ARM9_BATTLE_TRAMP
+        writes.append((cursor, _orig_span(orig_arm9, cursor, len(tramp)), tramp, "arm9_battle_tramp"))
+        cursor += len(tramp)
+        # 3. Relocated English strings + 4-byte alignment padding
+        for f, new in append:
+            rel_off = cursor - extract_text.ARM9_AUTOLOAD_OFF
+            pad = (-rel_off) % 4
+            if pad:
+                writes.append((cursor, _orig_span(orig_arm9, cursor, pad), b"\0" * pad, f"arm9_reloc_pad:{f.id}"))
+                cursor += pad
+                rel_off += pad
+            ram_addr = extract_text.ARM9_BSS_END + rel_off
+            sbytes = new + b"\0"
+            writes.append((cursor, _orig_span(orig_arm9, cursor, len(sbytes)), sbytes, f"arm9_reloc_str:{f.id}"))
+            relocated_info.append((f, new, ram_addr, cursor))
+            cursor += len(sbytes)
             vacated_addrs.add(extract_text.ARM9_BASE + f.offset)
-            writes.append((f.offset, orig_slice, b"\0" * len(f.raw), f"arm9_vacated:{fid}"))
+            writes.append((f.offset, _orig_span(orig_arm9, f.offset, len(f.raw)), b"\0" * len(f.raw),
+                           f"arm9_vacated:{f.id}"))
             for ref in f.refs:
                 off = ref - extract_text.ARM9_BASE
-                writes.append((off, orig_arm9[off:off + 4], expected_after_text[off:off + 4], f"arm9_ptr:{fid}"))
-
-    # moduleParams autoload table pointers + OS_GetInitArenaLo
-    if len(expected_after_text) != len(orig_arm9):
+                writes.append((off, _orig_span(orig_arm9, off, 4), struct.pack("<I", ram_addr), f"arm9_ptr:{f.id}"))
+        # 4. Trailing 32-byte alignment padding for the 3rd autoload block
+        blob_len = cursor - extract_text.ARM9_AUTOLOAD_OFF
+        tail_pad = (-blob_len) % 32
+        if tail_pad:
+            writes.append((cursor, _orig_span(orig_arm9, cursor, tail_pad), b"\0" * tail_pad, "arm9_autoload_pad"))
+            cursor += tail_pad
+            blob_len += tail_pad
+        expected_blob_len = blob_len
+        # 5. Relocated 3-entry autoload table
+        orig_table = orig_arm9[extract_text.ARM9_AUTOLOAD_OFF:extract_text.ARM9_AUTOLOAD_END]
+        new_table = orig_table + struct.pack("<3I", extract_text.ARM9_BSS_END, blob_len, 0)
+        expected_al_s = extract_text.ARM9_BASE + cursor
+        expected_al_e = expected_al_s + len(new_table)
+        writes.append((cursor, _orig_span(orig_arm9, cursor, len(new_table)), new_table, "arm9_autoload_table"))
+        cursor += len(new_table)
+        expected_len = cursor
+        # 6. moduleParams autoload table pointers + OS_GetInitArenaLo
         mp = extract_text.ARM9_MODPARAMS
-        writes.append((mp, orig_arm9[mp:mp + 8], expected_after_text[mp:mp + 8], "arm9_modparams"))
+        writes.append((mp, _orig_span(orig_arm9, mp, 8), struct.pack("<II", expected_al_s, expected_al_e),
+                       "arm9_modparams"))
         al = extract_text.ARM9_ARENA_LO_OFF
-        writes.append((al, orig_arm9[al:al + 4], expected_after_text[al:al + 4], "arm9_arena_lo"))
+        expected_arena_lo = extract_text.ARM9_BSS_END + blob_len
+        writes.append((al, _orig_span(orig_arm9, al, 4), struct.pack("<I", expected_arena_lo), "arm9_arena_lo"))
 
     # patches/arm9.tsv (each verified against clean original bytes)
     for addr, old, new, note in arm9patch.rows():
         off = addr - arm9patch.BASE
         writes.append((off, old, new, f"arm9patch:{addr:08x}"))
 
-    # Allowed range for the appended 3rd resident autoload block + relocated autoload table
-    allowed = [range(extract_text.ARM9_AUTOLOAD_OFF, len(built_arm9))]
-    rd_errs, ok_diffs = romdiff.check(orig_arm9, built_arm9, allowed, writes)
+    # Exact length check (catches appended 0xFF bytes too, which romdiff treats as unchanged)
+    if len(built_arm9) != expected_len:
+        errs.append(f"arm9: length {len(built_arm9):#x} != expected {expected_len:#x}")
+
+    # Zero wildcard allowed ranges: every single diff must be backed by an exact write
+    rd_errs, ok_diffs = romdiff.check(orig_arm9, built_arm9, [], writes)
     errs.extend(f"arm9 romdiff: {e}" for e in rd_errs)
+
+    # Independently verify the autoload header, 3rd entry, arena_lo, and every pointer -> string in the loaded block
+    if append and len(built_arm9) >= expected_len:
+        al_s, al_e, al_d, bss_s, bss_e = struct.unpack_from("<5I", built_arm9, extract_text.ARM9_MODPARAMS)
+        if (al_s, al_e, al_d, bss_s, bss_e) != (
+            expected_al_s, expected_al_e, extract_text.ARM9_AUTOLOAD_DATA,
+            extract_text.ARM9_AUTOLOAD_DATA, extract_text.ARM9_BSS_END,
+        ):
+            errs.append(f"arm9: moduleParams mismatch: {(al_s, al_e, al_d, bss_s, bss_e)}")
+        al_off = al_s - extract_text.ARM9_BASE
+        if al_off + 36 > len(built_arm9):
+            errs.append(f"arm9: autoload table offset {al_off:#x} past end of image")
+        else:
+            e2 = struct.unpack_from("<3I", built_arm9, al_off + 24)
+            if e2 != (extract_text.ARM9_BSS_END, expected_blob_len, 0):
+                errs.append(f"arm9: 3rd autoload entry {e2} != {(extract_text.ARM9_BSS_END, expected_blob_len, 0)}")
+            dest, bsize, _ = e2
+            loaded_block = built_arm9[extract_text.ARM9_AUTOLOAD_OFF:extract_text.ARM9_AUTOLOAD_OFF + bsize]
+            for f, new, ram_addr, _ in relocated_info:
+                for ref in f.refs:
+                    w = struct.unpack_from("<I", built_arm9, ref - extract_text.ARM9_BASE)[0]
+                    if w != ram_addr:
+                        errs.append(f"arm9: ptr {ref:#x} for {f.id} holds {w:#x}, expected {ram_addr:#x}")
+                        continue
+                    boff = w - dest
+                    if boff < 0 or boff + len(new) + 1 > len(loaded_block):
+                        errs.append(f"arm9: ptr {ref:#x} -> {w:#x} outside 3rd autoload block")
+                        continue
+                    z = loaded_block.find(b"\0", boff)
+                    got = loaded_block[boff:z] if z >= 0 else loaded_block[boff:]
+                    if got != new:
+                        errs.append(f"arm9: relocated string {f.id} at {w:#x} differs: got {got!r} want {new!r}")
+        arena_lo = struct.unpack_from("<I", built_arm9, extract_text.ARM9_ARENA_LO_OFF)[0]
+        if arena_lo != expected_arena_lo:
+            errs.append(f"arm9: arena_lo {arena_lo:#x} != expected {expected_arena_lo:#x}")
+
+    for f, new in inplace:
+        if f.offset + len(f.raw) <= len(built_arm9):
+            got = built_arm9[f.offset:f.offset + len(f.raw)].rstrip(b"\0")
+            if got != new:
+                errs.append(f"arm9: in-place string {f.id} differs: got {got!r} want {new!r}")
 
     # Verify no 32-bit word in built_arm9 still points to a vacated .rodata string address
     stale = []
@@ -116,42 +228,193 @@ def audit_arm9(orig_arm9, built_arm9):
     return errs, ok_diffs, len(writes)
 
 
-def audit_leftover_jp(orig_tree, built_tree):
-    """Run jp_left.py on built arm9.bin and check live text leaves in built_tree for leftover Japanese."""
+def _field_span(f):
+    if f.kind == "fixed":
+        return (f.offset, f.offset + f.width)
+    if f.kind == "prefixed":
+        return (f.prefix_off, f.offset + len(f.raw))
+    raise ValueError(f"unexpected field kind {f.kind}")
+
+
+def audit_text_leaf(src, fmt, orig_data, built_data, doc, keep_jp=None):
+    """Verify one live text leaf (script or data table):
+    - Every non-text byte span (opcodes, arguments, headers, numeric tails, padding) matches original after
+      accounting for changed string lengths.
+    - Every field by ID / record order matches the expected English (or original bytes if untranslated).
+    - No leftover Japanese kana/kanji/punctuation remains outside keep_jp.
+    """
+    errs = []
+    keep = keep_jp if keep_jp is not None else set()
+    edits = {e["id"]: game_text.encode_en(e["en"]) for e in doc["entries"] if e.get("en")}
+
+    if fmt == "script":
+        try:
+            orig_cmds = script_fmt.parse(orig_data)
+            built_cmds = script_fmt.parse(built_data)
+        except script_fmt.ScriptError as e:
+            return [f"{src}: script parse error: {e}"]
+        if orig_data[:2] != built_data[:2] or len(orig_cmds) != len(built_cmds):
+            return [f"{src}: script command count changed ({len(orig_cmds)} -> {len(built_cmds)})"]
+        log = src[len("data/_Data/"):]
+        if log.endswith(".dat"):
+            log = log[:-4]
+        seen = {}
+        for idx_cmd, (oc, bc) in enumerate(zip(orig_cmds, built_cmds)):
+            if oc["op"] != bc["op"] or len(oc["strings"]) != len(bc["strings"]):
+                errs.append(f"{src}: cmd #{idx_cmd} op/strings changed ({oc['op']:#x} vs {bc['op']:#x})")
+                break
+            if oc["op"] not in (0x03, 0x2C, 0xA9):
+                if orig_data[oc["off"]:oc["end"]] != built_data[bc["off"]:bc["end"]]:
+                    errs.append(f"{src}: non-text cmd #{idx_cmd} (op {oc['op']:#04x}) bytes changed at {bc['off']:#x}")
+                continue
+            # Compare every non-text slice inside the text-bearing command, and verify every string field
+            o_cur, b_cur = oc["off"], bc["off"]
+            for (os_, oln, okind, oidx), (bs_, bln, bkind, bidx) in zip(oc["strings"], bc["strings"]):
+                # Pre-string bytes exclude the u8 length prefix at s-1
+                if orig_data[o_cur:os_ - 1] != built_data[b_cur:bs_ - 1]:
+                    errs.append(f"{src}: cmd #{idx_cmd} non-text header before {bs_:#x} differs")
+                fid = f"{log}:{os_:05x}"
+                if fid in seen:
+                    fid = f"{log}:{os_:05x}.{okind}{oidx}"
+                seen[fid] = True
+                want = edits.get(fid, orig_data[os_:os_ + oln])
+                got = built_data[bs_:bs_ + bln]
+                if got != want:
+                    errs.append(f"{src}: {fid} string mismatch (got {len(got)} B, want {len(want)} B)")
+                if fid not in keep:
+                    plain = TOKEN.sub("", game_text.decode(got))
+                    if batches.JAPANESE.search(plain) or batches.JP_PUNCT.search(plain):
+                        errs.append(f"{src}: {fid} has leftover JP: {plain[:40]!r}")
+                o_cur = os_ + oln
+                b_cur = bs_ + bln
+            if orig_data[o_cur:oc["end"]] != built_data[b_cur:bc["end"]]:
+                errs.append(f"{src}: cmd #{idx_cmd} non-text tail after string differs at {b_cur:#x}")
+        return errs
+
+    # Data table
+    rel = src[len("data/_Data/"):]
+    try:
+        _, orig_fields = extract_text.parse_table(rel, orig_data)
+        _, built_fields = extract_text.parse_table(rel, built_data)
+    except Exception as e:
+        return [f"{src}: table parse error: {e}"]
+
+    if [f.id for f in orig_fields] != [f.id for f in built_fields]:
+        return [f"{src}: table field IDs/order changed ({len(orig_fields)} vs {len(built_fields)})"]
+
+    o_spans = sorted((_field_span(f), f) for f in orig_fields)
+    b_spans = sorted((_field_span(f), f) for f in built_fields)
+    o_prev, b_prev = 0, 0
+    for ((os_, oe), of), ((bs_, be), bf) in zip(o_spans, b_spans):
+        if orig_data[o_prev:os_] != built_data[b_prev:bs_]:
+            # Locate the first differing byte inside the unchanged gap
+            g_o, g_b = orig_data[o_prev:os_], built_data[b_prev:bs_]
+            pos = next((i for i, (x, y) in enumerate(zip(g_o, g_b)) if x != y), min(len(g_o), len(g_b)))
+            errs.append(f"{src}: non-text bytes before {bf.id} differ at built offset {b_prev + pos:#x} "
+                        f"(orig {o_prev + pos:#x})")
+        want = edits.get(of.id, of.raw)
+        if bf.raw != want:
+            errs.append(f"{src}: field {bf.id} mismatch (got {bf.raw[:30]!r}, want {want[:30]!r})")
+        if bf.kind == "fixed" and len(bf.raw) < bf.width:
+            pad = built_data[bf.offset + len(bf.raw):bf.offset + bf.width]
+            if any(pad):
+                errs.append(f"{src}: field {bf.id} has non-zero NUL padding")
+        if bf.id not in keep:
+            plain = TOKEN.sub("", bf.jp)
+            if batches.JAPANESE.search(plain) or batches.JP_PUNCT.search(plain):
+                errs.append(f"{src}: {bf.id} has leftover JP: {plain[:40]!r}")
+        o_prev, b_prev = oe, be
+    if orig_data[o_prev:] != built_data[b_prev:]:
+        g_o, g_b = orig_data[o_prev:], built_data[b_prev:]
+        pos = next((i for i, (x, y) in enumerate(zip(g_o, g_b)) if x != y), min(len(g_o), len(g_b)))
+        errs.append(f"{src}: trailing non-text bytes differ at built offset {b_prev + pos:#x} (orig {o_prev + pos:#x})")
+    return errs
+
+
+# NDS header byte spans allowed to change when arm9.bin or NitroFS files change size
+_ALLOWED_HEADER_RANGES = [
+    range(0x02C, 0x030),  # arm9 size
+    range(0x030, 0x034),  # arm7 rom offset
+    range(0x040, 0x044),  # FNT rom offset
+    range(0x048, 0x04C),  # FAT rom offset
+    range(0x068, 0x06C),  # icon/banner rom offset
+    range(0x080, 0x084),  # total used ROM size
+    range(0x15E, 0x160),  # header CRC16
+]
+
+
+def audit_outer_rom(orig_bytes, built_bytes, btree, repacked=None):
+    """Verify outer NDS ROM structure (header, 0x1000 gap, FNT, banner, FAT, trailing 0xFF padding, pack containers)."""
+    errs = []
+    if len(built_bytes) != len(orig_bytes):
+        errs.append(f"outer ROM size {len(built_bytes):#x} != original {len(orig_bytes):#x}")
+
+    # 1. Header + pre-arm9 region (0x000..arm9_off, incl. 0x1000) differs ONLY in permitted repack fields
+    arm9_off = struct.unpack_from("<I", orig_bytes, 0x020)[0]
+    hdr_errs, _ = romdiff.check(orig_bytes[:arm9_off], built_bytes[:arm9_off], _ALLOWED_HEADER_RANGES, [])
+    errs.extend(f"outer header: {e}" for e in hdr_errs)
+
+    # 2. Header CRC16 is valid
+    want_crc = _common.crc16(built_bytes[:0x15E])
+    got_crc = struct.unpack_from("<H", built_bytes, 0x15E)[0]
+    if got_crc != want_crc:
+        errs.append(f"outer header: CRC16 {got_crc:#06x} != computed {want_crc:#06x}")
+
+    # 3. arm9 size header matches unpacked arm9.bin
+    arm9_sz = struct.unpack_from("<I", built_bytes, 0x02C)[0]
+    built_arm9_sz = (btree / "arm9.bin").stat().st_size
+    if arm9_sz != built_arm9_sz:
+        errs.append(f"outer header: arm9 size {arm9_sz:#x} != unpacked arm9.bin {built_arm9_sz:#x}")
+
+    # 4. FNT and icon/banner match original byte-for-byte
+    o_fnt_off, o_fnt_sz = struct.unpack_from("<II", orig_bytes, 0x040)
+    b_fnt_off, b_fnt_sz = struct.unpack_from("<II", built_bytes, 0x040)
+    if b_fnt_sz != o_fnt_sz or built_bytes[b_fnt_off:b_fnt_off + b_fnt_sz] != orig_bytes[o_fnt_off:o_fnt_off + o_fnt_sz]:
+        errs.append("outer ROM: FNT differs from original")
+
+    o_ban_off = struct.unpack_from("<I", orig_bytes, 0x068)[0]
+    b_ban_off = struct.unpack_from("<I", built_bytes, 0x068)[0]
+    if built_bytes[b_ban_off:b_ban_off + 0x840] != orig_bytes[o_ban_off:o_ban_off + 0x840]:
+        errs.append("outer ROM: icon/banner differs from original")
+
+    # 5. Trailing cart padding past header used size (0x80) must be all 0xFF
+    used = struct.unpack_from("<I", built_bytes, 0x080)[0]
+    if used > len(built_bytes):
+        errs.append(f"outer ROM: used size {used:#x} > ROM size {len(built_bytes):#x}")
+    else:
+        tail = built_bytes[used:]
+        if tail != b"\xff" * len(tail):
+            bad_off = next(i for i, b in enumerate(tail) if b != 0xFF)
+            errs.append(f"outer ROM: non-0xFF byte in trailing cart padding at {used + bad_off:#x}")
+
+    # 6. Repacking the verified unpacked tree with orig_bytes must reproduce built_bytes byte-for-byte
+    #    (catches any mutation in FAT, pack container headers, inter-file alignment padding, or outer regions).
+    if repacked is None:
+        repacked = romfs.pack_tree(btree, orig_bytes)
+    if built_bytes != repacked:
+        pos = next((i for i, (a, b) in enumerate(zip(built_bytes, repacked)) if a != b),
+                   min(len(built_bytes), len(repacked)))
+        bval = f"{built_bytes[pos]:02X}" if pos < len(built_bytes) else "--"
+        rval = f"{repacked[pos]:02X}" if pos < len(repacked) else "--"
+        errs.append(f"outer ROM: differs from clean repack at {pos:#x} (built={bval}, expected={rval})")
+    return errs
+
+
+def audit_arm9_jp_left(built_arm9_path):
+    """Run jp_left.py across both the original arm9 text range and the appended 3rd autoload block."""
     errs = []
     jp_left = Path(SKILL) / "scripts" / "jp_left.py"
-    r = subprocess.run(
-        PY + [str(jp_left), str(built_tree / "arm9.bin"), "--sjis", "--range", "EBBF0-FAF60", "--kanji-runs", "--min", "2"],
-        cwd=ROOT, capture_output=True, text=True, encoding="utf-8",
-    )
-    if r.returncode != 0:
-        errs.append(f"jp_left arm9.bin failed (rc {r.returncode}): {(r.stdout + r.stderr).strip()[:400]}")
-
-    keep = load_keep_jp()
-    leftover_fields = []
-    for _, doc in extract_text.load_docs():
-        fmt = doc["format"]
-        src = doc["source"]
-        if fmt == "arm9":
-            continue  # checked above by jp_left + exact arm9 field audit
-        data = (built_tree / src).read_bytes()
-        if fmt == "script":
-            for s, ln, kind, idx, _ in script_fmt.extract_strings(data):
-                text = game_text.decode(data[s:s + ln])
-                plain = TOKEN.sub("", text)
-                if batches.JAPANESE.search(plain) or batches.JP_PUNCT.search(plain):
-                    leftover_fields.append((src, f"{s:05x}", text[:60]))
-        else:
-            rel = src[len("data/_Data/"):]
-            _, fields = extract_text.parse_table(rel, data)
-            for f in fields:
-                if f.id in keep:
-                    continue
-                plain = TOKEN.sub("", f.jp)
-                if batches.JAPANESE.search(plain) or batches.JP_PUNCT.search(plain):
-                    leftover_fields.append((src, f.id, f.jp[:60]))
-    if leftover_fields:
-        errs.append(f"built text leaves have {len(leftover_fields)} untranslated JP field(s), first: {leftover_fields[:5]}")
+    size = built_arm9_path.stat().st_size
+    ranges = ["EBBF0-FAF60"]
+    if size > extract_text.ARM9_AUTOLOAD_OFF:
+        ranges.append(f"{extract_text.ARM9_AUTOLOAD_OFF:X}-{size:X}")
+    for rng in ranges:
+        r = subprocess.run(
+            PY + [str(jp_left), str(built_arm9_path), "--sjis", "--range", rng, "--kanji-runs", "--min", "2"],
+            cwd=ROOT, capture_output=True, text=True, encoding="utf-8",
+        )
+        if r.returncode != 0:
+            errs.append(f"jp_left arm9.bin ({rng}) failed (rc {r.returncode}): {(r.stdout + r.stderr).strip()[:400]}")
     return errs
 
 
@@ -173,9 +436,10 @@ def audit(built_path=BUILT):
             if (otree / name).read_bytes() != (btree / name).read_bytes():
                 errs.append(f"{name} differs from original")
 
-        # 2. arm9.bin romdiff + stale pointers
+        # 2. arm9.bin exact writes, autoload block integrity, pointers, stale pointers, and jp_left
         arm9_errs, ok_diffs, n_writes = audit_arm9((otree / "arm9.bin").read_bytes(), (btree / "arm9.bin").read_bytes())
         errs.extend(arm9_errs)
+        errs.extend(audit_arm9_jp_left(btree / "arm9.bin"))
 
         # 3. NitroFS leaf set and allowed changed leaves
         oleaves = {p.relative_to(otree / "data").as_posix(): p for p in (otree / "data").rglob("*") if p.is_file()}
@@ -183,7 +447,8 @@ def audit(built_path=BUILT):
         if set(oleaves) != set(bleaves):
             errs.append(f"NitroFS leaf set differs: missing={len(set(oleaves) - set(bleaves))}, extra={len(set(bleaves) - set(oleaves))}")
 
-        allowed_text = {doc["source"][len("data/"):] for _, doc in extract_text.load_docs() if doc["source"].startswith("data/")}
+        docs = extract_text.load_docs()
+        allowed_text = {doc["source"][len("data/"):] for _, doc in docs if doc["source"].startswith("data/")}
         kept = kept_graphics()
         expected_gfx = set()
         allowed_gfx = set()
@@ -214,11 +479,22 @@ def audit(built_path=BUILT):
         if missing_gfx:
             errs.append(f"{len(missing_gfx)} redrawn graphics file(s) unchanged in built ROM: {missing_gfx[:10]}")
 
-        # 4. Leftover Japanese in built arm9.bin + built live text leaves
-        errs.extend(audit_leftover_jp(otree, btree))
+        # 4. Field-by-field + unchanged non-text span verification for every live text leaf
+        keep = load_keep_jp()
+        checked_text = 0
+        for _, doc in docs:
+            fmt = doc["format"]
+            src = doc["source"]
+            if fmt == "arm9":
+                continue
+            errs.extend(audit_text_leaf(src, fmt, (otree / src).read_bytes(), (btree / src).read_bytes(), doc, keep))
+            checked_text += 1
 
-        print(f"rom audit: arm9 {ok_diffs} allowed byte diffs ({n_writes} exact writes), "
-              f"NitroFS {len(changed_leaves)} changed leaves ({len(changed_leaves & allowed_text)} text, "
+        # 5. Outer ROM structure + clean repack verification
+        errs.extend(audit_outer_rom(orig_bytes, built_bytes, btree))
+
+        print(f"rom audit: arm9 {ok_diffs} exact byte diffs ({n_writes} writes), "
+              f"NitroFS {len(changed_leaves)} changed leaves ({checked_text} text verified, "
               f"{len(changed_leaves & expected_gfx)}/{len(expected_gfx)} redrawn gfx, "
               f"{len(changed_leaves & (allowed_gfx - expected_gfx))} NSCR), {len(errs)} error(s)")
     return errs

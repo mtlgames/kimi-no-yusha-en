@@ -1,0 +1,5 @@
+# Entries intentionally kept in their original encoding (checked by tools/batches.py lint and tools/rom_audit.py).
+# Format: <entry id> <reason>
+arm9:0ef854 full-width 12 px stat-separator space in 8-byte stack buffer (0x0205A690)
+arm9:0ef858 full-width 12 px stat-separator space in 8-byte stack buffer (0x0205A690)
+arm9:0f0704 fixed-width box-drawing corner glyph (U+221F) with no plain ASCII equivalent

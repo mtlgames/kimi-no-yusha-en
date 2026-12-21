@@ -26,9 +26,9 @@ TownObjM_Talk.NCBR.c0	Who will you talk to?	menu-button rect=29,5,120,15 ink=15 
 #H TownObjCommon.NCGR.c11	Quests	P rect=10,4,60,12 ink=143 edge=129 aa=0 size=13
 #H TownObjCommon.NCGR.c11	 	P rect=10,16,47,3 fill=paper:141 ink=143 edge=129
 #H TownObjCommon.NCGR.c27	Buy	P rect=10,4,60,12 ink=143 edge=129 aa=0 size=13
-#H TownObjCommon.NCGR.c27	 	P rect=10,16,35,3 fill=paper:141 ink=143 edge=129
+#H TownObjCommon.NCGR.c27	 	P rect=10,16,47,3 fill=paper:141 ink=143 edge=129
 #H TownObjCommon.NCGR.c28	Quests	P rect=10,4,60,12 ink=143 edge=129 aa=0 size=13
-#H TownObjCommon.NCGR.c28	 	P rect=10,16,35,3 fill=paper:141 ink=143 edge=129
+#H TownObjCommon.NCGR.c28	 	P rect=10,16,47,3 fill=paper:141 ink=143 edge=129
 #H TownObjCommon.NCGR.c22	x	R rect=0,0,16,16 ink=168 edge=162 radius=1 size=12
 #H TownObjCommon.NCGR.c23	Price	R rect=0,0,32,16 ink=168 edge=162 radius=1 size=10
 #H TownObjCommon.NCGR.c24	Qty	R rect=0,0,32,16 ink=168 edge=162 radius=1 size=10
@@ -38,9 +38,9 @@ TownObjM_Talk.NCBR.c0	Who will you talk to?	menu-button rect=29,5,120,15 ink=15 
 #H TownObjCommon.NCBR.c11	Quests	P rect=10,4,60,12 ink=143 edge=129 aa=0 size=13
 #H TownObjCommon.NCBR.c11	 	P rect=10,16,47,3 fill=paper:141 ink=143 edge=129
 #H TownObjCommon.NCBR.c27	Buy	P rect=10,4,60,12 ink=143 edge=129 aa=0 size=13
-#H TownObjCommon.NCBR.c27	 	P rect=10,16,35,3 fill=paper:141 ink=143 edge=129
+#H TownObjCommon.NCBR.c27	 	P rect=10,16,47,3 fill=paper:141 ink=143 edge=129
 #H TownObjCommon.NCBR.c28	Quests	P rect=10,4,60,12 ink=143 edge=129 aa=0 size=13
-#H TownObjCommon.NCBR.c28	 	P rect=10,16,35,3 fill=paper:141 ink=143 edge=129
+#H TownObjCommon.NCBR.c28	 	P rect=10,16,47,3 fill=paper:141 ink=143 edge=129
 #H TownObjCommon.NCBR.c22	x	R rect=0,0,16,16 ink=168 edge=162 radius=1 size=12
 #H TownObjCommon.NCBR.c23	Price	R rect=0,0,32,16 ink=168 edge=162 radius=1 size=10
 #H TownObjCommon.NCBR.c24	Qty	R rect=0,0,32,16 ink=168 edge=162 radius=1 size=10

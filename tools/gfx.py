@@ -416,6 +416,15 @@ def diff_cell(g, ed, name, cell, png):
             o, si = covers[k][0]
             _, bpp = g.obj_start(o)
             if bpp == 4:
+                # Walk front-to-back through transparent upper pieces to reach a lower piece in idx's bank
+                # (e.g. a badge overlay with transparent holes over a shared button tile in another bank).
+                for o2, s2 in covers[k]:
+                    _, bpp2 = g.obj_start(o2)
+                    if bpp2 == 4 and (idx >> 4) == o2["pal"]:
+                        o, si, bpp = o2, s2, bpp2
+                        break
+                    if g.px[s2] != 0:
+                        break
                 if (idx >> 4) != o["pal"]:
                     # allow matching colour in the piece's bank if drawn with another bank's duplicate colour
                     rgb = g.pal[idx]
@@ -652,7 +661,7 @@ def apply(tree, gfx_dir=None):
     for group in {j[0] for j in jobs}:
         for r in survey_rows(group):
             rows[(group, Path(r["source"]).name)] = r["source"]
-    docs, edits, touched = {}, {}, {}
+    docs, edits, touched, cell_inputs = {}, {}, {}, {}
     for group, png in jobs:
         name = png.stem
         fname, cell = split_name(name)
@@ -667,6 +676,7 @@ def apply(tree, gfx_dir=None):
             if cell is None or not g.cell_ok(cell):
                 raise GfxError(f"{png}: {fname} needs a name like {fname}.cN for an existing cell")
             n = diff_cell(g, ed, name, cell, png)
+            cell_inputs.setdefault(src, []).append((name, cell, png))
         elif g.kind == "screen":
             n = diff_screen(g, ed, name, png)
         else:
@@ -684,6 +694,19 @@ def apply(tree, gfx_dir=None):
                 g.scr_path.write_bytes(newscr)
         for idx, (v, _) in ed.writes.items():
             g.px[idx] = v
+        # Verify every input cell PNG matches the rebuilt cell (catches silent shared-tile drift when one cell
+        # left a pixel unchanged while another cell sharing the same tile edited it).
+        for name, cell, png in cell_inputs.get(src, ()):
+            after = g.cell_values(cell)
+            idx_img = load_indexed(png, g.pal)
+            if idx_img is not None:
+                _, _, want = idx_img
+                diffs = sum(1 for a, b in zip(after, want) if a != b)
+            else:
+                _, _, _, rgbs = load_png(png, g.pal)
+                diffs = sum(1 for a, rgb in zip(after, rgbs) if tuple(g.pal[a]) != tuple(rgb[:3]))
+            if diffs:
+                raise GfxError(f"{g.name}: {name} differs from rebuilt cell after all edits ({diffs} px; shared tile mismatch)")
         new = g.commit()
         if new != g.path.read_bytes():
             g.path.write_bytes(new)

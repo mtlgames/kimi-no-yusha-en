@@ -126,8 +126,21 @@ def declared(group):
     return areas
 
 
+def ensure_orig(group, name):
+    """Export gfx/orig/<group> from the verified dump if the expected original PNG is missing."""
+    p = ORIG / group / f"{name}.png"
+    if p.is_file():
+        return p
+    sys.path.insert(1, str(ROOT / "tools"))
+    import gfx
+    gfx.export(group)
+    if not p.is_file():
+        raise FileNotFoundError(f"missing original graphic after export: {p}")
+    return p
+
+
 def misses(group, name, rects):
-    a = Image.open(ORIG / group / f"{name}.png").convert("RGB")
+    a = Image.open(ensure_orig(group, name)).convert("RGB")
     b = Image.open(OUT / group / f"{name}.png").convert("RGB")
     if a.size != b.size:
         return [("size", a.size, b.size)]

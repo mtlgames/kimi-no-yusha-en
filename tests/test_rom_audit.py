@@ -1,0 +1,257 @@
+"""Regression and negative tests for Phase 7 checks:
+- ARM9 audit rejects mutations in battle canvas, helpers, relocated strings, autoload table, pointers, and length.
+- Text-leaf & outer-ROM audit reject non-text byte flips (ArmorParam numeric tails, script opcodes) and outer ROM
+  mutations (0x1000 gap, trailing 0xFF padding).
+- Format-string width expansion derives widths from the actual argument tables (not hardcoded 18) and tests arm9_gear.
+- Control-code parser validates complete multi-part commands ({esc:09}{esc:XX}, {esc:0c}{esc:XX}{esc:YY}), rejects
+  reversed/missing arguments, and counts standalone icons at 2 cells (12 px).
+- Full-width Latin labels are flagged by batches.needs_english while control-only entries are excluded.
+"""
+import json
+import shutil
+import struct
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+
+ROM = ROOT / "rom" / "Kimi no Yusha (Japan).nds"
+
+
+@pytest.fixture(scope="module")
+def orig_tree(tmp_path_factory):
+    fast = ROOT / "work" / "extract_fs"
+    if (fast / "arm9.bin").is_file():
+        return fast
+    if not ROM.is_file():
+        pytest.skip("no dump in rom/")
+    import check_rom
+    import romfs
+    check_rom.check()
+    out = tmp_path_factory.mktemp("fs")
+    romfs.unpack(ROM.read_bytes(), out)
+    return out
+
+
+@pytest.fixture(scope="module")
+def built_arm9_pair(orig_tree, tmp_path_factory):
+    import arm9patch
+    import extract_text
+    import game_text
+
+    orig_arm9 = (orig_tree / "arm9.bin").read_bytes()
+    fields = extract_text.parse_arm9(orig_arm9)
+    arm9_doc = json.loads((ROOT / "script" / "arm9.json").read_text(encoding="utf-8"))
+    edits = {e["id"]: game_text.encode_en(e["en"]) for e in arm9_doc["entries"] if e.get("en")}
+    patched = extract_text._apply_arm9(orig_arm9, fields, edits)
+    tmp = tmp_path_factory.mktemp("arm9")
+    (tmp / "arm9.bin").write_bytes(patched)
+    arm9patch.apply(tmp)
+    built_arm9 = (tmp / "arm9.bin").read_bytes()
+    return orig_arm9, built_arm9
+
+
+def test_arm9_audit_clean_passes(built_arm9_pair):
+    import rom_audit
+    orig_arm9, built_arm9 = built_arm9_pair
+    errs, ok_diffs, n_writes = rom_audit.audit_arm9(orig_arm9, built_arm9)
+    assert not errs, errs
+    assert ok_diffs > 0 and n_writes > 200
+
+
+@pytest.mark.parametrize("label,mutate", [
+    ("zero_battle_helper", lambda b: b.__setitem__(slice(0xFCCE0, 0xFCCE4), b"\0\0\0\0")),
+    ("zero_relocated_string", lambda b: b.__setitem__(slice(0xFCD00, 0xFCD04), b"\0\0\0\0")),
+    ("zero_3rd_autoload_dest", lambda b: b.__setitem__(slice(len(b) - 12, len(b) - 8), b"\0\0\0\0")),
+    ("corrupt_battle_canvas", lambda b: b.__setitem__(0xFB2E0 + 0x10, 0xAB)),
+    ("append_arbitrary_5_bytes", lambda b: b.extend(b"\x11\x22\x33\x44\x55")),
+    ("append_ff_5_bytes", lambda b: b.extend(b"\xff" * 5)),
+])
+def test_arm9_audit_rejects_mutations(built_arm9_pair, label, mutate):
+    import rom_audit
+    orig_arm9, built_arm9 = built_arm9_pair
+    bad = bytearray(built_arm9)
+    mutate(bad)
+    errs, _, _ = rom_audit.audit_arm9(orig_arm9, bytes(bad))
+    assert errs, f"audit_arm9 unexpectedly accepted mutation: {label}"
+
+
+def test_arm9_audit_rejects_bad_relocated_pointer(built_arm9_pair):
+    import extract_text
+    import rom_audit
+    orig_arm9, built_arm9 = built_arm9_pair
+    # Corrupt the pointer to a relocated arm9 string (arm9:0eeb74 'はい' -> 'Yes' or a longer relocated string)
+    fields = extract_text.parse_arm9(orig_arm9)
+    arm9_doc = json.loads((ROOT / "script" / "arm9.json").read_text(encoding="utf-8"))
+    by_id = {f.id: f for f in fields}
+    reloc_f = next(by_id[e["id"]] for e in arm9_doc["entries"]
+                   if e.get("en") and len(e["en"].encode("ascii")) > len(by_id[e["id"]].raw))
+    bad = bytearray(built_arm9)
+    ptr_off = reloc_f.refs[0] - extract_text.ARM9_BASE
+    struct.pack_into("<I", bad, ptr_off, extract_text.ARM9_BASE + reloc_f.offset)
+    errs, _, _ = rom_audit.audit_arm9(orig_arm9, bytes(bad))
+    assert errs
+
+
+def test_text_leaf_audit_rejects_armorparam_non_text_flip(orig_tree):
+    import extract_text
+    import game_text
+    import rom_audit
+
+    src = "data/_Data/System/ItemData/ArmorParam.dat"
+    rel = "System/ItemData/ArmorParam.dat"
+    doc = json.loads((ROOT / "script" / "System" / "ItemData" / "ArmorParam.json").read_text(encoding="utf-8"))
+    orig_data = (orig_tree / src).read_bytes()
+    _, fields = extract_text.parse_table(rel, orig_data)
+    edits = {e["id"]: game_text.encode_en(e["en"]) for e in doc["entries"] if e.get("en")}
+    built_data = extract_text.rebuild_with_fields(orig_data, fields, edits)
+    assert rom_audit.audit_text_leaf(src, "param", orig_data, built_data, doc) == []
+
+    # Flip the first non-text byte immediately following ArmorParam:033
+    _, bfields = extract_text.parse_table(rel, built_data)
+    f33 = next(f for f in bfields if f.id == "System/ItemData/ArmorParam:033")
+    tail_off = f33.offset + len(f33.raw)
+    bad = bytearray(built_data)
+    bad[tail_off] ^= 1
+    errs = rom_audit.audit_text_leaf(src, "param", orig_data, bytes(bad), doc)
+    assert errs and "non-text bytes" in errs[0]
+
+    # Corrupt the English field itself
+    wrong_edits = dict(edits)
+    wrong_edits["System/ItemData/ArmorParam:033"] = b"Wrong Armor Name"
+    wrong_data = extract_text.rebuild_with_fields(orig_data, fields, wrong_edits)
+    errs2 = rom_audit.audit_text_leaf(src, "param", orig_data, wrong_data, doc)
+    assert errs2 and "ArmorParam:033" in errs2[0]
+
+
+def test_text_leaf_audit_rejects_script_opcode_flip(orig_tree):
+    import extract_text
+    import game_text
+    import rom_audit
+    import script_fmt
+
+    src = "data/_Data/Event/Chapter/Chapter.dat/Chapter00.dat"
+    doc = json.loads((ROOT / "script" / "Event" / "Chapter" / "Chapter.dat" / "Chapter00.json").read_text(encoding="utf-8"))
+    orig_data = (orig_tree / src).read_bytes()
+    strings = script_fmt.extract_strings(orig_data)
+    by_start = {s: (s, ln, kind, idx) for s, ln, kind, idx, _ in strings}
+    edits = {}
+    for e in doc["entries"]:
+        if e.get("en"):
+            s = int(e["id"].rsplit(":", 1)[1].split(".")[0], 16)
+            st, _, kind, idx = by_start[s]
+            edits[(st, kind, idx)] = game_text.encode_en(e["en"])
+    built_data = script_fmt.rebuild(orig_data, edits)
+    assert rom_audit.audit_text_leaf(src, "script", orig_data, built_data, doc) == []
+
+    # Flip a non-text argument byte inside the first opcode-03 command header (byte a/b/c)
+    cmds = script_fmt.parse(built_data)
+    msg_cmd = next(c for c in cmds if c["op"] == 0x03)
+    bad = bytearray(built_data)
+    bad[msg_cmd["off"] + 2] ^= 1
+    errs = rom_audit.audit_text_leaf(src, "script", orig_data, bytes(bad), doc)
+    assert errs
+
+
+@pytest.mark.skipif(not ROM.is_file(), reason="no dump in rom/")
+def test_outer_rom_audit_rejects_header_gap_and_padding_flips(orig_tree, tmp_path):
+    import rom_audit
+    import romfs
+
+    orig_bytes = ROM.read_bytes()
+    # Repack clean orig_tree once -> byte-identical outer ROM passes audit_outer_rom
+    clean = romfs.pack_tree(orig_tree, orig_bytes)
+    assert rom_audit.audit_outer_rom(orig_bytes, clean, orig_tree, repacked=clean) == []
+
+    # Flip byte at ROM offset 0x1000 (outside NitroFS files)
+    bad_1000 = bytearray(clean)
+    bad_1000[0x1000] ^= 1
+    errs = rom_audit.audit_outer_rom(orig_bytes, bytes(bad_1000), orig_tree, repacked=clean)
+    assert errs and any("0x001000" in e or "0x1000" in e for e in errs)
+
+    # Flip a byte in trailing 0xFF cart padding
+    bad_tail = bytearray(clean)
+    bad_tail[-1] = 0xFE
+    errs2 = rom_audit.audit_outer_rom(orig_bytes, bytes(bad_tail), orig_tree, repacked=clean)
+    assert errs2 and any("trailing cart padding" in e for e in errs2)
+
+    # Flip a byte inside FAT (caught by clean repack comparison)
+    fat_off = struct.unpack_from("<I", clean, 0x048)[0]
+    bad_fat = bytearray(clean)
+    bad_fat[fat_off] ^= 1
+    errs3 = rom_audit.audit_outer_rom(orig_bytes, bytes(bad_fat), orig_tree, repacked=clean)
+    assert errs3 and any("differs from clean repack" in e for e in errs3)
+
+
+def test_format_widths_derived_from_actual_tables(tmp_path):
+    import batches
+    import export_boxes
+
+    export_boxes.clear_arg_width_cache()
+    # Sleipnir Light Armor (ArmorParam:033) is 20 chars -> Gear: %s must measure 26, not 24!
+    assert export_boxes.format_arg_width("arm9:0f8634") == 20
+    assert export_boxes.format_arg_width("arm9:0f8660") == 20
+    assert len(export_boxes.drawn_text("Gear: %s", is_en=True, entry_id="arm9:0f8634")) == 26
+    assert len(export_boxes.drawn_text("%s B%dF", is_en=True, entry_id="arm9:0eeb28")) == 24
+
+    # If placed in the 24-cell arm9_label group, Gear: %s MUST fail width_problems
+    entry_label = {"id": "arm9:0f8634", "jp": "【装備：%s】", "box": "arm9_label"}
+    assert batches.width_problems(entry_label, "Gear: %s")
+    # In its own verified arm9_gear group (36 cells), Gear: %s (26 cells) fits
+    entry_gear = {"id": "arm9:0f8634", "jp": "【装備：%s】", "box": "arm9_gear"}
+    assert batches.width_problems(entry_gear, "Gear: %s") == []
+
+    # Dynamic derivation: lengthening ArmorParam:033 in a temp script dir increases drawn width automatically
+    sdir = tmp_path / "script"
+    (sdir / "System" / "ItemData").mkdir(parents=True)
+    for name in ("WeaponParam.json", "ArmorParam.json", "AccessoryParam.json"):
+        shutil.copyfile(ROOT / "script" / "System" / "ItemData" / name, sdir / "System" / "ItemData" / name)
+    ap = sdir / "System" / "ItemData" / "ArmorParam.json"
+    doc = json.loads(ap.read_text(encoding="utf-8"))
+    for e in doc["entries"]:
+        if e["id"] == "System/ItemData/ArmorParam:033":
+            e["en"] = "A" * 25
+    ap.write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+    assert export_boxes.format_arg_width("arm9:0f8634", script_dir=sdir) == 25
+    assert len(export_boxes.drawn_text("Gear: %s", is_en=True, entry_id="arm9:0f8634", script_dir=sdir)) == 31
+
+
+def test_control_code_parser_rejects_broken_and_reversed_commands():
+    import batches
+    import export_boxes
+    import game_text
+
+    # Reversing {esc:09}{esc:20} -> {esc:20}{esc:09} (review repro on Town12 Top/01:001f0) must fail
+    entry = {"id": "Event/Town/Town12/Top/Top.dat/01:001f0", "jp": "{esc:09}{esc:20}……", "box": "script_msg"}
+    probs = batches.problems(entry, "{esc:20}{esc:09}...", [])
+    assert any("broken control code" in p for p in probs), probs
+    assert any("control codes differ" in p for p in probs), probs
+
+    # Valid delay pairs pass cleanly and draw 0 cells
+    assert batches.problems(entry, "{esc:09}{esc:20}...", []) == []
+    assert export_boxes.drawn_text("{esc:09}{esc:20}...", is_en=True) == "..."
+    assert game_text.control_commands("{esc:09}{esc:09}hi") == (["{esc:09}{esc:09}"], [])
+    assert game_text.control_commands("{esc:09}{esc:0c}hi") == (["{esc:09}{esc:0c}"], [])
+
+    # Missing arguments rejected
+    _, errs_09 = game_text.control_commands("{esc:09}hi")
+    assert errs_09
+    _, errs_0c = game_text.control_commands("{esc:0c}{esc:10}hi")
+    assert errs_0c
+
+    # Standalone icon (0D or >10 not preceded by 09/0C) counts as 2 cells (12 px)
+    assert len(export_boxes.drawn_text("{esc:20}abc", is_en=True)) == 5
+    assert len(export_boxes.drawn_text("{esc:0d}abc", is_en=True)) == 5
+    assert len(export_boxes.drawn_text("{esc:0f}{esc:0e}{esc:10}", is_en=True)) == 6
+
+
+def test_needs_english_catches_fullwidth_labels_and_excludes_control_only():
+    import batches
+
+    assert batches.needs_english({"id": "arm9:0ecc10", "jp": "Ｂ３１Ｆ", "en": ""})
+    assert batches.needs_english({"id": "arm9:0ef7f4", "jp": "ＨＰ", "en": ""})
+    assert not batches.needs_english({"id": "arm9:0ecc10", "jp": "Ｂ３１Ｆ", "en": "B31F"})
+    assert not batches.needs_english({"id": "Event/x:0001", "jp": "{esc:0F}{esc:0E}{esc:10}", "en": ""})

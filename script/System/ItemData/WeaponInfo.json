@@ -527,7 +527,7 @@
   {
    "id": "System/ItemData/WeaponInfo:087",
    "jp": "稲妻を意味するハンマー",
-   "en": "Hammer whose name means thunder",
+   "en": "Hammer named for lightning",
    "max": 65535
   },
   {
@@ -569,7 +569,7 @@
   {
    "id": "System/ItemData/WeaponInfo:094",
    "jp": "風の流れを読み先制攻撃確率アップ",
-   "en": "Reads wind; raises first-strike",
+   "en": "Boosts first-strike chance",
    "max": 65535
   },
   {
@@ -779,7 +779,7 @@
   {
    "id": "System/ItemData/WeaponInfo:129",
    "jp": "難解な言語と筆致。読むと眠くなる",
-   "en": "Dense arcane text; causes sleep",
+   "en": "Dense prose makes you sleepy",
    "max": 65535
   },
   {

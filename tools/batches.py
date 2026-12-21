@@ -40,6 +40,7 @@ MAX_ENTRIES = 150
 STUB = 6  # a multi-line entry's last line shorter than this is an orphaned word
 JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 JP_PUNCT = re.compile(r"[、。！？…・―～「」『』（）【】♪]")
+NON_ASCII = re.compile(r"[^\x00-\x7F]")
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
@@ -143,10 +144,12 @@ def write_doc(path, doc):
 
 
 def needs_english(entry):
-    """JP holding Japanese kana/kanji OR visible Japanese punctuation (e.g. `！？`, `………`, `？？？`) needs English
-    under glossary.md's ASCII rule; control-only records (`{esc:09}...`) and plain ASCII stay excluded."""
+    """JP holding Japanese kana/kanji, Japanese punctuation, or visible full-width Latin/digits/symbols needs
+    English under glossary.md's ASCII rule; control-only records (`{esc:0F}...`) stay excluded separately."""
     plain = TOKEN.sub("", entry.get("jp") or "")
-    return bool(JAPANESE.search(plain) or JP_PUNCT.search(plain)) and not entry.get("en")
+    if not plain:
+        return False
+    return bool(JAPANESE.search(plain) or JP_PUNCT.search(plain) or NON_ASCII.search(plain)) and not entry.get("en")
 
 
 def group_of(entry):
@@ -173,7 +176,7 @@ BOXES = {
     "quest_summary": (36, 3), "epilogue_name": (22, 1), "epilogue_desc": (18, 9), "help_title": (22, 1),
     "help_body": (36, 3), "chapter_num": (12, 1), "story_title": (24, 1), "arm9_symbol": (2, 1),
     "arm9_auto": (6, 1), "arm9_short": (10, 1), "arm9_party_name": (10, 1), "arm9_label": (24, 2),
-    "arm9_popup": (38, 3),
+    "arm9_gear": (36, 1), "arm9_popup": (38, 3),
 }
 CENTER_BYTES = 220  # centred narration: TextWindow::Center adds 1B 0C 1B x 1B y per line into a 256 B buffer
 
@@ -192,12 +195,13 @@ def box_limit(entry):
     return cells, max(rows, len(lines(entry["jp"]))) if cells else 0
 
 
-def lines(en):
-    """The English as the box shows it, one string per line (export_boxes.drawn_text: em-dash codes 2 cells, %d two
-    digits, %s an 18-cell name)."""
+def lines(en, entry=None):
+    """The English as the box shows it, one string per line (export_boxes.drawn_text: em-dash & standalone icons
+    2 cells, %d two digits, %s expanded to the actual widest value of that format's argument table)."""
     sys.path.insert(1, str(ROOT / "tools"))
     import export_boxes
-    return export_boxes.drawn_text(en, is_en=True).split("\\n")
+    eid = entry.get("id") if isinstance(entry, dict) else None
+    return export_boxes.drawn_text(en, is_en=True, entry_id=eid).split("\\n")
 
 
 def width(line, entry):
@@ -218,7 +222,7 @@ def width_problems(entry, en):
     """Over the box's cells per line or lines per box, or over the field's byte budget."""
     out = []
     cells, rows = box_limit(entry)
-    shown = lines(en)
+    shown = lines(en, entry)
     if cells and (wide := [line for line in shown if width(line, entry) > cells]):
         out.append(f"over the {cells}-cell line limit ({max(len(x) for x in wide)}): {wide[0]!r}")
     if rows and len(shown) > rows:
@@ -325,8 +329,14 @@ def problems(entry, en, terms):
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
     if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
-    want = Counter(t.lower() for t in TOKEN.findall(jp) if not free(t))  # [color 0f] == [color 0F]
-    have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
+    sys.path.insert(1, str(ROOT / "tools"))
+    import game_text
+    want_cmds, _ = game_text.control_commands(jp)
+    have_cmds, en_ctrl_errs = game_text.control_commands(en)
+    for err in en_ctrl_errs:
+        out.append(f"broken control code: {err}")
+    want = Counter(c for c in want_cmds if not free(c))
+    have = Counter(c for c in have_cmds if not free(c))
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
@@ -593,7 +603,7 @@ def fit(text, box=None, key=None):
     entry = index().get(key) if key else next((e for e in index().values() if e.get("box") == box), None) if box else {}
     if entry is None:
         sys.exit(f"no entry {key!r}" if key else f"no entry has box {box!r}")
-    for line in lines(text):
+    for line in lines(text, entry):
         print(f"{width(line, entry):5}  {line}")
     bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
     print(f"limit {limit_label(entry) or 'none'} cells x lines, {entry.get('max') or 'no'} bytes: "

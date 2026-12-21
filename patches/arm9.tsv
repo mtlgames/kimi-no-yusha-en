@@ -11,3 +11,4 @@
 020374E0	752f84e2	987e07eb	battle canvas InitCanvas buf r4+0x1D4 -> bl 0x02216F48 (0x02215540)
 0203A7D4	750f80e2	d97107eb	battle canvas VRAM upload src r0+0x1D4 -> bl 0x02216F40 (0x02215540)
 0203A7D8	5b2da0e3	1a2ca0e3	battle canvas VRAM upload size 0x16C0 -> 0x1A00 (208 tiles)
+020CA59C	c020a0e10c00a0e3	0020a0e10600a0e3	gear popup width (strlen/2)*12 -> strlen*6 so odd-length English names do not touch the right border
