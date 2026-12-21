@@ -413,28 +413,32 @@
    "jp": "そう、最初は{esc:09}{esc:20}…{esc:09}{esc:02}{nl}おとうさまが読んでくださった{nl}一冊の絵本がキッカケ。",
    "en": "It all started{esc:09}{esc:20}...{esc:09}{esc:02}{nl}with a picture book{nl}Father read to me.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0146a",
    "jp": "絵本の中の勇者さまみたいに、{nl}わたしも世界を救って、{nl}みんなが平和に暮らせるように！",
    "en": "Like the Hero in the picture book,{nl}I would save the world too, so{nl}everyone could live in peace!",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:014c7",
    "jp": "そう思って、勇者さまをお助けする{nl}ソルシィエになるって{nl}決めたんだっけ…。",
    "en": "That's why I decided to become{nl}a Sorciere and help the Hero...{nl}I remember now.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:0151a",
    "jp": "最初、おとうさまには反対されたけど{esc:09}{esc:20}。{esc:09}{esc:02}{nl}それでも、わたしは{esc:0F}{esc:0E}{esc:10}",
    "en": "At first, Father was against it{esc:09}{esc:20}.{esc:09}{esc:02}{nl}But even so, I{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Town/Town02/Talk/Talk.dat/Chara09Lv01:015c0",

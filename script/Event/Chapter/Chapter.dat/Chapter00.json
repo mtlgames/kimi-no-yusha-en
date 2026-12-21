@@ -7,161 +7,184 @@
    "jp": "遥か昔{esc:0F}{esc:0E}{esc:10}",
    "en": "Long, long ago{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:00079",
    "jp": "神が創り治めた大地、{nl}浮遊大陸ミディアリアス。",
    "en": "A land created and ruled by God:{nl}the floating continent of Midiarias.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:000be",
    "jp": "人々が平和に暮らすこの世界に{nl}いずこからか、魔王と呼ばれる{nl}邪悪な存在が現れた。",
    "en": "From parts unknown, an evil being{nl}called the Demon King appeared in{nl}a world where people lived in peace.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:00124",
    "jp": "神と魔王。{nl}相容れぬ二つの意思。",
    "en": "God and the Demon King.{nl}Two wills that could never coexist.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:0015b",
    "jp": "神はこの邪悪から世界を守るため。{nl}魔王は世界の全てを奪うため。",
    "en": "God, to shield the world from evil.{nl}The Demon King, to take it all.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:001b0",
    "jp": "かくして、{nl}世界の覇権をかけた戦いが始まった。",
    "en": "And so began a war{nl}for dominion over the world.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:001f5",
    "jp": "戦いは長きに渡り…{nl}大陸は麻のように乱れた。",
    "en": "The war dragged on and on...{nl}and the continent fell into chaos.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:00238",
    "jp": "これを憂いた神は、{nl}大陸の救済にも力を使い、{nl}徐々に劣勢に立たされていった。",
    "en": "Grieved by this, God poured power{nl}into saving the continent as well,{nl}and little by little lost ground.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:0029a",
    "jp": "魔王率いる魔物たちによって{nl}日に日に奪われ、{nl}闇に包まれてゆく世界。",
    "en": "Day by day, the monsters led by the{nl}Demon King seized more of the world,{nl}and darkness swallowed it.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:002f4",
    "jp": "人々が絶望の淵に立たされた{nl}まさにその時、このミディアリアスに、{nl}一人の戦士が舞い降りた。",
    "en": "Just as the people stood at the{nl}edge of despair, a lone warrior{nl}descended upon Midiarias.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:0037f",
    "jp": "その手には星の力を宿すセイケンを。{nl}その身、その脚には聖なる武具を。",
    "en": "The warrior held a holy sword imbued{nl}with the power of the stars and wore{nl}sacred armor on both body and legs.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:003da",
    "jp": "その神々しい出で立ちの戦士を{nl}人々は誰からともなく、神の使い{esc:0F}{esc:10}",
    "en": "Before long, people came to call{nl}that warrior of divine bearing{nl}God's envoy{esc:0F}{esc:10}",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:00431",
    "jp": "勇者と呼んだ。",
    "en": "the Hero.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:00457",
    "jp": "セイケンが振るわれるたび、{nl}大陸を包む闇はかき消され、{nl}ついには魔王も大地に封印された。",
    "en": "Each swing of the holy sword swept{nl}the gloom from the land, and at last{nl}the Demon King was sealed below.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:004c5",
    "jp": "永き戦いに終止符が打たれたのだ。",
    "en": "The long war had come to an end.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:004fd",
    "jp": "やがて、世界に、{nl}復興の兆しが見えたころ、{nl}勇者は大陸からその姿を消した。",
    "en": "In time, as the world began{nl}to show signs of recovery,{nl}the Hero vanished from the land.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:0055d",
    "jp": "人々は、天に帰った勇者を称え{nl}星の勇者と呼び習わすことになる。",
    "en": "The people praised the Hero who had{nl}returned to the heavens, and came{nl}to call him the Star Hero.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:005b2",
    "jp": "また、大陸を守るため、{nl}勇者とともに戦った住人たちも、{nl}星の従者と呼ばれ称えられた。",
    "en": "The folk who fought beside the Hero{nl}to defend the land were honored too,{nl}and called the Star Servants.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:0061c",
    "jp": "封じられた魔王が力を取り戻さんとき、{nl}星の勇者が再び降り立ち、{nl}魔を払い世界を救うだろう。",
    "en": "When the sealed Demon King regains{nl}his power, the Star Hero shall come{nl}again to banish evil and save all.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:0068c",
    "jp": "語られた詩歌は{nl}いつしか伝説となり{esc:0F}{esc:0E}{esc:10}",
    "en": "In time, the verses passed down{nl}became legend{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:006cb",
    "jp": "星の勇者は{nl}今も人々の心に生き続けている。",
    "en": "and the Star Hero lives on{nl}in people's hearts to this day.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:0070c",
    "jp": "こうして、ミディアリアスは{nl}多くの犠牲を払いながらも、{nl}平和を取り戻したのだった。",
    "en": "And so, at the cost of{nl}many sacrifices, Midiarias{nl}regained its peace.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter00:00774",
    "jp": "そして{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "en": "And then{esc:0F}{esc:0E}{esc:0E}{esc:10}",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   }
  ]
 }

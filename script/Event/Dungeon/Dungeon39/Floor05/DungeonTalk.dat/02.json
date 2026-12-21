@@ -602,7 +602,8 @@
    "jp": "{esc:09}{esc:06}………………{esc:09}{esc:20}…{nl}{esc:09}{esc:06}勇者よ…{esc:09}{esc:20}…{esc:09}{esc:06}勇者の子よ。",
    "en": "{esc:09}{esc:06}..................{esc:09}{esc:20}...{nl}{esc:09}{esc:06}Hero...{esc:09}{esc:20}...{esc:09}{esc:06}young Hero.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01ba8",
@@ -616,7 +617,8 @@
    "jp": "{esc:09}{esc:06}私は、人の心の想いを映し出す{esc:09}{esc:20}。{nl}{esc:09}{esc:06}今のおまえの{esc:09}{esc:20}、{esc:09}{esc:06}一番強い願い…{esc:09}{esc:20}。{nl}{esc:09}{esc:06}それがこの{esc:09}{esc:20}…{esc:09}{esc:06}姿…。",
    "en": "{esc:09}{esc:06}I mirror what lies in the heart{esc:09}{esc:20}.{nl}{esc:09}{esc:06}Your deepest wish{esc:09}{esc:20}...{esc:09}{esc:06} right now..{esc:09}{esc:20}.{nl}{esc:09}{esc:06}has given me{esc:09}{esc:20}...{esc:09}{esc:06} this form...",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01ca7",
@@ -630,14 +632,16 @@
    "jp": "{esc:09}{esc:06}私は{esc:09}{esc:20}、{esc:09}{esc:06}この世に命あるものを{nl}{esc:09}{esc:06}一番強く{esc:09}{esc:20}、{esc:09}{esc:06}映し…出す…{esc:09}{esc:20}。{nl}{esc:09}{esc:06}安…する…よい{esc:09}{esc:20}…{esc:09}{esc:06}あの少年は…。",
    "en": "{esc:09}{esc:06}I{esc:09}{esc:20}...{esc:09}{esc:06} reflect most clearly{nl}{esc:09}{esc:06}those who{esc:09}{esc:20}...{esc:09}{esc:06} live in this world..{esc:09}{esc:20}.{nl}{esc:09}{esc:06}Be at...ease{esc:09}{esc:20}...{esc:09}{esc:06}that boy...",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01d91",
    "jp": "{esc:09}{esc:06}ど…こ……で…{esc:09}{esc:20}。{nl}{esc:09}{esc:06}…{esc:09}{esc:20}…{esc:09}{esc:06}生……て…いる…。",
    "en": "{esc:09}{esc:06}some...where......{esc:09}{esc:20}.{nl}{esc:09}{esc:06}...{esc:09}{esc:20}...{esc:09}{esc:06}is...a...live...",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01df8",
@@ -651,7 +655,8 @@
    "jp": "{esc:09}{esc:06}力が{esc:09}{esc:20}…{esc:09}{esc:06}また戻ったら{esc:09}{esc:20}…{nl}{esc:09}{esc:06}ここで…いつでも、会わせ{esc:09}{esc:20}て{nl}{esc:09}{esc:06}…あげる…。",
    "en": "{esc:09}{esc:06}When my power{esc:09}{esc:20}...{esc:09}{esc:06}returns{esc:09}{esc:20}...{nl}{esc:09}{esc:06}here...anytime...I will let you{esc:09}{esc:20} see{nl}{esc:09}{esc:06}...him again...",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01ea6",

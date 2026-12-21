@@ -833,21 +833,24 @@
    "jp": "{esc:09}{esc:20}……{esc:09}{esc:02}ィジェよ…？",
    "en": "{esc:09}{esc:20}......{esc:09}{esc:02}ije...?",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:02c16",
    "jp": "フィジェよ…？",
    "en": "Fije...?",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:02c3f",
    "jp": "風に乗せた、{nl}ワシらの声が聞こえるか？",
    "en": "Can you hear our voices,{nl}carried on the wind?",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:02c7c",
@@ -861,14 +864,16 @@
    "jp": "ワシらは、風と共に{nl}いつもおまえを見守っていた{esc:09}{esc:20}。{esc:09}{esc:02}{nl}これから、村のみんなの風を送る…。",
    "en": "We and the wind have always{nl}watched over you{esc:09}{esc:20}.{esc:09}{esc:02} Now the whole{nl}village sends you its winds...",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:02d0b",
    "jp": "一人一人では、おまえに遠く及ばぬが{nl}力を合わせれば、助けにはなろう？",
    "en": "Alone, none of us can match you,{nl}but together, we can help, eh?",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Town/Town07/Talk/Talk.dat/Chara08Lv01:02dbb",

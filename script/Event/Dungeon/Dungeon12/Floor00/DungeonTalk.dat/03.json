@@ -238,28 +238,32 @@
    "jp": "それなりに戦力になるのに{nl}魔法が使えなくなるとはな…。",
    "en": "She's a real asset in a fight,{nl}and now she's lost her magic...",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00a4c",
    "jp": "痛い限りだ…。",
    "en": "It's a painful blow...",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00a72",
    "jp": "だが、ティオのことを思うならば、{nl}ここで故郷に帰すべきだろう。",
    "en": "But if I truly care about Tio,{nl}I should send her home now.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00ac7",
    "jp": "キツイ言い方をしてしまったが、{nl}死なれてしまうよりは…な。",
    "en": "I put it harshly, but better that{nl}than having her die on us...",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Dungeon/Dungeon12/Floor00/DungeonTalk.dat/03:00b22",

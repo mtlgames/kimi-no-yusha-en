@@ -308,7 +308,8 @@
    "jp": "その通りだ{esc:09}{esc:20}。{esc:09}{esc:02}おまえたちは{nl}逆賊を倒し、世界を救った者として、{nl}人々に胸を張るがよかろう。",
    "en": "Quite so{esc:09}{esc:20}.{esc:09}{esc:02} As those who slew the{nl}traitor and saved the world, you may{nl}hold your heads high before all.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:00f63",
@@ -357,14 +358,16 @@
    "jp": "フハハハハハハハハ…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}地上の者の前に、姿を見せるつもりは{nl}なかったのだが……。",
    "en": "Fuhahahahahahaha{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I had not meant to show myself{nl}to those who dwell below, but...",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:011ac",
    "jp": "今日は、実に気分がいい…{esc:09}{esc:20}。{esc:09}{esc:02}{nl}直に話をしてやるとしよう。",
    "en": "Today, I am in a truly fine mood{esc:09}{esc:20}...{esc:09}{esc:02}{nl}I shall speak to you in person.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter23:01294",

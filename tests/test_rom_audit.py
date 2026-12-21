@@ -255,3 +255,182 @@ def test_needs_english_catches_fullwidth_labels_and_excludes_control_only():
     assert batches.needs_english({"id": "arm9:0ef7f4", "jp": "ＨＰ", "en": ""})
     assert not batches.needs_english({"id": "arm9:0ecc10", "jp": "Ｂ３１Ｆ", "en": "B31F"})
     assert not batches.needs_english({"id": "Event/x:0001", "jp": "{esc:0F}{esc:0E}{esc:10}", "en": ""})
+
+
+def _copy_gfx_groups(orig_data, groups, dest_data):
+    import gfx
+    copied = set()
+    for gname in groups:
+        for r in gfx.survey_rows(gname):
+            sp = orig_data / r["source"]
+            for f in sp.parent.glob(sp.stem + ".*"):
+                rel = f.relative_to(orig_data).as_posix()
+                if rel not in copied:
+                    dst = dest_data / rel
+                    dst.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copyfile(f, dst)
+                    copied.add(rel)
+    for pal_rel in gfx.palette_overrides().values():
+        sp = orig_data / pal_rel
+        if sp.is_file() and pal_rel not in copied:
+            dst = dest_data / pal_rel
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(sp, dst)
+            copied.add(pal_rel)
+
+
+def test_graphics_audit_rejects_one_byte_flipped_original_sysmenubgstr(orig_tree, tmp_path):
+    """Regression: restoring original SysMenuBgStr.NCGR and flipping bit 0 at offset 0x30 must fail audit_graphics
+    on BOTH expected-bytes comparison and decoded sheet PNG comparison (plus cell and NSCR map mutations)."""
+    import gfx
+    import rom_audit
+
+    groups = {"menu", "credits", "title-menu"}
+    orig_data = orig_tree / "data"
+    built_data = tmp_path / "built_data"
+    _copy_gfx_groups(orig_data, groups, built_data)
+
+    gfx_sub = tmp_path / "gfx_out"
+    for gname in groups:
+        shutil.copytree(ROOT / "gfx" / "out" / gname, gfx_sub / gname)
+    gfx.apply(built_data, gfx_dir=gfx_sub)
+
+    errs, (exact_gfx, total_gfx), (matched_pngs, total_pngs) = rom_audit.audit_graphics(
+        orig_data, built_data, gfx_dir=gfx_sub, groups=groups)
+    assert not errs, errs
+    assert exact_gfx == total_gfx > 0 and matched_pngs == total_pngs > 0
+
+    # 1. Exact review repro: restore original SysMenuBgStr.NCGR and flip bit 0 at file offset 0x30
+    sys_rel = "_Data/Menu/Bg/SysMenuBgStr.NCGR"
+    saved_sys = (built_data / sys_rel).read_bytes()
+    tampered = bytearray((orig_data / sys_rel).read_bytes())
+    tampered[0x30] ^= 0x01
+    (built_data / sys_rel).write_bytes(bytes(tampered))
+    errs_sys, (eg, tg), (mp, tp) = rom_audit.audit_graphics(orig_data, built_data, gfx_dir=gfx_sub, groups={"menu"})
+    assert eg == tg - 1 and mp == tp - 1
+    assert any("built bytes differ from expected re-import" in e and "SysMenuBgStr.NCGR" in e for e in errs_sys), errs_sys
+    assert any("decoded sheet differs from indexed PNG" in e and "SysMenuBgStr.NCGR" in e for e in errs_sys), errs_sys
+    (built_data / sys_rel).write_bytes(saved_sys)
+
+    # 2. Mutate an associated NSCR screen map (credits) -> must be rejected
+    nscr_rel = "_Data/StaffRoll/Staff/StaffRoll_16.NSCR"
+    saved_nscr = (built_data / nscr_rel).read_bytes()
+    bad_nscr = bytearray(saved_nscr)
+    bad_nscr[0x24] ^= 0x01
+    (built_data / nscr_rel).write_bytes(bytes(bad_nscr))
+    errs_nscr, _, _ = rom_audit.audit_graphics(orig_data, built_data, gfx_dir=gfx_sub, groups={"credits"})
+    assert any("screen map differs" in e for e in errs_nscr), errs_nscr
+    (built_data / nscr_rel).write_bytes(saved_nscr)
+
+    # 3. Restore original cell graphic TitleObjM.NCGR with 1 bit flipped -> must be rejected
+    cell_rel = "_Data/Title/Obj/TitleObjM.NCGR"
+    bad_cell = bytearray((orig_data / cell_rel).read_bytes())
+    bad_cell[0x40] ^= 0x01
+    (built_data / cell_rel).write_bytes(bytes(bad_cell))
+    errs_cell, _, _ = rom_audit.audit_graphics(orig_data, built_data, gfx_dir=gfx_sub, groups={"title-menu"})
+    assert any("built bytes differ" in e and "TitleObjM.NCGR" in e for e in errs_cell), errs_cell
+    assert any("decoded cells differs from indexed PNG" in e and "TitleObjM.NCGR" in e for e in errs_cell), errs_cell
+
+
+def test_boxes_gate_uses_tracked_fixtures_and_fails_on_missing_proof(tmp_path):
+    """Every box proof shot in docs/boxes.tsv lives in tracked tests/fixtures/boxes/ and boxes.py still fails if
+    any proof shot is missing."""
+    import subprocess
+    import export_boxes
+    from skill import SKILL
+
+    boxes_path = ROOT / "docs" / "boxes.tsv"
+    lines = [l for l in boxes_path.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
+    assert len(lines) == 34
+    for line in lines:
+        shot = line.split("\t")[3]
+        assert shot.startswith("tests/fixtures/boxes/"), shot
+        assert (ROOT / shot).is_file(), f"missing tracked box proof: {shot}"
+
+    text_tsv = tmp_path / "text.tsv"
+    export_boxes.export(text_tsv)
+    boxes_py = Path(SKILL) / "scripts" / "boxes.py"
+    r_ok = subprocess.run([sys.executable, "-X", "utf8", str(boxes_py), str(text_tsv), str(boxes_path)],
+                          cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    assert r_ok.returncode == 0, r_ok.stdout + r_ok.stderr
+
+    # Missing proof must still fail
+    bad_boxes = tmp_path / "bad_boxes.tsv"
+    raw_lines = boxes_path.read_text(encoding="utf-8").splitlines()
+    replaced = False
+    for i, l in enumerate(raw_lines):
+        if l.strip() and not l.startswith("#"):
+            cols = l.split("\t")
+            cols[3] = "tests/fixtures/boxes/__missing_proof__.png"
+            raw_lines[i] = "\t".join(cols)
+            replaced = True
+            break
+    assert replaced
+    bad_boxes.write_text("\n".join(raw_lines) + "\n", encoding="utf-8")
+    r_bad = subprocess.run([sys.executable, "-X", "utf8", str(boxes_py), str(text_tsv), str(bad_boxes)],
+                           cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    assert r_bad.returncode != 0
+    assert "no shot file" in (r_bad.stdout + r_bad.stderr)
+
+
+def test_centered_narration_export_with_empty_cache(tmp_path, monkeypatch):
+    """With no work/extract_fs, work/gfx/pristine, or work/build_fs cache, export_boxes must still classify all 76
+    centered messages as script_center (including Dungeon39/Floor05/DungeonTalk.dat/02:01c07)."""
+    import export_boxes
+
+    # Point export_boxes.ROOT at an empty temp root that has no work/ cache directories at all
+    empty_root = tmp_path / "empty_root"
+    empty_root.mkdir()
+    monkeypatch.setattr(export_boxes, "ROOT", empty_root)
+
+    centered = export_boxes.centered_script_ids(ROOT / "script")
+    assert len(centered) == 76
+    assert "Event/Dungeon/Dungeon39/Floor05/DungeonTalk.dat/02:01c07" in centered
+
+    out = tmp_path / "text.tsv"
+    n = export_boxes.export(out, script_dir=ROOT / "script")
+    assert n == 20782
+    rows = [l.split("\t") for l in out.read_text(encoding="utf-8").splitlines()]
+    center_ids = {r[0] for r in rows if r[1] == "script_center"}
+    assert center_ids == centered
+
+
+def test_text_leaf_jp_left_catches_hidden_shift_jis_and_requires_reason(orig_tree, tmp_path):
+    """Independent Shift-JIS scan over full live text leaf bytes catches unextracted/misclassified kanji runs and
+    requires a specific reason for any exception."""
+    import extract_text
+    import game_text
+    import rom_audit
+
+    src = "data/_Data/System/ItemData/ArmorParam.dat"
+    rel = "System/ItemData/ArmorParam.dat"
+    doc = json.loads((ROOT / "script" / "System" / "ItemData" / "ArmorParam.json").read_text(encoding="utf-8"))
+    orig_data = (orig_tree / src).read_bytes()
+    _, fields = extract_text.parse_table(rel, orig_data)
+    edits = {e["id"]: game_text.encode_en(e["en"]) for e in doc["entries"] if e.get("en")}
+    built_data = extract_text.rebuild_with_fields(orig_data, fields, edits)
+    assert rom_audit.audit_text_leaf_jp_left(src, built_data) == []
+
+    # Inject a 2-kanji Shift-JIS run into a non-text numeric tail (invisible to the field-only parser)
+    _, bfields = extract_text.parse_table(rel, built_data)
+    tail_off = bfields[0].offset + len(bfields[0].raw)
+    injected = bytearray(built_data)
+    sjis_kanji = "勇者".encode("shift_jis")
+    injected[tail_off:tail_off + len(sjis_kanji)] = sjis_kanji
+    errs = rom_audit.audit_text_leaf_jp_left(src, bytes(injected))
+    assert errs and "勇者" in errs[0], errs
+
+    # Exception without a reason must be rejected by load_jp_left_exceptions
+    bad_exc = tmp_path / "bad_exc.tsv"
+    bad_exc.write_text(f"{src}\t{tail_off:x}\t\n", encoding="utf-8")
+    _, exc_errs = rom_audit.load_jp_left_exceptions(bad_exc)
+    assert exc_errs
+
+    # Exception with a specific reason suppresses only that exact run
+    good_exc = tmp_path / "good_exc.tsv"
+    good_exc.write_text(f"{src}\t{tail_off:x}\tintentional test fixture\n", encoding="utf-8")
+    exc_map, exc_errs2 = rom_audit.load_jp_left_exceptions(good_exc)
+    assert not exc_errs2
+    used = set()
+    assert rom_audit.audit_text_leaf_jp_left(src, bytes(injected), exc_map, used) == []
+    assert (src, tail_off) in used

@@ -35,7 +35,8 @@
    "jp": "オレは…{nl}{esc:09}{esc:09}…いつまでもおまえと{nl}ともにいる…。",
    "en": "I...{nl}{esc:09}{esc:09}...will always be{nl}with you...",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Dungeon/Dungeon39/Floor00/DungeonTalk.dat/08:001ba",

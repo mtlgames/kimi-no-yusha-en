@@ -539,7 +539,8 @@
    "jp": "（{esc:09}{esc:0C}…え…を使え{esc:09}{esc:02}…）",
    "en": "({esc:09}{esc:0C}...se...use the{esc:09}{esc:02}...)",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:01a49",
@@ -574,7 +575,8 @@
    "jp": "（{esc:09}{esc:0C}星…を…鍵を使え{esc:09}{esc:02}…）",
    "en": "({esc:09}{esc:0C}Use...the...Star...Key{esc:09}{esc:02}...)",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Dungeon/Dungeon19/Floor10/DungeonTalk.dat/06:01c01",

@@ -1,37 +1,37 @@
 # Measured UI box budgets (phase 5 width gate). 1 cell = 6 px ASCII (2 cells = 12 px full-width JP).
 # Font: built-in _Data/Font/Font.NFTR (11x11 1bpp, 6 px ASCII advance, 12 px JP advance).
 # Columns: group<TAB>wrap<TAB>line_max<TAB>shot<TAB>note
-script_msg	stored	36	work/qa/boxes/script_msg.png	Event dialogue box (op 03 a=0); ~228 px inner, 3 lines max, <=255 B raw buffer [win+0x34]
-script_center	stored	36	work/qa/boxes/script_center.png	Centered narration band (op 03 a=1, 0x0201FF7C); 3 lines max, <=220 B raw (1B 0C pos overhead)
-script_choice	none	36	work/qa/boxes/script_choice.png	Event choice bar (op 2C); centered in ~240 px bar, 1 line
-script_caption	stored	20	work/qa/boxes/script_caption.png	Centered caption popup (op A9); ~126 px inner, 2 lines max
-chara_name	none	24	work/qa/boxes/chara_name.png	Speaker name plate (CharaName.dat); resizes dynamically, 24 cells measured cleanly
-item_name	none	20	work/qa/boxes/item_name.png	Item/Weapon/Armor/Acc/SkillBook/StarDust names (*Param.dat); battle item list & canvas widened +16 px in phase 7 (patches/arm9.tsv, D4/D15) -> 20 cells before x05
-equip_desc	stored	32	work/qa/boxes/equip_desc.png	WeaponInfo/ArmorInfo descriptions; bottom help bar prepends stat line (Strength+N Intellect+N), leaving 1 line (32 cells) for description
-item_desc	stored	32	work/qa/boxes/item_desc.png	Item/Accessory/SkillBook/StarDust descriptions (*Info.dat); ~196 px bottom help bar, 2 lines max
-magic_skill_name	none	18	work/qa/boxes/magic_skill_name.png	MagicData/SkillData names; battle & menu lists before SP column (18 cells = 18 B structural max)
-magic_skill_desc	stored	32	work/qa/boxes/magic_skill_desc.png	MagicInfoData/SkillInfoData descriptions; ~196 px bottom bar, 2 lines max (66 B structural max)
-battle_help	none	18	work/qa/boxes/battle_help.png	BattleHelpData.dat INFO box & Starbook short summary; 18 cells visual width (17 B NUL-terminated structural max for EN)
-combo_name	none	18	work/qa/boxes/combo_name.png	ComboData.dat list row before (Y) Route badge; 18 cells clean (19 B structural max)
-enemy_name	none	18	work/qa/boxes/enemy_name.png	EnemyData.dat .name in battle target box; ~114 px inner (18 cells = 18 B structural max)
-enemy_atk	none	20	work/qa/boxes/enemy_atk.png	EnemyData.dat .atk* & Enemy_59/66 AI battle messages; ~122 px cast banner (20 B / 19 B structural max)
-place_name	none	20	work/qa/boxes/place_name.png	AreaName/TownName/DungeonName .name in top-left orange banner; ~124 px inner
-place_desc	stored	20	work/qa/boxes/place_desc.png	AreaName/TownName .desc & DataInfo.dat (guild meal); ~126 px brown box, 10 lines max, non-wrapping
-dungeon_desc	self	20	work/qa/boxes/dungeon_desc.png	DungeonName.dat .desc; same 20-cell non-wrapping box as place_desc (marked self only because JP 031 omits {nl}; EN must wrap <=20)
-data_message	stored	36	work/qa/boxes/data_message.png	DataMessage.dat shop/guild message box (36 cells x 3 lines; popup confirmation entries <=28 cells)
-quest_title	none	24	work/qa/boxes/quest_title.png	DataQuest.dat .title in header & quest list column before LIMIT stars
-quest_detail	stored	22	work/qa/boxes/quest_detail.png	DataQuest.dat .detail in quest board & quest list; ~136 px inner, 6 lines max
-quest_summary	self	36	work/qa/boxes/quest_summary.png	DataQuest.dat .summary (+0x12A); unreferenced in arm9 (dev summary; JP up to 82 cells); wrap EN <=36
-epilogue_name	none	22	work/qa/boxes/epilogue_name.png	EpilogueList.dat .name centered in list row; ~140 px inner
-epilogue_desc	stored	18	work/qa/boxes/epilogue_desc.png	EpilogueList.dat .desc narrow left bio box; ~112 px inner, 9 lines max (20 cells overflowed border)
-help_title	none	22	work/qa/boxes/help_title.png	HelpList.dat .title centered in list row; ~140 px inner
-help_body	stored	36	work/qa/boxes/help_body.png	HelpList.dat .body unlock popup (entries 13-14); 36 cells x 3 lines
-chapter_num	none	12	work/qa/boxes/chapter_num.png	ChapterName.dat .0 Story Piece chapter header between blue gems (~72 px)
-story_title	none	24	work/qa/boxes/story_title.png	ChapterName.dat .1..5 Story Piece list row (~156 px inner)
-arm9_symbol	none	2	work/qa/boxes/arm9_symbol.png	arm9 1-char symbols/digits (+,-,space,0-9,bullet,unit); 8 B stack buffer sp+8 in 0x0205A690 (must stay <=2 B)
-arm9_auto	none	6	work/qa/boxes/arm9_auto.png	arm9 battle auto-mode popup (Spread/Focus); ~36 px fixed narrow box
-arm9_short	none	10	work/qa/boxes/arm9_short.png	arm9 narrow buttons/badges (Yes/No, floor B11F..B91F, stat names, Cancel/None/Quit); <=10 cells
-arm9_party_name	none	10	work/qa/boxes/arm9_party_name.png	arm9 10 playable party names (0x020F4680..0x020F46D8); battle HUD & Status NAME box before LEVEL (~60 px)
-arm9_label	none	24	work/qa/boxes/arm9_label.png	arm9 menu/list labels, combo placeholders (<=24 cells)
-arm9_gear	none	36	work/qa/boxes/arm9_gear.png	arm9 dynamic Gear / Who Can Equip popup (0x020CA438, width = strlen*6+16 after patches/arm9.tsv 0x020CA59C); measured live with 26-cell "Gear: Sleipnir Light Armor"
-arm9_popup	stored	38	work/qa/boxes/arm9_popup.png	arm9 dynamic PopupSize (strlen*6+16) & save/backup/chest prompts; up to 38 cells x 3 lines
+script_msg	stored	36	tests/fixtures/boxes/script_msg.png	Event dialogue box (op 03 a=0); ~228 px inner, 3 lines max, <=255 B raw buffer [win+0x34]
+script_center	stored	36	tests/fixtures/boxes/script_center.png	Centered narration band (op 03 a=1, 0x0201FF7C); 3 lines max, <=220 B raw (1B 0C pos overhead)
+script_choice	none	36	tests/fixtures/boxes/script_choice.png	Event choice bar (op 2C); centered in ~240 px bar, 1 line
+script_caption	stored	20	tests/fixtures/boxes/script_caption.png	Centered caption popup (op A9); ~126 px inner, 2 lines max
+chara_name	none	24	tests/fixtures/boxes/chara_name.png	Speaker name plate (CharaName.dat); resizes dynamically, 24 cells measured cleanly
+item_name	none	20	tests/fixtures/boxes/item_name.png	Item/Weapon/Armor/Acc/SkillBook/StarDust names (*Param.dat); battle item list & canvas widened +16 px in phase 7 (patches/arm9.tsv, D4/D15) -> 20 cells before x05
+equip_desc	stored	32	tests/fixtures/boxes/equip_desc.png	WeaponInfo/ArmorInfo descriptions; bottom help bar prepends stat line (Strength+N Intellect+N), leaving 1 line (32 cells) for description
+item_desc	stored	32	tests/fixtures/boxes/item_desc.png	Item/Accessory/SkillBook/StarDust descriptions (*Info.dat); ~196 px bottom help bar, 2 lines max
+magic_skill_name	none	18	tests/fixtures/boxes/magic_skill_name.png	MagicData/SkillData names; battle & menu lists before SP column (18 cells = 18 B structural max)
+magic_skill_desc	stored	32	tests/fixtures/boxes/magic_skill_desc.png	MagicInfoData/SkillInfoData descriptions; ~196 px bottom bar, 2 lines max (66 B structural max)
+battle_help	none	18	tests/fixtures/boxes/battle_help.png	BattleHelpData.dat INFO box & Starbook short summary; 18 cells visual width (17 B NUL-terminated structural max for EN)
+combo_name	none	18	tests/fixtures/boxes/combo_name.png	ComboData.dat list row before (Y) Route badge; 18 cells clean (19 B structural max)
+enemy_name	none	18	tests/fixtures/boxes/enemy_name.png	EnemyData.dat .name in battle target box; ~114 px inner (18 cells = 18 B structural max)
+enemy_atk	none	20	tests/fixtures/boxes/enemy_atk.png	EnemyData.dat .atk* & Enemy_59/66 AI battle messages; ~122 px cast banner (20 B / 19 B structural max)
+place_name	none	20	tests/fixtures/boxes/place_name.png	AreaName/TownName/DungeonName .name in top-left orange banner; ~124 px inner
+place_desc	stored	20	tests/fixtures/boxes/place_desc.png	AreaName/TownName .desc & DataInfo.dat (guild meal); ~126 px brown box, 10 lines max, non-wrapping
+dungeon_desc	self	20	tests/fixtures/boxes/dungeon_desc.png	DungeonName.dat .desc; same 20-cell non-wrapping box as place_desc (marked self only because JP 031 omits {nl}; EN must wrap <=20)
+data_message	stored	36	tests/fixtures/boxes/data_message.png	DataMessage.dat shop/guild message box (36 cells x 3 lines; popup confirmation entries <=28 cells)
+quest_title	none	24	tests/fixtures/boxes/quest_title.png	DataQuest.dat .title in header & quest list column before LIMIT stars
+quest_detail	stored	22	tests/fixtures/boxes/quest_detail.png	DataQuest.dat .detail in quest board & quest list; ~136 px inner, 6 lines max
+quest_summary	self	36	tests/fixtures/boxes/quest_summary.png	DataQuest.dat .summary (+0x12A); unreferenced in arm9 (dev summary; JP up to 82 cells); wrap EN <=36
+epilogue_name	none	22	tests/fixtures/boxes/epilogue_name.png	EpilogueList.dat .name centered in list row; ~140 px inner
+epilogue_desc	stored	18	tests/fixtures/boxes/epilogue_desc.png	EpilogueList.dat .desc narrow left bio box; ~112 px inner, 9 lines max (20 cells overflowed border)
+help_title	none	22	tests/fixtures/boxes/help_title.png	HelpList.dat .title centered in list row; ~140 px inner
+help_body	stored	36	tests/fixtures/boxes/help_body.png	HelpList.dat .body unlock popup (entries 13-14); 36 cells x 3 lines
+chapter_num	none	12	tests/fixtures/boxes/chapter_num.png	ChapterName.dat .0 Story Piece chapter header between blue gems (~72 px)
+story_title	none	24	tests/fixtures/boxes/story_title.png	ChapterName.dat .1..5 Story Piece list row (~156 px inner)
+arm9_symbol	none	2	tests/fixtures/boxes/arm9_symbol.png	arm9 1-char symbols/digits (+,-,space,0-9,bullet,unit); 8 B stack buffer sp+8 in 0x0205A690 (must stay <=2 B)
+arm9_auto	none	6	tests/fixtures/boxes/arm9_auto.png	arm9 battle auto-mode popup (Spread/Focus); ~36 px fixed narrow box
+arm9_short	none	10	tests/fixtures/boxes/arm9_short.png	arm9 narrow buttons/badges (Yes/No, floor B11F..B91F, stat names, Cancel/None/Quit); <=10 cells
+arm9_party_name	none	10	tests/fixtures/boxes/arm9_party_name.png	arm9 10 playable party names (0x020F4680..0x020F46D8); battle HUD & Status NAME box before LEVEL (~60 px)
+arm9_label	none	24	tests/fixtures/boxes/arm9_label.png	arm9 menu/list labels, combo placeholders (<=24 cells)
+arm9_gear	none	36	tests/fixtures/boxes/arm9_gear.png	arm9 dynamic Gear / Who Can Equip popup (0x020CA438, width = strlen*6+16 after patches/arm9.tsv 0x020CA59C); measured live with 26-cell "Gear: Sleipnir Light Armor"
+arm9_popup	stored	38	tests/fixtures/boxes/arm9_popup.png	arm9 dynamic PopupSize (strlen*6+16) & save/backup/chest prompts; up to 38 cells x 3 lines

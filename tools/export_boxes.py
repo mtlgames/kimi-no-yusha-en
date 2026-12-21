@@ -125,37 +125,20 @@ def format_arg_width(entry_id: str | None = None, script_dir: Path | None = None
     return w
 
 # Build a lookup of centered opcode-03 script IDs (byte a != 0 -> calls TextWindow::Center 0x0201FF7C)
-def centered_script_ids():
-    """Return set of script entry IDs whose opcode 03 has a != 0 (centered narration band).
-    Reads the pristine original tree first so IDs match script/**/*.json even after build.py shifts offsets."""
+def centered_script_ids(script_dir: Path | None = None):
+    """Return set of script entry IDs flagged centered during extraction (`"center": true` in script/**/*.json).
+    Never reads translated work/build_fs offsets, so classification is identical with an empty cache."""
     out = set()
-    tree = next((p for p in (ROOT / "work" / "extract_fs", ROOT / "work" / "gfx" / "pristine",
-                             ROOT / "work" / "build_fs") if (p / "data").is_dir()), None)
-    if tree is None:
-        return out
-    for root in extract_text.SCRIPT_ROOTS:
-        for p in sorted((tree / "data" / "_Data" / root).rglob("*.dat")):
-            if not p.is_file():
-                continue
-            rel = p.relative_to(tree).as_posix()
-            if rel[len("data/"):] in extract_text.DEAD_OLD_FORMAT:
-                continue
-            d = p.read_bytes()
-            if len(d) < 3 or not any(d):
-                continue
-            log = rel[len("data/_Data/"):]
-            if log.endswith(".dat"):
-                log = log[:-4]
-            for cmd in script_fmt.parse(d):
-                if cmd["op"] == 0x03:
-                    a = d[cmd["off"] + 1]
-                    if a != 0:
-                        s = cmd["off"] + 7
-                        out.add(f"{log}:{s:05x}")
+    for _, doc in extract_text.load_docs(script_dir):
+        if doc.get("format") != "script":
+            continue
+        for e in doc["entries"]:
+            if e.get("center"):
+                out.add(e["id"])
     return out
 
 
-def classify(doc: dict, entry: dict, centered_ids: set) -> str:
+def classify(doc: dict, entry: dict, centered_ids: set | None = None) -> str:
     fmt = doc["format"]
     src = doc["source"]
     fid = entry["id"]
@@ -166,7 +149,7 @@ def classify(doc: dict, entry: dict, centered_ids: set) -> str:
             return "script_choice"
         if op == "caption":
             return "script_caption"
-        if fid in centered_ids:
+        if entry.get("center") or (centered_ids and fid in centered_ids):
             return "script_center"
         return "script_msg"
     if fmt == "arm9":
@@ -260,7 +243,7 @@ def drawn_text(s: str, is_en: bool = False, entry_id: str | None = None, script_
 
 def export(out_path: Path = DEFAULT_OUT, script_dir: Path | None = None) -> int:
     clear_arg_width_cache()
-    centered = centered_script_ids()
+    centered = centered_script_ids(script_dir)
     docs = extract_text.load_docs(script_dir)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     rows = []

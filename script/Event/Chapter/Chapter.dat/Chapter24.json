@@ -7,84 +7,96 @@
    "jp": "{esc:0F}{esc:10}その、神のあやまちと呼ばれる{nl}戦いから時が流れ…",
    "en": "{esc:0F}{esc:10}Time passed after that battle,{nl}now called God's Folly...",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:000c7",
    "jp": "ミディアリアス大陸も、{nl}かつて魔界と化していた、本当の地上に{nl}戻るときがやって来ました",
    "en": "For the continent of Midiarias, too,{nl}the time came to return to the true{nl}land below, once the Demon Realm.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:00161",
    "jp": "当初、心配されていた魔物たちによる{nl}襲撃は驚くほど少なく、まるで大地が{nl}人々を迎え入れてくれたようでした。",
    "en": "The monster attacks first feared{nl}proved surprisingly few, as if the{nl}land itself had welcomed the people.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:0020f",
    "jp": "もちろん、世界から魔物たちが{nl}消えたわけではありません。",
    "en": "Of course, the monsters did not{nl}vanish from the world.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:0028c",
    "jp": "むしろ、世界には以前よりも強力な{nl}魔物たちが出現するようになり、",
    "en": "In fact, even stronger monsters than{nl}before began to appear in the world,",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:00311",
    "jp": "大陸の中央以外の辺境などでは、{nl}魔物たちの襲撃も多く、{nl}今も人々を悩ませ続けています。",
    "en": "and in the frontier lands, far from{nl}the continent's heart, attacks are{nl}common and still trouble the people.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:003ab",
    "jp": "しかし、私たちもただ{nl}手をこまねいていたわけでは{nl}ありません。",
    "en": "But we did not simply stand by{nl}and do nothing.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:0042d",
    "jp": "大陸に住む全ての種族たちが{nl}手をとり合い、自衛のための魔法や{nl}多くの技術が生み出されました。",
    "en": "Every race on the continent joined{nl}hands, and many arts and spells of{nl}self-defense were born.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:004cd",
    "jp": "これには、人との共存を望む魔物たちの{nl}力ぞえが大きかったことも、{nl}忘れてはならないでしょう。",
    "en": "Nor should we forget the great help{nl}given by monsters who wished to{nl}live in harmony with people.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:0056d",
    "jp": "各地には、自警組織や準騎士団が{nl}結成され、厳しいながら多くの人々の{nl}生活を守ることに成功しています。",
    "en": "Militias and auxiliary knight orders{nl}formed everywhere, and though times{nl}are hard, they keep many lives safe.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:00615",
    "jp": "全ては、勇者さまの旅がつなぎ、{nl}そのソルシィエたちが育てあげた絆。",
    "en": "All these bonds were forged on{nl}the Hero's journey and nurtured by{nl}his Sorciere and her companions.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:0069c",
    "jp": "この世界に対する{nl}勇者さまからの贈り物と{nl}言えるのではないでしょうか…？",
    "en": "Might we not call them{nl}the Hero's gift{nl}to this world...?",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Chapter/Chapter.dat/Chapter24:0076d",

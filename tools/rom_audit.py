@@ -7,8 +7,9 @@ Unpacks both the clean dump (rom.sha1) and the built ROM into temp dirs so it ne
 1. arm7.bin, y9.bin, y7.bin are byte-identical to the original.
 2. NitroFS leaf set (7,306 files + pack layout) matches original; every changed leaf is either a script/**/*.json
    text source, a docs/re/graphics_survey.tsv source, or a sibling .NSCR of a redrawn BG screen.
-3. Every redrawn graphics survey file (not in gfx/kept_jp.tsv) actually changed in the built ROM (catches silent
-   re-import skips such as all-black NCLR palette collisions).
+3. Every redrawn graphics survey file (not in gfx/kept_jp.tsv) and its associated .NSCR map matches the
+   expected bytes from applying approved gfx/out/ edits to pristine dump assets, AND every decoded cell,
+   sheet, and screen from the built ROM matches its indexed output PNG pixel-for-pixel.
 4. Every live text leaf (all scripts and data tables) is parsed in both original and built trees: every non-text
    byte span (script opcodes/args, table headers, numeric tails, padding) must match after accounting for changed
    string lengths, and every field by ID/record order must equal its expected English (or original if untranslated).
@@ -21,12 +22,17 @@ Unpacks both the clean dump (rom.sha1) and the built ROM into temp dirs so it ne
    arm7/FNT/FAT/banner offsets, used ROM size, header CRC16), FNT & banner match original, trailing cart padding
    is 0xFF, and repacking the verified tree reproduces the built ROM byte-for-byte (catching any mutation in pack
    headers, FAT, inter-file padding, or outer ROM regions).
-7. Leftover Japanese: jp_left.py finds 0 runs in built arm9.bin (original text range AND relocated strings), and
-   re-parsing every live script and data table finds 0 untranslated JP kana/kanji/punctuation outside keep_jp.
+7. Leftover Japanese: jp_left.py finds 0 runs in built arm9.bin (original text range AND relocated strings),
+   an independent Shift-JIS scan (kanji runs enabled, min 2 chars) over the FULL raw contents of all 860 live
+   text leaves finds 0 unexcused runs, and re-parsing every live script and data table finds 0 untranslated JP
+   kana/kanji/punctuation outside keep_jp.
 """
 import argparse
+import contextlib
+import io
 import json
 import re
+import shutil
 import struct
 import subprocess
 import sys
@@ -50,6 +56,7 @@ from skill import SKILL  # noqa: E402
 
 ORIGINAL = ROOT / "rom" / "Kimi no Yusha (Japan).nds"
 BUILT = ROOT / "build" / "kimi_en.nds"
+JP_LEFT_EXCEPTIONS = ROOT / "script" / "jp_left_exceptions.tsv"
 PY = [sys.executable, "-X", "utf8"]
 TOKEN = re.compile(r"\{[^}\n]*\}")
 
@@ -400,6 +407,177 @@ def audit_outer_rom(orig_bytes, built_bytes, btree, repacked=None):
     return errs
 
 
+def load_jp_left_exceptions(path=None):
+    """Load optional per-run exceptions for full-leaf Shift-JIS scanning: source<TAB>hex_offset<TAB>reason.
+    Every entry must provide a specific non-empty reason."""
+    p = Path(path) if path is not None else JP_LEFT_EXCEPTIONS
+    out = {}
+    errs = []
+    if not p.is_file():
+        return out, errs
+    for lineno, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        cols = line.split("\t")
+        if len(cols) < 3 or not cols[2].strip():
+            errs.append(f"{p.name}:{lineno}: exception requires source<TAB>hex_offset<TAB>reason")
+            continue
+        try:
+            off = int(cols[1].strip(), 16)
+        except ValueError:
+            errs.append(f"{p.name}:{lineno}: invalid hex offset {cols[1]!r}")
+            continue
+        out[(cols[0].strip(), off)] = cols[2].strip()
+    return out, errs
+
+
+def audit_text_leaf_jp_left(src, built_data, exceptions=None, used=None):
+    """Independent Shift-JIS scan over the FULL raw contents of a live text leaf (kanji runs enabled, min 2 chars).
+    Catches any Japanese string misclassified as non-text whose original bytes survive in the built leaf."""
+    scripts_dir = str(Path(SKILL) / "scripts")
+    if scripts_dir not in sys.path:
+        sys.path.append(scripts_dir)
+    import jp_left
+
+    exc = exceptions or {}
+    errs = []
+    for s, e in jp_left.scan(built_data, jp_left.sjis_char, 0, len(built_data), 2):
+        reason = exc.get((src, s))
+        if reason and reason.strip():
+            if used is not None:
+                used.add((src, s))
+            continue
+        sample = built_data[s:e].decode("shift_jis", "replace")
+        errs.append(f"{src}: leftover Shift-JIS run at {s:#x}..{e:#x} ({e - s}B): {sample!r}")
+    return errs
+
+
+def audit_graphics(orig_data, built_data, gfx_dir=None, groups=None):
+    """Verify every redrawn graphics file and associated NSCR map in built_data:
+    1. Applying approved gfx/out edits to pristine assets from orig_data reproduces built_data/<src>
+       (and sibling .NSCR where present) byte-for-byte, and each redrawn file differs from pristine.
+    2. Independently decoding every cell, sheet and screen from built_data matches every indexed output
+       PNG in gfx/out/ pixel-for-pixel (so a broken importer cannot agree with itself).
+    """
+    orig_data, built_data = Path(orig_data), Path(built_data)
+    gfx_dir = Path(gfx_dir) if gfx_dir else gfx.GFX / "out"
+    kept = kept_graphics()
+    survey = gfx.survey_rows()
+    if groups is not None:
+        gset = set(groups)
+        survey = [r for r in survey if r["group"] in gset]
+
+    expected_gfx = set()
+    row_map = {}
+    for r in survey:
+        src = r["source"]
+        base = Path(src).name
+        if r["group"] in kept or src in kept or base in kept:
+            continue
+        expected_gfx.add(src)
+        row_map[(r["group"], base)] = src
+
+    errs = []
+    with tempfile.TemporaryDirectory(prefix="kimi_exp_gfx_") as tmp:
+        exp_data = Path(tmp) / "data"
+        copied = set()
+        for src in sorted(expected_gfx):
+            sp = orig_data / src
+            for f in sp.parent.glob(sp.stem + ".*"):
+                rel = f.relative_to(orig_data).as_posix()
+                if rel not in copied:
+                    dst = exp_data / rel
+                    dst.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copyfile(f, dst)
+                    copied.add(rel)
+        for pal_rel in gfx.palette_overrides().values():
+            sp = orig_data / pal_rel
+            if sp.is_file() and pal_rel not in copied:
+                dst = exp_data / pal_rel
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(sp, dst)
+                copied.add(pal_rel)
+
+        apply_gfx_dir = gfx_dir
+        if groups is not None:
+            apply_gfx_dir = Path(tmp) / "gfx_out"
+            for gname in sorted(set(groups)):
+                gsrc = gfx_dir / gname
+                if gsrc.is_dir():
+                    shutil.copytree(gsrc, apply_gfx_dir / gname)
+
+        with contextlib.redirect_stdout(io.StringIO()):
+            gfx.apply(exp_data, gfx_dir=apply_gfx_dir)
+
+        exact_gfx = 0
+        for src in sorted(expected_gfx):
+            orig_b = (orig_data / src).read_bytes()
+            exp_b = (exp_data / src).read_bytes()
+            built_b = (built_data / src).read_bytes()
+            src_ok = True
+            if built_b == orig_b:
+                errs.append(f"gfx {src}: unchanged from original dump")
+                src_ok = False
+            if built_b != exp_b:
+                errs.append(f"gfx {src}: built bytes differ from expected re-import of approved PNGs")
+                src_ok = False
+            if src.endswith(".NCGR"):
+                nscr = src[:-5] + ".NSCR"
+                if (orig_data / nscr).is_file():
+                    if (built_data / nscr).read_bytes() != (exp_data / nscr).read_bytes():
+                        errs.append(f"gfx {nscr}: built screen map differs from expected re-import")
+                        src_ok = False
+            if src_ok:
+                exact_gfx += 1
+
+    jobs = gfx.png_jobs(gfx_dir)
+    if groups is not None:
+        gset = set(groups)
+        jobs = [(gname, p) for gname, p in jobs if gname in gset]
+    built_cache = {}
+    covered_sources = set()
+    matched_pngs = 0
+    for gname, png in jobs:
+        name = png.stem
+        fname, cell = gfx.split_name(name)
+        src = row_map.get((gname, fname))
+        if not src:
+            errs.append(f"gfx {gname}/{png.name}: no non-kept survey row for {fname}")
+            continue
+        covered_sources.add(src)
+        if src not in built_cache:
+            built_cache[src] = gfx.Gfx(built_data, src)
+        g = built_cache[src]
+        idx_img = gfx.load_indexed(png, g.pal)
+        if idx_img is None:
+            errs.append(f"gfx {gname}/{png.name}: output PNG is not indexed 'P' with matching palette")
+            continue
+        w, h, want = idx_img
+        if g.kind == "cells":
+            if cell is None or not g.cell_ok(cell):
+                errs.append(f"gfx {gname}/{png.name}: invalid cell {cell} for {src}")
+                continue
+            _, _, W, H = g.cell_bbox(cell)
+            got = g.cell_values(cell)
+        elif g.kind == "screen":
+            got, W, H = g.screen_values()
+        else:
+            got, W, H = g.sheet_values()
+        if (w, h) != (W, H):
+            errs.append(f"gfx {gname}/{png.name}: PNG {w}x{h} != built {g.kind} {W}x{H}")
+        elif bytes(got) != want:
+            diffs = sum(1 for a, b in zip(got, want) if a != b)
+            errs.append(f"gfx {gname}/{png.name} ({src}): decoded {g.kind} differs from indexed PNG ({diffs} px)")
+        else:
+            matched_pngs += 1
+
+    uncovered = sorted(expected_gfx - covered_sources)
+    if uncovered:
+        errs.append(f"{len(uncovered)} redrawn graphics file(s) have no output PNG: {uncovered[:10]}")
+
+    return errs, (exact_gfx, len(expected_gfx)), (matched_pngs, len(jobs))
+
+
 def audit_arm9_jp_left(built_arm9_path):
     """Run jp_left.py across both the original arm9 text range and the appended 3rd autoload block."""
     errs = []
@@ -475,27 +653,36 @@ def audit(built_path=BUILT):
         if unexpected:
             errs.append(f"{len(unexpected)} unexpected changed NitroFS leaf file(s): {unexpected[:10]}")
 
-        missing_gfx = sorted(expected_gfx - changed_leaves)
-        if missing_gfx:
-            errs.append(f"{len(missing_gfx)} redrawn graphics file(s) unchanged in built ROM: {missing_gfx[:10]}")
+        # 3b. Exact expected-bytes + decoded PNG verification for every redrawn graphic and sibling NSCR map
+        gfx_errs, (exact_gfx, total_gfx), (matched_pngs, total_pngs) = audit_graphics(otree / "data", btree / "data")
+        errs.extend(gfx_errs)
 
-        # 4. Field-by-field + unchanged non-text span verification for every live text leaf
+        # 4. Field-by-field + unchanged non-text span + full-leaf Shift-JIS scan for every live text leaf
         keep = load_keep_jp()
+        jp_exc, exc_errs = load_jp_left_exceptions()
+        errs.extend(exc_errs)
+        used_exc = set()
         checked_text = 0
         for _, doc in docs:
             fmt = doc["format"]
             src = doc["source"]
             if fmt == "arm9":
                 continue
-            errs.extend(audit_text_leaf(src, fmt, (otree / src).read_bytes(), (btree / src).read_bytes(), doc, keep))
+            orig_leaf = (otree / src).read_bytes()
+            built_leaf = (btree / src).read_bytes()
+            errs.extend(audit_text_leaf(src, fmt, orig_leaf, built_leaf, doc, keep))
+            errs.extend(audit_text_leaf_jp_left(src, built_leaf, jp_exc, used_exc))
             checked_text += 1
+        stale_exc = sorted(set(jp_exc) - used_exc)
+        if stale_exc:
+            errs.append(f"{len(stale_exc)} unused jp_left exception(s): {stale_exc[:10]}")
 
         # 5. Outer ROM structure + clean repack verification
         errs.extend(audit_outer_rom(orig_bytes, built_bytes, btree))
 
         print(f"rom audit: arm9 {ok_diffs} exact byte diffs ({n_writes} writes), "
-              f"NitroFS {len(changed_leaves)} changed leaves ({checked_text} text verified, "
-              f"{len(changed_leaves & expected_gfx)}/{len(expected_gfx)} redrawn gfx, "
+              f"NitroFS {len(changed_leaves)} changed leaves ({checked_text} text verified + full Shift-JIS scan, "
+              f"{exact_gfx}/{total_gfx} redrawn gfx exact, {matched_pngs}/{total_pngs} decoded PNGs matched, "
               f"{len(changed_leaves & (allowed_gfx - expected_gfx))} NSCR), {len(errs)} error(s)")
     return errs
 

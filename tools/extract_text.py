@@ -461,8 +461,11 @@ def iter_sources(tree, stats=None):
                 if fid in seen:
                     fid = f"{log}:{s:05x}.{kind}{idx}"
                 seen[fid] = True
+                meta = {"op": kind, "cmd": cmd_off}
+                if kind == "msg" and d[cmd_off + 1] != 0:
+                    meta["center"] = True
                 fields.append(Field(fid, s, d[s:s + ln], "prefixed", prefix_off=s - 1, prefix_size=1,
-                                    max_bytes=255, meta={"op": kind, "cmd": cmd_off}))
+                                    max_bytes=255, meta=meta))
             yield rel, "script", fields
     for rel in all_table_paths():
         p = tree / "data" / "_Data" / rel
@@ -500,6 +503,8 @@ def entry_of(f: Field):
         e["max"] = f.max
     if "op" in f.meta:
         e["op"] = f.meta["op"]
+    if f.meta.get("center"):
+        e["center"] = True
     return e
 
 
@@ -780,6 +785,8 @@ def check(tree, script_dir=None):
                     errs.append(f"{p}: jp differs for {a['id']}")
                 if a.get("max") != b.get("max"):
                     errs.append(f"{p}: max differs for {a['id']}")
+                if bool(a.get("center")) != bool(b.get("center")):
+                    errs.append(f"{p}: center flag differs for {a['id']}")
     for source_rel in saved_by_source:
         if source_rel not in sources:
             errs.append(f"{saved_by_source[source_rel][0]}: source {source_rel} not in the dump")

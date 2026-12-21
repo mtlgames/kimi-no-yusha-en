@@ -364,56 +364,64 @@
    "jp": "お久しぶりです、タンゴさん{esc:09}{esc:20}。{esc:09}{esc:02}{nl}お元気ですか？",
    "en": "It's been a long time, Tango-san{esc:09}{esc:20}.{esc:09}{esc:02}{nl}How are you?",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:00f13",
    "jp": "前回の手紙から大分{nl}間があいてしまいましたが、",
    "en": "It's been quite a while{nl}since my last letter, but",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:00f4b",
    "jp": "僕はいつも通り、{nl}あちこちをまわっています。",
    "en": "I'm traveling here and there{nl}as usual.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:00f81",
    "jp": "今度{esc:09}{esc:20}、{esc:09}{esc:02}そちらへ行く予定が{nl}ありますので、そのときにまた{nl}お会いできればと思います。",
    "en": "Soon{esc:09}{esc:20},{esc:09}{esc:02} I plan to visit your area,{nl}so I hope we can meet{nl}again then.",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:00fe4",
    "jp": "ひとまずはご報告までです{esc:09}{esc:20}。{esc:09}{esc:02}{nl}またご連絡します。{nl}フィジェより{esc:0F}{esc:0E}{esc:10}",
    "en": "Just a quick update for now{esc:09}{esc:20}.{esc:09}{esc:02}{nl}I'll write again.{nl}Yours, Fije{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:0106e",
    "jp": "お久しぶりですっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}今度、本を出すことになりましたので、{nl}そのご報告ですっ！",
    "en": "It's been so long{esc:09}{esc:20}!{esc:09}{esc:02}{nl}I'm going to have a book published,{nl}so I'm writing to let you know!",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:010cb",
    "jp": "タンゴさんやティオさんたちには{nl}いち早く見てもらいたいので、{nl}今度、そちらに持っていきますね！",
    "en": "Tango-san, I want you, Tio-san{nl}and the others to see it first,{nl}so I'll bring it over soon!",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:01132",
    "jp": "大した話じゃなくてすいませんが、{nl}またお話できたらうれしいですっ{esc:09}{esc:20}！{esc:09}{esc:02}{nl}ではっ{esc:09}{esc:20}！{esc:09}{esc:02}　リュネートより{esc:0F}{esc:0E}{esc:10}",
    "en": "Sorry it's nothing special, but{nl}I'd love to talk again{esc:09}{esc:20}!{esc:09}{esc:02}{nl}Bye for now{esc:09}{esc:20}!{esc:09}{esc:02} Yours, Lunate{esc:0F}{esc:0E}{esc:10}",
    "max": 255,
-   "op": "msg"
+   "op": "msg",
+   "center": true
   },
   {
    "id": "Event/Epilogue/Epilogue.dat/Chara00:011cb",
