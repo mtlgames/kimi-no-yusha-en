@@ -64,7 +64,7 @@ EventSubBG_08.NCGR@e0	Fire	rect=136,32,58,20 box=140,32,54,20 style=elem
 EventSubBG_08.NCGR@e1	Ice	rect=136,60,58,20 box=140,60,54,20 style=elem
 EventSubBG_08.NCGR@e2	Thunder	rect=136,88,58,22 box=140,88,54,22 style=elem
 EventSubBG_08.NCGR@e3	Wind	rect=136,118,58,22 box=140,118,54,22 style=elem
-EventSubBG_07.NCGR@title	Star Art{nl}Elements	rect=10,9,118,30 style=title fill=img:EventSubBG_02.NCGR box=8,2,120,34 size=15 lead=15 dx=3
+EventSubBG_07.NCGR@title	Star Art Elements	rect=10,9,118,30 style=title fill=img:EventSubBG_02.NCGR box=4,4,102,18 size=10 dx=2
 EventSubBG_08.NCGR@e4	All Elements	rect=136,146,70,22 box=136,146,68,22 style=elem size=9
 #style	btn	find=1 size=12 wght=Black align=c ink=#838383 edge=#5a2000
 #style	btns	find=1 size=12 wght=Black align=c ink=#ffffff edge=#ac3900
@@ -83,7 +83,7 @@ EventSubBG_11.NCGR@q2	Youth Potion	rect=9,59,146,18 find=1 size=12 align=l ink=#
 EventSubBG_11.NCGR@lim	No Limit	rect=156,59,60,18 find=1 size=12 align=c ink=#ffffff shadow=#201000 box=158,59,56,18
 EventSubBG_12.NCGR@name	May I Take Your Order?	rect=6,9,140,18 find=1 size=12 align=l ink=#ffffff shadow=#201000 box=8,9,140,18
 EventSubBG_12.NCGR@h1	Quest Details	rect=14,37,80,17 find=1 size=10 wght=Black ink=#ffffff edge=#8b3908 align=c
-EventSubBG_12.NCGR@desc	Help a short-handed{nl}shop. In place of the{nl}staff, go take orders{nl}from the townsfolk of{nl}Riverhill.	rect=113,50,133,74 find=1 size=12 lead=15 align=l ink=#ffffff shadow=#201000 box=117,50,127,74
+EventSubBG_12.NCGR@desc	Help a short-handed{nl}shop! Step in for the{nl}staff and take orders{nl}around Riverhill.	rect=113,50,133,74 find=1 size=12 lead=15 align=l ink=#ffffff shadow=#201000 box=117,50,127,74
 EventSubBG_12.NCGR@h2	Reward	rect=14,135,56,17 find=1 size=10 wght=Black ink=#ffffff edge=#8b3908 align=c
 EventSubBG_12.NCGR@r1	Herb	rect=43,153,100,17 find=1 size=12 align=l ink=#ffffff shadow=#201000 box=44,153,100,17
 EventSubBG_12.NCGR@n1	x3	rect=180,153,40,17 find=1 size=12 align=r ink=#ffffff shadow=#201000 box=180,153,28,17
@@ -92,7 +92,7 @@ EventSubBG_12.NCGR@n2	x1	rect=180,171,40,17 find=1 size=12 align=r ink=#ffffff s
 EventSubBG_14.NCGR@t1	May I Take Your Order?	rect=70,14,130,22 find=1 size=12 align=c ink=#ffffff shadow=#201000 box=64,14,140,22
 EventSubBG_14.NCGR@t2	May I Take Your Order?	rect=80,64,130,20 find=1 size=12 align=c ink=#ffffff shadow=#000000 box=74,64,140,20
 EventSubBG_15.NCGR@t1	May I Take Your Order?	rect=56,10,148,18 find=1 size=12 align=c ink=#201008 box=56,10,148,18
-EventSubBG_15.NCGR@desc	Help a short-handed{nl}shop. In place of the{nl}staff, go take orders{nl}from the townsfolk of{nl}Riverhill.	rect=58,32,150,70 find=1 size=12 lead=15 align=l ink=#201008 box=62,32,146,70
+EventSubBG_15.NCGR@desc	Help a short-handed{nl}shop! Step in for the{nl}staff and take orders{nl}around Riverhill.	rect=58,32,150,70 find=1 size=12 lead=15 align=l ink=#201008 box=62,32,146,70
 EventSubBG_14.NCGR@badge	!	rect=46,67,11,11 size=9 wght=Black align=c ink=#ffffff fill=flat:#188b10
 EventSubBG_15.NCGR@blk		rect=83,132,100,33 fill=flat:#f6de94
 EventSubBG_15.NCGR@blk2		rect=190,132,36,33 fill=flat:#f6de94
@@ -146,15 +146,15 @@ EventSubBG_24.NCGR@pl1	Wanda	style=plate1
 EventSubBG_24.NCGR@pl2	Tio	rect=165,150,44,12 find=1 size=10 wght=Black align=l ink=#52209c box=167,150,44,12
 EventSubBG_22.NCGR@strip		rect=2,0,114,9 fill=lin
 EventSubBG_22.NCGR@title	Turn{nl}Order	rect=4,9,112,29 style=title fill=copy:0,30 box=4,1,110,36 size=18 lead=17 dx=2
-EventSubBG_15.NCGR@badge	Reward	rect=53,141,26,13 size=8 wght=Black track=-1 align=c ink=#ffffff fill=flat:#7b3100
+EventSubBG_15.NCGR@badge	Reward	rect=47,141,34,13 size=8 wght=Black align=c ink=#ffffff fill=flat:#7b3100
 EventSubBG_02.NCGR@head	Stats	rect=24,3,38,19 find=1 size=10 wght=Black ink=#ffffff edge=#5a2a10 align=c
-EventSubBG_06.NCGR@title	Tome	rect=4,3,76,23 box=6,2,100,30 style=title size=24 fill=lin
+EventSubBG_06.NCGR@title	Star Tome	rect=4,3,104,23 box=4,2,106,30 style=title size=18 fill=lin
 #style	pink	find=1 thr=150 pad=3 size=14 wght=Black italic=1 align=c ink=#ee394a:#c541b4 edge=#ffffff ew=1
 #style	violet	find=1 thr=150 pad=3 size=14 wght=Black italic=1 align=c ink=#6a31d5:#835ad5 edge=#ffffff ew=1
 EventSubBG_26.NCGR@t1	Fire	rect=22,42,60,26 style=pink
 EventSubBG_27.NCGR@t1	Fire	rect=78,32,60,24 style=pink
 EventSubBG_28.NCGR@bub	Flare Arrow+	rect=84,8,90,20 find=1 size=12 align=c ink=#f6f6f6 shadow=#202030
-EventSubBG_28.NCGR@ban	Advanced Star Skill!!	rect=126,122,128,26 find=1 thr=150 pad=3 size=13 wght=Black italic=1 align=c ink=#6a31d5:#835ad5 edge=#ffffff ew=1
+EventSubBG_28.NCGR@ban	Advanced Star Skill!!	rect=116,122,134,26 find=1 thr=150 pad=3 size=11 wght=Black italic=1 align=c ink=#6a31d5:#835ad5 edge=#ffffff ew=1
 EventSubBG_26.NCGR@t2	Fire	rect=166,86,52,21 box=167,87,50,19 style=violet find= fill=col
 EventSubBG_25.NCGR@lab	Fight	rect=1,1,1,1 fill=lin box=90,31,28,8 size=8 wght=Black align=c ink=#f6f6f6 edge=#521894 dy=-1
 EventSubBG_25.NCGR@strip		rect=2,0,121,10 fill=lin

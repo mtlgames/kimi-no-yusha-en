@@ -4,7 +4,7 @@
 # SpecialScene_11_02.NCBR.c0 = a second copy of page 2 whose tile data is stored out of order for its NCER (docs/re/graphics.md); the game
 # shows page 2 from SpecialScene_11_00.c1 (checked in the emulator), so this file is redrawn as the same clean page 2 in the NCER's own cell layout.
 SpecialScene_11_02.NCBR.c0@1	—Etched upon that land,	size=15 base=22
-SpecialScene_11_02.NCBR.c0@2	the adventure of the last hero:	size=15 base=44
+SpecialScene_11_02.NCBR.c0@2	the adventure of the last Hero:	size=15 base=44
 SpecialScene_11_02.NCBR.c0@3	let us set it down	size=15 base=66
 SpecialScene_11_02.NCBR.c0@4	here and now…!	size=15 base=88
 SpecialScene_11_00.NCBR.c0@1	Midiarias, the midsky horizon,	size=15 base=22
@@ -12,6 +12,6 @@ SpecialScene_11_00.NCBR.c0@2	where heaven and earth	size=15 base=44
 SpecialScene_11_00.NCBR.c0@3	embrace the stars—a land	size=15 base=66
 SpecialScene_11_00.NCBR.c0@4	that cradles countless myths.	size=15 base=88
 SpecialScene_11_00.NCBR.c1@1	—Etched upon that land,	size=15 base=22
-SpecialScene_11_00.NCBR.c1@2	the adventure of the last hero:	size=15 base=44
+SpecialScene_11_00.NCBR.c1@2	the adventure of the last Hero:	size=15 base=44
 SpecialScene_11_00.NCBR.c1@3	let us set it down	size=15 base=66
 SpecialScene_11_00.NCBR.c1@4	here and now…!	size=15 base=88

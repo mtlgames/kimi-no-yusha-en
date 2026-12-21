@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import arm9patch  # noqa: E402
 import check_rom  # noqa: E402
+import export_boxes  # noqa: E402
 import extract_text  # noqa: E402
 import gfx  # noqa: E402
 import romfs  # noqa: E402
@@ -41,6 +42,9 @@ def build_rom(out_path: Path = OUT, tree_dir: Path = TREE):
     out_path.write_bytes(data)
     rel = out_path.relative_to(ROOT) if out_path.is_relative_to(ROOT) else out_path
     print(f"wrote {rel} ({len(data)} bytes)")
+    if out_path.resolve() == OUT.resolve():
+        export_boxes.write_strings_tsv(ROOT / "build" / "strings.tsv")
+        export_boxes.export(ROOT / "build" / "text.tsv", header=True)
     return out_path
 
 

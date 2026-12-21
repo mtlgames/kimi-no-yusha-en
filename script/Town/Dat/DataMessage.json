@@ -5,7 +5,7 @@
   {
    "id": "Town/Dat/DataMessage:00",
    "jp": "本当にその依頼でいいんだな？",
-   "en": "You sure you want this quest?",
+   "en": "Sure you want this quest?",
    "max": 255
   },
   {
@@ -29,19 +29,19 @@
   {
    "id": "Town/Dat/DataMessage:04",
    "jp": "ご利用なさいますか？",
-   "en": "Would you like to stay the night?",
+   "en": "Would you like to stay?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:05",
    "jp": "料金が足りないようですが…？",
-   "en": "It seems you're a little short...?",
+   "en": "You seem a little short...?",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:06",
    "jp": "ごゆっくりお休みください。",
-   "en": "Please, have a restful night.",
+   "en": "Have a restful night.",
    "max": 255
   },
   {
@@ -179,13 +179,13 @@
   {
    "id": "Town/Dat/DataMessage:29",
    "jp": "いらっしゃい。{nl}魔法と奥義の専門店、{nl}星技書店へようこそ。",
-   "en": "Welcome.{nl}This is the Star Skill Bookshop,{nl}home of magic and secret arts.",
+   "en": "Welcome.{nl}This is the Star Tome Shop,{nl}home of magic and secret arts.",
    "max": 255
   },
   {
    "id": "Town/Dat/DataMessage:30",
    "jp": "あら、いらっしゃい。{nl}新しい星技書が入ってるわよ。{nl}ゆっくり見ていくといいわ。",
-   "en": "Oh, welcome.{nl}New Star Skill Books just came in.{nl}Do take your time, dear.",
+   "en": "Oh, welcome.{nl}New Star Tomes just came in.{nl}Do take your time, dear.",
    "max": 255
   },
   {
@@ -197,7 +197,7 @@
   {
    "id": "Town/Dat/DataMessage:32",
    "jp": "星技書の購入かしら？",
-   "en": "Buying a Star Skill Book, dear?",
+   "en": "Buying a Star Tome, dear?",
    "max": 255
   },
   {

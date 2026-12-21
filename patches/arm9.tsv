@@ -12,3 +12,13 @@
 0203A7D4	750f80e2	d97107eb	battle canvas VRAM upload src r0+0x1D4 -> bl 0x02216F40 (0x02215540)
 0203A7D8	5b2da0e3	1a2ca0e3	battle canvas VRAM upload size 0x16C0 -> 0x1A00 (208 tiles)
 020CA59C	c020a0e10c00a0e3	0020a0e10600a0e3	gear popup width (strlen/2)*12 -> strlen*6 so odd-length English names do not touch the right border
+02026890	a410a0e10c00a0e3	0410a0e10600a0e3	event choice box (op 2C) width (strlen/2)*12 -> strlen*6 so odd-length English choices do not clip right border
+0205879C	a010a0e10c00a0e3	0010a0e10600a0e3	save/load popup 1 width (strlen/2)*12 -> strlen*6 for odd-length English prompts
+02058990	a010a0e10c00a0e3	0010a0e10600a0e3	save/load popup 2 ("Load this data?") width (strlen/2)*12 -> strlen*6
+02058A0C	a010a0e10c00a0e3	0010a0e10600a0e3	save/load popup 3 width (strlen/2)*12 -> strlen*6
+02058A3C	a010a0e10c00a0e3	0010a0e10600a0e3	save/load popup 4 width (strlen/2)*12 -> strlen*6
+02058BB0	a010a0e10c00a0e3	0010a0e10600a0e3	save/load popup 5 width (strlen/2)*12 -> strlen*6
+020590AC	a010a0e10c00a0e3	0010a0e10600a0e3	save/load popup 6 width (strlen/2)*12 -> strlen*6
+020590DC	a010a0e10c00a0e3	0010a0e10600a0e3	save/load popup 7 width (strlen/2)*12 -> strlen*6
+020579A4	2400a0e3	2000a0e3	save/load slot chapter label x 36 -> 32 px (D17)
+02057B14	5100a0e3	4400a0e3	save/load slot location label x 81 -> 68 px so Ch.20 + 19-char Ruins of Desolation fit inside 158 px bar without touching portraits (D17)

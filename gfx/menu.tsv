@@ -9,7 +9,7 @@ SysMenuPartsObject.NCBR.c6	Party	menu-button rect=41,4,70,13 ink=207 edge=195
 SysMenuPartsObject.NCBR.c7	Save	menu-button rect=41,4,70,13 ink=223 edge=212
 SysMenuPartsObject.NCBR.c8	Load	menu-button rect=41,4,70,13 ink=239 edge=228
 WindowObject.NCGR.c0	Stats	menu-button rect=27,5,29,15 ink=15 edge=2 fill=paper:2
-WindowObject.NCGR.c1	Tome	menu-button rect=27,5,29,15 ink=31 edge=18 fill=paper:18
+#H WindowObject.NCGR.c1	Star|Tome	P rect=27,5,29,15 ink=31 edge=18 fill=paper:18 radius=1 wght=Bold size=8 aa=0
 WindowObject.NCGR.c2	Skill	menu-button rect=27,5,29,15 ink=47 edge=33 fill=paper:33
 WindowObject.NCGR.c3	Equip	menu-button rect=27,5,29,15 ink=63 edge=50 fill=paper:50
 WindowObject.NCGR.c4	Growth	menu-button rect=27,5,29,15 ink=79 edge=66 fill=paper:66
@@ -35,7 +35,7 @@ WindowObject.NCGR.c4	Growth	menu-button rect=27,5,29,15 ink=79 edge=66 fill=pape
 #H SysMenuSprite.NCBR	Heim	U rect=0,120,32,8 ink=15 edge=1
 #H SysMenuSprite.NCBR	Sell	R rect=64,48,32,16 ink=15 edge=3 radius=1 wght=Bold size=13
 #H SysMenuSprite.NCBR	Buy	R rect=64,64,32,16 ink=15 edge=3 radius=1 wght=Bold size=13
-#H SysMenuSprite.NCBR	Tome	R rect=64,80,32,16 ink=15 edge=3 radius=1 wght=Bold size=13
+#H SysMenuSprite.NCBR	Star|Tome	R rect=64,80,32,16 ink=15 edge=3 radius=1 wght=Bold size=8 aa=0
 #H SysMenuSprite.NCBR	Items	R rect=64,96,32,16 ink=15 edge=3 radius=1 wght=Bold size=13
 #H SysMenuSprite.NCBR	Skill	R rect=64,112,32,16 ink=15 edge=3 radius=1 wght=Bold size=13
 #H SysMenuSprite.NCBR	Equip	R rect=64,128,32,16 ink=15 edge=3 radius=1 wght=Bold size=13

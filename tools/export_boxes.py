@@ -241,12 +241,14 @@ def drawn_text(s: str, is_en: bool = False, entry_id: str | None = None, script_
     return res
 
 
-def export(out_path: Path = DEFAULT_OUT, script_dir: Path | None = None) -> int:
+def export(out_path: Path = DEFAULT_OUT, script_dir: Path | None = None, header: bool = False) -> int:
     clear_arg_width_cache()
     centered = centered_script_ids(script_dir)
     docs = extract_text.load_docs(script_dir)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     rows = []
+    if header:
+        rows.append("# id\tgroup\tjp\ten")
     for _, doc in docs:
         for e in doc["entries"]:
             grp = classify(doc, e, centered)
@@ -254,7 +256,21 @@ def export(out_path: Path = DEFAULT_OUT, script_dir: Path | None = None) -> int:
             en = drawn_text(e.get("en", ""), is_en=True, entry_id=e["id"], script_dir=script_dir)
             rows.append(f"{e['id']}\t{grp}\t{jp}\t{en}")
     out_path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
-    return len(rows)
+    return len(rows) - (1 if header else 0)
+
+
+def write_strings_tsv(out_path: Path = ROOT / "build" / "strings.tsv", script_dir: Path | None = None) -> int:
+    """Write id<TAB>hex_id for every extracted entry (deterministic order for textcover.py & qa_gate.py)."""
+    docs = extract_text.load_docs(script_dir)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    rows = ["# id\thex_id"]
+    idx = 0
+    for _, doc in docs:
+        for e in doc["entries"]:
+            idx += 1
+            rows.append(f"{e['id']}\t{idx:05X}")
+    out_path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
+    return idx
 
 
 def main():

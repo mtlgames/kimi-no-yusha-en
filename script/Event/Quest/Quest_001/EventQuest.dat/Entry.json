@@ -33,7 +33,7 @@
   {
    "id": "Event/Quest/Quest_001/EventQuest.dat/Entry:00154",
    "jp": "も、もしや{esc:09}{esc:20}…{esc:09}{esc:02}あなたは{nl}リッヂモンド家のご令嬢では{nl}ありませんか？",
-   "en": "C-could it be{esc:09}{esc:20}...{esc:09}{esc:02} you're{nl}the daughter of the Ridgemond{nl}family?",
+   "en": "C-could it be{esc:09}{esc:20}...{esc:09}{esc:02}{nl}you're the daughter of{nl}the Ridgemond family?",
    "max": 255,
    "op": "msg"
   },

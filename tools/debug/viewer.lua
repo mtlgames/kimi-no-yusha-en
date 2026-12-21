@@ -67,7 +67,7 @@ L.on_frame(function(n)
     if not typed_at and (memory.readdword(win + 0x23C) >= memory.readdword(win + 0x240) or d >= MAXTYPE) then
       typed_at = n  -- typed (window +0x23C bytes shown of +0x240), or a wait code held it: shoot anyway
     end
-    if typed_at and n - typed_at == TYPE then L.shot(string.format("v%05d.png", items[idx].n)) end
+    if typed_at and n - typed_at == TYPE and not VIEW_NOSHOT then L.shot(string.format("v%05d.png", items[idx].n)) end
     if typed_at and n - typed_at == TYPE + 2 then
       if idx >= #items then L.log("VIEW_DONE frame " .. n); L.stop() end
       L.press("a", 4)  -- next box (a second press when the first only finished typing)

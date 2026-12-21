@@ -1,7 +1,6 @@
 # tools/gfx_verify.py rects: images whose redraw changes pixels outside their rows' rect/box, looked at zoomed in (4x, original | English | misses) on 2026-12-21. image<TAB>why it is intended. Remove a row once its misses are gone (the check fails on a stale row).
 tutorial-screens/EventSubBG_06.NCGR.png	"Fire Arrow" (l1) runs 9 px past its rect into the plain dark panel; clear of the SP tab and the frame.
 tutorial-screens/EventSubBG_13.NCGR.png	Title "Quest List": the italic t of "List" leans 12 px past the title box over the parchment; the old 覧 area is cleared by the row's fill.
-tutorial-screens/EventSubBG_15.NCGR.png	The "Reward" badge's left 2 px: the flat badge fill rounds the badge corner 1-2 px wider than the 報酬 rect; no art lost.
 tutorial-screens/EventSubBG_18.NCGR.png	Title "Combo System": the outlined m and its white edge run 8 px past the title box over the backdrop.
 tutorial-screens/EventSubBG_28.NCGR.png	Banner "Advanced Star Skill!!": centred English is wider than the found 上級星技 box; its first letter and edge start 7 px left of the rect, on the dark backdrop.
 tutorial-screens/EventSubBG_30.NCGR.png	Speech line "*grumble*" ends 15 px past its rect inside the dark message area (the inpainted Japanese was narrower).
