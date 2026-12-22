@@ -39,7 +39,7 @@ Known issues: none known, see [Issues](../../issues).
 Needs Python 3.12+ and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/kimi-no-yusha-en
+git clone https://github.com/mtlgames/kimi-no-yusha-en
 cd kimi-no-yusha-en
 # copy your dump to: rom/Kimi no Yusha (Japan).nds
 #   (134,217,728 bytes, SHA-1 5b1a7867fa5be72446f69fff52f9463ee63b42cd; the build refuses any other dump, see rom.sha1)

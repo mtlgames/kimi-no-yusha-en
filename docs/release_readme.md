@@ -24,7 +24,7 @@ Kimi no Yusha (Japan).nds
 
 Dialogue, menus, items, skills, enemies, quests, help, chapter cards, place plates, tutorial screens, diary pages and
 credits are translated. The title logo (キミの勇者) is left as the original logo. Known issues: none known;
-report problems at https://github.com/minhnhattonthat/kimi-no-yusha-en/issues (a savestate helps most).
+report problems at https://github.com/mtlgames/kimi-no-yusha-en/issues (a savestate helps most).
 
 ## Credits and notes
 
