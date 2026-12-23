@@ -6,6 +6,7 @@
 4. Centred/choice boxes pass `tools/check_inkbox.py` (`inkbox.py`).
 5. Stress saves (`work/saves/stress_*.dsv`) exist with valid checksums and their menu sheets are in the passed manifest.
 6. Width gate (`boxes.py build/text.tsv docs/boxes.tsv`) and graphics verification (`tools/gfx_verify.py`) exit 0.
+7. Saving from every save point returns to the game and the save loads (`tools/save_exit_check.py`, issue #1).
 
     python -X utf8 tools/phase8_check.py
 """
@@ -83,6 +84,7 @@ def main():
         str(SCRIPTS / "emu.py"), str(BUILT),
         "--out", "work/qa/smoke", "--route", "tools/routes/boot.txt", "--smoke",
     ])
+    ok &= check.run("save screen: save, leave, reload", PY + ["tools/save_exit_check.py"])
     ok &= check.run("qa_gate.py check (visual QA verdicts)", PY + [
         str(SCRIPTS / "qa_gate.py"), "check", "work/qa/manifest.tsv", "work/qa/verdicts",
     ])

@@ -21,3 +21,15 @@ Five agent playtests (`work/play/s1..s5/report.md`, gitignored) on `build/kimi_e
   name. Ruled cosmetic for v1.0 (graphics label baked at the original positions, nothing overflows or is cut off).
 - [x] Battle target list shows three identical "Slime" entries: three identical enemies share a name; not a text defect.
 - [x] Hero name box "???": the translation's placeholder for the unnamed hero (`glossary.md`) until the reveal.
+
+# Player reports
+
+- [x] [#1](https://github.com/mtlgames/kimi-no-yusha-en/issues/1) v1.0: stuck on the save screen after saving, music and
+  animation still running, the save itself is good. Any emulator, every save point (world-map menu, dungeon save point,
+  clear data). The save/load popup opens by target/8 px a frame from 16 px (`0x02056C2C`) and only counted as open once it
+  went **past** its target. "Save complete." (14 characters, 100 px) lands exactly on it (16 + 7 x 12), so the Confirm
+  button never came. The flaw is the original game's; no Japanese prompt has such a width. Proof: the Japanese ROM with only
+  this text swapped in hangs, v1.0 with it one character longer does not. Fixed in `patches/arm9.tsv` (`02056C9C`:
+  reaching the target counts too), so any prompt length works (1, 2, 5-8 and 14 characters hung before).
+  Checks: `tests/test_popup_anim.py` (every width), `tools/save_exit_check.py` (real screens, in `release.py` and
+  `phase8_check.py`). Shots: `work/qa/shots/issue1_*.png`.

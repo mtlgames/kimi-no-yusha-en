@@ -3,7 +3,7 @@
 Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its SKILL.md (and `references/platform-nds.md`) before ROM, text or QA work. `"$(python tools/skill.py)"` works in bash and PowerShell; never paste a `plugins/cache/<hash>` path.
 
 ## Setup (once per clone)
-- `git config core.hooksPath tools/hooks` (pre-commit runs the check). Python 3.10+, `pip install ndspy pillow pytest`.
+- `git config core.hooksPath tools/hooks` (pre-commit runs the check). Python 3.10+, `pip install ndspy pillow pytest unicorn`.
 - `python -X utf8 "$(python tools/skill.py)/scripts/fetch_emu.py" desmume --version qa-5` and `... fetch_emu.py xdelta3`.
 
 ## Commands (run from repo root)
@@ -13,6 +13,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kimi_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 2000 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - States:   `python -X utf8 tools/phase2_check.py` (regenerates `work/states/<scene>.dst` + proof shots, then a string-viewer sample; after any code, font or graphics change)
 - Viewer:   any string in the game's box: add `--script tools/debug/viewer.lua --var "VIEW_LIST=[[<abs path>/work/viewer/strings.tsv]]" --var "VIEW_IDS='<id>,..'"` to a warp with `SCENE='viewer'` and `--frames 20000` (list: `tools/debug/viewer_strings.py`; usage in viewer.lua)
+- Saving:   `python -X utf8 tools/save_exit_check.py` (save, leave and reload at every save point, ~30 s; add `--old-save FILE.dsv` for a player's save)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 

@@ -2,7 +2,7 @@
 
     python -X utf8 tools/release.py --version 1.0 [--force] [--skip-tour]
 
-Stops at the first failure: build, tests, smoke, jp_left, qa_gate on every work/qa/**/manifest.tsv, textcover, boxes,
+Stops at the first failure: build, tests, smoke, save_exit, jp_left, qa_gate on every work/qa/**/manifest.tsv, textcover, boxes,
 docs/polish.md all ticked, README.md filled in, debug off, patch, re-apply to the clean original, patchaudit (no
 original data in the patch), zip (patch + README).
 Copied from the skill's assets/release.py: fill in the CONFIG section; the rest is shared.
@@ -30,6 +30,7 @@ STEPS = {
     "build": PY + ["build.py"],
     "tests": PY + ["tools/check.py", "--rom", BUILT],  # pytest, batches lint, boxes, gfx verify, rom_audit
     "smoke": PY + ["{scripts}/emu.py", BUILT, "--out", "work/qa/release-smoke", "--route", "tools/routes/boot.txt", "--smoke"],
+    "save_exit": PY + ["tools/save_exit_check.py", "--rom", BUILT],  # every save point: save, leave, reload (issue #1)
     "jp_left": PY + ["tools/rom_audit.py", "--rom", BUILT],  # runs jp_left.py on arm9 and every text leaf (keep list: script/keep_jp.txt)
     "textcover": PY + ["{scripts}/textcover.py", "work/qa/cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"],
     "boxes": PY + ["{scripts}/boxes.py", "build/text.tsv", "docs/boxes.tsv"],
@@ -194,7 +195,7 @@ def main(argv=None):
     from skill import SCRIPTS
     scripts = SCRIPTS.replace("\\", "/")
 
-    chain = [(n, lambda s, n=n: run(n, s)) for n in ("build", "tests", "smoke", "jp_left")]
+    chain = [(n, lambda s, n=n: run(n, s)) for n in ("build", "tests", "smoke", "save_exit", "jp_left")]
     chain += [("qa_gate", tour)] if not a.skip_tour else []
     chain += [(n, lambda s, n=n: run(n, s)) for n in ("textcover", "boxes")]
     chain += [("polish", polish), ("readme", readme), ("debug_off", lambda s: run("debug_off", s)),
