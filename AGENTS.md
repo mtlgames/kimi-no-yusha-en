@@ -15,7 +15,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Viewer:   any string in the game's box: add `--script tools/debug/viewer.lua --var "VIEW_LIST=[[<abs path>/work/viewer/strings.tsv]]" --var "VIEW_IDS='<id>,..'"` to a warp with `SCENE='viewer'` and `--frames 20000` (list: `tools/debug/viewer_strings.py`; usage in viewer.lua)
 - Saving:   `python -X utf8 tools/save_exit_check.py` (save, leave and reload at every save point, ~30 s; add `--old-save FILE.dsv` for a player's save)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original ROM: `rom/Kimi no Yusha (Japan).nds` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: DeSmuME QA fork qa-5 in `tools/desmume/` (gitignored; version and URL in its `SOURCE.txt`). xdelta3 in `tools/xdelta3/`. Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
