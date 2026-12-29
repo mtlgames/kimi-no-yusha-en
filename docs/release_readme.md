@@ -5,6 +5,11 @@ This zip holds only the xdelta3 patch; no game data. You need your own dump of t
 
 ## Changes
 
+- v1.2: fixed the freeze after trying to take a second guild quest. The "So you'll drop the quest you've got..." message
+  was drawn partly off the screen, and the next menu, shop or dungeon froze on a black screen, even after Cancel. The
+  same fix corrects the size of other small message boxes. Nothing else changed. In-game saves made on v1.1 work. An
+  emulator savestate made after the message appeared stays broken: start the game normally and load an in-game save.
+  Thanks to Recett for the report.
 - v1.1: fixed the game getting stuck on the save screen. After "Save complete." the Confirm button never appeared, so
   you had to restart. Saves made on v1.0 keep working. Nothing else changed.
 - v1.0: first release.
@@ -24,7 +29,8 @@ Kimi no Yusha (Japan).nds
    `xdelta3 -d -B 134217728 -s "Kimi no Yusha (Japan).nds" Kimi_no_Yusha_EN_v{VERSION}.xdelta Kimi_no_Yusha_EN.nds`),
    or with a GUI patcher such as Delta Patcher or xdeltaUI.
 2. Check the size, CRC32 and SHA-1 against the patched ROM above.
-3. Play it on real hardware or in an emulator. Tested in DeSmuME from a cold boot; saving and loading also in melonDS 1.1.
+3. Play it on real hardware or in an emulator. Tested in DeSmuME from a cold boot; saving,
+   loading and the guild quest message also in melonDS 1.1.
 
 ## Translation status
 

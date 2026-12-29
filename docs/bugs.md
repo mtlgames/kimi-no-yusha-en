@@ -42,7 +42,7 @@ Five agent playtests (`work/play/s1..s5/report.md`, gitignored) on `build/kimi_e
   in front of the canvas, where the heap holds the character-stats object. The next screen that reads equipment gets a
   garbage item id and the game halts itself (`OS_Terminate`, `0x02007524`). Proof: v1.1 with only the six spaces changed
   works; the Japanese ROM with only this sentence swapped in shows both faults.
-  Fixed in `patches/arm9.tsv` (space -> CR, already in the set). Every notice of more than one word in these boxes was
+  Fixed in v1.2, `patches/arm9.tsv` (space -> CR, already in the set). Every notice of more than one word in these boxes was
   sized wrongly (tall sliver, text past the border: Star Skills in the menu, party, equipment); of the ones the game really
   draws there, only this prompt and the end-of-chapter-12 help notice (`HelpList:14`, "Awakened Star Skills") left the
   screen by calculation. The slot data is not touched: a save made after the
