@@ -14,6 +14,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - States:   `python -X utf8 tools/phase2_check.py` (regenerates `work/states/<scene>.dst` + proof shots, then a string-viewer sample; after any code, font or graphics change)
 - Viewer:   any string in the game's box: add `--script tools/debug/viewer.lua --var "VIEW_LIST=[[<abs path>/work/viewer/strings.tsv]]" --var "VIEW_IDS='<id>,..'"` to a warp with `SCENE='viewer'` and `--frames 20000` (list: `tools/debug/viewer_strings.py`; usage in viewer.lua)
 - Saving:   `python -X utf8 tools/save_exit_check.py` (save, leave and reload at every save point, ~30 s; add `--old-save FILE.dsv` for a player's save)
+- Prompt:   `python -X utf8 tools/quest_prompt_check.py` (guild "drop the quest" prompt, then menu, shop and dungeon, ~30 s)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 - Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (lists rebuildable/downloadable files; `--yes` deletes)
 

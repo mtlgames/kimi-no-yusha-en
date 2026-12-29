@@ -33,3 +33,19 @@ Five agent playtests (`work/play/s1..s5/report.md`, gitignored) on `build/kimi_e
   reaching the target counts too), so any prompt length works (1, 2, 5-8 and 14 characters hung before).
   Checks: `tests/test_popup_anim.py` (every width), `tools/save_exit_check.py` (real screens, in `release.py` and
   `phase8_check.py`). Shots: `work/qa/shots/issue1_*.png`.
+- [x] [#2](https://github.com/mtlgames/kimi-no-yusha-en/issues/2) v1.0 and v1.1: with a quest active, picking another shows
+  "So you'll drop the quest..." in a box taller than the screen, and the next menu, shop or dungeon goes black, after OK
+  and after Cancel. One cause. The game sizes these boxes by splitting the text at a set of line-break characters, and the
+  sets (`020FAD2C`, `020F5CA4`, `020FAB30`, two each) also hold a **space**: no Japanese text has one, so in English every
+  word counted as a line. 12 words make a 223 px box at y = -15.5. The box code then clears that area in the 32x24-tile
+  text canvas (`0x02017680` -> NitroSDK clear at `0x0209CE24`, no bounds check), which writes zeros over the two tile rows
+  in front of the canvas, where the heap holds the character-stats object. The next screen that reads equipment gets a
+  garbage item id and the game halts itself (`OS_Terminate`, `0x02007524`). Proof: v1.1 with only the six spaces changed
+  works; the Japanese ROM with only this sentence swapped in shows both faults.
+  Fixed in `patches/arm9.tsv` (space -> CR, already in the set). Every notice of more than one word in these boxes was
+  sized wrongly (tall sliver, text past the border: Star Skills in the menu, party, equipment); of the ones the game really
+  draws there, only this prompt and the end-of-chapter-12 help notice (`HelpList:14`, "Awakened Star Skills") left the
+  screen by calculation. The slot data is not touched: a save made after the
+  bug is byte-identical to one made without it. Savestates keep the damage (and the old code): reload from an in-game save.
+  Checks: `tests/test_notice_box.py` (every text, the game's own code), `tools/quest_prompt_check.py` (real screens, in
+  `release.py` and `phase8_check.py`; v1.1 fails 6 of 6). Shots: `work/qa/shots/issue2_*.png`.
